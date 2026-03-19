@@ -2,26 +2,28 @@ Start here if you just installed the plugin.
 
 ## Quick Start
 
-1. [First Setup](guides/First-Setup.md)
-2. [Settings](Settings.md)
-3. [Custom Refresh](guides/Custom-Refresh.md)
-4. [Troubleshooting](guides/Troubleshooting.md)
+1. [First Setup](https://github.com/justin-delano/PlayniteAchievements/wiki/guides/First-Setup)
+2. [Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Settings)
+3. [Custom Refresh](https://github.com/justin-delano/PlayniteAchievements/wiki/guides/Custom-Refresh)
+4. [Troubleshooting](https://github.com/justin-delano/PlayniteAchievements/wiki/guides/Troubleshooting)
 
 ## Most Common Tasks
 
-- Sign in and provider setup: [Settings](Settings.md)
-- Tune sidebar and display behavior: [Display](settings/Display.md)
-- Target exact refresh scope: [Custom Refresh](guides/Custom-Refresh.md)
-- Fix one game's data: [Game Options](Game-Options.md)
-- Sync tags from achievement state: [Tag Sync](guides/Tag-Sync.md)
+- Sign in and provider setup: [Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Settings)
+- Tune sidebar and display behavior: [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/settings/Display)
+- Target exact refresh scope: [Custom Refresh](https://github.com/justin-delano/PlayniteAchievements/wiki/guides/Custom-Refresh)
+- Fix one game's data: [Game Options](https://github.com/justin-delano/PlayniteAchievements/wiki/Game-Options)
+- Sync tags from achievement state: [Tag Sync](https://github.com/justin-delano/PlayniteAchievements/wiki/guides/Tag-Sync)
 
 ## Migration
 
-- [Migrating From Legacy](guides/Migrating-From-Legacy.md)
-- [Theme Migration](settings/Theme-Migration.md)
+- [Migrating From Legacy](https://github.com/justin-delano/PlayniteAchievements/wiki/guides/Migrating-From-Legacy)
+- [Theme Migration](https://github.com/justin-delano/PlayniteAchievements/wiki/settings/Theme-Migration)
 
 ## Theme Authors
 
-- [Theme Bindings](Theme-Bindings.md)
+- [Theme Bindings](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Bindings)
+
+
 
 

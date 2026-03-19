@@ -17,13 +17,15 @@ The ShadPS4 tab points the plugin at the emulator's trophy data folder and verif
 
 ## Related Docs
 
-- [Custom Refresh guide](../guides/Custom-Refresh.md)
-- [Troubleshooting and FAQ](../guides/Troubleshooting.md)
+- [Custom Refresh guide](https://github.com/justin-delano/PlayniteAchievements/wiki/guides/Custom-Refresh)
+- [Troubleshooting and FAQ](https://github.com/justin-delano/PlayniteAchievements/wiki/guides/Troubleshooting)
 
 ## Gotchas
 
 - This tab wants the data folder, not the emulator executable.
 - If the status card is red, fix the path first. Refreshing will not repair a bad folder selection.
+
+
 
 
 

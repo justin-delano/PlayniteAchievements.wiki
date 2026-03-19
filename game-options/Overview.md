@@ -29,15 +29,17 @@ The Overview tab is the status page for one game. It is the fastest way to see w
 
 ## Related Docs
 
-- [Manual Tracking](Manual-Tracking.md)
-- [Capstones](Capstones.md)
-- [Overrides](Overrides.md)
-- [General settings](../settings/General.md)
+- [Manual Tracking](https://github.com/justin-delano/PlayniteAchievements/wiki/game-options/Manual-Tracking)
+- [Capstones](https://github.com/justin-delano/PlayniteAchievements/wiki/game-options/Capstones)
+- [Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/game-options/Overrides)
+- [General settings](https://github.com/justin-delano/PlayniteAchievements/wiki/settings/General)
 
 ## Gotchas
 
 - **Clear** targets cached data for this game, not your whole plugin state.
 - If a game has never been refreshed, some status rows will stay sparse until cache exists.
+
+
 
 
 

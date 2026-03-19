@@ -17,13 +17,15 @@ The RPCS3 tab points the plugin at the RPCS3 installation so it can derive the t
 
 ## Related Docs
 
-- [Custom Refresh guide](../guides/Custom-Refresh.md)
-- [Troubleshooting and FAQ](../guides/Troubleshooting.md)
+- [Custom Refresh guide](https://github.com/justin-delano/PlayniteAchievements/wiki/guides/Custom-Refresh)
+- [Troubleshooting and FAQ](https://github.com/justin-delano/PlayniteAchievements/wiki/guides/Troubleshooting)
 
 ## Gotchas
 
 - The tab expects the executable path, not just the install folder.
 - If RPCS3 is moved after setup, update the path here before troubleshooting anything else.
+
+
 
 
 

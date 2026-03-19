@@ -1,0 +1,43 @@
+## I authenticated a provider, but I still do not see data
+
+- Make sure the provider is enabled on its settings tab.
+- Run a refresh that actually targets the games you expect.
+- Check whether the game was excluded from tracking or excluded from summaries in [Game Options -> Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/game-options/Overrides).
+- For provider-specific issues, re-check the relevant tab under [Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Settings).
+
+## My data looks stale or obviously wrong
+
+- Clear the affected game's cache from [Game Options -> Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/game-options/Overview).
+- Use **Clear Cache** from [General settings](https://github.com/justin-delano/PlayniteAchievements/wiki/settings/General) if the problem is library-wide.
+- Use **Clear Image Cache** if the issue is icon-only.
+- For RetroAchievements matching problems, rebuild the hash index from [RetroAchievements settings](https://github.com/justin-delano/PlayniteAchievements/wiki/settings/RetroAchievements).
+
+## Theme migration finished, but the theme still looks wrong
+
+- Restart Playnite first.
+- If the result is close but not right, try a different migration mode instead of layering manual edits on top immediately.
+- If the result is worse, use the revert option in [Theme Migration settings](https://github.com/justin-delano/PlayniteAchievements/wiki/settings/Theme-Migration).
+- For binding-level problems, use the [theme bindings docs](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Bindings).
+
+## Legacy manual import skipped some entries
+
+- The importer is add-only, so existing manual links and cached provider data can block an import.
+- The summary can also report missing games, unsupported sources, invalid file names, or unresolved source IDs.
+- If the skipped data matters, fix the blocking condition first, then re-run the import.
+
+## When should I use Exophase overrides?
+
+- Use global managed-platform settings when a whole platform group should go through Exophase.
+- Use per-game Exophase overrides only for edge cases.
+
+## What makes a good bug report?
+
+- Say which provider or workflow is failing.
+- Include the exact settings tab or Game Options tab involved.
+- Pull logs from the extension data folder using **Open Folder** in [General settings](https://github.com/justin-delano/PlayniteAchievements/wiki/settings/General).
+- If the issue looks database-related, export CSV from the same tab.
+
+
+
+
+

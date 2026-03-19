@@ -40,15 +40,17 @@ The Display tab changes what shows up in the sidebar, how achievement rows look,
 
 ## Related Docs
 
-- [General settings](General.md)
-- [Game Options docs](../Game-Options.md)
-- [Custom Refresh guide](../guides/Custom-Refresh.md)
+- [General settings](https://github.com/justin-delano/PlayniteAchievements/wiki/settings/General)
+- [Game Options docs](https://github.com/justin-delano/PlayniteAchievements/wiki/Game-Options)
+- [Custom Refresh guide](https://github.com/justin-delano/PlayniteAchievements/wiki/guides/Custom-Refresh)
 
 ## Gotchas
 
 - Sidebar chart toggles change what the sidebar renders. They do not remove cached data.
 - The preview sections are not extra features to enable. They are live examples of the native controls.
 - Cover image usage is a presentation choice, not a provider-matching choice.
+
+
 
 
 

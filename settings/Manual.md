@@ -20,14 +20,16 @@ The Manual tab controls the manual provider itself, the override that lets manua
 
 ## Related Docs
 
-- [Manual Tracking tab](../game-options/Manual-Tracking.md)
-- [Migrating From Legacy](../guides/Migrating-From-Legacy.md)
-- [Troubleshooting and FAQ](../guides/Troubleshooting.md)
+- [Manual Tracking tab](https://github.com/justin-delano/PlayniteAchievements/wiki/game-options/Manual-Tracking)
+- [Migrating From Legacy](https://github.com/justin-delano/PlayniteAchievements/wiki/guides/Migrating-From-Legacy)
+- [Troubleshooting and FAQ](https://github.com/justin-delano/PlayniteAchievements/wiki/guides/Troubleshooting)
 
 ## Gotchas
 
 - The importer is add-only. It does not overwrite existing manual links or cached provider data.
 - The tab configures the provider and import path. Actual manual linking and editing happens per game in Game Options.
+
+
 
 
 

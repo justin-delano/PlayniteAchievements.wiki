@@ -20,14 +20,16 @@ The Capstones tab lets you choose the achievement that should count as the game'
 
 ## Related Docs
 
-- [Overview](Overview.md)
-- [Categories](Categories.md)
-- [Troubleshooting and FAQ](../guides/Troubleshooting.md)
+- [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/game-options/Overview)
+- [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/game-options/Categories)
+- [Troubleshooting and FAQ](https://github.com/justin-delano/PlayniteAchievements/wiki/guides/Troubleshooting)
 
 ## Gotchas
 
 - The tab only works when the game already has cached achievements.
 - If the provider data changes and removes the old marker, you may need to pick a new one.
+
+
 
 
 

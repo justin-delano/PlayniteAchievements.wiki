@@ -21,14 +21,16 @@ The Achievement Order tab replaces provider order with your own custom per-game 
 
 ## Related Docs
 
-- [Categories](Categories.md)
-- [Overview](Overview.md)
-- [Display settings](../settings/Display.md)
+- [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/game-options/Categories)
+- [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/game-options/Overview)
+- [Display settings](https://github.com/justin-delano/PlayniteAchievements/wiki/settings/Display)
 
 ## Gotchas
 
 - This tab is only useful after the game already has cached achievements.
 - Resetting order removes the override for that game only.
+
+
 
 
 

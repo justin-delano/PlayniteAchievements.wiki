@@ -17,12 +17,14 @@ The GOG tab is a straightforward authentication tab. It exists to turn the provi
 
 ## Related Docs
 
-- [Custom Refresh guide](../guides/Custom-Refresh.md)
-- [Troubleshooting and FAQ](../guides/Troubleshooting.md)
+- [Custom Refresh guide](https://github.com/justin-delano/PlayniteAchievements/wiki/guides/Custom-Refresh)
+- [Troubleshooting and FAQ](https://github.com/justin-delano/PlayniteAchievements/wiki/guides/Troubleshooting)
 
 ## Gotchas
 
 - This tab does not have extra provider-specific tuning. If GOG stops working, the usual fix is to log in again or clear the stored session and start over.
+
+
 
 
 

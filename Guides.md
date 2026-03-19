@@ -1,7 +1,9 @@
 Use these guides for setup, workflows, and fixes.
 
-- [First Setup](guides/First-Setup.md)
-- [Custom Refresh](guides/Custom-Refresh.md)
-- [Tag Sync](guides/Tag-Sync.md)
-- [Migrating From Legacy](guides/Migrating-From-Legacy.md)
-- [Troubleshooting](guides/Troubleshooting.md)
+- [First Setup](https://github.com/justin-delano/PlayniteAchievements/wiki/guides/First-Setup)
+- [Custom Refresh](https://github.com/justin-delano/PlayniteAchievements/wiki/guides/Custom-Refresh)
+- [Tag Sync](https://github.com/justin-delano/PlayniteAchievements/wiki/guides/Tag-Sync)
+- [Migrating From Legacy](https://github.com/justin-delano/PlayniteAchievements/wiki/guides/Migrating-From-Legacy)
+- [Troubleshooting](https://github.com/justin-delano/PlayniteAchievements/wiki/guides/Troubleshooting)
+
+
