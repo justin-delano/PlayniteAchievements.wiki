@@ -1,0 +1,36 @@
+# Custom Refresh
+
+## What It Is
+
+Custom Refresh is the one-off refresh builder. Use it when the built-in quick commands are close to what you want but not precise enough.
+
+> Screenshot placeholder: [custom-refresh-dialog]
+
+## What You Can Control
+
+- **Presets**: Load, save, save-as, and delete named refresh presets.
+- **Platforms**: Pick exactly which enabled providers should participate. The dialog shows whether each provider is ready, disabled, or not authenticated.
+- **Game Scope**: Choose from All games, Installed, Favorites, Recent, Library selected, Missing, or Explicit only.
+- **Recent limit override**: Replace the normal recent-game limit just for this run.
+- **Include unplayed override**: Replace the normal unplayed-game setting just for this run.
+- **Include / Exclude lists**: Search library entries and build an explicit target set.
+- **Respect user exclusions**: Keeps excluded games out unless you deliberately bypass that rule.
+- **Explicit includes bypass user exclusions**: Lets hand-picked games still run.
+- **Parallel execution override**: Forces or disables parallel provider execution for this run.
+
+## Good Uses
+
+- Refresh only newly added games from two providers.
+- Rebuild a small set of broken games without touching the whole library.
+- Keep a saved preset for a heavy weekend refresh and a different one for daily quick passes.
+
+## Related Docs
+
+- [General settings](../settings/general.md)
+- [Settings tabs](../settings/)
+- [Troubleshooting and FAQ](troubleshooting.md)
+
+## Gotchas
+
+- Custom Refresh uses the same provider enablement and authentication rules as the normal refresh pipeline.
+- If the dialog says no providers or no games match, fix the targeting instead of retrying the same request.

@@ -1,0 +1,50 @@
+# Tag Sync
+
+Use this if you want normal Playnite tags to follow achievement state.
+
+> Screenshot placeholder: [tag-sync-settings]
+
+## Tags You Can Use
+
+- Has Achievements
+- In Progress
+- Completed
+- No Achievements
+- Excluded
+- Excluded from Summaries
+
+You can turn each one on or off and rename it.
+
+## Quick Setup
+
+1. Open [General settings](../settings/general.md).
+2. Turn on **Enable Tag Sync**.
+3. Keep the tag rows you want.
+4. Rename any tag names if you do not want the defaults.
+5. Turn on **Set Playnite completion status** if you also want completed games to use Playnite's normal `Completed` status.
+6. Click **Apply and Sync** if you changed tag names or enabled or disabled individual tag rows.
+
+## What Updates On Its Own
+
+- Turning **Enable Tag Sync** on runs a full tag sync.
+- Turning it off removes the plugin's managed tags.
+- Game refreshes keep tags up to date after that.
+- Per-game changes like exclusions and capstones can update tags too.
+- Changing the completion-status option re-syncs completed games.
+
+## Buttons
+
+- **Apply and Sync**: Saves any pending tag name edits, re-tags the library, and cleans up old managed tag names.
+- **Remove All Tags**: Removes the plugin's managed tags from all games right now.
+
+## Good To Know
+
+- **Remove All Tags** does not disable Tag Sync. If Tag Sync stays on, later refreshes can add those tags back.
+- Tags only reflect the achievement data the plugin already has.
+- **Excluded** and **Excluded from Summaries** come from per-game settings in [Game Options -> Overrides](../game-options/overrides.md).
+
+## Related Docs
+
+- [General settings](../settings/general.md)
+- [Game Options: Overrides](../game-options/overrides.md)
+- [Troubleshooting and FAQ](troubleshooting.md)
