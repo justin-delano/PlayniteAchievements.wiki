@@ -35,16 +35,17 @@ The General tab controls the global behavior of the plugin: language, refresh be
 
 ## Related Docs
 
-- [Display settings](https://github.com/justin-delano/PlayniteAchievements/wiki/settings/Display)
-- [Custom Refresh guide](https://github.com/justin-delano/PlayniteAchievements/wiki/guides/Custom-Refresh)
-- [Tag Sync guide](https://github.com/justin-delano/PlayniteAchievements/wiki/guides/Tag-Sync)
-- [Troubleshooting and FAQ](https://github.com/justin-delano/PlayniteAchievements/wiki/guides/Troubleshooting)
+- [Display settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Display)
+- [Custom Refresh guide](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom-Refresh)
+- [Tag Sync guide](https://github.com/justin-delano/PlayniteAchievements/wiki/Tag-Sync)
+- [Troubleshooting and FAQ](https://github.com/justin-delano/PlayniteAchievements/wiki/Troubleshooting)
 
 ## Gotchas
 
 - Cache clearing removes cached achievement data and icons. It does not replace provider setup or your normal settings workflow.
 - Tag sync works better after you already have refresh data in cache.
 - Changing refresh defaults here affects the baseline behavior that Custom Refresh can override per run.
+
 
 
 

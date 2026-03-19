@@ -24,20 +24,21 @@ The Manual Tracking tab links a Playnite game to an external achievement source 
 
 ## How It Interacts With Global Settings
 
-- The [Manual settings tab](https://github.com/justin-delano/PlayniteAchievements/wiki/settings/Manual) controls whether the manual provider is enabled at all.
+- The [Manual settings tab](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual) controls whether the manual provider is enabled at all.
 - **Enable Manual Tracking Override** decides whether manual tracking is allowed to replace official provider data for games that already have support.
 - Steam-related manual workflows can depend on the Steam setup being complete enough to fetch schema data.
 
 ## Related Docs
 
-- [Manual settings](https://github.com/justin-delano/PlayniteAchievements/wiki/settings/Manual)
-- [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/game-options/Overview)
-- [Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/game-options/Overrides)
+- [Manual settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual)
+- [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview)
+- [Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Overrides)
 
 ## Gotchas
 
 - This is per-game data. Linking one game does not change the rest of the library.
 - If a linked source has no achievements, the edit stage cannot build anything useful.
+
 
 
 

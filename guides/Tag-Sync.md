@@ -15,7 +15,7 @@ You can turn each one on or off and rename it.
 
 ## Quick Setup
 
-1. Open [General settings](https://github.com/justin-delano/PlayniteAchievements/wiki/settings/General).
+1. Open [General settings](https://github.com/justin-delano/PlayniteAchievements/wiki/General).
 2. Turn on **Enable Tag Sync**.
 3. Keep the tag rows you want.
 4. Rename any tag names if you do not want the defaults.
@@ -39,13 +39,14 @@ You can turn each one on or off and rename it.
 
 - **Remove All Tags** does not disable Tag Sync. If Tag Sync stays on, later refreshes can add those tags back.
 - Tags only reflect the achievement data the plugin already has.
-- **Excluded** and **Excluded from Summaries** come from per-game settings in [Game Options -> Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/game-options/Overrides).
+- **Excluded** and **Excluded from Summaries** come from per-game settings in [Game Options -> Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Overrides).
 
 ## Related Docs
 
-- [General settings](https://github.com/justin-delano/PlayniteAchievements/wiki/settings/General)
-- [Game Options: Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/game-options/Overrides)
-- [Troubleshooting and FAQ](https://github.com/justin-delano/PlayniteAchievements/wiki/guides/Troubleshooting)
+- [General settings](https://github.com/justin-delano/PlayniteAchievements/wiki/General)
+- [Game Options: Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Overrides)
+- [Troubleshooting and FAQ](https://github.com/justin-delano/PlayniteAchievements/wiki/Troubleshooting)
+
 
 
 

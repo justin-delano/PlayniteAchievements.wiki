@@ -19,20 +19,21 @@ The Overrides tab is where you fix cases that do not belong in a global setting.
 
 ## How It Interacts With Global Settings
 
-- The [General settings](https://github.com/justin-delano/PlayniteAchievements/wiki/settings/General) tab can auto-exclude hidden games globally.
-- The [Exophase settings](https://github.com/justin-delano/PlayniteAchievements/wiki/settings/Exophase) tab decides which platform groups Exophase auto-claims before a per-game override steps in.
-- The [RetroAchievements settings](https://github.com/justin-delano/PlayniteAchievements/wiki/settings/RetroAchievements) tab still controls account-level RA behavior even when a game-specific override exists.
+- The [General settings](https://github.com/justin-delano/PlayniteAchievements/wiki/General) tab can auto-exclude hidden games globally.
+- The [Exophase settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase) tab decides which platform groups Exophase auto-claims before a per-game override steps in.
+- The [RetroAchievements settings](https://github.com/justin-delano/PlayniteAchievements/wiki/RetroAchievements) tab still controls account-level RA behavior even when a game-specific override exists.
 
 ## Related Docs
 
-- [Exophase settings](https://github.com/justin-delano/PlayniteAchievements/wiki/settings/Exophase)
-- [RetroAchievements settings](https://github.com/justin-delano/PlayniteAchievements/wiki/settings/RetroAchievements)
-- [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/game-options/Overview)
+- [Exophase settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase)
+- [RetroAchievements settings](https://github.com/justin-delano/PlayniteAchievements/wiki/RetroAchievements)
+- [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview)
 
 ## Gotchas
 
 - Summary exclusion is not the same as full exclusion. The game can still keep data and show up in direct per-game contexts.
 - Use game-specific overrides sparingly. They are best for edge cases, not normal provider setup.
+
 
 
 

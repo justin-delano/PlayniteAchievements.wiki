@@ -2,27 +2,28 @@ Start here if you just installed the plugin.
 
 ## Quick Start
 
-1. [First Setup](https://github.com/justin-delano/PlayniteAchievements/wiki/guides/First-Setup)
+1. [First Setup](https://github.com/justin-delano/PlayniteAchievements/wiki/First-Setup)
 2. [Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Settings)
-3. [Custom Refresh](https://github.com/justin-delano/PlayniteAchievements/wiki/guides/Custom-Refresh)
-4. [Troubleshooting](https://github.com/justin-delano/PlayniteAchievements/wiki/guides/Troubleshooting)
+3. [Custom Refresh](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom-Refresh)
+4. [Troubleshooting](https://github.com/justin-delano/PlayniteAchievements/wiki/Troubleshooting)
 
 ## Most Common Tasks
 
 - Sign in and provider setup: [Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Settings)
-- Tune sidebar and display behavior: [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/settings/Display)
-- Target exact refresh scope: [Custom Refresh](https://github.com/justin-delano/PlayniteAchievements/wiki/guides/Custom-Refresh)
+- Tune sidebar and display behavior: [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display)
+- Target exact refresh scope: [Custom Refresh](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom-Refresh)
 - Fix one game's data: [Game Options](https://github.com/justin-delano/PlayniteAchievements/wiki/Game-Options)
-- Sync tags from achievement state: [Tag Sync](https://github.com/justin-delano/PlayniteAchievements/wiki/guides/Tag-Sync)
+- Sync tags from achievement state: [Tag Sync](https://github.com/justin-delano/PlayniteAchievements/wiki/Tag-Sync)
 
 ## Migration
 
-- [Migrating From Legacy](https://github.com/justin-delano/PlayniteAchievements/wiki/guides/Migrating-From-Legacy)
-- [Theme Migration](https://github.com/justin-delano/PlayniteAchievements/wiki/settings/Theme-Migration)
+- [Migrating From Legacy](https://github.com/justin-delano/PlayniteAchievements/wiki/Migrating-From-Legacy)
+- [Theme Migration](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Migration)
 
 ## Theme Authors
 
 - [Theme Bindings](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Bindings)
+
 
 
 

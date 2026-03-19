@@ -23,13 +23,14 @@ The RetroAchievements tab handles account credentials, rarity and points display
 
 ## Related Docs
 
-- [Game Options overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/game-options/Overrides)
-- [Troubleshooting and FAQ](https://github.com/justin-delano/PlayniteAchievements/wiki/guides/Troubleshooting)
+- [Game Options overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Overrides)
+- [Troubleshooting and FAQ](https://github.com/justin-delano/PlayniteAchievements/wiki/Troubleshooting)
 
 ## Gotchas
 
 - Changing rarity mode or points mode changes how RetroAchievements data is presented, but cached games still need a refresh to reflect the new choice everywhere.
 - Rebuilding the hash index is usually a good first step when matching looks stale or obviously wrong.
+
 
 
 

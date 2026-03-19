@@ -2,44 +2,45 @@
 
 ## Start Here
 
-- [First Setup](https://github.com/justin-delano/PlayniteAchievements/wiki/guides/First-Setup)
+- [First Setup](https://github.com/justin-delano/PlayniteAchievements/wiki/First-Setup)
 - [Guides](https://github.com/justin-delano/PlayniteAchievements/wiki/Guides)
-- [Troubleshooting](https://github.com/justin-delano/PlayniteAchievements/wiki/guides/Troubleshooting)
+- [Troubleshooting](https://github.com/justin-delano/PlayniteAchievements/wiki/Troubleshooting)
 
 ## Settings
 
 - [Settings Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Settings)
-- [General](https://github.com/justin-delano/PlayniteAchievements/wiki/settings/General)
-- [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/settings/Display)
-- [Steam](https://github.com/justin-delano/PlayniteAchievements/wiki/settings/Steam)
-- [RetroAchievements](https://github.com/justin-delano/PlayniteAchievements/wiki/settings/RetroAchievements)
-- [GOG](https://github.com/justin-delano/PlayniteAchievements/wiki/settings/GOG)
-- [Epic](https://github.com/justin-delano/PlayniteAchievements/wiki/settings/Epic)
-- [PSN](https://github.com/justin-delano/PlayniteAchievements/wiki/settings/PSN)
-- [Xbox](https://github.com/justin-delano/PlayniteAchievements/wiki/settings/Xbox)
-- [Exophase](https://github.com/justin-delano/PlayniteAchievements/wiki/settings/Exophase)
-- [ShadPS4](https://github.com/justin-delano/PlayniteAchievements/wiki/settings/ShadPS4)
-- [RPCS3](https://github.com/justin-delano/PlayniteAchievements/wiki/settings/RPCS3)
-- [Manual](https://github.com/justin-delano/PlayniteAchievements/wiki/settings/Manual)
+- [General](https://github.com/justin-delano/PlayniteAchievements/wiki/General)
+- [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display)
+- [Steam](https://github.com/justin-delano/PlayniteAchievements/wiki/Steam)
+- [RetroAchievements](https://github.com/justin-delano/PlayniteAchievements/wiki/RetroAchievements)
+- [GOG](https://github.com/justin-delano/PlayniteAchievements/wiki/GOG)
+- [Epic](https://github.com/justin-delano/PlayniteAchievements/wiki/Epic)
+- [PSN](https://github.com/justin-delano/PlayniteAchievements/wiki/PSN)
+- [Xbox](https://github.com/justin-delano/PlayniteAchievements/wiki/Xbox)
+- [Exophase](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase)
+- [ShadPS4](https://github.com/justin-delano/PlayniteAchievements/wiki/ShadPS4)
+- [RPCS3](https://github.com/justin-delano/PlayniteAchievements/wiki/RPCS3)
+- [Manual](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual)
 
 ## Game Options
 
 - [Game Options Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Game-Options)
-- [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/game-options/Overview)
-- [Manual Tracking](https://github.com/justin-delano/PlayniteAchievements/wiki/game-options/Manual-Tracking)
-- [Capstones](https://github.com/justin-delano/PlayniteAchievements/wiki/game-options/Capstones)
-- [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/game-options/Categories)
-- [Achievement Order](https://github.com/justin-delano/PlayniteAchievements/wiki/game-options/Achievement-Order)
-- [Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/game-options/Overrides)
+- [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview)
+- [Manual Tracking](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual-Tracking)
+- [Capstones](https://github.com/justin-delano/PlayniteAchievements/wiki/Capstones)
+- [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories)
+- [Achievement Order](https://github.com/justin-delano/PlayniteAchievements/wiki/Achievement-Order)
+- [Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Overrides)
 
 ## Migration
 
-- [Migrating From Legacy](https://github.com/justin-delano/PlayniteAchievements/wiki/guides/Migrating-From-Legacy)
-- [Theme Migration](https://github.com/justin-delano/PlayniteAchievements/wiki/settings/Theme-Migration)
+- [Migrating From Legacy](https://github.com/justin-delano/PlayniteAchievements/wiki/Migrating-From-Legacy)
+- [Theme Migration](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Migration)
 
 ## Theme Authors
 
 - [Theme Bindings Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Bindings)
+
 
 
 

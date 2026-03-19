@@ -24,14 +24,15 @@ Custom Refresh is the one-off refresh builder. Use it when the built-in quick co
 
 ## Related Docs
 
-- [General settings](https://github.com/justin-delano/PlayniteAchievements/wiki/settings/General)
+- [General settings](https://github.com/justin-delano/PlayniteAchievements/wiki/General)
 - [Settings tabs](https://github.com/justin-delano/PlayniteAchievements/wiki/Settings)
-- [Troubleshooting and FAQ](https://github.com/justin-delano/PlayniteAchievements/wiki/guides/Troubleshooting)
+- [Troubleshooting and FAQ](https://github.com/justin-delano/PlayniteAchievements/wiki/Troubleshooting)
 
 ## Gotchas
 
 - Custom Refresh uses the same provider enablement and authentication rules as the normal refresh pipeline.
 - If the dialog says no providers or no games match, fix the targeting instead of retrying the same request.
+
 
 
 

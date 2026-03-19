@@ -19,12 +19,13 @@ The Xbox tab manages Microsoft account login for Xbox Live data and includes the
 
 ## Related Docs
 
-- [Custom Refresh guide](https://github.com/justin-delano/PlayniteAchievements/wiki/guides/Custom-Refresh)
-- [Troubleshooting and FAQ](https://github.com/justin-delano/PlayniteAchievements/wiki/guides/Troubleshooting)
+- [Custom Refresh guide](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom-Refresh)
+- [Troubleshooting and FAQ](https://github.com/justin-delano/PlayniteAchievements/wiki/Troubleshooting)
 
 ## Gotchas
 
 - The smaller-icon option only changes artwork download behavior. It does not change achievement coverage or matching logic.
+
 
 
 

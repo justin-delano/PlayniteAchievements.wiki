@@ -19,13 +19,14 @@ The Epic tab manages Epic authentication and exposes both the normal embedded lo
 
 ## Related Docs
 
-- [Custom Refresh guide](https://github.com/justin-delano/PlayniteAchievements/wiki/guides/Custom-Refresh)
-- [Troubleshooting and FAQ](https://github.com/justin-delano/PlayniteAchievements/wiki/guides/Troubleshooting)
+- [Custom Refresh guide](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom-Refresh)
+- [Troubleshooting and FAQ](https://github.com/justin-delano/PlayniteAchievements/wiki/Troubleshooting)
 
 ## Gotchas
 
 - If the embedded login window does not behave, use the alternative flow instead of trying to force the normal one.
 - Clearing the Epic session is the fastest way to reset a bad token state.
+
 
 
 

@@ -21,14 +21,15 @@ The Exophase tab controls whether Exophase can claim games automatically, whethe
 
 ## Related Docs
 
-- [Game Options overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/game-options/Overrides)
-- [Manual Tracking](https://github.com/justin-delano/PlayniteAchievements/wiki/game-options/Manual-Tracking)
-- [Troubleshooting and FAQ](https://github.com/justin-delano/PlayniteAchievements/wiki/guides/Troubleshooting)
+- [Game Options overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Overrides)
+- [Manual Tracking](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual-Tracking)
+- [Troubleshooting and FAQ](https://github.com/justin-delano/PlayniteAchievements/wiki/Troubleshooting)
 
 ## Gotchas
 
 - Exophase can serve public data without a login, so authentication is not the same thing as provider enablement.
 - Managed platforms control automatic claiming. You can still force individual games through Exophase from Game Options.
+
 
 
 

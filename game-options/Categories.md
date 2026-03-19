@@ -28,14 +28,15 @@ The Categories tab lets you organize achievements inside one game with both cate
 
 ## Related Docs
 
-- [Achievement Order](https://github.com/justin-delano/PlayniteAchievements/wiki/game-options/Achievement-Order)
-- [Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/game-options/Overrides)
-- [Display settings](https://github.com/justin-delano/PlayniteAchievements/wiki/settings/Display)
+- [Achievement Order](https://github.com/justin-delano/PlayniteAchievements/wiki/Achievement-Order)
+- [Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Overrides)
+- [Display settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Display)
 
 ## Gotchas
 
 - Categories are per-game, not global taxonomies for your whole library.
 - Bulk edits are safer if you filter first instead of selecting from the full list blindly.
+
 
 
 

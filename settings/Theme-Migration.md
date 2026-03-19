@@ -24,13 +24,14 @@ The Theme Migration tab scans installed themes, applies migration rules, creates
 ## Related Docs
 
 - [Theme bindings index](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Bindings)
-- [Migrating From Legacy](https://github.com/justin-delano/PlayniteAchievements/wiki/guides/Migrating-From-Legacy)
-- [Troubleshooting and FAQ](https://github.com/justin-delano/PlayniteAchievements/wiki/guides/Troubleshooting)
+- [Migrating From Legacy](https://github.com/justin-delano/PlayniteAchievements/wiki/Migrating-From-Legacy)
+- [Troubleshooting and FAQ](https://github.com/justin-delano/PlayniteAchievements/wiki/Troubleshooting)
 
 ## Gotchas
 
 - Migration always creates a backup first, but you still want to restart Playnite before judging the result.
 - Limited and Full are not the same thing. Limited keeps more of the original theme structure. Full modernizes both controls and binding usage.
+
 
 
 

@@ -21,13 +21,14 @@ The PSN tab handles the NPSSO-based PlayStation login flow and lets you verify o
 
 ## Related Docs
 
-- [Game Options capstones](https://github.com/justin-delano/PlayniteAchievements/wiki/game-options/Capstones)
-- [Troubleshooting and FAQ](https://github.com/justin-delano/PlayniteAchievements/wiki/guides/Troubleshooting)
+- [Game Options capstones](https://github.com/justin-delano/PlayniteAchievements/wiki/Capstones)
+- [Troubleshooting and FAQ](https://github.com/justin-delano/PlayniteAchievements/wiki/Troubleshooting)
 
 ## Gotchas
 
 - NPSSO is a browser cookie. When it expires or stops validating, you need to fetch a new one.
 - Trophy views and capstone behavior for PSN are much better after a full refresh has rebuilt the game's trophy data.
+
 
 
 

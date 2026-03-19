@@ -5,8 +5,8 @@ Move your data and theme setup forward without doing the hard parts by hand firs
 ## Recommended Order
 
 1. Install the current release of Playnite Achievements.
-2. Open [Manual settings](https://github.com/justin-delano/PlayniteAchievements/wiki/settings/Manual) and import legacy manual links first if you used manual tracking before.
-3. Open [Theme Migration](https://github.com/justin-delano/PlayniteAchievements/wiki/settings/Theme-Migration) and run the least invasive migration mode that gets you moving.
+2. Open [Manual settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual) and import legacy manual links first if you used manual tracking before.
+3. Open [Theme Migration](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Migration) and run the least invasive migration mode that gets you moving.
 4. Restart Playnite.
 5. Run refreshes and spot-check a few games in [Game Options](https://github.com/justin-delano/PlayniteAchievements/wiki/Game-Options).
 
@@ -24,14 +24,15 @@ Move your data and theme setup forward without doing the hard parts by hand firs
 
 ## Related Docs
 
-- [Theme Migration settings](https://github.com/justin-delano/PlayniteAchievements/wiki/settings/Theme-Migration)
+- [Theme Migration settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Migration)
 - [Theme bindings index](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Bindings)
-- [Manual settings](https://github.com/justin-delano/PlayniteAchievements/wiki/settings/Manual)
+- [Manual settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual)
 
 ## Gotchas
 
 - Do the manual-link import before a large rebuild if you want the importer to have the best chance of matching old data.
 - Restart after migration. Theme changes are not something to judge mid-session.
+
 
 
 

@@ -21,14 +21,15 @@ The Steam tab handles Steam web authentication, the Steam Web API key, and the s
 
 ## Related Docs
 
-- [Manual settings](https://github.com/justin-delano/PlayniteAchievements/wiki/settings/Manual)
-- [Custom Refresh guide](https://github.com/justin-delano/PlayniteAchievements/wiki/guides/Custom-Refresh)
-- [Troubleshooting and FAQ](https://github.com/justin-delano/PlayniteAchievements/wiki/guides/Troubleshooting)
+- [Manual settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual)
+- [Custom Refresh guide](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom-Refresh)
+- [Troubleshooting and FAQ](https://github.com/justin-delano/PlayniteAchievements/wiki/Troubleshooting)
 
 ## Gotchas
 
 - The Steam status card is meant to turn green when both the web session and API key are in place.
 - Some Steam-adjacent workflows, including parts of manual tracking, depend on the API key even if basic scanning already works for you.
+
 
 
 
