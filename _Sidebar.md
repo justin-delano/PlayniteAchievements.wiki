@@ -1,46 +1,44 @@
-# Playnite Achievements
-
 - [Home](Home.md)
 
 ## Start Here
 
-- [First Setup](guides/first-setup.md)
-- [Troubleshooting and FAQ](guides/troubleshooting.md)
+- [First Setup](guides/First-Setup.md)
+- [Guides](Guides.md)
+- [Troubleshooting](guides/Troubleshooting.md)
 
-## Daily Use
+## Settings
 
-- [Display Settings](settings/display.md)
-- [Custom Refresh](guides/custom-refresh.md)
-- [Tag Sync](guides/tag-sync.md)
-- [Game Options](game-options/README.md)
+- [Settings Overview](Settings.md)
+- [General](settings/General.md)
+- [Display](settings/Display.md)
+- [Steam](settings/Steam.md)
+- [RetroAchievements](settings/RetroAchievements.md)
+- [GOG](settings/GOG.md)
+- [Epic](settings/Epic.md)
+- [PSN](settings/PSN.md)
+- [Xbox](settings/Xbox.md)
+- [Exophase](settings/Exophase.md)
+- [ShadPS4](settings/ShadPS4.md)
+- [RPCS3](settings/RPCS3.md)
+- [Manual](settings/Manual.md)
 
-## Providers
+## Game Options
 
-- [Steam](settings/steam.md)
-- [RetroAchievements](settings/retroachievements.md)
-- [GOG](settings/gog.md)
-- [Epic Games Store](settings/epic.md)
-- [PlayStation Network](settings/psn.md)
-- [Xbox](settings/xbox.md)
-- [Exophase](settings/exophase.md)
-- [ShadPS4](settings/shadps4.md)
-- [RPCS3](settings/rpcs3.md)
-- [Manual](settings/manual.md)
+- [Game Options Overview](Game-Options.md)
+- [Overview](game-options/Overview.md)
+- [Manual Tracking](game-options/Manual-Tracking.md)
+- [Capstones](game-options/Capstones.md)
+- [Categories](game-options/Categories.md)
+- [Achievement Order](game-options/Achievement-Order.md)
+- [Overrides](game-options/Overrides.md)
 
-## Per-Game Tabs
+## Migration
 
-- [Overview](game-options/overview.md)
-- [Manual Tracking](game-options/manual-tracking.md)
-- [Capstones](game-options/capstones.md)
-- [Categories](game-options/categories.md)
-- [Achievement Order](game-options/achievement-order.md)
-- [Overrides](game-options/overrides.md)
-
-## Moving From Legacy
-
-- [Migrating From Legacy](guides/migrating-from-legacy.md)
-- [Theme Migration](settings/theme-migration.md)
+- [Migrating From Legacy](guides/Migrating-From-Legacy.md)
+- [Theme Migration](settings/Theme-Migration.md)
 
 ## Theme Authors
 
-- [Theme Bindings](theme-bindings/README.md)
+- [Theme Bindings Overview](Theme-Bindings.md)
+
+

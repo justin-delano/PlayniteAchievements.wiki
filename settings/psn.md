@@ -1,5 +1,3 @@
-# PlayStation Network Settings
-
 ## What This Tab Does
 
 The PSN tab handles the NPSSO-based PlayStation login flow and lets you verify or clear the current authentication state.
@@ -23,10 +21,13 @@ The PSN tab handles the NPSSO-based PlayStation login flow and lets you verify o
 
 ## Related Docs
 
-- [Game Options capstones](../game-options/capstones.md)
-- [Troubleshooting and FAQ](../guides/troubleshooting.md)
+- [Game Options capstones](../game-options/Capstones.md)
+- [Troubleshooting and FAQ](../guides/Troubleshooting.md)
 
 ## Gotchas
 
 - NPSSO is a browser cookie. When it expires or stops validating, you need to fetch a new one.
 - Trophy views and capstone behavior for PSN are much better after a full refresh has rebuilt the game's trophy data.
+
+
+

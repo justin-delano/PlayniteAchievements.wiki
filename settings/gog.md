@@ -1,5 +1,3 @@
-# GOG Settings
-
 ## What This Tab Does
 
 The GOG tab is a straightforward authentication tab. It exists to turn the provider on and manage the stored GOG login session.
@@ -19,9 +17,12 @@ The GOG tab is a straightforward authentication tab. It exists to turn the provi
 
 ## Related Docs
 
-- [Custom Refresh guide](../guides/custom-refresh.md)
-- [Troubleshooting and FAQ](../guides/troubleshooting.md)
+- [Custom Refresh guide](../guides/Custom-Refresh.md)
+- [Troubleshooting and FAQ](../guides/Troubleshooting.md)
 
 ## Gotchas
 
 - This tab does not have extra provider-specific tuning. If GOG stops working, the usual fix is to log in again or clear the stored session and start over.
+
+
+

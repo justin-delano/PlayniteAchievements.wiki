@@ -1,47 +1,27 @@
-# Playnite Achievements Docs
+Start here if you just installed the plugin.
 
-Start here if you just installed the plugin or you are trying to find the right page fast.
+## Quick Start
 
-## Start Here
+1. [First Setup](guides/First-Setup.md)
+2. [Settings](Settings.md)
+3. [Custom Refresh](guides/Custom-Refresh.md)
+4. [Troubleshooting](guides/Troubleshooting.md)
 
-- [First Setup](guides/first-setup.md)
-- [Settings Overview](settings/README.md)
-- [Troubleshooting and FAQ](guides/troubleshooting.md)
+## Most Common Tasks
 
-## Common Jobs
+- Sign in and provider setup: [Settings](Settings.md)
+- Tune sidebar and display behavior: [Display](settings/Display.md)
+- Target exact refresh scope: [Custom Refresh](guides/Custom-Refresh.md)
+- Fix one game's data: [Game Options](Game-Options.md)
+- Sync tags from achievement state: [Tag Sync](guides/Tag-Sync.md)
 
-- I want to sign in to providers: [Settings tabs](settings/README.md)
-- I want to change what the sidebar shows: [Display settings](settings/display.md)
-- I want to control exactly what gets refreshed: [Custom Refresh](guides/custom-refresh.md)
-- I want Playnite tags that follow achievement state: [Tag Sync](guides/tag-sync.md)
-- I want to fix one game's data: [Game Options tabs](game-options/README.md)
-- I want to move from legacy: [Migrating From Legacy](guides/migrating-from-legacy.md)
-- I want to migrate a theme: [Theme Migration](settings/theme-migration.md)
+## Migration
 
-## Provider Setup
-
-- [Steam](settings/steam.md)
-- [RetroAchievements](settings/retroachievements.md)
-- [GOG](settings/gog.md)
-- [Epic Games Store](settings/epic.md)
-- [PlayStation Network](settings/psn.md)
-- [Xbox](settings/xbox.md)
-- [Exophase](settings/exophase.md)
-- [ShadPS4](settings/shadps4.md)
-- [RPCS3](settings/rpcs3.md)
-- [Manual](settings/manual.md)
-
-## Per-Game Fixes
-
-- [Overview](game-options/overview.md)
-- [Manual Tracking](game-options/manual-tracking.md)
-- [Capstones](game-options/capstones.md)
-- [Categories](game-options/categories.md)
-- [Achievement Order](game-options/achievement-order.md)
-- [Overrides](game-options/overrides.md)
+- [Migrating From Legacy](guides/Migrating-From-Legacy.md)
+- [Theme Migration](settings/Theme-Migration.md)
 
 ## Theme Authors
 
-Skip this unless you are editing a theme.
+- [Theme Bindings](Theme-Bindings.md)
 
-- [Theme Bindings](theme-bindings/README.md)
+

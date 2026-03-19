@@ -1,5 +1,3 @@
-# Tag Sync
-
 Use this if you want normal Playnite tags to follow achievement state.
 
 > Screenshot placeholder: [tag-sync-settings]
@@ -17,7 +15,7 @@ You can turn each one on or off and rename it.
 
 ## Quick Setup
 
-1. Open [General settings](../settings/general.md).
+1. Open [General settings](../settings/General.md).
 2. Turn on **Enable Tag Sync**.
 3. Keep the tag rows you want.
 4. Rename any tag names if you do not want the defaults.
@@ -41,10 +39,13 @@ You can turn each one on or off and rename it.
 
 - **Remove All Tags** does not disable Tag Sync. If Tag Sync stays on, later refreshes can add those tags back.
 - Tags only reflect the achievement data the plugin already has.
-- **Excluded** and **Excluded from Summaries** come from per-game settings in [Game Options -> Overrides](../game-options/overrides.md).
+- **Excluded** and **Excluded from Summaries** come from per-game settings in [Game Options -> Overrides](../game-options/Overrides.md).
 
 ## Related Docs
 
-- [General settings](../settings/general.md)
-- [Game Options: Overrides](../game-options/overrides.md)
-- [Troubleshooting and FAQ](troubleshooting.md)
+- [General settings](../settings/General.md)
+- [Game Options: Overrides](../game-options/Overrides.md)
+- [Troubleshooting and FAQ](Troubleshooting.md)
+
+
+

@@ -1,5 +1,3 @@
-# Game Options: Overrides
-
 ## What This Tab Does
 
 The Overrides tab is where you fix cases that do not belong in a global setting. It handles per-game exclusions, summary exclusions, RetroAchievements ID overrides, and Exophase routing choices.
@@ -21,17 +19,20 @@ The Overrides tab is where you fix cases that do not belong in a global setting.
 
 ## How It Interacts With Global Settings
 
-- The [General settings](../settings/general.md) tab can auto-exclude hidden games globally.
-- The [Exophase settings](../settings/exophase.md) tab decides which platform groups Exophase auto-claims before a per-game override steps in.
-- The [RetroAchievements settings](../settings/retroachievements.md) tab still controls account-level RA behavior even when a game-specific override exists.
+- The [General settings](../settings/General.md) tab can auto-exclude hidden games globally.
+- The [Exophase settings](../settings/Exophase.md) tab decides which platform groups Exophase auto-claims before a per-game override steps in.
+- The [RetroAchievements settings](../settings/RetroAchievements.md) tab still controls account-level RA behavior even when a game-specific override exists.
 
 ## Related Docs
 
-- [Exophase settings](../settings/exophase.md)
-- [RetroAchievements settings](../settings/retroachievements.md)
-- [Overview](overview.md)
+- [Exophase settings](../settings/Exophase.md)
+- [RetroAchievements settings](../settings/RetroAchievements.md)
+- [Overview](Overview.md)
 
 ## Gotchas
 
 - Summary exclusion is not the same as full exclusion. The game can still keep data and show up in direct per-game contexts.
 - Use game-specific overrides sparingly. They are best for edge cases, not normal provider setup.
+
+
+

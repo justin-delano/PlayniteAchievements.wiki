@@ -1,5 +1,3 @@
-# Game Options: Categories
-
 ## What This Tab Does
 
 The Categories tab lets you organize achievements inside one game with both category labels and category-type flags. Those labels then show up in filters elsewhere in the plugin.
@@ -30,11 +28,14 @@ The Categories tab lets you organize achievements inside one game with both cate
 
 ## Related Docs
 
-- [Achievement Order](achievement-order.md)
-- [Overrides](overrides.md)
-- [Display settings](../settings/display.md)
+- [Achievement Order](Achievement-Order.md)
+- [Overrides](Overrides.md)
+- [Display settings](../settings/Display.md)
 
 ## Gotchas
 
 - Categories are per-game, not global taxonomies for your whole library.
 - Bulk edits are safer if you filter first instead of selecting from the full list blindly.
+
+
+

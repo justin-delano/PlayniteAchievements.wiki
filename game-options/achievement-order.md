@@ -1,5 +1,3 @@
-# Game Options: Achievement Order
-
 ## What This Tab Does
 
 The Achievement Order tab replaces provider order with your own custom per-game ordering.
@@ -23,11 +21,14 @@ The Achievement Order tab replaces provider order with your own custom per-game 
 
 ## Related Docs
 
-- [Categories](categories.md)
-- [Overview](overview.md)
-- [Display settings](../settings/display.md)
+- [Categories](Categories.md)
+- [Overview](Overview.md)
+- [Display settings](../settings/Display.md)
 
 ## Gotchas
 
 - This tab is only useful after the game already has cached achievements.
 - Resetting order removes the override for that game only.
+
+
+

@@ -1,5 +1,3 @@
-# ShadPS4 Settings
-
 ## What This Tab Does
 
 The ShadPS4 tab points the plugin at the emulator's trophy data folder and verifies that the path is usable.
@@ -19,10 +17,13 @@ The ShadPS4 tab points the plugin at the emulator's trophy data folder and verif
 
 ## Related Docs
 
-- [Custom Refresh guide](../guides/custom-refresh.md)
-- [Troubleshooting and FAQ](../guides/troubleshooting.md)
+- [Custom Refresh guide](../guides/Custom-Refresh.md)
+- [Troubleshooting and FAQ](../guides/Troubleshooting.md)
 
 ## Gotchas
 
 - This tab wants the data folder, not the emulator executable.
 - If the status card is red, fix the path first. Refreshing will not repair a bad folder selection.
+
+
+

@@ -1,5 +1,3 @@
-# Xbox Settings
-
 ## What This Tab Does
 
 The Xbox tab manages Microsoft account login for Xbox Live data and includes the optional smaller-icon download mode.
@@ -21,9 +19,12 @@ The Xbox tab manages Microsoft account login for Xbox Live data and includes the
 
 ## Related Docs
 
-- [Custom Refresh guide](../guides/custom-refresh.md)
-- [Troubleshooting and FAQ](../guides/troubleshooting.md)
+- [Custom Refresh guide](../guides/Custom-Refresh.md)
+- [Troubleshooting and FAQ](../guides/Troubleshooting.md)
 
 ## Gotchas
 
 - The smaller-icon option only changes artwork download behavior. It does not change achievement coverage or matching logic.
+
+
+

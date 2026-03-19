@@ -1,5 +1,3 @@
-# General Settings
-
 ## What This Tab Does
 
 The General tab controls the global behavior of the plugin: language, refresh behavior, rarity buckets, notifications, tag sync, and maintenance tools.
@@ -37,13 +35,16 @@ The General tab controls the global behavior of the plugin: language, refresh be
 
 ## Related Docs
 
-- [Display settings](display.md)
-- [Custom Refresh guide](../guides/custom-refresh.md)
-- [Tag Sync guide](../guides/tag-sync.md)
-- [Troubleshooting and FAQ](../guides/troubleshooting.md)
+- [Display settings](Display.md)
+- [Custom Refresh guide](../guides/Custom-Refresh.md)
+- [Tag Sync guide](../guides/Tag-Sync.md)
+- [Troubleshooting and FAQ](../guides/Troubleshooting.md)
 
 ## Gotchas
 
 - Cache clearing removes cached achievement data and icons. It does not replace provider setup or your normal settings workflow.
 - Tag sync works better after you already have refresh data in cache.
 - Changing refresh defaults here affects the baseline behavior that Custom Refresh can override per run.
+
+
+

@@ -1,5 +1,3 @@
-# Epic Games Store Settings
-
 ## What This Tab Does
 
 The Epic tab manages Epic authentication and exposes both the normal embedded login flow and the alternative code-based login flow.
@@ -21,10 +19,13 @@ The Epic tab manages Epic authentication and exposes both the normal embedded lo
 
 ## Related Docs
 
-- [Custom Refresh guide](../guides/custom-refresh.md)
-- [Troubleshooting and FAQ](../guides/troubleshooting.md)
+- [Custom Refresh guide](../guides/Custom-Refresh.md)
+- [Troubleshooting and FAQ](../guides/Troubleshooting.md)
 
 ## Gotchas
 
 - If the embedded login window does not behave, use the alternative flow instead of trying to force the normal one.
 - Clearing the Epic session is the fastest way to reset a bad token state.
+
+
+

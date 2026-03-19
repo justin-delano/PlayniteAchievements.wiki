@@ -1,5 +1,3 @@
-# Custom Refresh
-
 ## What It Is
 
 Custom Refresh is the one-off refresh builder. Use it when the built-in quick commands are close to what you want but not precise enough.
@@ -26,11 +24,14 @@ Custom Refresh is the one-off refresh builder. Use it when the built-in quick co
 
 ## Related Docs
 
-- [General settings](../settings/general.md)
-- [Settings tabs](../settings/)
-- [Troubleshooting and FAQ](troubleshooting.md)
+- [General settings](../settings/General.md)
+- [Settings tabs](../Settings.md)
+- [Troubleshooting and FAQ](Troubleshooting.md)
 
 ## Gotchas
 
 - Custom Refresh uses the same provider enablement and authentication rules as the normal refresh pipeline.
 - If the dialog says no providers or no games match, fix the targeting instead of retrying the same request.
+
+
+

@@ -1,25 +1,23 @@
-# Troubleshooting and FAQ
-
 ## I authenticated a provider, but I still do not see data
 
 - Make sure the provider is enabled on its settings tab.
 - Run a refresh that actually targets the games you expect.
-- Check whether the game was excluded from tracking or excluded from summaries in [Game Options -> Overrides](../game-options/overrides.md).
-- For provider-specific issues, re-check the relevant tab under [Settings](../settings/).
+- Check whether the game was excluded from tracking or excluded from summaries in [Game Options -> Overrides](../game-options/Overrides.md).
+- For provider-specific issues, re-check the relevant tab under [Settings](../Settings.md).
 
 ## My data looks stale or obviously wrong
 
-- Clear the affected game's cache from [Game Options -> Overview](../game-options/overview.md).
-- Use **Clear Cache** from [General settings](../settings/general.md) if the problem is library-wide.
+- Clear the affected game's cache from [Game Options -> Overview](../game-options/Overview.md).
+- Use **Clear Cache** from [General settings](../settings/General.md) if the problem is library-wide.
 - Use **Clear Image Cache** if the issue is icon-only.
-- For RetroAchievements matching problems, rebuild the hash index from [RetroAchievements settings](../settings/retroachievements.md).
+- For RetroAchievements matching problems, rebuild the hash index from [RetroAchievements settings](../settings/RetroAchievements.md).
 
 ## Theme migration finished, but the theme still looks wrong
 
 - Restart Playnite first.
 - If the result is close but not right, try a different migration mode instead of layering manual edits on top immediately.
-- If the result is worse, use the revert option in [Theme Migration settings](../settings/theme-migration.md).
-- For binding-level problems, use the [theme bindings docs](../theme-bindings/README.md).
+- If the result is worse, use the revert option in [Theme Migration settings](../settings/Theme-Migration.md).
+- For binding-level problems, use the [theme bindings docs](../Theme-Bindings.md).
 
 ## Legacy manual import skipped some entries
 
@@ -36,5 +34,8 @@
 
 - Say which provider or workflow is failing.
 - Include the exact settings tab or Game Options tab involved.
-- Pull logs from the extension data folder using **Open Folder** in [General settings](../settings/general.md).
+- Pull logs from the extension data folder using **Open Folder** in [General settings](../settings/General.md).
 - If the issue looks database-related, export CSV from the same tab.
+
+
+

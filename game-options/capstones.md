@@ -1,5 +1,3 @@
-# Game Options: Capstones
-
 ## What This Tab Does
 
 The Capstones tab lets you choose the achievement that should count as the game's completion marker. Think of it as the "this is the finish line" flag for a game, even when the provider does not ship a built-in equivalent.
@@ -22,11 +20,14 @@ The Capstones tab lets you choose the achievement that should count as the game'
 
 ## Related Docs
 
-- [Overview](overview.md)
-- [Categories](categories.md)
-- [Troubleshooting and FAQ](../guides/troubleshooting.md)
+- [Overview](Overview.md)
+- [Categories](Categories.md)
+- [Troubleshooting and FAQ](../guides/Troubleshooting.md)
 
 ## Gotchas
 
 - The tab only works when the game already has cached achievements.
 - If the provider data changes and removes the old marker, you may need to pick a new one.
+
+
+

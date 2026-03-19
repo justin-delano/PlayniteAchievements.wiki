@@ -1,5 +1,3 @@
-# Display Settings
-
 ## What This Tab Changes
 
 The Display tab changes what shows up in the sidebar, how achievement rows look, and whether the top menu button is visible.
@@ -42,12 +40,15 @@ The Display tab changes what shows up in the sidebar, how achievement rows look,
 
 ## Related Docs
 
-- [General settings](general.md)
-- [Game Options docs](../game-options/)
-- [Custom Refresh guide](../guides/custom-refresh.md)
+- [General settings](General.md)
+- [Game Options docs](../Game-Options.md)
+- [Custom Refresh guide](../guides/Custom-Refresh.md)
 
 ## Gotchas
 
 - Sidebar chart toggles change what the sidebar renders. They do not remove cached data.
 - The preview sections are not extra features to enable. They are live examples of the native controls.
 - Cover image usage is a presentation choice, not a provider-matching choice.
+
+
+

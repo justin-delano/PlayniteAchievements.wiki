@@ -1,5 +1,3 @@
-# Game Options: Overview
-
 ## What This Tab Does
 
 The Overview tab is the status page for one game. It is the fastest way to see which provider is in charge, when the game last updated, what the current completion state looks like, and whether manual tracking or capstone data is in play.
@@ -31,12 +29,15 @@ The Overview tab is the status page for one game. It is the fastest way to see w
 
 ## Related Docs
 
-- [Manual Tracking](manual-tracking.md)
-- [Capstones](capstones.md)
-- [Overrides](overrides.md)
-- [General settings](../settings/general.md)
+- [Manual Tracking](Manual-Tracking.md)
+- [Capstones](Capstones.md)
+- [Overrides](Overrides.md)
+- [General settings](../settings/General.md)
 
 ## Gotchas
 
 - **Clear** targets cached data for this game, not your whole plugin state.
 - If a game has never been refreshed, some status rows will stay sparse until cache exists.
+
+
+

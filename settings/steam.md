@@ -1,5 +1,3 @@
-# Steam Settings
-
 ## What This Tab Does
 
 The Steam tab handles Steam web authentication, the Steam Web API key, and the stored Steam user ID used by the plugin.
@@ -23,11 +21,14 @@ The Steam tab handles Steam web authentication, the Steam Web API key, and the s
 
 ## Related Docs
 
-- [Manual settings](manual.md)
-- [Custom Refresh guide](../guides/custom-refresh.md)
-- [Troubleshooting and FAQ](../guides/troubleshooting.md)
+- [Manual settings](Manual.md)
+- [Custom Refresh guide](../guides/Custom-Refresh.md)
+- [Troubleshooting and FAQ](../guides/Troubleshooting.md)
 
 ## Gotchas
 
 - The Steam status card is meant to turn green when both the web session and API key are in place.
 - Some Steam-adjacent workflows, including parts of manual tracking, depend on the API key even if basic scanning already works for you.
+
+
+

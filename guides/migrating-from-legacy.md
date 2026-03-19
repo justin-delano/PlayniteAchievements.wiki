@@ -1,5 +1,3 @@
-# Migrating From Legacy
-
 ## Goal
 
 Move your data and theme setup forward without doing the hard parts by hand first.
@@ -7,10 +5,10 @@ Move your data and theme setup forward without doing the hard parts by hand firs
 ## Recommended Order
 
 1. Install the current release of Playnite Achievements.
-2. Open [Manual settings](../settings/manual.md) and import legacy manual links first if you used manual tracking before.
-3. Open [Theme Migration](../settings/theme-migration.md) and run the least invasive migration mode that gets you moving.
+2. Open [Manual settings](../settings/Manual.md) and import legacy manual links first if you used manual tracking before.
+3. Open [Theme Migration](../settings/Theme-Migration.md) and run the least invasive migration mode that gets you moving.
 4. Restart Playnite.
-5. Run refreshes and spot-check a few games in [Game Options](../game-options/).
+5. Run refreshes and spot-check a few games in [Game Options](../Game-Options.md).
 
 ## Picking A Migration Mode
 
@@ -26,11 +24,14 @@ Move your data and theme setup forward without doing the hard parts by hand firs
 
 ## Related Docs
 
-- [Theme Migration settings](../settings/theme-migration.md)
-- [Theme bindings index](../theme-bindings/README.md)
-- [Manual settings](../settings/manual.md)
+- [Theme Migration settings](../settings/Theme-Migration.md)
+- [Theme bindings index](../Theme-Bindings.md)
+- [Manual settings](../settings/Manual.md)
 
 ## Gotchas
 
 - Do the manual-link import before a large rebuild if you want the importer to have the best chance of matching old data.
 - Restart after migration. Theme changes are not something to judge mid-session.
+
+
+

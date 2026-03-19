@@ -1,5 +1,3 @@
-# Legacy Per-Game Bindings
-
 This page covers the legacy per-game contract exposed on the `PluginSettings` root object.
 
 Use these bindings for legacy layouts, Aniki ReMake compatibility, and older `Plugin*` controls. Legacy names stay supported as-is.
@@ -73,3 +71,4 @@ Fields legacy themes commonly bind:
 <TextBlock Text="{Binding Total}" />
 <ItemsControl ItemsSource="{Binding ListAchievements}" />
 ```
+

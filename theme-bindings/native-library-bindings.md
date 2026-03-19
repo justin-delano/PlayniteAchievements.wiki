@@ -1,5 +1,3 @@
-# Native Library Bindings
-
 This page covers the native library and overview contract exposed on the `PluginSettings` root object.
 
 Use these bindings for new `Achievement*` layouts. The same values also exist under `Theme.*`, but root bindings are supported and documented here because that is what theme authors will actually use.
@@ -118,3 +116,4 @@ Notes:
     </ItemsControl.ItemTemplate>
 </ItemsControl>
 ```
+

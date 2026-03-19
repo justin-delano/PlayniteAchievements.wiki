@@ -1,5 +1,3 @@
-# Manual Settings
-
 ## What This Tab Does
 
 The Manual tab controls the manual provider itself, the override that lets manual tracking replace official provider data, and the import path used to bring manual links over from a legacy setup.
@@ -22,11 +20,14 @@ The Manual tab controls the manual provider itself, the override that lets manua
 
 ## Related Docs
 
-- [Manual Tracking tab](../game-options/manual-tracking.md)
-- [Migrating From Legacy](../guides/migrating-from-legacy.md)
-- [Troubleshooting and FAQ](../guides/troubleshooting.md)
+- [Manual Tracking tab](../game-options/Manual-Tracking.md)
+- [Migrating From Legacy](../guides/Migrating-From-Legacy.md)
+- [Troubleshooting and FAQ](../guides/Troubleshooting.md)
 
 ## Gotchas
 
 - The importer is add-only. It does not overwrite existing manual links or cached provider data.
 - The tab configures the provider and import path. Actual manual linking and editing happens per game in Game Options.
+
+
+

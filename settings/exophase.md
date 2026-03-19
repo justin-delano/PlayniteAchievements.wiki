@@ -1,5 +1,3 @@
-# Exophase Settings
-
 ## What This Tab Does
 
 The Exophase tab controls whether Exophase can claim games automatically, whether you want to log in for authenticated-only features, and which platform groups Exophase should manage by default.
@@ -23,11 +21,14 @@ The Exophase tab controls whether Exophase can claim games automatically, whethe
 
 ## Related Docs
 
-- [Game Options overrides](../game-options/overrides.md)
-- [Manual Tracking](../game-options/manual-tracking.md)
-- [Troubleshooting and FAQ](../guides/troubleshooting.md)
+- [Game Options overrides](../game-options/Overrides.md)
+- [Manual Tracking](../game-options/Manual-Tracking.md)
+- [Troubleshooting and FAQ](../guides/Troubleshooting.md)
 
 ## Gotchas
 
 - Exophase can serve public data without a login, so authentication is not the same thing as provider enablement.
 - Managed platforms control automatic claiming. You can still force individual games through Exophase from Game Options.
+
+
+

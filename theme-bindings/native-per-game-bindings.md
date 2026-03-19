@@ -1,5 +1,3 @@
-# Native Per-Game Bindings
-
 This page covers the native per-game contract exposed on the `PluginSettings` root object.
 
 Use these bindings for new `Achievement*` layouts and any new fullscreen work. The same values also exist under `Theme.*`, but root bindings are supported and documented here because that is what theme authors will actually use.
@@ -85,3 +83,4 @@ These are the fields most themes use:
 <ProgressBar Maximum="{Binding AchievementCount}" Value="{Binding UnlockedCount}" />
 <ItemsControl ItemsSource="{Binding AchievementsNewestFirst}" />
 ```
+

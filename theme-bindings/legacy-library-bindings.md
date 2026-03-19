@@ -1,5 +1,3 @@
-# Legacy Library Bindings
-
 This page covers the legacy library and overview contract exposed on the `PluginSettings` root object.
 
 Use these bindings for legacy layouts, Aniki ReMake compatibility, and older `Plugin*` controls. Legacy names stay supported as-is.
@@ -107,3 +105,4 @@ Notes:
     </ItemsControl.ItemTemplate>
 </ItemsControl>
 ```
+

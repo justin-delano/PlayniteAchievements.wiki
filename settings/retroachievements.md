@@ -1,5 +1,3 @@
-# RetroAchievements Settings
-
 ## What This Tab Does
 
 The RetroAchievements tab handles account credentials, rarity and points display preferences, and the hashing options used to match ROMs and disc-based games.
@@ -25,10 +23,13 @@ The RetroAchievements tab handles account credentials, rarity and points display
 
 ## Related Docs
 
-- [Game Options overrides](../game-options/overrides.md)
-- [Troubleshooting and FAQ](../guides/troubleshooting.md)
+- [Game Options overrides](../game-options/Overrides.md)
+- [Troubleshooting and FAQ](../guides/Troubleshooting.md)
 
 ## Gotchas
 
 - Changing rarity mode or points mode changes how RetroAchievements data is presented, but cached games still need a refresh to reflect the new choice everywhere.
 - Rebuilding the hash index is usually a good first step when matching looks stale or obviously wrong.
+
+
+

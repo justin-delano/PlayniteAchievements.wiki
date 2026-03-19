@@ -1,5 +1,3 @@
-# Game Options: Manual Tracking
-
 ## What This Tab Does
 
 The Manual Tracking tab links a Playnite game to an external achievement source and lets you store your own unlock state and unlock times. In the current repo, the manual-source layer includes Steam and Exophase-backed search sources.
@@ -26,17 +24,20 @@ The Manual Tracking tab links a Playnite game to an external achievement source 
 
 ## How It Interacts With Global Settings
 
-- The [Manual settings tab](../settings/manual.md) controls whether the manual provider is enabled at all.
+- The [Manual settings tab](../settings/Manual.md) controls whether the manual provider is enabled at all.
 - **Enable Manual Tracking Override** decides whether manual tracking is allowed to replace official provider data for games that already have support.
 - Steam-related manual workflows can depend on the Steam setup being complete enough to fetch schema data.
 
 ## Related Docs
 
-- [Manual settings](../settings/manual.md)
-- [Overview](overview.md)
-- [Overrides](overrides.md)
+- [Manual settings](../settings/Manual.md)
+- [Overview](Overview.md)
+- [Overrides](Overrides.md)
 
 ## Gotchas
 
 - This is per-game data. Linking one game does not change the rest of the library.
 - If a linked source has no achievements, the edit stage cannot build anything useful.
+
+
+
