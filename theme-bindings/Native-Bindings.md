@@ -1,18 +1,57 @@
-This page covers the native library and overview contract exposed on the `PluginSettings` root object.
+This page covers the native theme contract exposed on the `PluginSettings` root object.
 
 Use these bindings for new `Achievement*` layouts. The same values also exist under `Theme.*`, but root bindings are supported and documented here because that is what theme authors will actually use.
 
-## Root Commands
+## Selected Game Context
 
-| Path | Type | Notes |
+| Path | Type | Meaning |
 | --- | --- | --- |
+| `SelectedGame` | `SelectedGameBindingContext` | Theme-facing selected game wrapper. |
+| `SelectedGame.Id` | `Guid` | Selected game id. |
+| `SelectedGame.Name` | `string` | Game name. |
+| `SelectedGame.DisplayName` | `string` | Alias for `Name`. |
+| `SelectedGame.CoverImageObjectCached` | `string` | Full cover path. |
+| `SelectedGame.DisplayBackgroundImageObject` | `string` | Full background path. |
+| `SelectedGameCoverPath` | `string` | Root alias for the cover path. |
+| `SelectedGameBackgroundPath` | `string` | Root alias for the background path. |
+
+`SelectedGame` is not the raw Playnite `Game` object. It is a small wrapper meant for theme bindings.
+
+## Commands
+
+| Path | Type | Meaning |
+| --- | --- | --- |
+| `OpenGameAchievementWindow` | `ICommand` | Opens the detailed achievement view for the selected game. |
+| `OpenFullscreenAchievementWindow` | `ICommand` | Opens the selected game's fullscreen achievement window. |
+| `SingleGameRefreshCommand` | `ICommand` | Refreshes achievement data for the selected game. |
 | `OpenAchievementWindow` | `ICommand` | Opens the library or overview achievement window. |
 | `RecentRefreshCommand` | `ICommand` | Refreshes recently played games. |
 | `FavoritesRefreshCommand` | `ICommand` | Refreshes favorites. |
 | `FullRefreshCommand` | `ICommand` | Refreshes all configured sources. |
 | `InstalledRefreshCommand` | `ICommand` | Refreshes installed games. |
 
-## Game Summary Collections
+## Per-Game Fields
+
+| Path | Type | Meaning |
+| --- | --- | --- |
+| `HasAchievements` | `bool` | `true` when the selected game has tracked achievements. |
+| `AchievementCount` | `int` | Total achievement count for the selected game. |
+| `UnlockedCount` | `int` | Number of unlocked achievements. |
+| `LockedCount` | `int` | Number of locked achievements. |
+| `ProgressPercentage` | `double` | Completion percent for the selected game. |
+| `IsCompleted` | `bool` | Provider-aware completion flag. |
+| `Achievements` | `List<AchievementDetail>` | All achievements, source order. |
+| `AchievementsNewestFirst` | `List<AchievementDetail>` | Sorted by newest unlock first. |
+| `AchievementsOldestFirst` | `List<AchievementDetail>` | Sorted by oldest unlock first. |
+| `AchievementsRarityAsc` | `List<AchievementDetail>` | Sorted by rarest first. |
+| `AchievementsRarityDesc` | `List<AchievementDetail>` | Sorted by most common first. |
+| `Common` | `AchievementRarityStats` | Stats for the common rarity tier. |
+| `Uncommon` | `AchievementRarityStats` | Stats for the uncommon rarity tier. |
+| `Rare` | `AchievementRarityStats` | Stats for the rare rarity tier. |
+| `UltraRare` | `AchievementRarityStats` | Stats for the ultra-rare rarity tier. |
+| `RareAndUltraRare` | `AchievementRarityStats` | Combined stats for the rare and ultra-rare tiers. |
+
+## Library Summary Collections
 
 Each item in these collections is a `GameAchievementSummary`.
 
@@ -63,7 +102,7 @@ Heavy-list note:
 - The `Top3`, `Top5`, and `Top10` recent lists are kept during lightweight overview refreshes.
 - If you need the full heavy lists, build the layout so it still behaves when those collections are temporarily empty.
 
-## Totals
+## Library Totals
 
 | Path | Type | Meaning |
 | --- | --- | --- |
@@ -73,6 +112,16 @@ Heavy-list note:
 | `TotalUltraRare` | `AchievementRarityStats` | Library-wide ultra-rare tier stats. |
 | `TotalRareAndUltraRare` | `AchievementRarityStats` | Library-wide combined rare + ultra-rare stats. |
 | `TotalOverall` | `AchievementRarityStats` | Library-wide aggregate across all rarity-classified achievements. |
+
+## `AchievementRarityStats`
+
+| Path | Type | Meaning |
+| --- | --- | --- |
+| `Total` | `int` | Total achievements in that tier. |
+| `Unlocked` | `int` | Unlocked achievements in that tier. |
+| `Locked` | `int` | Locked achievements in that tier. |
+| `UnLocked` | `int` | Legacy alias for `Unlocked`. |
+| `Stats` | `string` | Formatted value such as `4 / 10`. |
 
 ## `GameAchievementSummary`
 
@@ -88,33 +137,64 @@ All summary collections on this page use `GameAchievementSummary`.
 | `IsCompleted` | `bool` | Provider-aware completion flag for the game. |
 | `LastUnlockDate` | `DateTime` | Most recent unlock time for that game. |
 | `OpenAchievementWindow` | `ICommand` | Opens the detailed achievement view for this game. |
-| `CommonUnlockCount` | `int` | Unlocked common achievements. |
-| `UncommonUnlockCount` | `int` | Unlocked uncommon achievements. |
-| `RareUnlockCount` | `int` | Unlocked rare achievements. |
-| `UltraRareUnlockCount` | `int` | Unlocked ultra-rare achievements. |
-| `GoldCount` | `int` | Compatibility gold bucket. |
-| `SilverCount` | `int` | Compatibility silver bucket. |
-| `BronzeCount` | `int` | Compatibility bronze bucket. |
+| `Common` | `AchievementRarityStats` | Per-game common tier stats. |
+| `Uncommon` | `AchievementRarityStats` | Per-game uncommon tier stats. |
+| `Rare` | `AchievementRarityStats` | Per-game rare tier stats. |
+| `UltraRare` | `AchievementRarityStats` | Per-game ultra-rare tier stats. |
+| `RareAndUltraRare` | `AchievementRarityStats` | Per-game combined rare + ultra-rare stats. |
+| `Overall` | `AchievementRarityStats` | Per-game aggregate across all rarity-classified achievements. |
 
 Notes:
 
 - `OpenAchievementWindow` is per-item. It opens the detail view for that specific game, not the library overview.
 - `Progress` is an integer. It is floored during summary creation, except a fully completed game is forced to `100`.
 - `LastUnlockDate` can be `DateTime.MinValue` when the game has no recorded unlock time yet.
-- If you need real unlocked rarity counts, use `CommonUnlockCount`, `UncommonUnlockCount`, `RareUnlockCount`, and `UltraRareUnlockCount`.
+- Bind the nested stats members you need, for example `Common.Unlocked`, `RareAndUltraRare.Total`, or `Overall.Locked`.
+- The shared summary type still carries legacy trophy bucket fields for compatibility, but those fields are intentionally omitted from the native contract. Use the stats objects above in native layouts.
+
+## `AchievementDetail`
+
+The items inside the per-game achievement lists and the global achievement lists are `AchievementDetail`.
+
+These are the fields most themes use:
+
+| Path | Type | Meaning |
+| --- | --- | --- |
+| `Name` | `string` | Display name. Alias for `DisplayName`. |
+| `Description` | `string` | Description text. |
+| `Unlocked` | `bool` | Unlock state. |
+| `DateUnlocked` | `DateTime?` | Local unlock time. |
+| `Icon` | `string` | Display icon path. |
+| `UnlockedIconDisplay` | `string` | Explicit unlocked icon path. |
+| `LockedIconDisplay` | `string` | Explicit locked icon path. |
+| `Hidden` | `bool` | Raw hidden flag. |
+| `Percent` | `double?` | Global unlock percent, normalized to `0-100`. |
+| `HasRarity` | `bool` | `true` when rarity data exists. |
+| `Rarity` | `RarityTier?` | Computed rarity tier. |
+| `RarityText` | `string` | Short display label for rarity. |
+| `Points` | `int?` | Provider point value, if available. |
+| `ScaledPoints` | `int?` | Weighted points, currently used by RetroAchievements. |
+| `ProgressNum` | `int?` | Current value for tracked progress achievements. |
+| `ProgressDenom` | `int?` | Target value for tracked progress achievements. |
+| `TrophyType` | `string` | Provider-specific trophy type, mainly PSN. |
+| `IsCapstone` | `bool` | Marks a completion achievement. |
+| `Game` | `Game` | Parent Playnite game. Mainly useful on library-wide lists. |
+| `Game.Name` | `string` | Game title for library-wide lists. |
 
 ## Example
 
 ```xml
+<TextBlock Text="{Binding SelectedGame.DisplayName}" />
+<ProgressBar Maximum="{Binding AchievementCount}" Value="{Binding UnlockedCount}" />
+
 <ItemsControl ItemsSource="{Binding GameSummariesDesc}">
     <ItemsControl.ItemTemplate>
         <DataTemplate>
             <StackPanel Orientation="Horizontal">
                 <TextBlock Text="{Binding Name}" />
-                <TextBlock Text="{Binding Progress, StringFormat={}{0}%}" />
+                <TextBlock Text="{Binding RareAndUltraRare.Unlocked}" />
             </StackPanel>
         </DataTemplate>
     </ItemsControl.ItemTemplate>
 </ItemsControl>
 ```
-
