@@ -21,6 +21,7 @@
 - [ShadPS4](https://github.com/justin-delano/PlayniteAchievements/wiki/ShadPS4)
 - [RPCS3](https://github.com/justin-delano/PlayniteAchievements/wiki/RPCS3)
 - [Manual](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual)
+- [Theme Migration](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Migration)
 
 ## Game Options
 
@@ -32,10 +33,9 @@
 - [Achievement Order](https://github.com/justin-delano/PlayniteAchievements/wiki/Achievement-Order)
 - [Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Overrides)
 
-## Migration
+## Theme Integration
 
 - [Migrating From Legacy](https://github.com/justin-delano/PlayniteAchievements/wiki/Migrating-From-Legacy)
-- [Theme Migration](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Migration)
 
 ## Theme Authors
 
