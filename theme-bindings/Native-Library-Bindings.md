@@ -67,11 +67,12 @@ Heavy-list note:
 
 | Path | Type | Meaning |
 | --- | --- | --- |
-| `TotalUnlockCount` | `int` | Total unlocked achievements across all games. |
-| `TotalCommonUnlockCount` | `int` | Total unlocked common achievements. |
-| `TotalUncommonUnlockCount` | `int` | Total unlocked uncommon achievements. |
-| `TotalRareUnlockCount` | `int` | Total unlocked rare achievements. |
-| `TotalUltraRareUnlockCount` | `int` | Total unlocked ultra-rare achievements. |
+| `TotalCommon` | `AchievementRarityStats` | Library-wide common tier stats. |
+| `TotalUncommon` | `AchievementRarityStats` | Library-wide uncommon tier stats. |
+| `TotalRare` | `AchievementRarityStats` | Library-wide rare tier stats. |
+| `TotalUltraRare` | `AchievementRarityStats` | Library-wide ultra-rare tier stats. |
+| `TotalRareAndUltraRare` | `AchievementRarityStats` | Library-wide combined rare + ultra-rare stats. |
+| `TotalOverall` | `AchievementRarityStats` | Library-wide aggregate across all rarity-classified achievements. |
 
 ## `GameAchievementSummary`
 

@@ -39,6 +39,7 @@ Use these bindings for new `Achievement*` layouts and any new fullscreen work. T
 | `Uncommon` | `AchievementRarityStats` | Stats for the uncommon rarity tier. |
 | `Rare` | `AchievementRarityStats` | Stats for the rare rarity tier. |
 | `UltraRare` | `AchievementRarityStats` | Stats for the ultra-rare rarity tier. |
+| `RareAndUltraRare` | `AchievementRarityStats` | Combined stats for the rare and ultra-rare tiers. |
 
 ## `AchievementRarityStats`
 
