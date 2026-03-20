@@ -79,11 +79,11 @@ Use these bindings for legacy layouts, Aniki ReMake compatibility, older `Plugin
 Compatibility notes:
 
 - The legacy trophy buckets are compatibility buckets, not a universal provider trophy model.
-- `PlatinumTrophies` is the number of completed games, not a count of provider-native platinum trophies.
+- `PlatinumTrophies` is the number of completed games, not a count of provider-modern platinum trophies.
 
 ## Shared Rarity Totals on Root
 
-These use native-style names, but they are still available on the root object for legacy layouts that want the richer stats surface.
+These use modern-style names, but they are still available on the root object for legacy layouts that want the richer stats surface.
 
 | Path | Type | Meaning |
 | --- | --- | --- |
@@ -204,3 +204,4 @@ Fields legacy themes commonly bind:
     </ItemsControl.ItemTemplate>
 </ItemsControl>
 ```
+

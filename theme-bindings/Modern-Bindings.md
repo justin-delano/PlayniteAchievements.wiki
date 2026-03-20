@@ -1,4 +1,4 @@
-This page covers the native theme contract exposed on the `PluginSettings` root object.
+This page covers the modern theme contract exposed on the `PluginSettings` root object.
 
 Use these bindings for new `Achievement*` layouts. The same values also exist under `Theme.*`, but root bindings are supported and documented here because that is what theme authors will actually use.
 
@@ -150,7 +150,7 @@ Notes:
 - `Progress` is an integer. It is floored during summary creation, except a fully completed game is forced to `100`.
 - `LastUnlockDate` can be `DateTime.MinValue` when the game has no recorded unlock time yet.
 - Bind the nested stats members you need, for example `Common.Unlocked`, `RareAndUltraRare.Total`, or `Overall.Locked`.
-- The shared summary type still carries legacy trophy bucket fields for compatibility, but those fields are intentionally omitted from the native contract. Use the stats objects above in native layouts.
+- The shared summary type still carries legacy trophy bucket fields for compatibility, but those fields are intentionally omitted from the modern contract. Use the stats objects above in modern layouts.
 
 ## `AchievementDetail`
 
@@ -198,3 +198,4 @@ These are the fields most themes use:
     </ItemsControl.ItemTemplate>
 </ItemsControl>
 ```
+

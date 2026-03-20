@@ -22,8 +22,8 @@ The Display tab changes what shows up in the sidebar, how achievement rows look,
 - **Reveal hidden title**: Shows hidden titles before reveal.
 - **Reveal hidden description**: Shows hidden descriptions before reveal.
 - **Show (Hidden Achievement) suffix**: Appends a hidden marker to the title when the title itself stays hidden.
-- **Show Rarity Bar**: Shows the rarity bar in the compact list preview and related native control.
-- **Max Height**: Caps the native data grid height. Leave it empty to use the default sizing behavior.
+- **Show Rarity Bar**: Shows the rarity bar in the compact list preview and related modern control.
+- **Max Height**: Caps the modern data grid height. Leave it empty to use the default sizing behavior.
 
 ## What The Previews Show
 
@@ -47,8 +47,9 @@ The Display tab changes what shows up in the sidebar, how achievement rows look,
 ## Gotchas
 
 - Sidebar chart toggles change what the sidebar renders. They do not remove cached data.
-- The preview sections are not extra features to enable. They are live examples of the native controls.
+- The preview sections are not extra features to enable. They are live examples of the modern controls.
 - Cover image usage is a presentation choice, not a provider-matching choice.
+
 
 
 

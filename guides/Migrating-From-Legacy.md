@@ -1,6 +1,6 @@
 ## Goal
 
-Move your data and theme setup forward without doing the hard parts by hand first.
+Move your data and theme setup to the new version with the least manual work.
 
 ## Recommended Order
 
@@ -12,26 +12,27 @@ Move your data and theme setup forward without doing the hard parts by hand firs
 
 ## Picking A Migration Mode
 
-- **Limited Migration** is the safe first pass when you mostly want references updated and do not want a control rewrite yet.
-- **Full Migration** is the more direct option if you want to move onto the modern native surface.
-- **Custom Migration** is for mixed cases where some parts of the theme are ready to modernize and others are not.
+- **Limited Migration** is the safest first step. It updates simple references while keeping your theme mostly as-is.
+- **Full Migration** is the faster all-in option. It moves your theme to the newer PlayniteAchievements setup in one pass.
+- **Custom Migration** is best when you want to choose exactly what gets updated.
 
 ## Data Notes
 
 - Legacy manual-link import is add-only.
 - Theme migration makes backups before it writes.
-- Per-game tools such as capstones, categories, custom order, and overrides live inside this plugin once you move over.
+- Per-game tools such as capstones, categories, custom order, and overrides are managed in this plugin after you move.
 
 ## Related Docs
 
 - [Theme Migration settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Migration)
-- [Theme bindings index](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Bindings)
+- [Theme controls reference](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Bindings)
 - [Manual settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual)
 
 ## Gotchas
 
-- Do the manual-link import before a large rebuild if you want the importer to have the best chance of matching old data.
-- Restart after migration. Theme changes are not something to judge mid-session.
+- Import manual links before a large rebuild so old data matches more reliably.
+- Restart after migration before deciding whether results look correct.
+
 
 
 

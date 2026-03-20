@@ -2,7 +2,7 @@ Use this index only if you are editing a theme.
 
 ## Current Bindings
 
-- [Native Bindings](https://github.com/justin-delano/PlayniteAchievements/wiki/Native-Bindings)
+- [Modern Bindings](https://github.com/justin-delano/PlayniteAchievements/wiki/Modern-Bindings)
 
 ## Legacy Names
 
@@ -12,6 +12,7 @@ Use this index only if you are editing a theme.
 
 - [Theme Migration](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Migration)
 - [Migrating From Legacy](https://github.com/justin-delano/PlayniteAchievements/wiki/Migrating-From-Legacy)
+
 
 
 
