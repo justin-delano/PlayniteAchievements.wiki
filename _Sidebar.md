@@ -20,6 +20,7 @@
 - [Exophase](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase)
 - [ShadPS4](https://github.com/justin-delano/PlayniteAchievements/wiki/ShadPS4)
 - [RPCS3](https://github.com/justin-delano/PlayniteAchievements/wiki/RPCS3)
+- [Xenia](https://github.com/justin-delano/PlayniteAchievements/wiki/Xenia)
 - [Manual](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual)
 - [Theme Migration](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Migration)
 
