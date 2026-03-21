@@ -41,6 +41,11 @@
 
 - [Theme Bindings Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Bindings)
 
+## Contributing
+
+- [Getting Started](https://github.com/justin-delano/PlayniteAchievements/wiki/Getting-Started)
+- [Adding Providers](https://github.com/justin-delano/PlayniteAchievements/wiki/Adding-Providers)
+
 
 
 
