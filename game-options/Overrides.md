@@ -8,14 +8,14 @@ The Overrides tab is where you fix cases that do not belong in a global setting.
 - **Exclude from summaries**: Keeps the game out of sidebar and all-games summary data without removing per-game tracking entirely.
 - **RetroAchievements Game ID override**: Lets you apply or clear a manual RA game ID when auto-detection is wrong.
 - **Use Exophase for this game**: Forces Exophase on for the current game when available.
-- **Exophase slug override**: Lets you apply or clear a manual Exophase game slug.
+- **Exophase game ID override**: Lets you apply or clear a manual Exophase game ID.
 
 ## What Persists Across Cache Clears
 
 - Tracking exclusions persist.
 - Summary exclusions persist.
 - RetroAchievements game ID overrides persist.
-- Exophase per-game include choices and slug overrides persist.
+- Exophase per-game include choices and game ID overrides persist.
 
 ## How It Interacts With Global Settings
 

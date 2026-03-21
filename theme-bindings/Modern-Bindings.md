@@ -68,6 +68,7 @@ Each item in these collections is a `GameAchievementSummary`.
 | `PSNGames` | `ObservableCollection<GameAchievementSummary>` | Games with PlayStation Network achievements. |
 | `RetroAchievementsGames` | `ObservableCollection<GameAchievementSummary>` | Games with RetroAchievements data. |
 | `RPCS3Games` | `ObservableCollection<GameAchievementSummary>` | Games tracked through RPCS3 integration. |
+| `XeniaGames` | `ObservableCollection<GameAchievementSummary>` | Games tracked through Xenia integration. |
 | `ShadPS4Games` | `ObservableCollection<GameAchievementSummary>` | Games tracked through ShadPS4 integration. |
 | `ManualGames` | `ObservableCollection<GameAchievementSummary>` | Games using the manual provider. |
 
