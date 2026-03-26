@@ -12,6 +12,7 @@ The Display tab changes what shows up in the sidebar, how achievement rows look,
 - **Show Platform Pie Chart**: Toggles the provider distribution chart in the sidebar.
 - **Show Rarity Pie Chart**: Toggles the rarity chart in the sidebar.
 - **Show Trophy Pie Chart**: Toggles the trophy chart in the sidebar.
+- **Show Pie Chart Percentages**: Toggles the center percentages for pie charts in the sidebar.
 - **Small Slice Handling**: Controls how sidebar pie charts treat slices under 5%.
 - **Small Slice Handling: Exact**: Keeps true slice sizes. Radial icons are hidden on slices under 5% to reduce overlaps.
 - **Small Slice Handling: Hide**: Hides slices under 5% from the sidebar pie.
