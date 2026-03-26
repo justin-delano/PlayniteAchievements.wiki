@@ -9,7 +9,7 @@ The General tab controls the global behavior of the plugin: language, refresh be
 - **Hours Between Updates**: Sets the interval used by background periodic updates.
 - **Auto-exclude hidden games and clear cached data**: Mirrors Playnite hide/unhide actions into achievement tracking. Hiding clears cached data and excludes the game from refreshes.
 - **Recent Refresh count**: Controls how many games the Recent refresh mode targets.
-- **Include unplayed games**: Allows refresh workflows that use playtime-based targeting to include games you have not launched yet.
+- **Include unplayed games**: Lets refresh targeting include games with 0 playtime. Turn it off if you want full refreshes, recent targeting, and playtime-filtered scopes such as Installed and Missing to skip games you have not launched yet.
 - **Enable parallel platform refresh**: Runs provider refreshes in parallel instead of a fixed sequential order.
 - **Ultra Rare / Rare / Uncommon thresholds**: Defines the global percentage cutoffs used for rarity buckets and badges.
 - **Enable Plugin Notifications**: Master switch for plugin toasts.
@@ -29,7 +29,7 @@ The General tab controls the global behavior of the plugin: language, refresh be
 ## Common Setup Flow
 
 1. Pick your achievement language first.
-2. Decide whether you want background updates, recent refresh targeting, and parallel provider refresh.
+2. Decide whether you want background updates, recent refresh targeting, unplayed-game inclusion, and parallel provider refresh.
 3. Leave notifications on while you are getting set up.
 4. Enable tag sync only after you are happy with the tag names you want in Playnite.
 

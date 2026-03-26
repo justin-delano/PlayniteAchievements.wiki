@@ -10,7 +10,7 @@ Custom Refresh is the one-off refresh builder. Use it when the built-in quick co
 - **Platforms**: Pick exactly which enabled providers should participate. The dialog shows whether each provider is ready, disabled, or not authenticated.
 - **Game Scope**: Choose from All games, Installed, Favorites, Recent, Library selected, Missing, or Explicit only.
 - **Recent limit override**: Replace the normal recent-game limit just for this run.
-- **Include unplayed override**: Replace the normal unplayed-game setting just for this run.
+- **Include unplayed override**: Replaces the normal unplayed-game rule for playtime-filtered scopes. In practice this matters for All, Installed, Favorites, Recent, and Missing.
 - **Include / Exclude lists**: Search library entries and build an explicit target set.
 - **Respect user exclusions**: Keeps excluded games out unless you deliberately bypass that rule.
 - **Explicit includes bypass user exclusions**: Lets hand-picked games still run.
@@ -31,6 +31,7 @@ Custom Refresh is the one-off refresh builder. Use it when the built-in quick co
 ## Gotchas
 
 - Custom Refresh uses the same provider enablement and authentication rules as the normal refresh pipeline.
+- Include unplayed override changes playtime-filtered scope selection. It does not change games you add explicitly.
 - If the dialog says no providers or no games match, fix the targeting instead of retrying the same request.
 
 

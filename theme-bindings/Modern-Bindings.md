@@ -64,6 +64,8 @@ Each item in these collections is a `GameAchievementSummary`.
 | `SteamGames` | `ObservableCollection<GameAchievementSummary>` | Games with Steam achievements. |
 | `GOGGames` | `ObservableCollection<GameAchievementSummary>` | Games with GOG achievements. |
 | `EpicGames` | `ObservableCollection<GameAchievementSummary>` | Games with Epic achievements. |
+| `BattleNetGames` | `ObservableCollection<GameAchievementSummary>` | Games with Battle.net achievements. |
+| `EAGames` | `ObservableCollection<GameAchievementSummary>` | Games with EA achievements. |
 | `XboxGames` | `ObservableCollection<GameAchievementSummary>` | Games with Xbox achievements. |
 | `PSNGames` | `ObservableCollection<GameAchievementSummary>` | Games with PlayStation Network achievements. |
 | `RetroAchievementsGames` | `ObservableCollection<GameAchievementSummary>` | Games with RetroAchievements data. |
@@ -77,6 +79,7 @@ Sorting notes:
 - `GameSummariesDesc` and `CompletedGamesDesc` sort by `LastUnlockDate` descending, then progress, then name.
 - `GameSummariesAsc` and `CompletedGamesAsc` sort by `LastUnlockDate` ascending, then progress, then name.
 - Provider lists sort by newest unlock first.
+- Exophase-managed Battle.net and EA titles still flow into `BattleNetGames` and `EAGames` because grouping uses the effective platform key, not the Exophase provider key.
 
 ## Global Achievement Lists
 
@@ -199,4 +202,3 @@ These are the fields most themes use:
     </ItemsControl.ItemTemplate>
 </ItemsControl>
 ```
-

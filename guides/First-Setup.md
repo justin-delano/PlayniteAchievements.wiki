@@ -5,7 +5,7 @@ Use this once after install.
 1. Install the latest `.pext` from [Releases](https://github.com/justin-delano/PlayniteAchievements/releases/latest).
 2. Open `Settings -> Extensions -> Playnite Achievements`.
 3. In [General settings](https://github.com/justin-delano/PlayniteAchievements/wiki/General), pick your language and refresh defaults.
-4. Turn on the providers you actually use in [Settings tabs](https://github.com/justin-delano/PlayniteAchievements/wiki/Settings).
+4. Turn on the providers you actually use in [Settings tabs](https://github.com/justin-delano/PlayniteAchievements/wiki/Settings). If you use Battle.net or EA through Exophase, configure that in [Exophase settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase) instead of looking for separate tabs.
 5. Open the sidebar and run your first refresh.
 6. Come back to [Display settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Display) or [Tag Sync](https://github.com/justin-delano/PlayniteAchievements/wiki/Tag-Sync) after data exists.
 

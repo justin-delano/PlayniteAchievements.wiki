@@ -12,6 +12,10 @@ The Display tab changes what shows up in the sidebar, how achievement rows look,
 - **Show Platform Pie Chart**: Toggles the provider distribution chart in the sidebar.
 - **Show Rarity Pie Chart**: Toggles the rarity chart in the sidebar.
 - **Show Trophy Pie Chart**: Toggles the trophy chart in the sidebar.
+- **Small Slice Handling**: Controls how sidebar pie charts treat slices under 5%.
+- **Small Slice Handling: Exact**: Keeps true slice sizes. Radial icons are hidden on slices under 5% to reduce overlaps.
+- **Small Slice Handling: Hide**: Hides slices under 5% from the sidebar pie.
+- **Small Slice Handling: Round**: Rounds slices under 5% up to 5% for readability.
 - **Show Sidebar Bar Charts**: Toggles the timeline chart panel in the sidebar.
 - **Show Games With No Unlocks**: Keeps zero-unlock games visible in the sidebar game list and aggregate views.
 - **Show Unplayed Games**: Keeps unplayed games visible in sidebar lists and aggregates.
@@ -30,6 +34,7 @@ The Display tab changes what shows up in the sidebar, how achievement rows look,
 - The unlocked, locked, and hidden achievement previews show how those visibility settings change real rows.
 - The compact list and data grid previews show the built-in layouts with your current settings.
 - The progress bar, stats, button, pie chart, and bar chart previews show what those pieces will look like before you leave the tab.
+- The pie chart preview also shows the center percentage and hover details the live sidebar pies use, including exact counts and percentages.
 
 ## Common Setup Flow
 
@@ -47,6 +52,7 @@ The Display tab changes what shows up in the sidebar, how achievement rows look,
 ## Gotchas
 
 - Sidebar chart toggles change what the sidebar renders. They do not remove cached data.
+- The pie center percentage always uses exact counts, so it can differ from the visible slices when small slices are hidden or rounded.
 - The preview sections are not extra features to enable. They are live examples of the modern controls.
 - Cover image usage is a presentation choice, not a provider-matching choice.
 

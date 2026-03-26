@@ -18,6 +18,8 @@ Use this page to find the setting you need quickly.
 - [RPCS3](https://github.com/justin-delano/PlayniteAchievements/wiki/RPCS3)
 - [Manual](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual)
 
+Battle.net and EA do not have standalone settings tabs. If you want Exophase to manage those libraries, use [Exophase](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase).
+
 ## Migration
 
 - [Theme Migration](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Migration)
