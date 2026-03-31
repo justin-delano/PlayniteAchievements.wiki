@@ -18,8 +18,6 @@ The Display tab changes what shows up in the sidebar, how achievement rows look,
 - **Small Slice Handling: Hide**: Hides slices under 5% from the sidebar pie.
 - **Small Slice Handling: Round**: Rounds slices under 5% up to 5% for readability.
 - **Show Sidebar Bar Charts**: Toggles the timeline chart panel in the sidebar.
-- **Show Games With No Unlocks**: Keeps zero-unlock games visible in the sidebar game list and aggregate views.
-- **Show Unplayed Games**: Keeps unplayed games visible in sidebar lists and aggregates.
 - **Use Cover Images**: Uses Playnite cover art in game lists where that presentation is supported.
 - **Show Rarity Glow on Unlocked Icons**: Adds rarity-based glow to unlocked achievement icons.
 - **Reveal locked icon**: Shows the real locked icon instead of using the hidden-style placeholder behavior.
