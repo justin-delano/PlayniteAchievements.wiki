@@ -26,6 +26,7 @@ The Manual Tracking tab links a Playnite game to an external achievement source 
 
 - The [Manual settings tab](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual) controls whether the manual provider is enabled at all.
 - **Enable Manual Tracking Override** decides whether manual tracking is allowed to replace official provider data for games that already have support.
+- **Require Exophase Authentication** controls whether new Exophase manual links require login and whether localized Exophase text is guaranteed.
 - Steam-related manual workflows can depend on the Steam setup being complete enough to fetch schema data.
 
 ## Related Docs
@@ -37,6 +38,7 @@ The Manual Tracking tab links a Playnite game to an external achievement source 
 ## Gotchas
 
 - This is per-game data. Linking one game does not change the rest of the library.
+- If you use Exophase as the manual source with authentication disabled, the link can still work, but localized text is not guaranteed.
 - If a linked source has no achievements, the edit stage cannot build anything useful.
 
 

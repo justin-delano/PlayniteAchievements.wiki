@@ -2,6 +2,8 @@ This page covers the modern theme contract exposed on the `PluginSettings` root 
 
 Use these bindings for new `Achievement*` layouts. The same values also exist under `Theme.*`, but root bindings are supported and documented here because that is what theme authors will actually use.
 
+All existing static lists remain supported. The dynamic lists on this page are additive.
+
 ## Selected Game Context
 
 | Path | Type | Meaning |
@@ -29,6 +31,15 @@ Use these bindings for new `Achievement*` layouts. The same values also exist un
 | `FavoritesRefreshCommand` | `ICommand` | Refreshes favorites. |
 | `FullRefreshCommand` | `ICommand` | Refreshes all configured sources. |
 | `InstalledRefreshCommand` | `ICommand` | Refreshes installed games. |
+| `SetDynamicAchievementsFilterCommand` | `ICommand` | Changes the selected-game dynamic list filter. Accepts `All`, `Unlocked`, or `Locked`. |
+| `SortDynamicAchievementsCommand` | `ICommand` | Changes the selected-game dynamic list sort. Accepts `Default`, `UnlockTime`, or `Rarity`. |
+| `SetDynamicAchievementsSortDirectionCommand` | `ICommand` | Changes the selected-game dynamic list direction. Accepts `Ascending` or `Descending`. |
+| `FilterDynamicLibraryAchievementsByProviderCommand` | `ICommand` | Filters the dynamic library-achievement list by provider. Accepts `All` or an effective provider key such as `Steam`, `GOG`, `BattleNet`, or `EA`. |
+| `SortDynamicLibraryAchievementsCommand` | `ICommand` | Changes the dynamic library-achievement sort. Accepts `UnlockTime` or `Rarity`. |
+| `SetDynamicLibraryAchievementsSortDirectionCommand` | `ICommand` | Changes the dynamic library-achievement direction. Accepts `Ascending` or `Descending`. |
+| `FilterDynamicGameSummariesByProviderCommand` | `ICommand` | Filters the dynamic game-summary list by provider. Accepts `All` or an effective provider key such as `Steam`, `GOG`, `BattleNet`, or `EA`. |
+| `SortDynamicGameSummariesCommand` | `ICommand` | Changes the dynamic game-summary sort. Accepts `LastUnlock`, `LastPlayed`, or `UnlockedCount`. |
+| `SetDynamicGameSummariesSortDirectionCommand` | `ICommand` | Changes the dynamic game-summary direction. Accepts `Ascending` or `Descending`. |
 
 ## Per-Game Fields
 
@@ -50,6 +61,26 @@ Use these bindings for new `Achievement*` layouts. The same values also exist un
 | `Rare` | `AchievementRarityStats` | Stats for the rare rarity tier. |
 | `UltraRare` | `AchievementRarityStats` | Stats for the ultra-rare rarity tier. |
 | `RareAndUltraRare` | `AchievementRarityStats` | Combined stats for the rare and ultra-rare tiers. |
+
+## Dynamic Selected-Game Achievement View
+
+These bindings expose one command-driven list for the selected game.
+
+| Path | Type | Meaning |
+| --- | --- | --- |
+| `DynamicAchievements` | `List<AchievementDetail>` | Command-driven selected-game achievement list. Defaults to the same order as `Achievements`. |
+| `DynamicAchievementsFilterKey` | `string` | Current filter key: `All`, `Unlocked`, or `Locked`. |
+| `DynamicAchievementsFilterLabel` | `string` | Localized label for the current filter key. |
+| `DynamicAchievementsSortKey` | `string` | Current sort key: `Default`, `UnlockTime`, or `Rarity`. |
+| `DynamicAchievementsSortLabel` | `string` | Localized label for the current sort key. |
+| `DynamicAchievementsSortDirectionKey` | `string` | Current direction key: `Ascending` or `Descending`. |
+| `DynamicAchievementsSortDirectionLabel` | `string` | Localized label for the current direction key. |
+
+Default state:
+
+- `DynamicAchievementsFilterKey = All`
+- `DynamicAchievementsSortKey = Default`
+- `DynamicAchievementsSortDirectionKey = Descending`
 
 ## Library Summary Collections
 
@@ -80,6 +111,51 @@ Sorting notes:
 - `GameSummariesAsc` and `CompletedGamesAsc` sort by `LastUnlockDate` ascending, then progress, then name.
 - Provider lists sort by newest unlock first.
 - Exophase-managed Battle.net and EA titles still flow into `BattleNetGames` and `EAGames` because grouping uses the effective platform key, not the Exophase provider key.
+
+## Dynamic Library Achievement View
+
+These bindings expose one command-driven library-wide achievement list.
+
+| Path | Type | Meaning |
+| --- | --- | --- |
+| `DynamicLibraryAchievements` | `List<AchievementDetail>` | Command-driven library-wide achievement list. |
+| `DynamicLibraryAchievementsProviderKey` | `string` | Current provider filter key: `All` or an effective provider key. |
+| `DynamicLibraryAchievementsProviderLabel` | `string` | Localized label for the current provider filter. |
+| `DynamicLibraryAchievementsSortKey` | `string` | Current sort key: `UnlockTime` or `Rarity`. |
+| `DynamicLibraryAchievementsSortLabel` | `string` | Localized label for the current sort key. |
+| `DynamicLibraryAchievementsSortDirectionKey` | `string` | Current direction key: `Ascending` or `Descending`. |
+| `DynamicLibraryAchievementsSortDirectionLabel` | `string` | Localized label for the current direction key. |
+
+Default state:
+
+- `DynamicLibraryAchievementsProviderKey = All`
+- `DynamicLibraryAchievementsSortKey = UnlockTime`
+- `DynamicLibraryAchievementsSortDirectionKey = Descending`
+
+Heavy-list note:
+
+- `DynamicLibraryAchievements` is built from the same heavy library achievement lists as `AllAchievementsUnlockAsc`, `AllAchievementsUnlockDesc`, `AllAchievementsRarityAsc`, and `AllAchievementsRarityDesc`.
+- Themes should still behave when the list is temporarily empty during lightweight overview refreshes.
+
+## Dynamic Game Summary View
+
+These bindings expose one command-driven library game list.
+
+| Path | Type | Meaning |
+| --- | --- | --- |
+| `DynamicGameSummaries` | `ObservableCollection<GameAchievementSummary>` | Command-driven library game-summary list. |
+| `DynamicGameSummariesProviderKey` | `string` | Current provider filter key: `All` or an effective provider key. |
+| `DynamicGameSummariesProviderLabel` | `string` | Localized label for the current provider filter. |
+| `DynamicGameSummariesSortKey` | `string` | Current sort key: `LastUnlock`, `LastPlayed`, or `UnlockedCount`. |
+| `DynamicGameSummariesSortLabel` | `string` | Localized label for the current sort key. |
+| `DynamicGameSummariesSortDirectionKey` | `string` | Current direction key: `Ascending` or `Descending`. |
+| `DynamicGameSummariesSortDirectionLabel` | `string` | Localized label for the current direction key. |
+
+Default state:
+
+- `DynamicGameSummariesProviderKey = All`
+- `DynamicGameSummariesSortKey = LastUnlock`
+- `DynamicGameSummariesSortDirectionKey = Descending`
 
 ## Global Achievement Lists
 
@@ -140,6 +216,11 @@ All summary collections on this page use `GameAchievementSummary`.
 | `Progress` | `int` | Integer completion percent from `0` to `100`. |
 | `IsCompleted` | `bool` | Provider-aware completion flag for the game. |
 | `LastUnlockDate` | `DateTime` | Most recent unlock time for that game. |
+| `ProviderKey` | `string` | Effective provider key used for theme filtering, for example `BattleNet` for Exophase-managed Battle.net data. |
+| `ProviderName` | `string` | Localized provider or platform display name. |
+| `LastPlayed` | `DateTime?` | Last played time from the Playnite game when available. |
+| `UnlockedCount` | `int` | Number of unlocked achievements for that game. |
+| `AchievementCount` | `int` | Total achievement count for that game. |
 | `OpenAchievementWindow` | `ICommand` | Opens the detailed achievement view for this game. |
 | `Common` | `AchievementRarityStats` | Per-game common tier stats. |
 | `Uncommon` | `AchievementRarityStats` | Per-game uncommon tier stats. |
@@ -153,6 +234,7 @@ Notes:
 - `OpenAchievementWindow` is per-item. It opens the detail view for that specific game, not the library overview.
 - `Progress` is an integer. It is floored during summary creation, except a fully completed game is forced to `100`.
 - `LastUnlockDate` can be `DateTime.MinValue` when the game has no recorded unlock time yet.
+- `ProviderKey` uses the effective provider key, so Exophase-managed platform data groups under the platform themes expect.
 - Bind the nested stats members you need, for example `Common.Unlocked`, `RareAndUltraRare.Total`, or `Overall.Locked`.
 - The shared summary type still carries legacy trophy bucket fields for compatibility, but those fields are intentionally omitted from the modern contract. Use the stats objects above in modern layouts.
 
@@ -182,6 +264,7 @@ These are the fields most themes use:
 | `ProgressDenom` | `int?` | Target value for tracked progress achievements. |
 | `TrophyType` | `string` | Provider-specific trophy type, mainly PSN. |
 | `IsCapstone` | `bool` | Marks a completion achievement. |
+| `ProviderKey` | `string` | Effective provider key used on theme-facing lists. Exophase-managed platform data resolves to the platform key. |
 | `Game` | `Game` | Parent Playnite game. Mainly useful on library-wide lists. |
 | `Game.Name` | `string` | Game title for library-wide lists. |
 

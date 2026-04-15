@@ -10,6 +10,7 @@ Start here if you just installed the plugin.
 ## Most Common Tasks
 
 - Sign in and provider setup: [Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Settings)
+- Open the achievements overview on desktop or fullscreen: [First Setup](https://github.com/justin-delano/PlayniteAchievements/wiki/First-Setup)
 - Tune sidebar and display behavior: [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display)
 - Target exact refresh scope: [Custom Refresh](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom-Refresh)
 - Fix one game's data: [Game Options](https://github.com/justin-delano/PlayniteAchievements/wiki/Game-Options)

@@ -16,9 +16,10 @@ Use this page to find the setting you need quickly.
 - [Exophase](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase)
 - [ShadPS4](https://github.com/justin-delano/PlayniteAchievements/wiki/ShadPS4)
 - [RPCS3](https://github.com/justin-delano/PlayniteAchievements/wiki/RPCS3)
+- [Xenia](https://github.com/justin-delano/PlayniteAchievements/wiki/Xenia)
 - [Manual](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual)
 
-Battle.net and EA do not have standalone settings tabs. If you want Exophase to manage those libraries, use [Exophase](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase).
+Battle.net, Google Play, Apple, and EA do not have standalone settings tabs. If you want Exophase to manage those libraries, use [Exophase](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase).
 
 ## Migration
 

@@ -5,7 +5,7 @@ The Exophase tab controls how Exophase claims games and how that data is present
 In practice:
 
 - Exophase is the data source when it claims a game.
-- The game is still grouped under the effective platform provider (for example Steam, Battle.net, EA, or Xbox) in lists and charts.
+- The game is still grouped under the effective platform provider (for example Steam, Battle.net, Google Play, Apple, EA, or Xbox) in lists and charts.
 - Login is required for Exophase tracking and Exophase manual linking.
 
 > Screenshot placeholder: [exophase-settings-tab]
@@ -16,7 +16,7 @@ In practice:
 - **Exophase auth card**: Shows whether the current Exophase session is ready.
 - **Login**: Starts the Exophase login flow.
 - **Clear**: Clears the stored Exophase session.
-- **Managed Platforms**: Chooses which platform groups Exophase should auto-claim. The current UI exposes Steam, PlayStation, Xbox, GOG, Epic Games, Battle.net, EA, and RetroAchievements.
+- **Managed Platforms**: Chooses which platform groups Exophase should auto-claim. The current UI exposes Steam, PlayStation, Xbox, GOG, Epic Games, Battle.net, EA, Google Play (Android), Apple, Ubisoft, and RetroAchievements.
 
 ## How Claiming Works
 
@@ -27,7 +27,7 @@ Exophase can take over a game when all of the following are true:
 
 Refresh still requires a valid Exophase login.
 
-When Exophase claims a game, the data still lands under its platform group. That keeps provider-based views grouped under Steam, GOG, Epic, Battle.net, EA, PlayStation, Xbox, or RetroAchievements instead of creating a separate Exophase summary bucket.
+When Exophase claims a game, the data still lands under its platform group. That keeps provider-based views grouped under Steam, GOG, Epic, Battle.net, EA, Google Play, Apple, PlayStation, Xbox, Ubisoft, or RetroAchievements instead of creating a separate Exophase summary bucket.
 
 ## Per-Game Exophase Override
 

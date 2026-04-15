@@ -133,6 +133,11 @@ All summary collections on this page use `GameAchievementSummary`.
 | `IsCompleted` | `bool` | Provider-aware completion flag for the game. |
 | `LastUnlockDate` | `DateTime` | Most recent unlock time for that game. |
 | `LatestUnlocked` | `DateTime` | Alias for `LastUnlockDate`. |
+| `ProviderKey` | `string` | Effective provider key used for theme filtering and grouping. |
+| `ProviderName` | `string` | Localized provider or platform display name. |
+| `LastPlayed` | `DateTime?` | Last played time from the Playnite game when available. |
+| `UnlockedCount` | `int` | Number of unlocked achievements for that game. |
+| `AchievementCount` | `int` | Total achievement count for that game. |
 | `OpenAchievementWindow` | `ICommand` | Opens the detailed achievement view for this game. |
 | `Common` | `AchievementRarityStats` | Per-game common tier stats. |
 | `Uncommon` | `AchievementRarityStats` | Per-game uncommon tier stats. |
@@ -153,6 +158,7 @@ Notes:
 - `GoldCount` includes both rare and ultra-rare unlocks.
 - `SilverCount` maps to uncommon unlocks.
 - `BronzeCount` maps to common unlocks.
+- `ProviderKey` uses the effective provider key, so Exophase-managed platform data groups under the platform themes expect.
 - The stats objects are the full per-game rarity surface. Use bindings like `Rare.Unlocked` or `Overall.Total` when you need more than the compatibility buckets.
 
 ## `AchievementDetail`

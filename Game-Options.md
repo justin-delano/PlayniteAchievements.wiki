@@ -7,6 +7,7 @@ Use this page for per-game fixes and overrides.
 - [Capstones](https://github.com/justin-delano/PlayniteAchievements/wiki/Capstones)
 - [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories)
 - [Achievement Order](https://github.com/justin-delano/PlayniteAchievements/wiki/Achievement-Order)
+- [Icons](https://github.com/justin-delano/PlayniteAchievements/wiki/Icons)
 - [Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Overrides)
 
 ## Related
