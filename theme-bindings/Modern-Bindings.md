@@ -51,7 +51,8 @@ All existing static lists remain supported. The dynamic lists on this page are a
 | `LockedCount` | `int` | Number of locked achievements. |
 | `ProgressPercentage` | `double` | Completion percent for the selected game. |
 | `IsCompleted` | `bool` | Provider-aware completion flag. |
-| `Achievements` | `List<AchievementDetail>` | All achievements, source order. |
+| `Achievements` | `List<AchievementDetail>` | Canonical game list used by legacy/default views (default game sort unless custom order is active). |
+| `AchievementDefaultOrder` | `List<AchievementDetail>` | Provider order for the selected game, or hydrated custom order when game custom data defines one. |
 | `AchievementsNewestFirst` | `List<AchievementDetail>` | Sorted by newest unlock first. |
 | `AchievementsOldestFirst` | `List<AchievementDetail>` | Sorted by oldest unlock first. |
 | `AchievementsRarityAsc` | `List<AchievementDetail>` | Sorted by rarest first. |
