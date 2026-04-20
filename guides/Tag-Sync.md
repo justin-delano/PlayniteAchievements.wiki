@@ -40,6 +40,7 @@ You can turn each one on or off and rename it.
 - **Remove All Tags** does not disable Tag Sync. If Tag Sync stays on, later refreshes can add those tags back.
 - Tags only reflect the achievement data the plugin already has.
 - **Excluded** and **Excluded from Summaries** come from per-game settings in [Game Options -> Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Overrides).
+- Hidden Playnite games are not auto-tagged as excluded. Hidden-game bulk-scan behavior is a separate global refresh setting.
 
 ## Related Docs
 

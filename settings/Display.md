@@ -30,8 +30,11 @@ The Display tab controls sidebar layout, game-list presentation, achievement-row
 - **Reveal hidden description**: Shows hidden descriptions before reveal.
 - **Show (Hidden Achievement) suffix**: Appends a hidden marker to the title when the title itself stays hidden.
 - **Show Rarity Bar**: Shows the rarity bar in the shared compact list control.
-- **Compact List Sort By / Direction**: Controls the default sort for the shared compact list. `None` preserves provider order.
+- **Compact List Sort By / Direction**: Controls the default sort for the shared compact list. `None` preserves provider/custom order.
 - **Achievement Data Grid Max Height**: Caps the shared modern data grid height. Leave it empty for unlimited/default sizing.
+- **Sidebar Selected Game Grid Sort By / Direction**: Controls the default sort for the sidebar's selected-game grid. `None` preserves provider/custom order.
+- **Single Game View Grid Sort By / Direction**: Controls the default sort for the single-game window grid. `None` preserves provider/custom order.
+- **Theme Control Grid Sort By / Direction**: Controls the default sort for the shared modern `AchievementDataGrid` theme control. `None` preserves provider/custom order.
 - **Compact Unlocked List Sort By / Direction**: Controls the default sort for the shared unlocked-only list. `None` preserves newest-first ordering.
 - **Compact Locked List Sort By / Direction**: Controls the default sort for the shared locked-only list. `None` preserves provider order.
 - **Compact List / Achievement Data Grid / Compact Unlocked List / Compact Locked List / Progress Bar / Stats / Button / View Item / Pie Chart / Bar Chart Enabled toggles**: Each preview section has its own `Enabled` switch. Turn a control off if you do not want migrated or modern themes using that shared control.
@@ -67,7 +70,6 @@ The Display tab controls sidebar layout, game-list presentation, achievement-row
 - The single-game view also shows platform, playtime, and region metadata when that data exists. The sidebar toggle only controls the sidebar overview list.
 - Global icon options here set defaults. Use [Game Options -> Icons](https://github.com/justin-delano/PlayniteAchievements/wiki/Icons) when you need per-achievement overrides for one game.
 - Cover image usage is a presentation choice, not a provider-matching choice.
-
 
 
 

@@ -32,6 +32,7 @@ Custom Refresh is the one-off refresh builder. Use it when the built-in quick co
 
 - Custom Refresh uses the same provider enablement and authentication rules as the normal refresh pipeline.
 - Include unplayed override changes playtime-filtered scope selection. It does not change games you add explicitly.
+- Scoped runs follow the General setting for hidden Playnite games. Explicit includes and Library selected targets can still refresh hidden games, and there is no per-run hidden-game override.
 - If the dialog says no providers or no games match, fix the targeting instead of retrying the same request.
 
 

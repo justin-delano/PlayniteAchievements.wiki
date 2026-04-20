@@ -22,7 +22,7 @@ The Overrides tab is where you fix cases that do not belong in a global setting.
 
 ## How It Interacts With Global Settings
 
-- The [General settings](https://github.com/justin-delano/PlayniteAchievements/wiki/General) tab can auto-exclude hidden games globally.
+- The [General settings](https://github.com/justin-delano/PlayniteAchievements/wiki/General) tab can globally include or skip hidden Playnite games during bulk refreshes, but it does not change this game's exclusion state.
 - The [Display settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Display) tab controls the global default for separate locked icons before a per-game override steps in.
 - The [Icons](https://github.com/justin-delano/PlayniteAchievements/wiki/Icons) tab controls per-achievement image overrides for this game.
 - The [Exophase settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase) tab decides which platform groups Exophase auto-claims before a per-game override steps in.
@@ -42,7 +42,6 @@ The Overrides tab is where you fix cases that do not belong in a global setting.
 - The Exophase override field can show the auto-detected slug as a placeholder. If you save an override, the current value is shown below the field.
 - Custom data import and export is no longer on this tab. Those tools now live on [Game Options -> Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview).
 - Use game-specific overrides sparingly. They are best for edge cases, not normal provider setup.
-
 
 
 

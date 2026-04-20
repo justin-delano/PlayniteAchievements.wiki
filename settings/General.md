@@ -7,7 +7,7 @@ The General tab controls plugin-wide behavior: language, refresh defaults, notif
 - **Achievement Language**: Sets the language requested from providers that support localized achievement text. Providers fall back when that language is not available.
 - **Enable Background Periodic Updates**: Lets the plugin refresh in the background on a schedule.
 - **Hours Between Updates**: Sets the interval used by background periodic updates.
-- **Auto-exclude hidden games and clear cached data**: Mirrors Playnite hide/unhide actions into achievement tracking. Hiding excludes the game and clears cached achievement data. Unhiding includes it again.
+- **Include hidden games in bulk refreshes**: Controls whether bulk refreshes include games marked hidden in Playnite. Explicit user-targeted refreshes still include hidden games.
 - **Recent Refresh count**: Controls how many games the Recent refresh mode targets.
 - **Include unplayed games**: Lets refresh targeting include games with `0` playtime. Turn it off if you want playtime-filtered scopes to skip games you have not launched yet.
 - **Enable parallel platform refresh**: Runs providers in parallel. Turn it off if you want deterministic sequential refresh order.
@@ -32,7 +32,7 @@ The General tab controls plugin-wide behavior: language, refresh defaults, notif
 ## Common Setup Flow
 
 1. Pick your achievement language first.
-2. Decide whether you want background updates, recent refresh targeting, unplayed-game inclusion, and parallel provider refresh.
+2. Decide whether you want background updates, recent refresh targeting, hidden-game inclusion for bulk refreshes, unplayed-game inclusion, and parallel provider refresh.
 3. Leave notifications on while you are getting set up.
 4. Enable tag sync only after you are happy with the tag names you want in Playnite.
 5. Use the maintenance tools only when you are fixing stale data, stale icons, or gathering files for troubleshooting.
@@ -49,7 +49,8 @@ The General tab controls plugin-wide behavior: language, refresh defaults, notif
 - Cache clearing removes cached achievement data. It does not replace provider setup or your normal settings workflow.
 - Icon-cache clears do not wipe the achievement database. They only force icon files to rebuild on the next refresh.
 - Tag sync works better after you already have refresh data in cache.
-- Changing refresh defaults here affects the baseline behavior that Custom Refresh can override per run.
+- Changing refresh defaults here affects the baseline behavior. Custom Refresh only overrides the refresh options it exposes per run.
+- Hidden-game handling here only affects bulk targeting. It does not change per-game exclusion state or tag sync state.
 
 
 

@@ -69,7 +69,7 @@ These bindings expose one command-driven list for the selected game.
 
 | Path | Type | Meaning |
 | --- | --- | --- |
-| `DynamicAchievements` | `List<AchievementDetail>` | Command-driven selected-game achievement list. Defaults to the same order as `Achievements`. |
+| `DynamicAchievements` | `List<AchievementDetail>` | Command-driven selected-game achievement list. `Default` resolves to `AchievementDefaultOrder` (provider/custom order), not the canonical `Achievements` list. |
 | `DynamicAchievementsFilterKey` | `string` | Current filter key: `All`, `Unlocked`, or `Locked`. |
 | `DynamicAchievementsFilterLabel` | `string` | Localized label for the current filter key. |
 | `DynamicAchievementsSortKey` | `string` | Current sort key: `Default`, `UnlockTime`, or `Rarity`. |
