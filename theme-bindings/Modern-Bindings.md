@@ -34,10 +34,10 @@ All existing static lists remain supported. The dynamic lists on this page are a
 | `SetDynamicAchievementsFilterCommand` | `ICommand` | Changes the selected-game dynamic list filter. Accepts `All`, `Unlocked`, or `Locked`. |
 | `SortDynamicAchievementsCommand` | `ICommand` | Changes the selected-game dynamic list sort. Accepts `Default`, `UnlockTime`, or `Rarity`. |
 | `SetDynamicAchievementsSortDirectionCommand` | `ICommand` | Changes the selected-game dynamic list direction. Accepts `Ascending` or `Descending`. |
-| `FilterDynamicLibraryAchievementsByProviderCommand` | `ICommand` | Filters the dynamic library-achievement list by provider. Accepts `All` or an effective provider key such as `Steam`, `GOG`, `BattleNet`, or `EA`. |
+| `FilterDynamicLibraryAchievementsByProviderCommand` | `ICommand` | Filters the dynamic library-achievement list by provider. Accepts `All` or an effective provider key such as `Steam`, `GOG`, `BattleNet`, `EA`, `GooglePlay`, `Apple`, or `Ubisoft`. |
 | `SortDynamicLibraryAchievementsCommand` | `ICommand` | Changes the dynamic library-achievement sort. Accepts `UnlockTime` or `Rarity`. |
 | `SetDynamicLibraryAchievementsSortDirectionCommand` | `ICommand` | Changes the dynamic library-achievement direction. Accepts `Ascending` or `Descending`. |
-| `FilterDynamicGameSummariesByProviderCommand` | `ICommand` | Filters the dynamic game-summary list by provider. Accepts `All` or an effective provider key such as `Steam`, `GOG`, `BattleNet`, or `EA`. |
+| `FilterDynamicGameSummariesByProviderCommand` | `ICommand` | Filters the dynamic game-summary list by provider. Accepts `All` or an effective provider key such as `Steam`, `GOG`, `BattleNet`, `EA`, `GooglePlay`, `Apple`, or `Ubisoft`. |
 | `SortDynamicGameSummariesCommand` | `ICommand` | Changes the dynamic game-summary sort. Accepts `LastUnlock`, `LastPlayed`, or `UnlockedCount`. |
 | `SetDynamicGameSummariesSortDirectionCommand` | `ICommand` | Changes the dynamic game-summary direction. Accepts `Ascending` or `Descending`. |
 
@@ -101,6 +101,9 @@ Each item in these collections is a `GameAchievementSummary`.
 | `XboxGames` | `ObservableCollection<GameAchievementSummary>` | Games with Xbox achievements. |
 | `PSNGames` | `ObservableCollection<GameAchievementSummary>` | Games with PlayStation Network achievements. |
 | `RetroAchievementsGames` | `ObservableCollection<GameAchievementSummary>` | Games with RetroAchievements data. |
+| `AppleGames` | `ObservableCollection<GameAchievementSummary>` | Games with Apple achievements. |
+| `GooglePlayGames` | `ObservableCollection<GameAchievementSummary>` | Games with Google Play achievements. |
+| `UbisoftGames` | `ObservableCollection<GameAchievementSummary>` | Games with Ubisoft achievements. |
 | `RPCS3Games` | `ObservableCollection<GameAchievementSummary>` | Games tracked through RPCS3 integration. |
 | `XeniaGames` | `ObservableCollection<GameAchievementSummary>` | Games tracked through Xenia integration. |
 | `ShadPS4Games` | `ObservableCollection<GameAchievementSummary>` | Games tracked through ShadPS4 integration. |
@@ -111,7 +114,7 @@ Sorting notes:
 - `GameSummariesDesc` and `CompletedGamesDesc` sort by `LastUnlockDate` descending, then progress, then name.
 - `GameSummariesAsc` and `CompletedGamesAsc` sort by `LastUnlockDate` ascending, then progress, then name.
 - Provider lists sort by newest unlock first.
-- Exophase-managed Battle.net and EA titles still flow into `BattleNetGames` and `EAGames` because grouping uses the effective platform key, not the Exophase provider key.
+- Exophase-managed Battle.net, EA, Google Play, Apple, and Ubisoft titles still flow into `BattleNetGames`, `EAGames`, `GooglePlayGames`, `AppleGames`, and `UbisoftGames` because grouping uses the effective platform key, not the Exophase provider key.
 
 ## Dynamic Library Achievement View
 
