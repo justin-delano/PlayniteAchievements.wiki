@@ -9,15 +9,19 @@ All existing static lists remain supported. The dynamic lists on this page are a
 | Path | Type | Meaning |
 | --- | --- | --- |
 | `SelectedGame` | `SelectedGameBindingContext` | Theme-facing selected game wrapper. |
+| `SelectedGame.Game` | `Game` | Raw Playnite `Game` reference when the wrapper is not enough. |
 | `SelectedGame.Id` | `Guid` | Selected game id. |
 | `SelectedGame.Name` | `string` | Game name. |
 | `SelectedGame.DisplayName` | `string` | Alias for `Name`. |
+| `SelectedGame.CoverImage` | `string` | Raw Playnite cover path stored on the game. |
+| `SelectedGame.BackgroundImage` | `string` | Raw Playnite background path stored on the game. |
 | `SelectedGame.CoverImageObjectCached` | `string` | Full cover path. |
+| `SelectedGame.CoverImageObject` | `string` | Legacy alias for the full cover path. |
 | `SelectedGame.DisplayBackgroundImageObject` | `string` | Full background path. |
 | `SelectedGameCoverPath` | `string` | Root alias for the cover path. |
 | `SelectedGameBackgroundPath` | `string` | Root alias for the background path. |
 
-`SelectedGame` is not the raw Playnite `Game` object. It is a small wrapper meant for theme bindings.
+`SelectedGame` is not the raw Playnite `Game` object. It is a small wrapper meant for theme bindings, but it exposes the raw object at `SelectedGame.Game` when you need it.
 
 ## Commands
 
@@ -51,8 +55,8 @@ All existing static lists remain supported. The dynamic lists on this page are a
 | `LockedCount` | `int` | Number of locked achievements. |
 | `ProgressPercentage` | `double` | Completion percent for the selected game. |
 | `IsCompleted` | `bool` | Provider-aware completion flag. |
-| `Achievements` | `List<AchievementDetail>` | Canonical game list used by legacy/default views (default game sort unless custom order is active). |
-| `AchievementDefaultOrder` | `List<AchievementDetail>` | Provider order for the selected game, or hydrated custom order when game custom data defines one. |
+| `Achievements` | `List<AchievementDetail>` | Canonical selected-game list used by default modern and legacy views. Uses custom order when configured; otherwise uses the plugin's default selected-game sort. |
+| `AchievementDefaultOrder` | `List<AchievementDetail>` | Preserved source order for the selected game. This is provider order unless game custom data defines a custom order. |
 | `AchievementsNewestFirst` | `List<AchievementDetail>` | Sorted by newest unlock first. |
 | `AchievementsOldestFirst` | `List<AchievementDetail>` | Sorted by oldest unlock first. |
 | `AchievementsRarityAsc` | `List<AchievementDetail>` | Sorted by rarest first. |
@@ -62,6 +66,13 @@ All existing static lists remain supported. The dynamic lists on this page are a
 | `Rare` | `AchievementRarityStats` | Stats for the rare rarity tier. |
 | `UltraRare` | `AchievementRarityStats` | Stats for the ultra-rare rarity tier. |
 | `RareAndUltraRare` | `AchievementRarityStats` | Combined stats for the rare and ultra-rare tiers. |
+
+Selected-game order notes:
+
+- `Achievements` is the plugin's default selected-game display order.
+- `AchievementDefaultOrder` preserves provider order, or the user's custom per-game order when one exists.
+- `DynamicAchievements` with `SortKey = Default` resolves to `AchievementDefaultOrder`.
+- Shared modern controls whose default sort mode is `None` also preserve their source order, so binding them to `AchievementDefaultOrder` or default-sorted `DynamicAchievements` keeps provider/custom order intact.
 
 ## Dynamic Selected-Game Achievement View
 
@@ -82,6 +93,10 @@ Default state:
 - `DynamicAchievementsFilterKey = All`
 - `DynamicAchievementsSortKey = Default`
 - `DynamicAchievementsSortDirectionKey = Descending`
+
+Sort note:
+
+- `DynamicAchievementsSortDirectionKey` is stored even when `DynamicAchievementsSortKey = Default`, but direction does not affect the list until the sort key changes to `UnlockTime` or `Rarity`.
 
 ## Library Summary Collections
 
@@ -217,6 +232,8 @@ All summary collections on this page use `GameAchievementSummary`.
 | `Name` | `string` | Game name. |
 | `Platform` | `string` | Source or platform label. |
 | `CoverImagePath` | `string` | Full path to the game's cover image, with icon fallback when no cover exists. |
+| `CoverImageObject` | `string` | Alias for `CoverImagePath`. |
+| `CoverImageObjectCached` | `string` | Alias for `CoverImagePath`. |
 | `Progress` | `int` | Integer completion percent from `0` to `100`. |
 | `IsCompleted` | `bool` | Provider-aware completion flag for the game. |
 | `LastUnlockDate` | `DateTime` | Most recent unlock time for that game. |
@@ -250,6 +267,7 @@ These are the fields most themes use:
 
 | Path | Type | Meaning |
 | --- | --- | --- |
+| `ApiName` | `string` | Stable provider API identifier, mainly useful for custom ordering and per-achievement overrides. |
 | `Name` | `string` | Display name. Alias for `DisplayName`. |
 | `Description` | `string` | Description text. |
 | `Unlocked` | `bool` | Unlock state. |
@@ -258,9 +276,11 @@ These are the fields most themes use:
 | `UnlockedIconDisplay` | `string` | Explicit unlocked icon path. |
 | `LockedIconDisplay` | `string` | Explicit locked icon path. |
 | `Hidden` | `bool` | Raw hidden flag. |
+| `CategoryType` | `string` | Canonical category type value(s), for example `Base`, `DLC`, `Collectable`, or `Ignored`. Multiple values are pipe-delimited in the raw field. |
+| `Category` | `string` | Freeform category label. |
 | `Percent` | `double?` | Global unlock percent, normalized to `0-100`. |
-| `HasRarity` | `bool` | `true` when rarity data exists. |
-| `Rarity` | `RarityTier?` | Computed rarity tier. |
+| `HasRarityPercent` | `bool` | `true` when a real rarity percentage exists. |
+| `Rarity` | `RarityTier` | Computed rarity tier. |
 | `RarityText` | `string` | Short display label for rarity. |
 | `Points` | `int?` | Provider point value, if available. |
 | `ScaledPoints` | `int?` | Weighted points, currently used by RetroAchievements. |
@@ -271,6 +291,11 @@ These are the fields most themes use:
 | `ProviderKey` | `string` | Effective provider key used on theme-facing lists. Exophase-managed platform data resolves to the platform key. |
 | `Game` | `Game` | Parent Playnite game. Mainly useful on library-wide lists. |
 | `Game.Name` | `string` | Game title for library-wide lists. |
+
+`CategoryType` notes:
+
+- Canonical values currently include `Default`, `Base`, `DLC`, `Singleplayer`, `Multiplayer`, `Collectable`, `Missable`, `Difficulty`, `Stackable`, and `Ignored`.
+- Theme-facing modern lists are built from visible achievements, so achievements marked `Ignored` are filtered out before they reach `Achievements`, `DynamicAchievements`, and the library-wide achievement lists.
 
 ## Example
 

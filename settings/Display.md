@@ -21,6 +21,7 @@ The Display tab controls sidebar layout, game-list presentation, achievement-row
 - **Show Game Platform/Playtime/Region**: Shows the extra metadata line under game names in the sidebar overview.
 - **Use cover images instead of icons in games list**: Uses Playnite cover art where that presentation is supported.
 - **Show Completion Border**: Adds the completion border styling for completed games in the overview lists.
+- **Sidebar Games Overview Grid Sort By / Direction**: Controls the default sort for the sidebar `Games Overview` grid. `Recent Unlock` sorts by each game's latest achievement unlock and does not show a dedicated visible column or sort arrow.
 - **Show Rarity Glow on Unlocked Icons**: Adds rarity-based glow to unlocked achievement icons.
 - **Reveal locked icon**: Shows the real locked icon instead of the more hidden placeholder-style presentation.
 - **Use separate locked icons when available**: Downloads and stores provider-supplied locked icons when they differ from the unlocked icon.
