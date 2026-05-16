@@ -1,6 +1,6 @@
 ## What This Tab Does
 
-The Steam tab handles Steam web authentication, the Steam Web API key, and the stored Steam user ID used by the plugin.
+The Steam tab handles Steam web authentication and the Steam Web API key used by the plugin.
 
 ## Options
 
@@ -10,7 +10,6 @@ The Steam tab handles Steam web authentication, the Steam Web API key, and the s
 - **Reauthenticate**: Opens the login flow again.
 - **Clear**: Clears the stored Steam session data.
 - **Steam Web API Key**: Stores the API key used for Steam features that depend on the Web API.
-- **Steam User ID**: Read-only field showing the resolved Steam account ID the plugin is using.
 
 ## Common Setup Flow
 

@@ -7,7 +7,7 @@ The Categories tab lets you organize achievements inside one game with both cate
 ## What The Controls Do
 
 - **Search box**: Filters the current game's achievements.
-- **Category Type filter**: Filters rows by type. The current UI supports Default, Base, DLC, Singleplayer, Multiplayer, Collectable, Missable, Difficulty, and Stackable.
+- **Category Type filter**: Filters rows by type. The current UI supports Default, Base, DLC, Singleplayer, Multiplayer, Collectable, Missable, Difficulty, Stackable, Ignored, and SummaryIgnored.
 - **Category Label filter**: Filters rows by the custom labels already used in the game.
 - **Select All / Deselect All**: Bulk-selects rows.
 - **Reset**: Clears custom category overrides for the game.
@@ -24,6 +24,7 @@ The Categories tab lets you organize achievements inside one game with both cate
 ## How It Interacts With Global Settings
 
 - Sidebar and single-game filters use the category data you define here.
+- Achievements marked Ignored are hidden everywhere, while SummaryIgnored excludes them from sidebar summaries and pie charts but keeps them visible in per-game lists.
 - Display settings do not change category logic, but they do change how achievement rows and lists present those results.
 
 ## Related Docs

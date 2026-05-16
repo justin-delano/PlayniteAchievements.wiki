@@ -50,6 +50,7 @@ All existing static lists remain supported. The dynamic lists on this page are a
 | Path | Type | Meaning |
 | --- | --- | --- |
 | `HasAchievements` | `bool` | `true` when the selected game has tracked achievements. |
+| `SelectedGameId` | `Guid?` | Selected game id, or `null` when no game is selected. |
 | `AchievementCount` | `int` | Total achievement count for the selected game. |
 | `UnlockedCount` | `int` | Number of unlocked achievements. |
 | `LockedCount` | `int` | Number of locked achievements. |
@@ -294,8 +295,9 @@ These are the fields most themes use:
 
 `CategoryType` notes:
 
-- Canonical values currently include `Default`, `Base`, `DLC`, `Singleplayer`, `Multiplayer`, `Collectable`, `Missable`, `Difficulty`, `Stackable`, and `Ignored`.
+- Canonical values currently include `Default`, `Base`, `DLC`, `Singleplayer`, `Multiplayer`, `Collectable`, `Missable`, `Difficulty`, `Stackable`, `Ignored`, and `SummaryIgnored`.
 - Theme-facing modern lists are built from visible achievements, so achievements marked `Ignored` are filtered out before they reach `Achievements`, `DynamicAchievements`, and the library-wide achievement lists.
+- Achievements marked `SummaryIgnored` remain visible in per-game lists but are excluded from summary and pie chart aggregates.
 
 ## Example
 

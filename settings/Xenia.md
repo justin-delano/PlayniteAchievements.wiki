@@ -5,6 +5,7 @@ The Xenia tab allows the plugin to read your local Xbox 360 achievements from yo
 ## Options
 
 - **Enable provider**: Turns Xenia achievement scanning on or off.
+- **Use Exophase for Rarity**: Keeps native achievement data but uses Exophase to fill global rarity percentages, and it requires Exophase authentication.
 - **Account Path**: The directory where your Xenia player profile data is located.
 - **Browse**: Opens a folder picker so you can find and select your account path.
 - **Status card**: Shows an indicator of whether the plugin successfully located the `Account` file inside the provided path.

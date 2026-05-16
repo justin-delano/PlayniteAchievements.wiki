@@ -63,6 +63,7 @@ If no confident slug is found, the refresh still records the game context so pro
 ## Gotchas
 
 - Enabling Exophase is not enough by itself. Refreshes and Exophase manual linking still need a valid login.
+- Rarity enrichment toggles in RPCS3, ShadPS4, Xenia, and Xbox settings require a valid Exophase login.
 - Managed platforms control automatic claiming. You can still force individual games through Exophase from Game Options.
 - Provider-based lists stay grouped under the effective platform bucket, not under a separate Exophase bucket.
 - Per-game Exophase overrides use slugs in practice, not numeric IDs.

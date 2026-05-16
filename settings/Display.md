@@ -8,6 +8,7 @@ The Display tab controls sidebar layout, game-list presentation, achievement-row
 
 - **Enable Compact Grid Mode**: Uses a denser shared DataGrid layout where supported.
 - **Show Top Menu Bar Button**: Adds the desktop top-panel entry that opens the achievements overview/popout window.
+- **Use Uniform Rarity Badges**: Uses the same badge shape for each rarity tier while keeping the current rarity colors.
 - **Show Completed Games Pie Chart**: Toggles the completed-vs-incomplete chart in the sidebar.
 - **Show Platform Pie Chart**: Toggles the provider distribution chart in the sidebar.
 - **Show Rarity Pie Chart**: Toggles the rarity chart in the sidebar.
@@ -71,6 +72,7 @@ The Display tab controls sidebar layout, game-list presentation, achievement-row
 - The single-game view also shows platform, playtime, and region metadata when that data exists. The sidebar toggle only controls the sidebar overview list.
 - Global icon options here set defaults. Use [Game Options -> Icons](https://github.com/justin-delano/PlayniteAchievements/wiki/Icons) when you need per-achievement overrides for one game.
 - Cover image usage is a presentation choice, not a provider-matching choice.
+- Data grid column headers cycle between ascending, descending, and the default sort when clicked repeatedly.
 
 
 

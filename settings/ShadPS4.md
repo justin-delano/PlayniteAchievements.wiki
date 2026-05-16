@@ -5,6 +5,7 @@ The ShadPS4 tab enables ShadPS4 trophy scanning and lets you provide one ShadPS4
 ## Options
 
 - **Enable provider**: Turns ShadPS4 trophy scanning on or off.
+- **Use Exophase for Rarity**: Keeps native achievement data but uses Exophase to fill global rarity percentages, and it requires Exophase authentication.
 - **Root Folder**: Stores your ShadPS4 root path.
 - **Browse**: Opens a folder picker for the root path.
 - **Status card**: Shows whether the plugin can discover a supported trophy layout from that root.

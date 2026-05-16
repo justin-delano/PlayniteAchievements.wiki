@@ -5,6 +5,7 @@ The RPCS3 tab points the plugin at the RPCS3 installation so it can derive the t
 ## Options
 
 - **Enable provider**: Turns RPCS3 trophy scanning on or off.
+- **Use Exophase for Rarity**: Keeps native achievement data but uses Exophase to fill global rarity percentages, and it requires Exophase authentication.
 - **RPCS3 executable path**: Stores the path to `rpcs3.exe`.
 - **Browse**: Opens a file picker for the executable.
 - **Status card**: Shows whether the plugin can resolve the expected RPCS3 state from that path.

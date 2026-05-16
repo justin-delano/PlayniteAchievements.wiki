@@ -8,6 +8,7 @@ The Xbox tab manages Microsoft account login for Xbox Live data and includes the
 - **Xbox auth card**: Shows whether the current Xbox session is valid.
 - **Login**: Starts the Microsoft account sign-in flow.
 - **Clear**: Clears the stored Xbox session.
+- **Use Exophase for Rarity**: Keeps native achievement data but uses Exophase to fill global rarity percentages, and it requires Exophase authentication.
 - **Download Smaller Icons**: Requests lower-resolution Xbox icons to reduce image download cost.
 
 ## Common Setup Flow
