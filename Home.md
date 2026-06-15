@@ -13,7 +13,7 @@ Start here if you just installed the plugin.
 - Open the achievements Overview on desktop or fullscreen: [First Setup](https://github.com/justin-delano/PlayniteAchievements/wiki/First-Setup)
 - Tune Overview and display behavior: [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display)
 - Target exact refresh scope: [Custom Refresh](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom-Refresh)
-- Fix one game's data: [Manage Achievements](https://github.com/justin-delano/PlayniteAchievements/wiki/Manage-Achievements)
+- Customize achievement data: [Manage Achievements](https://github.com/justin-delano/PlayniteAchievements/wiki/Manage-Achievements)
 - Sync tags from achievement state: [Tag Sync](https://github.com/justin-delano/PlayniteAchievements/wiki/Tag-Sync)
 
 ## Migration
