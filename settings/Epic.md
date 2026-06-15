@@ -4,7 +4,7 @@ The Epic tab manages Epic authentication and exposes both the normal embedded lo
 
 ## Options
 
-- **Enable provider**: Turns Epic scanning on or off.
+- **Enable this platform**: Turns Epic scanning on or off.
 - **Epic auth card**: Shows whether the current Epic session is valid.
 - **Login**: Starts the normal embedded Epic login flow.
 - **Alternative Login**: Opens the browser-based fallback flow and asks for the returned `authorizationCode`.

@@ -4,8 +4,8 @@ The ShadPS4 tab enables ShadPS4 trophy scanning and lets you provide one ShadPS4
 
 ## Options
 
-- **Enable provider**: Turns ShadPS4 trophy scanning on or off.
-- **Use Exophase for Rarity**: Keeps native achievement data but uses Exophase to fill global rarity percentages, and it requires Exophase authentication.
+- **Enable this platform**: Turns ShadPS4 trophy scanning on or off.
+- **Use Exophase for Metadata**: Keeps native achievement data but uses Exophase to fill missing metadata. This requires Exophase authentication.
 - **Root Folder**: Stores your ShadPS4 root path.
 - **Browse**: Opens a folder picker for the root path.
 - **Status card**: Shows whether the plugin can discover a supported trophy layout from that root.
@@ -32,6 +32,7 @@ The ShadPS4 tab enables ShadPS4 trophy scanning and lets you provide one ShadPS4
 - You do not need to choose between old and new folder types manually.
 - The plugin supports both the old `user/game_data` format and the newer AppData-based trophy format from one root input.
 - If the status card is red, fix the folder/layout first. Refreshing will not repair a bad path or missing trophy files.
+- Exophase metadata requires [Exophase settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase) to be authenticated.
 
 
 

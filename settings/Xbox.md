@@ -4,11 +4,11 @@ The Xbox tab manages Microsoft account login for Xbox Live data and includes the
 
 ## Options
 
-- **Enable provider**: Turns Xbox scanning on or off.
+- **Enable this platform**: Turns Xbox scanning on or off.
 - **Xbox auth card**: Shows whether the current Xbox session is valid.
 - **Login**: Starts the Microsoft account sign-in flow.
 - **Clear**: Clears the stored Xbox session.
-- **Use Exophase for Rarity**: Keeps native achievement data but uses Exophase to fill global rarity percentages, and it requires Exophase authentication.
+- **Use Exophase for Metadata**: Keeps native achievement data but uses Exophase to fill missing metadata. This requires Exophase authentication.
 - **Download Smaller Icons**: Requests lower-resolution Xbox icons to reduce image download cost.
 
 ## Common Setup Flow
@@ -26,6 +26,7 @@ The Xbox tab manages Microsoft account login for Xbox Live data and includes the
 ## Gotchas
 
 - The smaller-icon option only changes artwork download behavior. It does not change achievement coverage or matching logic.
+- Exophase metadata requires [Exophase settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase) to be authenticated.
 
 
 

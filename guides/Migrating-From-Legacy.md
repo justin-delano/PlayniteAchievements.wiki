@@ -8,7 +8,7 @@ Move your data and theme setup to the new version with the least manual work.
 2. Open [Manual settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual) and import legacy manual links first if you used manual tracking before.
 3. Open [Theme Migration](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Migration) and run the least invasive migration mode that gets you moving.
 4. Restart Playnite.
-5. Run refreshes and spot-check a few games in [Game Options](https://github.com/justin-delano/PlayniteAchievements/wiki/Game-Options).
+5. Run refreshes and spot-check a few games in [Manage Achievements](https://github.com/justin-delano/PlayniteAchievements/wiki/Manage-Achievements).
 
 ## Picking A Migration Mode
 
@@ -20,7 +20,7 @@ Move your data and theme setup to the new version with the least manual work.
 
 - Legacy manual-link import is add-only.
 - Theme migration makes backups before it writes.
-- Per-game tools such as capstones, categories, custom order, and overrides are managed in this plugin after you move.
+- Per-game tools such as capstones, categories, filters, notes, custom order, icons, and overrides are managed in this plugin after you move.
 
 ## Related Docs
 
@@ -32,10 +32,3 @@ Move your data and theme setup to the new version with the least manual work.
 
 - Import manual links before a large rebuild so old data matches more reliably.
 - Restart after migration before deciding whether results look correct.
-
-
-
-
-
-
-

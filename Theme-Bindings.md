@@ -8,11 +8,24 @@ Use this index only if you are editing a theme.
 
 - [Legacy Bindings](https://github.com/justin-delano/PlayniteAchievements/wiki/Legacy-Bindings)
 
+## Shared Desktop Theme Controls
+
+Current modern controls:
+
+- `AchievementCompactListControl`
+- `AchievementDataGridControl`
+- `AchievementCompactUnlockedListControl`
+- `AchievementCompactLockedListControl`
+- `AchievementProgressBarControl`
+- `AchievementStatsControl`
+- `AchievementButtonControl`
+- `AchievementViewItemControl`
+- `AchievementPieChartControl`
+- `AchievementBarChartControl`
+
+You can enable or disable these controls from [Display settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Display).
+
 ## Related
 
 - [Theme Migration](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Migration)
 - [Migrating From Legacy](https://github.com/justin-delano/PlayniteAchievements/wiki/Migrating-From-Legacy)
-
-
-
-

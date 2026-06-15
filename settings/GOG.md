@@ -4,7 +4,7 @@ The GOG tab is a straightforward authentication tab. It exists to turn the provi
 
 ## Options
 
-- **Enable provider**: Turns GOG scanning on or off.
+- **Enable this platform**: Turns GOG scanning on or off.
 - **GOG auth card**: Shows whether the current GOG session is valid.
 - **Login**: Starts the GOG login flow.
 - **Clear**: Clears the stored GOG session.

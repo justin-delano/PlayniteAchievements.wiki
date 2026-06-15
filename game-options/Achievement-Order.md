@@ -2,22 +2,22 @@
 
 The Achievement Order tab replaces provider order with your own custom per-game ordering.
 
-> Screenshot placeholder: [achievement-order-tab]
-
 ## What The Controls Do
 
-- **Drag handle**: Lets you move an achievement row to a new position.
+- **Achievement list**: Shows the order that will be used for the game.
+- **Drag and drop**: Moves achievement rows to a new position.
+- **Multi-select**: Supports Shift and Ctrl selection before moving rows.
 - **Reset Order**: Removes the custom order and returns the game to provider order.
-- **Achievement list**: Shows the current order that will be used for the game.
 
 ## What Persists Across Cache Clears
 
 - Custom achievement order persists across cache clears because the full per-game order is stored as an override.
+- Changes are saved immediately.
 
-## How It Interacts With Global Settings
+## How It Interacts With Settings
 
-- The order defined here affects the views that read this game's achievement list later.
-- Display settings change presentation, not the order data itself.
+- The order defined here affects views that preserve provider/custom order.
+- Display settings can still apply a default sort. Choose a `None` or default/source-order sort where you want this custom order to show directly.
 
 ## Related Docs
 
@@ -29,9 +29,3 @@ The Achievement Order tab replaces provider order with your own custom per-game 
 
 - This tab is only useful after the game already has cached achievements.
 - Resetting order removes the override for that game only.
-
-
-
-
-
-

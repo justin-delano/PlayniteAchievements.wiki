@@ -2,8 +2,6 @@
 
 Custom Refresh is the one-off refresh builder. Use it when the built-in quick commands are close to what you want but not precise enough.
 
-> Screenshot placeholder: [custom-refresh-dialog]
-
 ## What You Can Control
 
 - **Presets**: Load, save, save-as, and delete named refresh presets.
@@ -26,17 +24,13 @@ Custom Refresh is the one-off refresh builder. Use it when the built-in quick co
 
 - [General settings](https://github.com/justin-delano/PlayniteAchievements/wiki/General)
 - [Settings tabs](https://github.com/justin-delano/PlayniteAchievements/wiki/Settings)
+- [Manage Achievements](https://github.com/justin-delano/PlayniteAchievements/wiki/Manage-Achievements)
 - [Troubleshooting and FAQ](https://github.com/justin-delano/PlayniteAchievements/wiki/Troubleshooting)
 
 ## Gotchas
 
 - Custom Refresh uses the same provider enablement and authentication rules as the normal refresh pipeline.
+- Apple, Google Play, and Ubisoft are managed through Exophase, so they do not appear as separate platform choices here.
 - Include unplayed override changes playtime-filtered scope selection. It does not change games you add explicitly.
 - Scoped runs follow the General setting for hidden Playnite games. Explicit includes and Library selected targets can still refresh hidden games, and there is no per-run hidden-game override.
 - If the dialog says no providers or no games match, fix the targeting instead of retrying the same request.
-
-
-
-
-
-

@@ -1,13 +1,13 @@
 Use this if you want normal Playnite tags to follow achievement state.
 
-> Screenshot placeholder: [tag-sync-settings]
-
 ## Tags You Can Use
 
 - Has Achievements
 - In Progress
 - Completed
 - No Achievements
+- Customized
+- Not Customized
 - Excluded
 - Excluded from Summaries
 
@@ -39,17 +39,12 @@ You can turn each one on or off and rename it.
 
 - **Remove All Tags** does not disable Tag Sync. If Tag Sync stays on, later refreshes can add those tags back.
 - Tags only reflect the achievement data the plugin already has.
-- **Excluded** and **Excluded from Summaries** come from per-game settings in [Game Options -> Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Overrides).
+- **Customized** and **Not Customized** come from per-game custom data.
+- **Excluded** and **Excluded from Summaries** come from [Manage Achievements -> Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Overrides).
 - Hidden Playnite games are not auto-tagged as excluded. Hidden-game bulk-scan behavior is a separate global refresh setting.
 
 ## Related Docs
 
 - [General settings](https://github.com/justin-delano/PlayniteAchievements/wiki/General)
-- [Game Options: Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Overrides)
+- [Manage Achievements: Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Overrides)
 - [Troubleshooting and FAQ](https://github.com/justin-delano/PlayniteAchievements/wiki/Troubleshooting)
-
-
-
-
-
-

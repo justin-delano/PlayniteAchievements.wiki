@@ -11,12 +11,11 @@ The General tab controls plugin-wide behavior: language, refresh defaults, notif
 - **Recent Refresh count**: Controls how many games the Recent refresh mode targets.
 - **Include unplayed games**: Lets refresh targeting include games with `0` playtime. Turn it off if you want playtime-filtered scopes to skip games you have not launched yet.
 - **Enable parallel platform refresh**: Runs providers in parallel. Turn it off if you want deterministic sequential refresh order.
-- **Ultra Rare / Rare / Uncommon thresholds**: Defines the global percentage cutoffs used for rarity buckets and badges.
 - **Enable Plugin Notifications**: Master switch for plugin toasts.
 - **Show Toast for Periodic Updates**: Shows a completion toast for background updates.
 - **Show Toast for Refresh Completion/Failure**: Shows a toast when refresh or rebuild work finishes or fails.
 - **Enable Tag Sync**: Turns on Playnite tag integration for achievement state.
-- **Tag Configuration**: Lets you enable and rename the built-in tags for Has Achievements, In Progress, Completed, No Achievements, Excluded, and Excluded from Summaries.
+- **Tag Configuration**: Lets you enable and rename the built-in tags for Has Achievements, In Progress, Completed, No Achievements, Customized, Not Customized, Excluded, and Excluded from Summaries.
 - **Set Completion Status for Completed Games**: Lets tag sync also drive Playnite's completion status for completed games.
 - **Apply and Sync**: Saves tag changes and runs a tag sync immediately.
 - **Remove All Tags**: Removes the plugin's tags from games.
@@ -25,7 +24,7 @@ The General tab controls plugin-wide behavior: language, refresh defaults, notif
 - **Clear Compressed Icon Cache**: Clears the optimized `128px` icon cache only.
 - **Clear Full-Resolution Icon Cache**: Clears only the original-size icon cache used when full-resolution icon preservation is enabled.
 - **Clear Locked Icon Cache**: Clears cached provider-supplied locked icons and their references.
-- **Reset Landing Page**: Shows the first-time setup page again the next time you open the overview/sidebar.
+- **Reset Landing Page**: Shows the first-time setup page again the next time you open the Overview.
 - **Export CSV**: Exports database tables for debugging.
 - **Open Folder**: Opens the extension data folder so you can get logs and cache files quickly.
 
@@ -51,9 +50,3 @@ The General tab controls plugin-wide behavior: language, refresh defaults, notif
 - Tag sync works better after you already have refresh data in cache.
 - Changing refresh defaults here affects the baseline behavior. Custom Refresh only overrides the refresh options it exposes per run.
 - Hidden-game handling here only affects bulk targeting. It does not change per-game exclusion state or tag sync state.
-
-
-
-
-
-

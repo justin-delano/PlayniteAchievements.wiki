@@ -4,7 +4,7 @@ The PSN tab handles the NPSSO-based PlayStation login flow and lets you verify o
 
 ## Options
 
-- **Enable provider**: Turns PSN scanning on or off.
+- **Enable this platform**: Turns PSN scanning on or off.
 - **NPSSO instructions**: Walks you through logging into PlayStation in a browser and pulling the `npsso` cookie from Sony's cookie endpoint.
 - **NPSSO field**: Stores the cookie value the plugin uses for PSN authentication.
 - **PSN auth card**: Shows whether the current token/session is valid.
@@ -21,7 +21,7 @@ The PSN tab handles the NPSSO-based PlayStation login flow and lets you verify o
 
 ## Related Docs
 
-- [Game Options capstones](https://github.com/justin-delano/PlayniteAchievements/wiki/Capstones)
+- [Manage Achievements: Capstones](https://github.com/justin-delano/PlayniteAchievements/wiki/Capstones)
 - [Troubleshooting and FAQ](https://github.com/justin-delano/PlayniteAchievements/wiki/Troubleshooting)
 
 ## Gotchas

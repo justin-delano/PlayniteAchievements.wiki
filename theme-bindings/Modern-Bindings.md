@@ -1,6 +1,6 @@
-This page covers the modern theme contract exposed on the `PluginSettings` root object.
+This page covers the modern theme contract exposed on the `PluginSettings` root object and the `ModernTheme` runtime object.
 
-Use these bindings for new `Achievement*` layouts. The same values also exist under `Theme.*`, but root bindings are supported and documented here because that is what theme authors will actually use.
+Use these bindings for new `Achievement*` layouts. Most values have root aliases because that is what theme authors usually bind to. Modern-runtime-only values are documented with their `ModernTheme.*` path.
 
 All existing static lists remain supported. The dynamic lists on this page are additive.
 
@@ -27,10 +27,12 @@ All existing static lists remain supported. The dynamic lists on this page are a
 
 | Path | Type | Meaning |
 | --- | --- | --- |
-| `OpenGameAchievementWindow` | `ICommand` | Opens the detailed achievement view for the selected game. |
-| `OpenFullscreenAchievementWindow` | `ICommand` | Opens the selected game's fullscreen achievement window. |
+| `OpenGameAchievementWindow` | `ICommand` | Opens the View Achievements window for the selected game. |
+| `OpenFullscreenAchievementWindow` | `ICommand` | Opens the selected game's fullscreen View Achievements window. |
+| `OpenViewAchievementsWindow` | `ICommand` | Opens the View Achievements window. Accepts a game context or game id; falls back to the selected game. |
+| `OpenManageAchievementsWindow` | `ICommand` | Opens the Manage Achievements window. Accepts a game context or game id; falls back to the selected game. |
 | `SingleGameRefreshCommand` | `ICommand` | Refreshes achievement data for the selected game. |
-| `OpenAchievementWindow` | `ICommand` | Opens the library or overview achievement window. |
+| `OpenAchievementWindow` | `ICommand` | Opens the Overview achievement window. |
 | `RecentRefreshCommand` | `ICommand` | Refreshes recently played games. |
 | `FavoritesRefreshCommand` | `ICommand` | Refreshes favorites. |
 | `FullRefreshCommand` | `ICommand` | Refreshes all configured sources. |
@@ -38,19 +40,18 @@ All existing static lists remain supported. The dynamic lists on this page are a
 | `SetDynamicAchievementsFilterCommand` | `ICommand` | Changes the selected-game dynamic list filter. Accepts `All`, `Unlocked`, or `Locked`. |
 | `SortDynamicAchievementsCommand` | `ICommand` | Changes the selected-game dynamic list sort. Accepts `Default`, `UnlockTime`, or `Rarity`. |
 | `SetDynamicAchievementsSortDirectionCommand` | `ICommand` | Changes the selected-game dynamic list direction. Accepts `Ascending` or `Descending`. |
-| `FilterDynamicLibraryAchievementsByProviderCommand` | `ICommand` | Filters the dynamic library-achievement list by provider. Accepts `All` or an effective provider key such as `Steam`, `GOG`, `BattleNet`, `EA`, `GooglePlay`, `Apple`, or `Ubisoft`. |
+| `FilterDynamicLibraryAchievementsByProviderCommand` | `ICommand` | Filters the dynamic all-game achievement list by provider. Accepts `All` or an effective provider key such as `Steam`, `Epic`, `GOG`, `BattleNet`, `EA`, `Xbox`, `PSN`, `RetroAchievements`, `Apple`, `GooglePlay`, `Ubisoft`, `Hoyoverse`, `RPCS3`, `Xenia`, `ShadPS4`, or `Manual`. |
 | `SortDynamicLibraryAchievementsCommand` | `ICommand` | Changes the dynamic library-achievement sort. Accepts `UnlockTime` or `Rarity`. |
 | `SetDynamicLibraryAchievementsSortDirectionCommand` | `ICommand` | Changes the dynamic library-achievement direction. Accepts `Ascending` or `Descending`. |
-| `FilterDynamicGameSummariesByProviderCommand` | `ICommand` | Filters the dynamic game-summary list by provider. Accepts `All` or an effective provider key such as `Steam`, `GOG`, `BattleNet`, `EA`, `GooglePlay`, `Apple`, or `Ubisoft`. |
-| `SortDynamicGameSummariesCommand` | `ICommand` | Changes the dynamic game-summary sort. Accepts `LastUnlock`, `LastPlayed`, or `UnlockedCount`. |
-| `SetDynamicGameSummariesSortDirectionCommand` | `ICommand` | Changes the dynamic game-summary direction. Accepts `Ascending` or `Descending`. |
+| `FilterDynamicGameSummariesByProviderCommand` | `ICommand` | Filters the dynamic Game Summaries list by provider. Accepts `All` or an effective provider key such as `Steam`, `Epic`, `GOG`, `BattleNet`, `EA`, `Xbox`, `PSN`, `RetroAchievements`, `Apple`, `GooglePlay`, `Ubisoft`, `Hoyoverse`, `RPCS3`, `Xenia`, `ShadPS4`, or `Manual`. |
+| `SortDynamicGameSummariesCommand` | `ICommand` | Changes the dynamic Game Summaries sort. Accepts `LastUnlock`, `LastPlayed`, or `UnlockedCount`. |
+| `SetDynamicGameSummariesSortDirectionCommand` | `ICommand` | Changes the dynamic Game Summaries direction. Accepts `Ascending` or `Descending`. |
 
 ## Per-Game Fields
 
 | Path | Type | Meaning |
 | --- | --- | --- |
 | `HasAchievements` | `bool` | `true` when the selected game has tracked achievements. |
-| `SelectedGameId` | `Guid?` | Selected game id, or `null` when no game is selected. |
 | `AchievementCount` | `int` | Total achievement count for the selected game. |
 | `UnlockedCount` | `int` | Number of unlocked achievements. |
 | `LockedCount` | `int` | Number of locked achievements. |
@@ -67,6 +68,16 @@ All existing static lists remain supported. The dynamic lists on this page are a
 | `Rare` | `AchievementRarityStats` | Stats for the rare rarity tier. |
 | `UltraRare` | `AchievementRarityStats` | Stats for the ultra-rare rarity tier. |
 | `RareAndUltraRare` | `AchievementRarityStats` | Combined stats for the rare and ultra-rare tiers. |
+
+## ModernTheme-Only Fields
+
+These are exposed under `ModernTheme.*`, not as root aliases.
+
+| Path | Type | Meaning |
+| --- | --- | --- |
+| `ModernTheme.SelectedGameId` | `Guid?` | Selected game id, or `null` when no game is selected. |
+| `ModernTheme.HasCustomAchievementOrder` | `bool` | `true` when the selected game has a custom achievement order. |
+| `ModernTheme.AllAchievementDisplayItems` | `List<AchievementDisplayItem>` | Display-ready achievement rows used internally by the shared modern controls. Bind to `Achievements` or `DynamicAchievements` for normal theme layouts. |
 
 Selected-game order notes:
 
@@ -120,6 +131,7 @@ Each item in these collections is a `GameAchievementSummary`.
 | `AppleGames` | `ObservableCollection<GameAchievementSummary>` | Games with Apple achievements. |
 | `GooglePlayGames` | `ObservableCollection<GameAchievementSummary>` | Games with Google Play achievements. |
 | `UbisoftGames` | `ObservableCollection<GameAchievementSummary>` | Games with Ubisoft achievements. |
+| `HoyoverseGames` | `ObservableCollection<GameAchievementSummary>` | Games with HoYoverse achievements. |
 | `RPCS3Games` | `ObservableCollection<GameAchievementSummary>` | Games tracked through RPCS3 integration. |
 | `XeniaGames` | `ObservableCollection<GameAchievementSummary>` | Games tracked through Xenia integration. |
 | `ShadPS4Games` | `ObservableCollection<GameAchievementSummary>` | Games tracked through ShadPS4 integration. |
@@ -134,11 +146,11 @@ Sorting notes:
 
 ## Dynamic Library Achievement View
 
-These bindings expose one command-driven library-wide achievement list.
+These bindings expose one command-driven all-game achievement list.
 
 | Path | Type | Meaning |
 | --- | --- | --- |
-| `DynamicLibraryAchievements` | `List<AchievementDetail>` | Command-driven library-wide achievement list. |
+| `DynamicLibraryAchievements` | `List<AchievementDetail>` | Command-driven all-game achievement list. |
 | `DynamicLibraryAchievementsProviderKey` | `string` | Current provider filter key: `All` or an effective provider key. |
 | `DynamicLibraryAchievementsProviderLabel` | `string` | Localized label for the current provider filter. |
 | `DynamicLibraryAchievementsSortKey` | `string` | Current sort key: `UnlockTime` or `Rarity`. |
@@ -159,11 +171,11 @@ Heavy-list note:
 
 ## Dynamic Game Summary View
 
-These bindings expose one command-driven library game list.
+These bindings expose one command-driven Game Summaries list.
 
 | Path | Type | Meaning |
 | --- | --- | --- |
-| `DynamicGameSummaries` | `ObservableCollection<GameAchievementSummary>` | Command-driven library game-summary list. |
+| `DynamicGameSummaries` | `ObservableCollection<GameAchievementSummary>` | Command-driven Game Summaries list. |
 | `DynamicGameSummariesProviderKey` | `string` | Current provider filter key: `All` or an effective provider key. |
 | `DynamicGameSummariesProviderLabel` | `string` | Localized label for the current provider filter. |
 | `DynamicGameSummariesSortKey` | `string` | Current sort key: `LastUnlock`, `LastPlayed`, or `UnlockedCount`. |
@@ -243,7 +255,9 @@ All summary collections on this page use `GameAchievementSummary`.
 | `LastPlayed` | `DateTime?` | Last played time from the Playnite game when available. |
 | `UnlockedCount` | `int` | Number of unlocked achievements for that game. |
 | `AchievementCount` | `int` | Total achievement count for that game. |
-| `OpenAchievementWindow` | `ICommand` | Opens the detailed achievement view for this game. |
+| `OpenAchievementWindow` | `ICommand` | Opens the View Achievements window for this game. |
+| `OpenViewAchievementsWindow` | `ICommand` | Opens the View Achievements window for this game. |
+| `OpenManageAchievementsWindow` | `ICommand` | Opens Manage Achievements for this game. |
 | `Common` | `AchievementRarityStats` | Per-game common tier stats. |
 | `Uncommon` | `AchievementRarityStats` | Per-game uncommon tier stats. |
 | `Rare` | `AchievementRarityStats` | Per-game rare tier stats. |
@@ -253,7 +267,8 @@ All summary collections on this page use `GameAchievementSummary`.
 
 Notes:
 
-- `OpenAchievementWindow` is per-item. It opens the detail view for that specific game, not the library overview.
+- `OpenAchievementWindow` and `OpenViewAchievementsWindow` are per-item. They open the View Achievements window for that specific game, not the Overview.
+- `OpenManageAchievementsWindow` is per-item. It opens Manage Achievements for that specific game.
 - `Progress` is an integer. It is floored during summary creation, except a fully completed game is forced to `100`.
 - `LastUnlockDate` can be `DateTime.MinValue` when the game has no recorded unlock time yet.
 - `ProviderKey` uses the effective provider key, so Exophase-managed platform data groups under the platform themes expect.
@@ -277,7 +292,7 @@ These are the fields most themes use:
 | `UnlockedIconDisplay` | `string` | Explicit unlocked icon path. |
 | `LockedIconDisplay` | `string` | Explicit locked icon path. |
 | `Hidden` | `bool` | Raw hidden flag. |
-| `CategoryType` | `string` | Canonical category type value(s), for example `Base`, `DLC`, `Collectable`, or `Ignored`. Multiple values are pipe-delimited in the raw field. |
+| `CategoryType` | `string` | Canonical category type value(s), for example `Base`, `DLC`, or `Collectable`. Multiple values are pipe-delimited in the raw field. |
 | `Category` | `string` | Freeform category label. |
 | `Percent` | `double?` | Global unlock percent, normalized to `0-100`. |
 | `HasRarityPercent` | `bool` | `true` when a real rarity percentage exists. |
@@ -290,14 +305,15 @@ These are the fields most themes use:
 | `TrophyType` | `string` | Provider-specific trophy type, mainly PSN. |
 | `IsCapstone` | `bool` | Marks a completion achievement. |
 | `ProviderKey` | `string` | Effective provider key used on theme-facing lists. Exophase-managed platform data resolves to the platform key. |
-| `Game` | `Game` | Parent Playnite game. Mainly useful on library-wide lists. |
-| `Game.Name` | `string` | Game title for library-wide lists. |
+| `Game` | `Game` | Parent Playnite game. Mainly useful on all-game lists. |
+| `Game.Name` | `string` | Game title for all-game lists. |
 
 `CategoryType` notes:
 
-- Canonical values currently include `Default`, `Base`, `DLC`, `Singleplayer`, `Multiplayer`, `Collectable`, `Missable`, `Difficulty`, `Stackable`, `Ignored`, and `SummaryIgnored`.
-- Theme-facing modern lists are built from visible achievements, so achievements marked `Ignored` are filtered out before they reach `Achievements`, `DynamicAchievements`, and the library-wide achievement lists.
-- Achievements marked `SummaryIgnored` remain visible in per-game lists but are excluded from summary and pie chart aggregates.
+- Canonical values currently include `Default`, `Base`, `DLC`, `Singleplayer`, `Multiplayer`, `Collectable`, `Missable`, `Difficulty`, and `Stackable`.
+- Per-achievement hiding and summary exclusion are managed through [Manage Achievements -> Filters](https://github.com/justin-delano/PlayniteAchievements/wiki/Filters), not category types.
+- Theme-facing modern lists are built from visible achievements, so fully filtered achievements are removed before they reach `Achievements`, `DynamicAchievements`, and the all-game achievement lists.
+- Summary-only filtered achievements remain visible in per-game lists but are excluded from summary and pie chart aggregates.
 
 ## Example
 

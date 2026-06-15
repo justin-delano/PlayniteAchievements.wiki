@@ -2,8 +2,6 @@
 
 The Theme Migration tab finds your installed themes, updates them to work better with the current plugin, makes a backup first, and lets you roll back later if needed.
 
-> Screenshot placeholder: [theme-migration-tab]
-
 ## Options
 
 - **Theme picker**: Chooses the theme you want to migrate.

@@ -1,12 +1,10 @@
 ## What This Tab Does
 
-The Manual Tracking tab links a Playnite game to an external achievement source and lets you store your own unlock state and unlock times. In the current repo, the manual-source layer includes Steam and Exophase-backed search sources.
-
-> Screenshot placeholder: [manual-tracking-tab]
+The Manual Tracking tab links a Playnite game to an external achievement source and lets you store your own unlock state and unlock times. The current manual-source layer includes Steam and Exophase-backed search sources.
 
 ## What The Controls Do
 
-- **Source picker**: Chooses which manual source you want to search.
+- **Manual Source**: Chooses which manual source you want to search.
 - **Search box and results grid**: Finds source games to link against the current Playnite game.
 - **Next**: Moves from search into the schema refresh and edit flow.
 - **Unlock grid**: Lets you mark achievements unlocked or locked.
@@ -22,7 +20,7 @@ The Manual Tracking tab links a Playnite game to an external achievement source 
 - Stored unlock states and manual unlock times persist.
 - Unlinking removes the manual link and the manual unlock-time data tied to it.
 
-## How It Interacts With Global Settings
+## How It Interacts With Settings
 
 - The [Manual settings tab](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual) controls whether the manual provider is enabled at all.
 - **Enable Manual Tracking Override** decides whether manual tracking is allowed to replace official provider data for games that already have support.
@@ -38,11 +36,6 @@ The Manual Tracking tab links a Playnite game to an external achievement source 
 ## Gotchas
 
 - This is per-game data. Linking one game does not change the rest of the library.
+- Manual tracking can replace cached achievement data from another provider when manual override is enabled.
 - If you use Exophase as the manual source with authentication disabled, the link can still work, but localized text is not guaranteed.
 - If a linked source has no achievements, the edit stage cannot build anything useful.
-
-
-
-
-
-

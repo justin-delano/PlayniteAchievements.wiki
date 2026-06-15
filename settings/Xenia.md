@@ -4,8 +4,8 @@ The Xenia tab allows the plugin to read your local Xbox 360 achievements from yo
 
 ## Options
 
-- **Enable provider**: Turns Xenia achievement scanning on or off.
-- **Use Exophase for Rarity**: Keeps native achievement data but uses Exophase to fill global rarity percentages, and it requires Exophase authentication.
+- **Enable this platform**: Turns Xenia achievement scanning on or off.
+- **Use Exophase for Metadata**: Keeps native achievement data but uses Exophase to fill missing metadata. This requires Exophase authentication.
 - **Account Path**: The directory where your Xenia player profile data is located.
 - **Browse**: Opens a folder picker so you can find and select your account path.
 - **Status card**: Shows an indicator of whether the plugin successfully located the `Account` file inside the provided path.
@@ -36,3 +36,4 @@ You will know you are in the correct folder if there is a file named exactly `Ac
 
 - The plugin only tracks achievement progress that Xenia locally writes to the profile's `.gpd` files. 
 - You MUST point the plugin at the exact inner account directory, not just the root `xenia.exe` folder! Otherwise, it will complain "Not a valid Xenia account path - No Account file".
+- Exophase metadata requires [Exophase settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase) to be authenticated.

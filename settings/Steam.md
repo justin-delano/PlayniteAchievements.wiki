@@ -1,22 +1,21 @@
 ## What This Tab Does
 
-The Steam tab handles Steam web authentication and the Steam Web API key used by the plugin.
+The Steam tab turns Steam scanning on or off and manages the Steam web authentication session used for achievement refreshes.
 
 ## Options
 
-- **Enable provider**: Turns Steam scanning on or off.
-- **Steam auth card**: Shows whether the tab considers Steam fully configured.
+- **Enable this platform**: Turns Steam scanning on or off.
+- **Steam auth card**: Shows whether the current Steam session is valid.
+- **Login**: Starts the Steam login flow.
 - **Check**: Verifies the current Steam session.
-- **Reauthenticate**: Opens the login flow again.
 - **Clear**: Clears the stored Steam session data.
-- **Steam Web API Key**: Stores the API key used for Steam features that depend on the Web API.
 
 ## Common Setup Flow
 
-1. Enable the provider.
+1. Enable the platform.
 2. Run the Steam login flow.
-3. Paste your Steam Web API key.
-4. Verify the status card, then run a refresh.
+3. Use **Check** to verify the session.
+4. Run a refresh after the auth card verifies.
 
 ## Related Docs
 
@@ -26,11 +25,5 @@ The Steam tab handles Steam web authentication and the Steam Web API key used by
 
 ## Gotchas
 
-- The Steam status card is meant to turn green when both the web session and API key are in place.
-- Some Steam-adjacent workflows, including parts of manual tracking, depend on the API key even if basic scanning already works for you.
-
-
-
-
-
-
+- Steam manual tracking and Steam refreshes both depend on the Steam session being valid.
+- If Steam starts returning private, unavailable, or logged-out achievement pages, clear the session and log in again.

@@ -19,10 +19,12 @@ Use these bindings for legacy layouts, Aniki ReMake compatibility, older `Plugin
 
 | Path | Type | Meaning |
 | --- | --- | --- |
-| `OpenGameAchievementWindow` | `ICommand` | Opens the detailed achievement view for the selected game. |
-| `OpenFullscreenAchievementWindow` | `ICommand` | Opens the selected game's fullscreen achievement window. |
+| `OpenGameAchievementWindow` | `ICommand` | Opens the View Achievements window for the selected game. |
+| `OpenFullscreenAchievementWindow` | `ICommand` | Opens the selected game's fullscreen View Achievements window. |
+| `OpenViewAchievementsWindow` | `ICommand` | Opens the View Achievements window. Accepts a game context or game id; falls back to the selected game. |
+| `OpenManageAchievementsWindow` | `ICommand` | Opens the Manage Achievements window. Accepts a game context or game id; falls back to the selected game. |
 | `SingleGameRefreshCommand` | `ICommand` | Refreshes achievement data for the selected game. |
-| `OpenAchievementWindow` | `ICommand` | Opens the library or overview achievement window. |
+| `OpenAchievementWindow` | `ICommand` | Opens the Overview achievement window. |
 | `RecentRefreshCommand` | `ICommand` | Refreshes recently played games. |
 | `FavoritesRefreshCommand` | `ICommand` | Refreshes favorites. |
 | `FullRefreshCommand` | `ICommand` | Refreshes all configured sources. |
@@ -49,11 +51,11 @@ Use these bindings for legacy layouts, Aniki ReMake compatibility, older `Plugin
 | `RareAndUltraRare` | `AchievementRarityStats` | Shared combined rare + ultra-rare stats object. |
 | `NoCommon` | `AchievementRarityStats` | Legacy alias that currently points at `Uncommon`. Keep this as-is. |
 
-## Library and Overview Fields
+## Overview And Game Summaries Fields
 
 | Path | Type | Meaning |
 | --- | --- | --- |
-| `HasDataAllGames` | `bool` | `true` when library-wide summary data exists. |
+| `HasDataAllGames` | `bool` | `true` when Overview summary data exists. |
 | `GamesWithAchievements` | `ObservableCollection<GameAchievementSummary>` | Legacy all-games list, newest unlock first. |
 | `PlatinumGames` | `ObservableCollection<GameAchievementSummary>` | Completed games with a real unlock date, newest first. |
 | `AllGamesWithAchievements` | `ObservableCollection<GameAchievementSummary>` | Aniki-compatible all-games list, newest unlock first. |
@@ -138,7 +140,9 @@ All summary collections on this page use `GameAchievementSummary`.
 | `LastPlayed` | `DateTime?` | Last played time from the Playnite game when available. |
 | `UnlockedCount` | `int` | Number of unlocked achievements for that game. |
 | `AchievementCount` | `int` | Total achievement count for that game. |
-| `OpenAchievementWindow` | `ICommand` | Opens the detailed achievement view for this game. |
+| `OpenAchievementWindow` | `ICommand` | Opens the View Achievements window for this game. |
+| `OpenViewAchievementsWindow` | `ICommand` | Opens the View Achievements window for this game. |
+| `OpenManageAchievementsWindow` | `ICommand` | Opens Manage Achievements for this game. |
 | `Common` | `AchievementRarityStats` | Per-game common tier stats. |
 | `Uncommon` | `AchievementRarityStats` | Per-game uncommon tier stats. |
 | `Rare` | `AchievementRarityStats` | Per-game rare tier stats. |
