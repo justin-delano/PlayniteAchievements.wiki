@@ -1,0 +1,349 @@
+# (WIP) Dynamic Lists
+
+Dynamic Lists are the recommended way for fullscreen themes to show achievement and game lists that users can sort or filter from the theme UI.
+
+Use Dynamic Lists when you want dropdowns for providers, games, rarity, progress, trophies, status, or sorting. The theme writes stable keys like `Steam`, `Rare`, or `LastUnlock`; Playnite Achievements shows localized labels like `Steam`, `Rare`, or `Last Unlock`.
+
+Dynamic Lists are built from the current achievement data each time they change. They do not rely on the older pre-sorted static lists.
+
+## Option Items
+
+Every dynamic dropdown option has these fields:
+
+| Field | Use |
+| --- | --- |
+| `Key` | Stable value the theme writes back to the plugin. |
+| `Label` | Localized display text. |
+| `Count` | Optional count. Provider and game options use this. |
+
+For normal ComboBoxes, bind `SelectedValue` to a writable `*Key` property and set `SelectedValuePath="Key"`.
+
+```xml
+<ComboBox
+    ItemsSource="{Binding DynamicAchievementRarityFilterOptions}"
+    SelectedValue="{Binding DynamicAchievementsRarityFilterKey, Mode=TwoWay}"
+    SelectedValuePath="Key"
+    DisplayMemberPath="Label" />
+```
+
+Do not bind `SelectedItem` unless you intentionally want the whole option object. For theme UI, `SelectedValue` is the safer path because the selected value is always the stable key.
+
+## Showing Counts
+
+Options with counts can use an item template.
+
+```xml
+<ComboBox
+    ItemsSource="{Binding DynamicGameSummariesProviderOptions}"
+    SelectedValue="{Binding DynamicGameSummariesProviderKey, Mode=TwoWay}"
+    SelectedValuePath="Key">
+    <ComboBox.ItemTemplate>
+        <DataTemplate>
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="{Binding Label}" />
+                <TextBlock Text=" " />
+                <TextBlock Text="{Binding Count}" />
+            </StackPanel>
+        </DataTemplate>
+    </ComboBox.ItemTemplate>
+</ComboBox>
+```
+
+## Showing Only Some Options
+
+Use the smallest option collection that matches your UI. For example, use `DynamicAchievementRarityFilterOptions` if the ComboBox should only show rarity filters, not every achievement filter.
+
+If you need a very custom list, declare the items yourself and still write the same keys from the tables below. This gives the theme full control over which options appear, but the theme owns the display text and localization for those manual items.
+
+```xml
+<ComboBox
+    SelectedValue="{Binding DynamicAchievementsRarityFilterKey, Mode=TwoWay}"
+    SelectedValuePath="Tag">
+    <ComboBoxItem Tag="All" Content="All" />
+    <ComboBoxItem Tag="Rare" Content="Rare" />
+    <ComboBoxItem Tag="UltraRare" Content="Ultra Rare" />
+</ComboBox>
+```
+
+The same pattern works for provider subsets:
+
+```xml
+<ComboBox
+    SelectedValue="{Binding DynamicLibraryAchievementsProviderKey, Mode=TwoWay}"
+    SelectedValuePath="Tag">
+    <ComboBoxItem Tag="All" Content="All" />
+    <ComboBoxItem Tag="Steam" Content="Steam" />
+    <ComboBoxItem Tag="PSN" Content="PlayStation Network" />
+</ComboBox>
+```
+
+## Binding From Templates
+
+If the current `DataContext` is the Playnite Achievements settings object, plain bindings work:
+
+```xml
+ItemsSource="{Binding DynamicAchievementRarityFilterOptions}"
+```
+
+Inside an item template, the `DataContext` is usually the achievement or game row. In that case, bind back to the nearest Playnite Achievements theme control and use `ThemeBindings`.
+
+```xml
+ItemsSource="{Binding ThemeBindings.DynamicAchievementRarityFilterOptions,
+    RelativeSource={RelativeSource AncestorType={x:Type local:YourPlayniteAchievementsControl}}}"
+```
+
+`ThemeBindings` exposes the full root binding surface. `ModernBindings` and `LegacyBindings` are also available on Playnite Achievements theme controls, but Dynamic Lists are easiest through `ThemeBindings`.
+
+## Selected-Game Achievement List
+
+Use this when you want one achievement list for a selected game. It can also be switched to another tracked game with a game dropdown.
+
+```xml
+<ItemsControl ItemsSource="{Binding DynamicAchievements}" />
+```
+
+Game selector:
+
+```xml
+<ComboBox
+    ItemsSource="{Binding DynamicAchievementGameOptions}"
+    SelectedValue="{Binding DynamicAchievementsGameKey, Mode=TwoWay}"
+    SelectedValuePath="Key"
+    DisplayMemberPath="Label" />
+```
+
+Current labels:
+
+| Binding | Meaning |
+| --- | --- |
+| `DynamicAchievementsGameLabel` | Current selected game label. |
+| `DynamicAchievementsFilterLabel` | Current filter label. |
+| `DynamicAchievementsSortLabel` | Current sort label. |
+| `DynamicAchievementsSortDirectionLabel` | Current direction label. |
+
+Filter dropdowns:
+
+| UI | ItemsSource | SelectedValue |
+| --- | --- | --- |
+| One broad filter dropdown | `DynamicAchievementsFilterOptions` | `DynamicAchievementsFilterKey` |
+| Status | `DynamicAchievementStatusFilterOptions` | `DynamicAchievementsStatusFilterKey` |
+| Progress | `DynamicAchievementProgressFilterOptions` | `DynamicAchievementsProgressFilterKey` |
+| Rarity | `DynamicAchievementRarityFilterOptions` | `DynamicAchievementsRarityFilterKey` |
+| Trophy | `DynamicAchievementTrophyFilterOptions` | `DynamicAchievementsTrophyFilterKey` |
+| Customization | `DynamicAchievementCustomizationFilterOptions` | `DynamicAchievementsCustomizationFilterKey` |
+
+Sort dropdowns:
+
+| UI | ItemsSource | SelectedValue |
+| --- | --- | --- |
+| Sort | `DynamicAchievementsSortOptions` | `DynamicAchievementsSortKey` |
+| Direction | `DynamicAchievementsSortDirectionOptions` | `DynamicAchievementsSortDirectionKey` |
+
+Built-in defaults:
+
+| Binding | Default |
+| --- | --- |
+| `DynamicAchievementsDefaultFilterKey` | `All` |
+| `DynamicAchievementsDefaultSortKey` | `Default` |
+| `DynamicAchievementsDefaultSortDirectionKey` | `Descending` |
+
+`ResetDynamicAchievementsCommand` returns this list to its default keys.
+
+## Library Achievement List
+
+Use this when you want one achievement list across all tracked games.
+
+```xml
+<ItemsControl ItemsSource="{Binding DynamicLibraryAchievements}" />
+```
+
+Provider dropdown:
+
+```xml
+<ComboBox
+    ItemsSource="{Binding DynamicLibraryAchievementsProviderOptions}"
+    SelectedValue="{Binding DynamicLibraryAchievementsProviderKey, Mode=TwoWay}"
+    SelectedValuePath="Key"
+    DisplayMemberPath="Label" />
+```
+
+Filter dropdowns:
+
+| UI | ItemsSource | SelectedValue |
+| --- | --- | --- |
+| One broad filter dropdown | `DynamicLibraryAchievementsFilterOptions` | `DynamicLibraryAchievementsFilterKey` |
+| Status | `DynamicAchievementStatusFilterOptions` | `DynamicLibraryAchievementsStatusFilterKey` |
+| Progress | `DynamicAchievementProgressFilterOptions` | `DynamicLibraryAchievementsProgressFilterKey` |
+| Rarity | `DynamicAchievementRarityFilterOptions` | `DynamicLibraryAchievementsRarityFilterKey` |
+| Trophy | `DynamicAchievementTrophyFilterOptions` | `DynamicLibraryAchievementsTrophyFilterKey` |
+| Customization | `DynamicAchievementCustomizationFilterOptions` | `DynamicLibraryAchievementsCustomizationFilterKey` |
+
+Sort dropdowns:
+
+| UI | ItemsSource | SelectedValue |
+| --- | --- | --- |
+| Sort | `DynamicLibraryAchievementsSortOptions` | `DynamicLibraryAchievementsSortKey` |
+| Direction | `DynamicLibraryAchievementsSortDirectionOptions` | `DynamicLibraryAchievementsSortDirectionKey` |
+
+Labels and defaults:
+
+| Binding | Meaning |
+| --- | --- |
+| `DynamicLibraryAchievementsProviderLabel` | Current provider label. |
+| `DynamicLibraryAchievementsFilterLabel` | Current filter label. |
+| `DynamicLibraryAchievementsSortLabel` | Current sort label. |
+| `DynamicLibraryAchievementsSortDirectionLabel` | Current direction label. |
+| `DynamicLibraryAchievementsDefaultProviderKey` | Default provider key. Built-in default: `All`. |
+| `DynamicLibraryAchievementsDefaultFilterKey` | Default filter key. Built-in default: `All`. |
+| `DynamicLibraryAchievementsDefaultSortKey` | Default sort key. Built-in default: `UnlockTime`. |
+| `DynamicLibraryAchievementsDefaultSortDirectionKey` | Default direction key. Built-in default: `Descending`. |
+
+`ResetDynamicLibraryAchievementsCommand` returns this list to its default keys.
+
+## Game Summary List
+
+Use this when you want a list of games with achievement progress.
+
+```xml
+<ItemsControl ItemsSource="{Binding DynamicGameSummaries}" />
+```
+
+Provider dropdown:
+
+```xml
+<ComboBox
+    ItemsSource="{Binding DynamicGameSummariesProviderOptions}"
+    SelectedValue="{Binding DynamicGameSummariesProviderKey, Mode=TwoWay}"
+    SelectedValuePath="Key"
+    DisplayMemberPath="Label" />
+```
+
+Filter dropdowns:
+
+| UI | ItemsSource | SelectedValue |
+| --- | --- | --- |
+| One broad filter dropdown | `DynamicGameSummariesFilterOptions` | `DynamicGameSummariesFilterKey` |
+| Progress | `DynamicGameProgressFilterOptions` | `DynamicGameSummariesProgressFilterKey` |
+| Activity | `DynamicGameActivityFilterOptions` | `DynamicGameSummariesActivityFilterKey` |
+
+Sort dropdowns:
+
+| UI | ItemsSource | SelectedValue |
+| --- | --- | --- |
+| Sort | `DynamicGameSummariesSortOptions` | `DynamicGameSummariesSortKey` |
+| Direction | `DynamicGameSummariesSortDirectionOptions` | `DynamicGameSummariesSortDirectionKey` |
+
+Labels and defaults:
+
+| Binding | Meaning |
+| --- | --- |
+| `DynamicGameSummariesProviderLabel` | Current provider label. |
+| `DynamicGameSummariesFilterLabel` | Current filter label. |
+| `DynamicGameSummariesSortLabel` | Current sort label. |
+| `DynamicGameSummariesSortDirectionLabel` | Current direction label. |
+| `DynamicGameSummariesDefaultProviderKey` | Default provider key. Built-in default: `All`. |
+| `DynamicGameSummariesDefaultFilterKey` | Default filter key. Built-in default: `All`. |
+| `DynamicGameSummariesDefaultSortKey` | Default sort key. Built-in default: `LastUnlock`. |
+| `DynamicGameSummariesDefaultSortDirectionKey` | Default direction key. Built-in default: `Descending`. |
+
+`ResetDynamicGameSummariesCommand` returns this list to its default keys.
+
+## Default State
+
+Each dynamic list has current keys and default keys.
+
+Current keys are what the user is looking at now, such as `DynamicGameSummariesProviderKey` or `DynamicAchievementsSortKey`. Bind ComboBoxes to current keys.
+
+Default keys are the state the list should start from, or return to after a reset, such as `DynamicGameSummariesDefaultProviderKey` or `DynamicAchievementsDefaultSortKey`. A theme can write default keys with the same values used by normal ComboBoxes.
+
+Defaults apply until the user changes that dynamic list. After the user changes it, changing a default key does not interrupt their current selection. Use the matching reset command when you want the current selection to return to the default.
+
+## Filter Keys
+
+Achievement filter option collections expose these keys:
+
+| Set | Keys |
+| --- | --- |
+| Status | `All`, `Unlocked`, `Locked` |
+| Progress | `All`, `InProgress`, `NoProgress` |
+| Rarity | `All`, `Common`, `Uncommon`, `Rare`, `UltraRare` |
+| Trophy | `All`, `Platinum`, `Gold`, `Silver`, `Bronze` |
+| Customization | `All`, `HasNotes`, `Capstone` |
+
+Game summary filter option collections expose these keys:
+
+| Set | Keys |
+| --- | --- |
+| Progress | `All`, `Completed`, `Incomplete`, `NotStarted` |
+| Activity | `All`, `Played`, `Unplayed` |
+
+## Combining Filters
+
+Separate grouped ComboBoxes compose a multi-filter automatically. For example, if the status ComboBox writes `Locked` and the rarity ComboBox writes `Rare`, the list behaves like `Locked+Rare`.
+
+You can also write a combined filter key directly:
+
+```xml
+<Button
+    Content="Locked Rare"
+    Command="{Binding SetDynamicAchievementsFilterCommand}"
+    CommandParameter="Locked+Rare" />
+```
+
+Filters from different groups are combined with AND logic. Multiple keys from the same group use OR logic. For example, `Locked+Rare+UltraRare` means locked achievements that are rare or ultra rare.
+
+## Sort Keys
+
+Selected-game achievement sort keys:
+
+`Default`, `Name`, `UnlockTime`, `Rarity`, `Status`, `Progress`, `Points`, `CollectionScore`, `PrestigeScore`, `TrophyType`, `CategoryType`, `CategoryLabel`, `Notes`
+
+Library achievement sort keys:
+
+`Name`, `Game`, `Provider`, `UnlockTime`, `Rarity`, `Status`, `Progress`, `Points`, `CollectionScore`, `PrestigeScore`, `TrophyType`, `CategoryType`, `CategoryLabel`, `Notes`
+
+Game summary sort keys:
+
+`Name`, `Provider`, `Progress`, `LastUnlock`, `LastPlayed`, `UnlockedCount`, `AchievementCount`
+
+Sort direction keys:
+
+`Descending`, `Ascending`
+
+## Provider Keys
+
+Provider dropdowns are data-driven. Bind to `DynamicLibraryAchievementsProviderOptions` or `DynamicGameSummariesProviderOptions` when possible so the theme only shows providers that exist in the user's library and can show counts.
+
+Known provider keys:
+
+`All`, `Steam`, `Epic`, `GOG`, `BattleNet`, `EA`, `Ubisoft`, `PSN`, `Xbox`, `GooglePlay`, `Apple`, `RetroAchievements`, `RPCS3`, `ShadPS4`, `Xenia`, `Manual`, `Exophase`, `Hoyoverse`
+
+Exophase-managed platform data uses the effective platform key when possible. For example, Exophase Battle.net data groups under `BattleNet`.
+
+## Commands
+
+ComboBoxes should usually use writable key bindings. Commands still exist for buttons, segmented controls, or theme actions.
+
+| Command | Parameter |
+| --- | --- |
+| `SetDynamicAchievementsGameCommand` | Game id key from `DynamicAchievementGameOptions`. |
+| `SetDynamicAchievementsFilterCommand` | Achievement filter key or combined filter key. |
+| `SortDynamicAchievementsCommand` | Selected-game achievement sort key. |
+| `SetDynamicAchievementsSortDirectionCommand` | `Ascending` or `Descending`. |
+| `FilterDynamicLibraryAchievementsByProviderCommand` | `All` or provider key. |
+| `SetDynamicLibraryAchievementsFilterCommand` | Achievement filter key or combined filter key. |
+| `SortDynamicLibraryAchievementsCommand` | Library achievement sort key. |
+| `SetDynamicLibraryAchievementsSortDirectionCommand` | `Ascending` or `Descending`. |
+| `FilterDynamicGameSummariesByProviderCommand` | `All` or provider key. |
+| `SetDynamicGameSummariesFilterCommand` | Game summary filter key or combined filter key. |
+| `SortDynamicGameSummariesCommand` | Game summary sort key. |
+| `SetDynamicGameSummariesSortDirectionCommand` | `Ascending` or `Descending`. |
+| `ResetDynamicAchievementsCommand` | No parameter. |
+| `ResetDynamicLibraryAchievementsCommand` | No parameter. |
+| `ResetDynamicGameSummariesCommand` | No parameter. |
+
+## Current Limits
+
+There is one state per dynamic list. Multiple ComboBoxes can control the same list and stay in sync, but two independent `DynamicLibraryAchievements` or `DynamicGameSummaries` lists with different provider filters at the same time are not separate yet.
+
+Use manual ComboBox items when a theme needs to hide specific options. Use the built-in option collections when you want automatic localization and counts.

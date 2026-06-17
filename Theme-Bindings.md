@@ -2,6 +2,7 @@ Use this index only if you are editing a theme.
 
 ## Current Bindings
 
+- [Dynamic Lists](https://github.com/justin-delano/PlayniteAchievements/wiki/Dynamic-Lists) - recommended for new sortable and filterable theme lists.
 - [Modern Bindings](https://github.com/justin-delano/PlayniteAchievements/wiki/Modern-Bindings)
 
 ## Legacy Names

@@ -46,6 +46,8 @@
 ## Theme Authors
 
 - [Theme Bindings Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Bindings)
+- [Dynamic Lists](https://github.com/justin-delano/PlayniteAchievements/wiki/Dynamic-Lists)
+- [Modern Bindings](https://github.com/justin-delano/PlayniteAchievements/wiki/Modern-Bindings)
 
 ## Contributing
 

@@ -2,7 +2,9 @@ This page covers the modern theme contract exposed on the `PluginSettings` root 
 
 Use these bindings for new `Achievement*` layouts. Most values have root aliases because that is what theme authors usually bind to. Modern-runtime-only values are documented with their `ModernTheme.*` path.
 
-All existing static lists remain supported. The dynamic lists on this page are additive.
+For new sortable or filterable theme UI, use [Dynamic Lists](https://github.com/justin-delano/PlayniteAchievements/wiki/Dynamic-Lists). They are the recommended path for provider, filter, sort, and game-selection ComboBoxes.
+
+All existing static lists remain supported.
 
 ## Selected Game Context
 
@@ -37,15 +39,21 @@ All existing static lists remain supported. The dynamic lists on this page are a
 | `FavoritesRefreshCommand` | `ICommand` | Refreshes favorites. |
 | `FullRefreshCommand` | `ICommand` | Refreshes all configured sources. |
 | `InstalledRefreshCommand` | `ICommand` | Refreshes installed games. |
-| `SetDynamicAchievementsFilterCommand` | `ICommand` | Changes the selected-game dynamic list filter. Accepts `All`, `Unlocked`, or `Locked`. |
-| `SortDynamicAchievementsCommand` | `ICommand` | Changes the selected-game dynamic list sort. Accepts `Default`, `UnlockTime`, or `Rarity`. |
+| `SetDynamicAchievementsGameCommand` | `ICommand` | Changes the selected-game dynamic achievement list game. Accepts a game id key from `DynamicAchievementGameOptions`. |
+| `SetDynamicAchievementsFilterCommand` | `ICommand` | Changes the selected-game dynamic list filter. Accepts achievement filter keys or combined filter keys. |
+| `SortDynamicAchievementsCommand` | `ICommand` | Changes the selected-game dynamic list sort. Accepts selected-game achievement sort keys. |
 | `SetDynamicAchievementsSortDirectionCommand` | `ICommand` | Changes the selected-game dynamic list direction. Accepts `Ascending` or `Descending`. |
 | `FilterDynamicLibraryAchievementsByProviderCommand` | `ICommand` | Filters the dynamic all-game achievement list by provider. Accepts `All` or an effective provider key such as `Steam`, `Epic`, `GOG`, `BattleNet`, `EA`, `Xbox`, `PSN`, `RetroAchievements`, `Apple`, `GooglePlay`, `Ubisoft`, `Hoyoverse`, `RPCS3`, `Xenia`, `ShadPS4`, or `Manual`. |
-| `SortDynamicLibraryAchievementsCommand` | `ICommand` | Changes the dynamic library-achievement sort. Accepts `UnlockTime` or `Rarity`. |
+| `SetDynamicLibraryAchievementsFilterCommand` | `ICommand` | Changes the dynamic all-game achievement list filter. Accepts achievement filter keys or combined filter keys. |
+| `SortDynamicLibraryAchievementsCommand` | `ICommand` | Changes the dynamic library-achievement sort. Accepts library achievement sort keys. |
 | `SetDynamicLibraryAchievementsSortDirectionCommand` | `ICommand` | Changes the dynamic library-achievement direction. Accepts `Ascending` or `Descending`. |
 | `FilterDynamicGameSummariesByProviderCommand` | `ICommand` | Filters the dynamic Game Summaries list by provider. Accepts `All` or an effective provider key such as `Steam`, `Epic`, `GOG`, `BattleNet`, `EA`, `Xbox`, `PSN`, `RetroAchievements`, `Apple`, `GooglePlay`, `Ubisoft`, `Hoyoverse`, `RPCS3`, `Xenia`, `ShadPS4`, or `Manual`. |
-| `SortDynamicGameSummariesCommand` | `ICommand` | Changes the dynamic Game Summaries sort. Accepts `LastUnlock`, `LastPlayed`, or `UnlockedCount`. |
+| `SetDynamicGameSummariesFilterCommand` | `ICommand` | Changes the dynamic Game Summaries filter. Accepts game summary filter keys or combined filter keys. |
+| `SortDynamicGameSummariesCommand` | `ICommand` | Changes the dynamic Game Summaries sort. Accepts game summary sort keys. |
 | `SetDynamicGameSummariesSortDirectionCommand` | `ICommand` | Changes the dynamic Game Summaries direction. Accepts `Ascending` or `Descending`. |
+| `ResetDynamicAchievementsCommand` | `ICommand` | Resets the selected-game dynamic list to its default keys. |
+| `ResetDynamicLibraryAchievementsCommand` | `ICommand` | Resets the dynamic all-game achievement list to its default keys. |
+| `ResetDynamicGameSummariesCommand` | `ICommand` | Resets the dynamic Game Summaries list to its default keys. |
 
 ## Per-Game Fields
 
@@ -88,14 +96,14 @@ Selected-game order notes:
 
 ## Dynamic Selected-Game Achievement View
 
-These bindings expose one command-driven list for the selected game.
+These bindings expose one binding-first list for the selected game. For ComboBox examples, option collections, writable keys, and the complete key list, see [Dynamic Lists](https://github.com/justin-delano/PlayniteAchievements/wiki/Dynamic-Lists).
 
 | Path | Type | Meaning |
 | --- | --- | --- |
-| `DynamicAchievements` | `List<AchievementDetail>` | Command-driven selected-game achievement list. `Default` resolves to `AchievementDefaultOrder` (provider/custom order), not the canonical `Achievements` list. |
-| `DynamicAchievementsFilterKey` | `string` | Current filter key: `All`, `Unlocked`, or `Locked`. |
+| `DynamicAchievements` | `List<AchievementDetail>` | Dynamic selected-game achievement list. `Default` resolves to `AchievementDefaultOrder` (provider/custom order), not the canonical `Achievements` list. |
+| `DynamicAchievementsFilterKey` | `string` | Current filter key or combined filter key. |
 | `DynamicAchievementsFilterLabel` | `string` | Localized label for the current filter key. |
-| `DynamicAchievementsSortKey` | `string` | Current sort key: `Default`, `UnlockTime`, or `Rarity`. |
+| `DynamicAchievementsSortKey` | `string` | Current selected-game achievement sort key. |
 | `DynamicAchievementsSortLabel` | `string` | Localized label for the current sort key. |
 | `DynamicAchievementsSortDirectionKey` | `string` | Current direction key: `Ascending` or `Descending`. |
 | `DynamicAchievementsSortDirectionLabel` | `string` | Localized label for the current direction key. |
@@ -106,9 +114,10 @@ Default state:
 - `DynamicAchievementsSortKey = Default`
 - `DynamicAchievementsSortDirectionKey = Descending`
 
-Sort note:
+Notes:
 
 - `DynamicAchievementsSortDirectionKey` is stored even when `DynamicAchievementsSortKey = Default`, but direction does not affect the list until the sort key changes to `UnlockTime` or `Rarity`.
+- The writable grouped filter keys and option collections are documented on [Dynamic Lists](https://github.com/justin-delano/PlayniteAchievements/wiki/Dynamic-Lists).
 
 ## Library Summary Collections
 
@@ -146,14 +155,16 @@ Sorting notes:
 
 ## Dynamic Library Achievement View
 
-These bindings expose one command-driven all-game achievement list.
+These bindings expose one binding-first all-game achievement list. For ComboBox examples, option collections, writable keys, and the complete key list, see [Dynamic Lists](https://github.com/justin-delano/PlayniteAchievements/wiki/Dynamic-Lists).
 
 | Path | Type | Meaning |
 | --- | --- | --- |
-| `DynamicLibraryAchievements` | `List<AchievementDetail>` | Command-driven all-game achievement list. |
+| `DynamicLibraryAchievements` | `List<AchievementDetail>` | Dynamic all-game achievement list. |
 | `DynamicLibraryAchievementsProviderKey` | `string` | Current provider filter key: `All` or an effective provider key. |
 | `DynamicLibraryAchievementsProviderLabel` | `string` | Localized label for the current provider filter. |
-| `DynamicLibraryAchievementsSortKey` | `string` | Current sort key: `UnlockTime` or `Rarity`. |
+| `DynamicLibraryAchievementsFilterKey` | `string` | Current filter key or combined filter key. |
+| `DynamicLibraryAchievementsFilterLabel` | `string` | Localized label for the current filter key. |
+| `DynamicLibraryAchievementsSortKey` | `string` | Current library achievement sort key. |
 | `DynamicLibraryAchievementsSortLabel` | `string` | Localized label for the current sort key. |
 | `DynamicLibraryAchievementsSortDirectionKey` | `string` | Current direction key: `Ascending` or `Descending`. |
 | `DynamicLibraryAchievementsSortDirectionLabel` | `string` | Localized label for the current direction key. |
@@ -161,6 +172,7 @@ These bindings expose one command-driven all-game achievement list.
 Default state:
 
 - `DynamicLibraryAchievementsProviderKey = All`
+- `DynamicLibraryAchievementsFilterKey = All`
 - `DynamicLibraryAchievementsSortKey = UnlockTime`
 - `DynamicLibraryAchievementsSortDirectionKey = Descending`
 
@@ -168,17 +180,20 @@ Heavy-list note:
 
 - `DynamicLibraryAchievements` is built from the same heavy library achievement lists as `AllAchievementsUnlockAsc`, `AllAchievementsUnlockDesc`, `AllAchievementsRarityAsc`, and `AllAchievementsRarityDesc`.
 - Themes should still behave when the list is temporarily empty during lightweight overview refreshes.
+- The writable grouped filter keys and option collections are documented on [Dynamic Lists](https://github.com/justin-delano/PlayniteAchievements/wiki/Dynamic-Lists).
 
 ## Dynamic Game Summary View
 
-These bindings expose one command-driven Game Summaries list.
+These bindings expose one binding-first Game Summaries list. For ComboBox examples, option collections, writable keys, and the complete key list, see [Dynamic Lists](https://github.com/justin-delano/PlayniteAchievements/wiki/Dynamic-Lists).
 
 | Path | Type | Meaning |
 | --- | --- | --- |
-| `DynamicGameSummaries` | `ObservableCollection<GameAchievementSummary>` | Command-driven Game Summaries list. |
+| `DynamicGameSummaries` | `ObservableCollection<GameAchievementSummary>` | Dynamic Game Summaries list. |
 | `DynamicGameSummariesProviderKey` | `string` | Current provider filter key: `All` or an effective provider key. |
 | `DynamicGameSummariesProviderLabel` | `string` | Localized label for the current provider filter. |
-| `DynamicGameSummariesSortKey` | `string` | Current sort key: `LastUnlock`, `LastPlayed`, or `UnlockedCount`. |
+| `DynamicGameSummariesFilterKey` | `string` | Current filter key or combined filter key. |
+| `DynamicGameSummariesFilterLabel` | `string` | Localized label for the current filter key. |
+| `DynamicGameSummariesSortKey` | `string` | Current Game Summaries sort key. |
 | `DynamicGameSummariesSortLabel` | `string` | Localized label for the current sort key. |
 | `DynamicGameSummariesSortDirectionKey` | `string` | Current direction key: `Ascending` or `Descending`. |
 | `DynamicGameSummariesSortDirectionLabel` | `string` | Localized label for the current direction key. |
@@ -186,6 +201,7 @@ These bindings expose one command-driven Game Summaries list.
 Default state:
 
 - `DynamicGameSummariesProviderKey = All`
+- `DynamicGameSummariesFilterKey = All`
 - `DynamicGameSummariesSortKey = LastUnlock`
 - `DynamicGameSummariesSortDirectionKey = Descending`
 
