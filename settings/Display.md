@@ -34,6 +34,20 @@ The Display tab controls the Overview layout, Game Summaries grids, View Achieve
 - **Show Game Platform/Playtime/Region**: Shows the extra metadata line under game names in Game Summaries.
 - **Show Game Summaries Grid Column Headers**: Toggles column headers for the Overview Game Summaries grid.
 - **Show Achievement Grid Column Headers**: Toggles column headers for recent achievements and the selected-game achievement grid in the Overview.
+- **Last played format / Unlock date format**: Sets how the Last Played and Unlock Date columns render (see [Date Display Format](#date-display-format)).
+
+## Date Display Format
+
+Each grid that shows a date/time column has its own dropdown controlling how that column renders. The choice affects display only; sorting always uses the underlying date, so a column still sorts chronologically in any mode.
+
+- **Date and time** (default): short date and time, e.g. `6/15/2023 1:30 PM`.
+- **Date only**: short date with the time omitted, e.g. `6/15/2023`.
+- **Relative**: a bucketed label relative to now: Today, Yesterday, This Week, This Month, This Year, or Long ago (older than the current year).
+
+Dropdowns are per-surface, so you can format each grid independently:
+
+- **Last played format**: Overview Game Summaries, View Achievements Game Summaries, and the StartPage Game Summaries widget.
+- **Unlock date format**: Overview recent achievements, Overview selected-game achievements, the View Achievements window grid, the StartPage Recent Unlocks widget, and the Desktop Theme achievement grid.
 
 ## Grid Defaults And Sorting
 
