@@ -7,7 +7,7 @@ The RetroAchievements tab handles account credentials, rarity and points display
 - **Enable this platform**: Turns RetroAchievements scanning on or off.
 - **Username**: Your RetroAchievements account name.
 - **Web API Key**: The API key from your RetroAchievements control panel.
-- **Rarity stats**: Chooses which RetroAchievements rarity data to use: Casual, Hardcore, or Overall.
+- **Rarity stats**: Each *unlocked* achievement always reports the rarity that matches how you earned it: an achievement earned in hardcore uses the hardcore rarity, and one earned in softcore uses the casual rarity. This setting only controls which rarity is shown for *locked* achievements. Both rarities use the total number of distinct players as the denominator (Casual = all unlockers / total players, Hardcore = hardcore unlockers / total players). Changing it requires a refresh to update cached values.
 - **Points Display**: Chooses between standard points and TrueRatio-style scaled points.
 - **Enable archive scanning**: Lets the matcher inspect supported archive formats during RetroAchievements lookup.
 - **Enable disc hashing**: Enables disc-based hashing paths for platforms that need them.

@@ -326,7 +326,8 @@ These are the fields most themes use:
 
 `CategoryType` notes:
 
-- Canonical values currently include `Default`, `Base`, `DLC`, `Singleplayer`, `Multiplayer`, `Collectable`, `Missable`, `Difficulty`, and `Stackable`.
+- Canonical values currently include `Default`, `Base`, `DLC`, `Singleplayer`, `Multiplayer`, `Collectable`, `Missable`, `Difficulty`, `Stackable`, `Softcore`, and `Hardcore`.
+- `Softcore` and `Hardcore` are assigned automatically to unlocked RetroAchievements achievements based on the mode they were earned in. They are not manually assignable.
 - Per-achievement hiding and summary exclusion are managed through [Manage Achievements -> Filters](https://github.com/justin-delano/PlayniteAchievements/wiki/Filters), not category types.
 - Theme-facing modern lists are built from visible achievements, so fully filtered achievements are removed before they reach `Achievements`, `DynamicAchievements`, and the all-game achievement lists.
 - Summary-only filtered achievements remain visible in per-game lists but are excluded from summary and pie chart aggregates.

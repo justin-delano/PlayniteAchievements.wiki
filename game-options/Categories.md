@@ -5,7 +5,7 @@ The Categories tab lets you organize achievements inside one game with category 
 ## What The Controls Do
 
 - **Search box**: Filters the current game's achievements.
-- **Filter by Category Type**: Filters rows by type. The current UI supports Default, Base, DLC, Singleplayer, Multiplayer, Collectable, Missable, Difficulty, and Stackable.
+- **Filter by Category Type**: Filters rows by type. The current UI supports Default, Base, DLC, Singleplayer, Multiplayer, Collectable, Missable, Difficulty, Stackable, Softcore, and Hardcore. Softcore and Hardcore are assigned automatically to unlocked RetroAchievements achievements based on how they were earned, so they appear in filters but not in the manual type-assignment menu.
 - **Filter by Category Label**: Filters rows by the custom labels already used in the game.
 - **Select All / Deselect All**: Bulk-selects rows.
 - **Reset**: Clears custom category overrides for the game.
