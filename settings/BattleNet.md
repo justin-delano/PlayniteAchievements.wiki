@@ -5,17 +5,23 @@ The Battle.net tab enables Battle.net achievement tracking and stores the charac
 ## Options
 
 - **Enable this platform**: Turns Battle.net tracking on or off.
-- **World of Warcraft**: Stores the WoW Region, Realm, and Character used for achievement lookup.
-- **Character status**: Shows whether the WoW character setup is complete.
-- **StarCraft II**: Stores Client ID, Client Secret, Region, Realm, and Profile ID fields for StarCraft II lookup.
-- **StarCraft II status**: Shows whether a StarCraft II profile is ready.
+- **Character status**: Shows whether the WoW Region, Realm, and Character are all set.
+- **Region / Realm / Character**: Identifies which World of Warcraft character to track.
+- **Combine achievements from every character on the account**: Merges achievements across all characters on the account instead of just the one above.
+- **Client ID / Client Secret / Redirect URI**: The Blizzard API client credentials the official achievement API requires.
+- **Login / Check / Clear**: Signs in to Blizzard, re-checks the current sign-in status, or clears the stored session.
 
 ## Common Setup Flow
 
+Reading WoW achievements uses Blizzard's official API, which needs a free API client tied to your Battle.net account. You only have to set this up once.
+
 1. Enable the platform.
-2. Fill in the World of Warcraft character fields if you want WoW achievements.
-3. Fill in the StarCraft II fields if your build exposes that section and you want StarCraft II data.
-4. Confirm the status card is ready, then refresh the affected games.
+2. Choose your character: pick the Region and Realm, then enter the Character name. Optionally turn on the combine option to pull every character on the account.
+3. Create API credentials at the [Battle.net Developer Portal](https://develop.battle.net/access/clients) by creating a new client (any name and details are fine).
+4. Set the client's Redirect URI to the value shown in the Redirect URI field (default `http://127.0.0.1:55431/`). Keep it exactly as written -- don't switch it to https or localhost.
+5. Copy the client's Client ID and Client Secret into the matching fields.
+6. Click Login and approve access when your browser opens.
+7. Confirm both status cards are green, then refresh the affected games.
 
 ## Related Docs
 
