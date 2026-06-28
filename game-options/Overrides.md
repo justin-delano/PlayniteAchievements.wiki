@@ -12,12 +12,30 @@ The Overrides tab is where you fix cases that do not belong in a global setting.
 
 ## Provider Override Values
 
+Most providers take an ID or slug you type in. A couple take a fixed selection, and FFXIV takes no value at all.
+
+ID or slug:
+
 - **Steam**: Steam AppID.
 - **RetroAchievements**: RetroAchievements Game ID.
+- **Epic**: Epic Game ID.
+- **GOG**: GOG Product ID.
+- **PSN**: PSN NP Communication ID (for example, NPWR12345_00).
+- **Xbox**: Xbox Title ID (8-character hex or decimal).
+- **EA**: EA Offer ID.
 - **ShadPS4**: ShadPS4 Match ID.
 - **RPCS3**: RPCS3 NP Comm ID.
 - **Xenia**: Xenia TitleID.
-- **Exophase**: Exophase game ID or slug.
+- **Exophase**: Exophase game ID or slug (leave empty to auto-detect by name).
+
+Pick a title from a list:
+
+- **HoYoverse**: choose Genshin Impact, Honkai: Star Rail, or Zenless Zone Zero. The chosen title must still be enabled with an export path in HoYoverse settings.
+- **Battle.net**: choose World of Warcraft or StarCraft II. The chosen title still relies on its account-level settings (WoW region/realm/character, or SC2 credentials and profile).
+
+No value:
+
+- **FFXIV**: forces the game to be treated as Final Fantasy XIV (data comes from your configured character).
 
 ## What Persists Across Cache Clears
 
