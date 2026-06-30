@@ -17,6 +17,18 @@ The Steam tab turns Steam scanning on or off and manages the Steam web authentic
 3. Use **Check** to verify the session.
 4. Run a refresh after the auth card verifies.
 
+## Friends
+
+The Friends table lists every Steam friend, whether active or ignored, and lets you manage two per-friend settings.
+
+- **Refresh Friends List**: Fetches the latest friend roster from Steam and repopulates the table. This is a lightweight roster-only refresh; it does not scan ownership or achievements.
+- **Full Library**: A per-friend toggle controlling which of that friend's games are considered during broad friend refreshes.
+  - *Shared Library* (default, toggle off): Only games you both own are tracked, i.e. the intersection of your libraries.
+  - *Full Library* (toggle on): The friend's entire Steam library is discovered, including games you do not own, surfacing their achievements as provider-only data. The first time you enable this for any friend, a one-time warning explains the additional data it caches.
+- **Ignore / Unignore**: Ignored friends are skipped during refreshes and their cached data is removed. They remain in the table so you can unignore them later.
+
+The Full Library scope only affects the Recent and Full friend refresh scopes; the Shared, Installed, and Selected Game scopes always use shared games regardless of the toggle. You can also toggle Full/Shared Library from the right-click menu on a friend in the Friends Overview.
+
 ## Related Docs
 
 - [Manual settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual)
