@@ -17,6 +17,7 @@ The Achievement Order tab replaces provider order with your own custom per-game 
 ## How It Interacts With Settings
 
 - The order defined here affects views that preserve provider/custom order.
+- A custom order also sets the default category order everywhere: categories appear in the order they first appear in this list, unless categories were manually reordered in the [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories) tab.
 - Display settings can still apply a default sort. Choose a `None` or default/source-order sort where you want this custom order to show directly.
 
 ## Related Docs

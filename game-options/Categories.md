@@ -13,6 +13,15 @@ The Categories tab lets you organize achievements inside one game with category 
 - **Apply To Selected**: Applies the chosen label and type selection to the current selection.
 - **Reset Selected**: Clears category data from the selected rows.
 - **Rename Label**: Renames an existing category label across the game.
+- **Category list**: Renames categories, sets category images, and drag-reorders categories into a custom display order.
+
+## Category Ordering
+
+Every surface that groups or filters by category (the Overview category view, the View Achievements window, modern theme grids, and the category filter dropdowns) uses the same order.
+By default, categories appear in the order they first appear in the game's achievement list: the provider's definition order, or your custom order from the [Achievement Order](https://github.com/justin-delano/PlayniteAchievements/wiki/Achievement-Order) tab when one exists.
+Achievements without a category form the localized Default group at the position of the first uncategorized achievement.
+Drag-reordering categories in this tab overrides that default order on every surface.
+Category groups do not reorder when you re-sort the achievement grid columns.
 
 ## What Persists Across Cache Clears
 
