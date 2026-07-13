@@ -35,6 +35,15 @@ Manage Achievements includes a provider override for edge cases.
 - The override value accepts an Exophase game ID or slug.
 - Unchecked managed platforms can still be included one game at a time through Manage Achievements.
 
+## How Friend Refreshes Work
+
+Exophase friend data comes from Exophase's public JSON API rather than page scraping:
+
+- Each refresh renders the friend's profile page once to resolve their numeric profile ID (and refresh their display name and avatar), then fetches their full game library through the paginated games-list API. Every game row carries earned/total counts, so unlock hints are available for all games, not just the ones the profile page happened to render a progress badge for.
+- Per-game unlocks come from the earned-awards endpoint with exact unlock timestamps, matched to achievement definitions by stable award IDs. Matching no longer depends on display names, so friends using a different Exophase language work correctly.
+- Achievement schemas (names, descriptions, icons, rarity) are fetched from the game page once per game and shared across all friends. Full and selected-game refreshes re-fetch schemas for every discovered game, which also refreshes rarity percentages; lighter scopes reuse the cached schema. The refresh commands in the Friends overview force a schema re-fetch on demand.
+- If a friend owns several trophy lists for the same game (for example PS4 and PS5 versions), the list with the most unlocks is merged onto your library entry and the other list is shown as a separate friend-only game.
+
 ## Common Setup Flow
 
 1. Enable the provider.
