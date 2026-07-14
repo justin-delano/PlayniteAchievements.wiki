@@ -27,7 +27,7 @@ Category groups do not reorder when you re-sort the achievement grid columns.
 
 The category list in this tab lets you set a custom icon and cover image per category.
 For Steam games with the [Use SteamHunters for Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Steam) setting enabled, DLC categories receive default images from the Steam store during refreshes; base-game and update categories fall back to the game's own icon and cover.
-RetroAchievements games with subset fetching enabled work the same way: each subset category receives the subset's official RetroAchievements icon and box art as defaults, while the base game category falls back to the game's own icon and cover.
+RetroAchievements games work the same way: the base game category receives the game's official RetroAchievements icon and box art as defaults, and with subset fetching enabled each subset category receives the subset's official icon and box art (the icon is reused when no box art exists).
 Images you set here always win over those defaults.
 Clearing a custom image reverts to the provider default when one exists, and the icon/cover preview shows that default as the revert target.
 The fallback order everywhere is: your override, then the provider default, then the game icon or cover.
