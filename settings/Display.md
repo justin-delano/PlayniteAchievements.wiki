@@ -1,89 +1,116 @@
 ## What This Tab Changes
 
-The Display tab controls the Overview layout, Game Summaries grids, View Achievements window defaults, StartPage widgets, achievement visibility rules, icon caching behavior, and shared Desktop Theme Integration controls.
+The Display tab controls how every plugin surface renders: the Overview, the Friends Overview, the View Friends Achievements window, the View Achievements window, StartPage widgets, and the shared desktop theme controls.
+It uses a searchable page list on the left.
+The ungrouped pages are General, Appearance, Overview, Friends Overview, Friends Achievements, View Achievements Window, and StartPage.
+The Friends Achievements page only appears when friends features are enabled.
+Below them, a **Desktop Theme Integration** group has one page per shared theme control, and a **Theme Migration** group holds the migration and revert pages.
 
-## Global Display Options
+## The Grid Options Editor
 
-- **Show Top Menu Bar Button**: Adds the desktop top-panel entry that opens the achievements Overview.
-- **Use Uniform Rarity Badges**: Uses the same badge shape for each rarity tier while keeping the current rarity colors.
+Most pages configure their grids through the same repeated options block.
+Each surface (each grid) gets its own copy, so a setting like row height on the Overview does not affect the StartPage.
+Depending on the surface, the block offers:
+
+- **Use cover images instead of icons**: Uses Playnite cover art where the grid supports it.
 - **Show Rarity Glow on Unlocked Icons**: Adds rarity-based glow to unlocked achievement icons.
-- **Show Rarity Bar**: Shows the rarity bar in the shared compact list control.
-- **Use cover images instead of icons in games list**: Uses Playnite cover art where the current list supports it.
+- **Color Names by Rarity**: Tints achievement names with their rarity color.
+- **Game metadata**: Shows the Platform, Playtime, and Region line under game names in Game Summaries grids.
 - **Show Completion Border**: Adds completion border styling for completed games.
+- **Show column headers**: Toggles the grid's column headers.
+- **Show control bar**: Toggles the grid's control bar.
+- **Start in category mode**: Opens single-game achievement grids grouped by category. Category groups follow the game's category order (see [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories)) and do not reorder when grid columns are re-sorted.
+- **Date display**: Sets how the grid's date column renders (see below).
+- **Row Height** and **Max Rows**: Set row height in pixels and cap how many rows the grid shows.
+- **Max height**: Caps the shared achievement data grid height. Leave it empty for unlimited/default sizing.
+- **Sort by / direction**: Sets the grid's default order. Default preserves provider/custom order for achievement grids.
 
-## Hidden, Locked, And Icon Options
+### Date display format
 
-- **Reveal locked icon**: Shows the real locked icon instead of the locked fallback presentation.
-- **Use separate locked icons when available**: Downloads and stores provider-supplied locked icons when they differ from the unlocked icon.
-- **Preserve full-resolution achievement icons**: Stores original-size cached icons instead of only the optimized `128px` cache.
-- **Reveal hidden icon**: Shows hidden achievement icons before reveal.
-- **Reveal hidden title**: Shows hidden titles before reveal.
-- **Reveal hidden description**: Shows hidden descriptions before reveal.
-- **Show (Hidden Achievement) suffix**: Appends a hidden marker to the title when the title itself stays hidden.
-
-## Overview Options
-
-- **Collection Score Card / Prestige Score Card**: Toggles the score cards at the top of the Overview.
-- **Completed Games Pie Chart**: Toggles the completed-vs-incomplete chart.
-- **Platform Pie Chart**: Toggles the provider distribution chart.
-- **Rarity Pie Chart**: Toggles the rarity chart.
-- **Trophy Pie Chart**: Toggles the trophy chart.
-- **Show Pie Percentages**: Toggles center percentages for pie charts.
-- **Small Slice Handling**: Controls whether very small pie slices stay exact, are hidden, or are rounded up for readability.
-- **Show Overview Bar Charts**: Toggles the timeline chart panel.
-- **Show Game Platform/Playtime/Region**: Shows the extra metadata line under game names in Game Summaries.
-- **Show Game Summaries Grid Column Headers**: Toggles column headers for the Overview Game Summaries grid.
-- **Show Achievement Grid Column Headers**: Toggles column headers for recent achievements and the selected-game achievement grid in the Overview.
-- **Last played format / Unlock date format**: Sets how the Last Played and Unlock Date columns render (see [Date Display Format](#date-display-format)).
-
-## Date Display Format
-
-Each grid that shows a date/time column has its own dropdown controlling how that column renders. The choice affects display only; sorting always uses the underlying date, so a column still sorts chronologically in any mode.
+Each grid that shows a date/time column has its own dropdown controlling how that column renders.
+The choice affects display only; sorting always uses the underlying date, so a column still sorts chronologically in any mode.
 
 - **Date and time** (default): short date and time, e.g. `6/15/2023 1:30 PM`.
 - **Date only**: short date with the time omitted, e.g. `6/15/2023`.
-- **Relative**: a bucketed label relative to now: Today, Yesterday, This Week, This Month, This Year, or Long ago (older than the current year).
+- **Relative**: a bucketed label relative to now: Today, Yesterday, This Week, This Month, This Year, or a year count for older dates (e.g. `1 year ago`, `8 years ago`, by calendar year).
 
-Dropdowns are per-surface, so you can format each grid independently:
+## General Page
 
-- **Last played format**: Overview Game Summaries, View Achievements Game Summaries, and the StartPage Game Summaries widget.
-- **Unlock date format**: Overview recent achievements, Overview selected-game achievements, the View Achievements window grid, the StartPage Recent Unlocks widget, and the Desktop Theme achievement grid.
+- **Grid Column Header Alignment / Grid Cell Alignment / Grid Cell Vertical Alignment**: Set default alignment for supported grids.
+- **Show Top Menu Bar Button**: Adds the desktop top-panel entry that opens the achievements Overview.
+- **Hide friend spoilers until I unlock the achievement**: Masks friend achievement details you have not earned yourself.
 
-## Grid Defaults And Sorting
+An **Advanced** expander holds the icon-cache and hidden-achievement options:
 
-- **Grid Column Header Alignment**: Sets default header alignment for supported grids.
-- **Grid Cell Alignment**: Sets default horizontal cell alignment.
-- **Grid Cell Vertical Alignment**: Sets default vertical cell alignment.
-- **Row Height**: Sets row height for supported Game Summaries and achievement grids.
-- **Max Rows**: Caps how many rows supported grids show.
-- **Overview Game Summaries Grid Sort By / Direction**: Controls the default Game Summaries order. Recent Unlock sorts by each game's latest achievement unlock.
-- **Overview Selected Game Grid Sort By / Direction**: Controls the default selected-game achievement order inside the Overview. None preserves provider/custom order.
-- **View Achievements Grid Sort By / Direction**: Controls the default sort in the View Achievements window. None preserves provider/custom order.
-- **Theme Control Grid Sort By / Direction**: Controls the default sort for the shared modern `AchievementDataGridControl`. None preserves provider/custom order.
-- **Compact List / Compact Unlocked List / Compact Locked List Sort By / Direction**: Controls the default order for the shared compact theme controls.
-- **Achievement DataGrid Max Height**: Caps the shared modern data grid height. Leave it empty for unlimited/default sizing.
+- **Use separate locked icons when available**: Downloads and stores provider-supplied locked icons when they differ from the unlocked icon.
+- **Preserve full-resolution achievement icons**: Stores original-size cached icons instead of only the optimized `128px` cache.
+- **Reveal locked icon**: Shows the real locked icon instead of the locked fallback presentation.
+- **Reveal hidden icon / title / description**: Shows hidden achievement details before reveal, with a live grid preview above the checkboxes.
+- **Show (Hidden Achievement) suffix**: Appends a hidden marker to the title when the title itself stays hidden.
+- **Reset Display Settings**: Restores every Display setting to its default.
 
-## StartPage Options
+## Appearance Page
 
-- **Game Summaries Grid**: Controls metadata, cover images, completion borders, headers, row height, max rows, sort mode, and sort direction for the StartPage Game Summaries widget.
-- **Recent Unlocks Grid**: Controls cover images, headers, row height, max rows, sort mode, and sort direction for the StartPage recent unlocks widget.
+- **Appearance presets**: Apply a preset badge color scheme or reset everything back to defaults.
+- **Badge colors**: Configure the rarity badges: **Use Uniform Rarity Badges** keeps one badge shape across tiers, **Use Trophies for Rarity** switches badges to trophy icons, and per-tier color pickers cover rarity, the completed badge, and trophy colors.
+
+An **Advanced** expander holds the advanced theme resources, where individual colors can follow Playnite's theme, use a custom color, or be transparent.
+
+## Overview Page
+
+- **Collection Score Card / Prestige Score Card**: Toggle the score card widgets on the Overview.
+- **Completed Games / Platform / Rarity / Trophy Pie Chart**: Toggle each Overview pie chart.
+- **Show Pie Percentages**: Toggles center percentages for pie charts.
+- **Show Overview Bar Charts**: Toggles the timeline chart panel.
+- **Small Slice Handling**: Controls whether very small pie slices stay exact, are hidden, or are rounded up for readability.
+- Grid options editors for the **Game Summaries** grid, the **Recent Achievements** grid, and the **Selected Game** grid.
+
+## Friends Overview Page
+
+Grid options editors for every friends surface:
+
+- The **Friend Summaries** grid (the friend list).
+- The **Game Summaries** grid for all friends.
+- The **Game Summaries** grid for the selected friend.
+- The friends **recent achievements** grid.
+
+## Friends Achievements Page
+
+This page appears right after Friends Overview when friends features are enabled and configures the View Friends Achievements window.
+It holds grid options editors for every grid in that window:
+
+- The **Friend Summaries** grid (the friends list pane).
+- The **Game Summaries** grid shown when no friend is selected (all friends aggregated).
+- The **Game Summaries** grid for the selected friend.
+- The **Achievements** grid, which adds **Start in category mode** and **Hide category summary row** options.
+- The **Category Grid**.
+
+The window's top summary row follows this page's column and appearance settings (headers, cover images, row height, and game metadata) rather than the View Achievements settings, and switches between an aggregate all-friends row and the selected friend's row when a friend is selected.
+Column layouts for each summary-row state are adjustable through the header right-click menu.
+The summary row's right-click context menu holds the Refresh, Open Game in Library, Manage Achievements, Clear Data, and Exclude actions, the same menu as the View Achievements window's summary row.
+When a friend is selected, the achievements grid offers a **Categories** toggle in its control bar, with a breadcrumb header to navigate back out of a category, and shows **Avatar** and **Friend** columns by default.
+
+## View Achievements Window Page
+
+This page was previously named Library.
+It holds grid options editors for the View Achievements window: the **Game Summaries** grid and the single-game **Achievements** grid.
+
+## StartPage Page
+
+- **Game Scope**: Selects which activity and progress scopes feed the StartPage widgets.
+- Grid options editors for the **Game Summaries** widget, the **Recent Achievements** widget, and the **Friends Recent Achievements** widget.
 - **Pie Charts**: Controls center percentages and small-slice behavior for StartPage pie widgets.
-- **StartPage widgets**: Current widgets include Game Summaries, Recent Unlocks, Completed Games, Achievements by Platform, Achievements by Rarity, Achievements by Trophy, Collection Score, and Prestige Score.
 
-## Desktop Theme Integration
+## Desktop Theme Integration Pages
 
-These switches control whether migrated or modern themes can use each shared control:
+Each shared theme control gets its own page with an enable switch, its options, and a live preview: Achievement DataGrid, Compact List, Compact Unlocked List, Compact Locked List, Progress Bar, Stats, Button, View Item, Pie Chart, and Bar Chart.
+The enable switch controls whether migrated or modern themes can use that control.
+The Achievement DataGrid page also hosts the grid options for the shared theme grid, including its max height and default sort.
 
-- `AchievementCompactListControl`
-- `AchievementDataGridControl`
-- `AchievementCompactUnlockedListControl`
-- `AchievementCompactLockedListControl`
-- `AchievementProgressBarControl`
-- `AchievementStatsControl`
-- `AchievementButtonControl`
-- `AchievementViewItemControl`
-- `AchievementPieChartControl`
-- `AchievementBarChartControl`
+## Theme Migration Pages
+
+The **Theme Migration** group holds the migration and revert pages.
+See [Theme Migration](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Migration) for the full walkthrough.
 
 ## Related Docs
 
