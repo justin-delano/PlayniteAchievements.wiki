@@ -23,6 +23,14 @@ Achievements without a category form the localized Default group at the position
 Drag-reordering categories in this tab overrides that default order on every surface.
 Category groups do not reorder when you re-sort the achievement grid columns.
 
+## Category Images
+
+The category list in this tab lets you set a custom icon and cover image per category.
+For Steam games with the [Use SteamHunters for Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Steam) setting enabled, DLC categories receive default images from the Steam store during refreshes; base-game and update categories fall back to the game's own icon and cover.
+Images you set here always win over those defaults.
+Clearing a custom image reverts to the SteamHunters default when one exists, and the icon/cover preview shows that default as the revert target.
+The fallback order everywhere is: your override, then the DLC default, then the game icon or cover.
+
 ## What Persists Across Cache Clears
 
 - Category labels persist across cache clears.

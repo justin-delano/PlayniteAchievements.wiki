@@ -5,6 +5,7 @@ The Steam tab turns Steam scanning on or off and manages the Steam web authentic
 ## Options
 
 - **Enable this platform**: Turns Steam scanning on or off.
+- **Use SteamHunters for Categories**: When enabled, Steam refreshes use SteamHunters groups to fill official achievement category labels and Base/DLC types, and DLC categories get default images from the Steam store (replaceable per game in Manage Achievements).
 - **Steam auth card**: Shows whether the current Steam session is valid.
 - **Login**: Starts the Steam login flow.
 - **Check**: Verifies the current Steam session.
@@ -16,6 +17,15 @@ The Steam tab turns Steam scanning on or off and manages the Steam web authentic
 2. Run the Steam login flow.
 3. Use **Check** to verify the session.
 4. Run a refresh after the auth card verifies.
+
+## SteamHunters Category Images
+
+When **Use SteamHunters for Categories** is enabled, library refreshes download a default image for each DLC category (categories with a Steam DLC app id from SteamHunters).
+The DLC's Steam store header art fills the category icon slot, and its library portrait art fills the cover slot, falling back to header art when the DLC has no portrait asset.
+Base-game and update categories keep the existing fallback: the game's own icon and cover.
+Downloaded images are cached on disk per game inside the plugin's icon cache; they are skipped if already present and re-downloaded after an image cache clear.
+Friend refreshes never download these images.
+Per-game category image overrides set in [Manage Achievements → Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories) always win over these defaults.
 
 ## Friends
 
