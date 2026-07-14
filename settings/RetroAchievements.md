@@ -12,7 +12,7 @@ The RetroAchievements tab handles account credentials, rarity and points display
 - **Enable archive scanning**: Lets the matcher inspect supported archive formats during RetroAchievements lookup.
 - **Enable disc hashing**: Enables disc-based hashing paths for platforms that need them.
 - **Enable fuzzy name matching**: Makes title fallback more forgiving when RetroAchievements has to match by game name instead of a clean local hash or platform match.
-- **Fetch RetroAchievements subsets**: Pulls subset achievement sets alongside the base set and merges them into the same game entry with distinct categories.
+- **Fetch RetroAchievements subsets**: Pulls subset achievement sets alongside the base set and merges them into the same game entry with distinct categories. Each subset category automatically receives the subset's official RetroAchievements game icon and box art as its default category images (box art falls back to the icon when none exists); the base game category still falls back to the game's own icon and cover.
 - **Automatically assign capstone from win condition**: When enabled, RetroAchievements achievements marked as win conditions are auto-flagged as capstones during refresh. Manual capstones set in Manage Achievements still take precedence.
 - **Hash index max age (days)**: Controls how long the cached hash index can live before the plugin refreshes it.
 - **Rebuild Now**: Deletes the current hash index files so the next refresh rebuilds them cleanly.
