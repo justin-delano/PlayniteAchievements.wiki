@@ -13,7 +13,7 @@ The Categories tab lets you organize achievements inside one game with category 
 - **Apply To Selected**: Applies the chosen label and type selection to the current selection.
 - **Reset Selected**: Clears category data from the selected rows.
 - **Rename Label**: Renames an existing category label across the game.
-- **Category list**: Renames categories, sets category images, and drag-reorders categories into a custom display order.
+- **Category list**: Renames categories, sets category art, and drag-reorders categories into a custom display order.
 
 ## Category Ordering
 
@@ -23,14 +23,15 @@ Achievements without a category form the localized Default group at the position
 Drag-reordering categories in this tab overrides that default order on every surface.
 Category groups do not reorder when you re-sort the achievement grid columns.
 
-## Category Images
+## Category Art
 
-The category list in this tab lets you set a custom icon and cover image per category.
-For Steam games with the [Use SteamHunters for Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Steam) setting enabled, DLC categories receive default images from the Steam store during refreshes; base-game and update categories fall back to the game's own icon and cover.
-RetroAchievements games work the same way: the base game category receives the game's official RetroAchievements icon and box art as defaults, and with subset fetching enabled each subset category receives the subset's official icon and box art (the icon is reused when no box art exists).
-Images you set here always win over those defaults.
-Clearing a custom image reverts to the provider default when one exists, and the icon/cover preview shows that default as the revert target.
-The fallback order everywhere is: your override, then the provider default, then the game icon or cover.
+Each category has a single **Category Art** slot in the category list, with a preview, a URL or file path box, a browse button, drag-and-drop support, and a clear button.
+For Steam games with the [Use SteamHunters for Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Steam) setting enabled, DLC categories receive default wide banner art from the Steam store during refreshes.
+RetroAchievements games receive default art from RetroAchievements icons: the base game category receives the base set's official icon, and with subset fetching enabled each subset category receives the subset's official icon.
+Art you set here always wins over those provider defaults.
+Clearing custom art reverts to the provider default when one exists, and the preview shows that default as the revert target.
+Categories without any art fall back to the game's cover or icon; the per-grid display option **Fall back to game covers instead of game icons for categories without art** chooses which (see [Display settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Display)).
+The fallback order everywhere is: your override, then the provider default, then the game cover or icon per that display option.
 
 ## What Persists Across Cache Clears
 
@@ -54,3 +55,5 @@ The fallback order everywhere is: your override, then the provider default, then
 
 - Categories are per-game, not global taxonomies for your whole library.
 - Bulk edits are safer if you filter first instead of selecting from the full list blindly.
+- Custom category icon and cover images set before the single Category Art slot existed are not carried over; re-set Category Art here for those categories.
+- Category art from `.PA.ZIP` files exported before the Category Art change is not restored on import.

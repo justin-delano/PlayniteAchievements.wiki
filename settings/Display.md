@@ -12,7 +12,7 @@ Most pages configure their grids through the same repeated options block.
 Each surface (each grid) gets its own copy, so a setting like row height on the Overview does not affect the StartPage.
 Depending on the surface, the block offers:
 
-- **Use cover images instead of icons**: Uses Playnite cover art where the grid supports it.
+- **Use cover images instead of icons**: Uses Playnite cover art where the grid supports it. For category summaries the option is labeled **Fall back to game covers instead of game icons for categories without art** and only selects the fallback image for categories without any category art; category art always displays when a category has one (see [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories)).
 - **Show Rarity Glow on Unlocked Icons**: Adds rarity-based glow to unlocked achievement icons.
 - **Color Names by Rarity**: Tints achievement names with their rarity color.
 - **Game metadata**: Shows the Platform, Playtime, and Region line under game names in Game Summaries grids.

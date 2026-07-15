@@ -26,8 +26,9 @@ The Overview tab is the status page for one game. It shows the active provider, 
 ## Custom Data Files
 
 - `.PA` export is link-only. It stores references and text custom data but omits local image files.
-- `.PA.ZIP` export includes the custom data plus local image packages for icon overrides.
+- `.PA.ZIP` export includes the custom data plus local image packages for icon overrides and category art.
 - Import applies the file to the current game.
+- Category art from `.PA.ZIP` files exported before the single Category Art slot existed is not imported; re-set it in [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories).
 - Bulk-refresh exclusions and summary exclusions are never exported and are never changed by import.
 
 ## Related Docs

@@ -310,6 +310,7 @@ These are the fields most themes use:
 | `Hidden` | `bool` | Raw hidden flag. |
 | `CategoryType` | `string` | Canonical category type value(s), for example `Base`, `DLC`, or `Collectable`. Multiple values are pipe-delimited in the raw field. |
 | `Category` | `string` | Freeform category label. |
+| `CategoryArtPath` | `string` | Full path to the category's art image, or `null` when the category has no custom or provider art. |
 | `Percent` | `double?` | Global unlock percent, normalized to `0-100`. |
 | `HasRarityPercent` | `bool` | `true` when a real rarity percentage exists. |
 | `Rarity` | `RarityTier` | Computed rarity tier. |
@@ -323,6 +324,11 @@ These are the fields most themes use:
 | `ProviderKey` | `string` | Effective provider key used on theme-facing lists. Exophase-managed platform data resolves to the platform key. |
 | `Game` | `Game` | Parent Playnite game. Mainly useful on all-game lists. |
 | `Game.Name` | `string` | Game title for all-game lists. |
+
+`CategoryArtPath` notes:
+
+- `CategoryArtPath` replaces the former `CategoryIconPath` and `CategoryCoverPath` properties, which no longer exist; themes that bound either must rebind to `CategoryArtPath`.
+- When it is `null`, plugin surfaces fall back to the game cover or icon per the grid's fallback setting for categories without art.
 
 `CategoryType` notes:
 
