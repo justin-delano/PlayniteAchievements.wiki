@@ -39,6 +39,8 @@ The Friends table lists every Steam friend, whether active or ignored, and lets 
 
 The Full Library scope only affects the Recent and Full friend refresh scopes; the Shared, Installed, and Selected Game scopes always use shared games regardless of the toggle. You can also toggle Full/Shared Library from the right-click menu on a friend in the Friends Overview.
 
+Scanning unowned friend games also requires the Friends tab's **Include unowned games in refresh** checkbox (off by default). While it is off, the Full refresh scope is hidden everywhere, right-click friend refreshes are clamped to shared games, and scheduled friend refreshes never scan unowned games.
+
 ## Related Docs
 
 - [Manual settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual)

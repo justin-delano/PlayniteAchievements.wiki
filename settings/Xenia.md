@@ -35,5 +35,7 @@ You will know you are in the correct folder if there is a file named exactly `Ac
 ## Gotchas
 
 - The plugin only tracks achievement progress that Xenia locally writes to the profile's `.gpd` files. 
+- Games added through the EmuLibrary add-on can be refreshed while uninstalled: the plugin decodes the game's EmuLibrary id to locate its source files (for example on the original drive or network share) when it needs the title ID.
+- A refresh that cannot locate a game's data leaves previously fetched achievements in place instead of clearing them.
 - You MUST point the plugin at the exact inner account directory, not just the root `xenia.exe` folder! Otherwise, it will complain "Not a valid Xenia account path - No Account file".
 - Exophase metadata requires [Exophase settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase) to be authenticated.

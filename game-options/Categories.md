@@ -13,7 +13,7 @@ The Categories tab lets you organize achievements inside one game with category 
 - **Apply To Selected**: Applies the chosen label and type selection to the current selection.
 - **Reset Selected**: Clears category data from the selected rows.
 - **Rename Label**: Renames an existing category label across the game.
-- **Category list**: Renames categories, sets category art, and drag-reorders categories into a custom display order.
+- **Category list**: Renames categories, sets category art, and drag-reorders categories into a custom display order. Its **Reset** button opens a dropdown with three selective actions — **Order**, **Name**, and **Category Art** — each clearing only that aspect of your category customizations, and each enabled only when that aspect actually has custom data.
 
 ## Category Ordering
 
@@ -22,6 +22,7 @@ By default, categories appear in the order they first appear in the game's achie
 Achievements without a category form the localized Default group at the position of the first uncategorized achievement.
 Drag-reordering categories in this tab overrides that default order on every surface.
 Category groups do not reorder when you re-sort the achievement grid columns.
+In category-grouped views, the category list's name column is headed **Category**, and clicking its column headers cycles ascending, descending, and back to the default category order.
 
 ## Category Art
 

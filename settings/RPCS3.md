@@ -25,6 +25,8 @@ The RPCS3 tab points the plugin at the RPCS3 installation so it can derive the t
 
 - The tab expects the executable path, not just the install folder.
 - If RPCS3 is moved after setup, update the path here before troubleshooting anything else.
+- Games added through the EmuLibrary add-on can be refreshed while uninstalled: the plugin decodes the game's EmuLibrary id to locate its source files (for example on the original drive or network share).
+- A refresh that cannot locate a game's trophy data leaves previously fetched achievements in place instead of clearing them.
 - Exophase metadata requires [Exophase settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase) to be authenticated.
 
 

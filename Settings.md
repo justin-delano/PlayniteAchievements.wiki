@@ -38,6 +38,7 @@ Apple, Google Play, and Ubisoft do not have standalone settings pages. Configure
 ## Friends
 
 The Friends tab manages friend achievement tracking across providers.
+Its **Include unowned games in refresh** checkbox (off by default) controls whether friend refreshes may scan games you do not own: when off, the Full friend refresh scope is hidden everywhere and every friend refresh only covers games in your library.
 Per-friend options for Steam are described on the [Steam](https://github.com/justin-delano/PlayniteAchievements/wiki/Steam) page.
 
 ## Display

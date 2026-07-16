@@ -53,6 +53,7 @@ An **Advanced** expander holds the icon-cache and hidden-achievement options:
 
 - **Appearance presets**: Apply a preset badge color scheme or reset everything back to defaults.
 - **Badge colors**: Configure the rarity badges: **Use Uniform Rarity Badges** keeps one badge shape across tiers, **Use Trophies for Rarity** switches badges to trophy icons, and per-tier color pickers cover rarity, the completed badge, and trophy colors.
+- **Round Rarity Percentages**: Shows every rarity percentage rounded to the nearest whole percent, with values under 1% displayed as `<1%`. This is display-only and off by default; stored percent values are unaffected.
 
 An **Advanced** expander holds the advanced theme resources, where individual colors can follow Playnite's theme, use a custom color, or be transparent.
 

@@ -12,6 +12,7 @@ It uses a page list on the left with six pages: General, Sync & Updates, Notific
 
 - **Enable Background Periodic Updates**: Lets the plugin refresh in the background on a schedule.
 - **Hours Between Updates**: Sets the interval used by background periodic updates.
+- **Enable Background Friends Refreshes (Recent)**: Runs a Recent friends refresh in the background on its own schedule. This is off by default, with its own **Hours Between Updates** interval (default 24) on the same row.
 - **Poll achievements while a game is running**: Refreshes the running game on a timer so unlocks show up while you play. This is on by default for fresh installs.
 - **Poll interval (seconds)**: Sets how often in-game polling runs.
 - **Also refresh friends who own the running game**: Lets in-game polling refresh friend data too. This is off by default.
@@ -42,7 +43,8 @@ An **Advanced** expander holds the less common refresh options:
 
 - **Enable achievement hotkeys**: Master switch for the plugin's keyboard shortcuts.
 - **Enable global hotkeys**: Lets the shortcuts work even when Playnite is not focused.
-- **Shortcut rows**: Bind and reset shortcuts for View Achievements, Manage Achievements, and the Achievements Overview.
+- **Shortcut rows**: Bind and reset shortcuts for View Achievements, Manage Achievements, the Achievements Overview, and opening the plugin settings (default `Ctrl+Alt+P`).
+- **Category grouping shortcut**: Flips category mode on and off (default `C`). It fires window-wide while the active window shows an achievement grid whose category toggle is available.
 
 ## Tagging Page
 

@@ -4,7 +4,7 @@ Custom Refresh is the one-off refresh builder. Use it when the built-in quick co
 
 ## What You Can Control
 
-- **Presets**: Load, save, save-as, and delete named refresh presets.
+- **Presets**: Load, save, save-as, and delete named refresh presets. Selecting a preset applies it immediately; **Load** stays available as an explicit way to re-apply the selected preset after tweaking individual options.
 - **Platforms**: Pick exactly which enabled providers should participate. The dialog shows whether each provider is ready, disabled, or not authenticated.
 - **Game Scope**: Choose from All games, Installed, Favorites, Recent, Library selected, Missing, or Explicit only.
 - **Recent limit override**: Replace the normal recent-game limit just for this run.
@@ -33,4 +33,5 @@ Custom Refresh is the one-off refresh builder. Use it when the built-in quick co
 - Apple, Google Play, and Ubisoft are managed through Exophase, so they do not appear as separate platform choices here.
 - Include unplayed override changes playtime-filtered scope selection. It does not change games you add explicitly.
 - Scoped runs follow the General setting for hidden Playnite games. Explicit includes and Library selected targets can still refresh hidden games, and there is no per-run hidden-game override.
+- Friend refreshes have their own scope picker (Recent, Full, Shared, Installed, Selected Game). The Full scope only appears when **Include unowned games in refresh** is enabled in the Friends settings tab; with it off, every friend refresh is limited to games in your library.
 - If the dialog says no providers or no games match, fix the targeting instead of retrying the same request.

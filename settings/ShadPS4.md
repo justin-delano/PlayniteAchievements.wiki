@@ -32,6 +32,8 @@ The ShadPS4 tab enables ShadPS4 trophy scanning and lets you provide one ShadPS4
 - You do not need to choose between old and new folder types manually.
 - The plugin supports both the old `user/game_data` format and the newer AppData-based trophy format from one root input.
 - If the status card is red, fix the folder/layout first. Refreshing will not repair a bad path or missing trophy files.
+- Games added through the EmuLibrary add-on can be refreshed while uninstalled: the plugin decodes the game's EmuLibrary id to locate its source files (for example on the original drive or network share).
+- A refresh that cannot locate a game's trophy data leaves previously fetched achievements in place instead of clearing them.
 - Exophase metadata requires [Exophase settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase) to be authenticated.
 
 
