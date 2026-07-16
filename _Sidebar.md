@@ -14,6 +14,7 @@
 - [Settings Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Settings)
 - [General](https://github.com/justin-delano/PlayniteAchievements/wiki/General)
 - [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display)
+- [Theme Migration](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Migration)
 - [Steam](https://github.com/justin-delano/PlayniteAchievements/wiki/Steam)
 - [Epic](https://github.com/justin-delano/PlayniteAchievements/wiki/Epic)
 - [GOG](https://github.com/justin-delano/PlayniteAchievements/wiki/GOG)
@@ -28,7 +29,6 @@
 - [Manual](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual)
 - [Exophase](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase)
 - [HoYoverse](https://github.com/justin-delano/PlayniteAchievements/wiki/Hoyoverse)
-- [Theme Migration](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Migration)
 
 ## Manage Achievements
 

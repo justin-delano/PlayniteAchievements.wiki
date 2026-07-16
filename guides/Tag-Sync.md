@@ -15,12 +15,12 @@ You can turn each one on or off and rename it.
 
 ## Quick Setup
 
-1. Open [General settings](https://github.com/justin-delano/PlayniteAchievements/wiki/General).
+1. Open the Tagging page in [General settings](https://github.com/justin-delano/PlayniteAchievements/wiki/General).
 2. Turn on **Enable Tag Sync**.
-3. Keep the tag rows you want.
-4. Rename any tag names if you do not want the defaults.
-5. Turn on **Set Playnite completion status** if you also want completed games to use Playnite's normal `Completed` status.
-6. Click **Apply and Sync** if you changed tag names or enabled or disabled individual tag rows.
+3. Open the **Advanced** expander and keep the tag rows you want.
+4. Rename any tag names there if you do not want the defaults.
+5. Turn on **Set Completion Status for Completed Games** if you also want completed games to get a Playnite completion status. A **Completion Status** picker appears under the checkbox so you can choose any of your Playnite completion statuses; leaving it on **Default** uses the status named `Completed`.
+6. Click **Apply & Sync** if you changed tag names or enabled or disabled individual tag rows.
 
 ## What Updates On Its Own
 
@@ -32,7 +32,7 @@ You can turn each one on or off and rename it.
 
 ## Buttons
 
-- **Apply and Sync**: Saves any pending tag name edits, re-tags the library, and cleans up old managed tag names.
+- **Apply & Sync**: Saves any pending tag name edits, re-tags the library, and cleans up old managed tag names.
 - **Remove All Tags**: Removes the plugin's managed tags from all games right now.
 
 ## Good To Know

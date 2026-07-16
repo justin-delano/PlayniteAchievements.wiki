@@ -1,25 +1,63 @@
 ## What This Tab Does
 
-The General tab controls plugin-wide behavior: language, refresh defaults, notifications, tag sync, and maintenance utilities.
+The General tab controls plugin-wide behavior: language, refresh defaults, notifications, hotkeys, tag sync, and maintenance utilities.
+It uses a page list on the left with six pages: General, Sync & Updates, Notifications, Hotkeys, Tagging, and Maintenance.
 
-## Options
+## General Page
 
-- **Achievement Language**: Sets the language requested from providers that support localized achievement text. Providers fall back when that language is not available.
+- **Quick links**: Buttons that jump straight to the Display tab, the Platforms tab, and the Theme Migration page.
+- **Language**: Sets the language requested from providers that support localized achievement text. Providers fall back when that language is not available.
+
+## Sync & Updates Page
+
 - **Enable Background Periodic Updates**: Lets the plugin refresh in the background on a schedule.
 - **Hours Between Updates**: Sets the interval used by background periodic updates.
+- **Poll achievements while a game is running**: Refreshes the running game on a timer so unlocks show up while you play. This is on by default for fresh installs.
+- **Poll interval (seconds)**: Sets how often in-game polling runs.
+- **Also refresh friends who own the running game**: Lets in-game polling refresh friend data too. This is off by default.
+- **Friend refresh every N polls**: Runs the friend portion only on every Nth poll.
+- **Friends per refresh (0 = all)**: Caps how many friends each friend-refresh pass touches.
+- **Default Overview Refresh Mode**: Sets which refresh mode the Overview's refresh button uses (Recent, Full, Installed, Favorites, or Missing).
+- **Recent games to refresh**: Controls how many games the Recent refresh mode targets.
+
+An **Advanced** expander holds the less common refresh options:
+
 - **Include hidden games in bulk refreshes**: Controls whether bulk refreshes include games marked hidden in Playnite. Explicit user-targeted refreshes still include hidden games.
-- **Recent Refresh count**: Controls how many games the Recent refresh mode targets.
 - **Include unplayed games**: Lets refresh targeting include games with `0` playtime. Turn it off if you want playtime-filtered scopes to skip games you have not launched yet.
 - **Enable parallel platform refresh**: Runs providers in parallel. Turn it off if you want deterministic sequential refresh order.
+
+## Notifications Page
+
 - **Enable Plugin Notifications**: Master switch for plugin toasts.
 - **Show Toast for Periodic Updates**: Shows a completion toast for background updates.
 - **Show Toast for Refresh Completion/Failure**: Shows a toast when refresh or rebuild work finishes or fails.
+- **Show achievement unlock toasts**: Shows a toast when you unlock an achievement.
+- **Show friend unlock toasts**: Shows a toast when a tracked friend unlocks an achievement. This is on by default for fresh installs.
+- **Toast preview**: A live mockup of the toast, with buttons that fire example toasts for each rarity tier, a completion, and a friend unlock.
+- **Toast duration (seconds)** / **Toasts per wave** / **Toast position**: Control how long toasts stay up, how many show at once, and which screen corner they use.
+- **Appearance checkboxes**: Choose which parts the toast shows: header, achievement name, description, game name, category, rarity badge, rarity percent, rarity glow, and rarity-colored name.
+- **Save a screenshot when you unlock an achievement**: Captures a screenshot on unlock and saves it to the chosen directory.
+
+## Hotkeys Page
+
+- **Enable achievement hotkeys**: Master switch for the plugin's keyboard shortcuts.
+- **Enable global hotkeys**: Lets the shortcuts work even when Playnite is not focused.
+- **Shortcut rows**: Bind and reset shortcuts for View Achievements, Manage Achievements, and the Achievements Overview.
+
+## Tagging Page
+
 - **Enable Tag Sync**: Turns on Playnite tag integration for achievement state.
-- **Tag Configuration**: Lets you enable and rename the built-in tags for Has Achievements, In Progress, Completed, No Achievements, Customized, Not Customized, Excluded, and Excluded from Summaries.
 - **Set Completion Status for Completed Games**: Lets tag sync also drive Playnite's completion status for completed games.
-- **Apply and Sync**: Saves tag changes and runs a tag sync immediately.
+- **Completion Status**: Picks which of your Playnite completion statuses completed games get. It appears only while the checkbox above is on. **Default** uses the status named `Completed`. Changing the selection re-syncs completion statuses right away.
+- **Apply & Sync**: Saves tag changes and runs a tag sync immediately.
 - **Remove All Tags**: Removes the plugin's tags from games.
+
+An **Advanced** expander holds the per-tag configuration grid, where you enable and rename the built-in tags for Has Achievements, In Progress, Completed, No Achievements, Customized, Not Customized, Excluded, and Excluded from Summaries.
+
+## Maintenance Page
+
 - **Clear Cache**: Deletes cached achievement data so the next refresh rebuilds it from providers.
+- **Clear unowned friend data**: Deletes cached friend data for games you do not own.
 - **Clear All Icon Cache**: Deletes all cached achievement icons without wiping the achievement database.
 - **Clear Compressed Icon Cache**: Clears the optimized `128px` icon cache only.
 - **Clear Full-Resolution Icon Cache**: Clears only the original-size icon cache used when full-resolution icon preservation is enabled.
@@ -30,11 +68,11 @@ The General tab controls plugin-wide behavior: language, refresh defaults, notif
 
 ## Common Setup Flow
 
-1. Pick your achievement language first.
-2. Decide whether you want background updates, recent refresh targeting, hidden-game inclusion for bulk refreshes, unplayed-game inclusion, and parallel provider refresh.
+1. Pick your achievement language first on the General page.
+2. On Sync & Updates, decide whether you want background updates, in-game polling, recent refresh targeting, and the advanced refresh options.
 3. Leave notifications on while you are getting set up.
 4. Enable tag sync only after you are happy with the tag names you want in Playnite.
-5. Use the maintenance tools only when you are fixing stale data, stale icons, or gathering files for troubleshooting.
+5. Use the Maintenance page only when you are fixing stale data, stale icons, or gathering files for troubleshooting.
 
 ## Related Docs
 

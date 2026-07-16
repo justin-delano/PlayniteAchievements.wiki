@@ -6,7 +6,7 @@ Move your data and theme setup to the new version with the least manual work.
 
 1. Install the current release of Playnite Achievements.
 2. Open [Manual settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual) and import legacy manual links first if you used manual tracking before.
-3. Open [Theme Migration](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Migration) and run the least invasive migration mode that gets you moving.
+3. Open [Theme Migration](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Migration) from the Display settings tab and run the least invasive migration mode that gets you moving.
 4. Restart Playnite.
 5. Run refreshes and spot-check a few games in [Manage Achievements](https://github.com/justin-delano/PlayniteAchievements/wiki/Manage-Achievements).
 

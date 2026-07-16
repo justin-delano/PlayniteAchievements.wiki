@@ -1,11 +1,22 @@
 Use this page to find the setting you need quickly.
 
-## Core
+The settings window has four top tabs: **General**, **Platforms**, **Friends**, and **Display**.
+The General, Platforms, and Display tabs use a page list on the left; select a page to see its settings on the right.
 
-- [General](https://github.com/justin-delano/PlayniteAchievements/wiki/General)
-- [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display)
+## General
 
-## Providers
+The [General](https://github.com/justin-delano/PlayniteAchievements/wiki/General) tab has six pages:
+
+- **General**: plugin description, quick links, and language.
+- **Sync & Updates**: background updates, in-game polling, and refresh defaults.
+- **Notifications**: toasts, toast appearance, and unlock screenshots.
+- **Hotkeys**: keyboard shortcuts for the plugin windows.
+- **Tagging**: Playnite tag sync.
+- **Maintenance**: cache clearing and troubleshooting utilities.
+
+## Platforms
+
+The Platforms tab has one searchable page per provider:
 
 - [Steam](https://github.com/justin-delano/PlayniteAchievements/wiki/Steam)
 - [Epic](https://github.com/justin-delano/PlayniteAchievements/wiki/Epic)
@@ -23,6 +34,19 @@ Use this page to find the setting you need quickly.
 - [HoYoverse](https://github.com/justin-delano/PlayniteAchievements/wiki/Hoyoverse)
 
 Apple, Google Play, and Ubisoft do not have standalone settings pages. Configure them through [Exophase](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase).
+
+## Friends
+
+The Friends tab manages friend achievement tracking across providers.
+Per-friend options for Steam are described on the [Steam](https://github.com/justin-delano/PlayniteAchievements/wiki/Steam) page.
+
+## Display
+
+The [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display) tab has a searchable page list covering every plugin surface:
+
+- **General**, **Appearance**, **Overview**, **Friends Overview**, **Friends Achievements** (shown when friends features are enabled), **View Achievements Window**, and **StartPage** pages.
+- A **Desktop Theme Integration** group with one page per shared theme control.
+- A **Theme Migration** group with the [Theme Migration](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Migration) and revert pages.
 
 ## Migration
 

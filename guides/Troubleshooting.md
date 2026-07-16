@@ -1,22 +1,22 @@
 ## I authenticated a provider, but I still do not see data
 
-- Make sure the provider is enabled on its settings tab.
+- Make sure the provider is enabled on its page in the Platforms settings tab.
 - Run a refresh that actually targets the games you expect.
 - Check whether the game was excluded from tracking or excluded from summaries in [Manage Achievements -> Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Overrides).
-- For provider-specific issues, re-check the relevant tab under [Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Settings).
+- For provider-specific issues, re-check the relevant Platforms page under [Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Settings).
 
 ## My data looks stale or obviously wrong
 
 - Clear the affected game's cache from [Manage Achievements -> Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview).
-- Use **Clear Cache** from [General settings](https://github.com/justin-delano/PlayniteAchievements/wiki/General) if the problem is library-wide.
-- Use the icon cache clear buttons from [General settings](https://github.com/justin-delano/PlayniteAchievements/wiki/General) if the issue is icon-only.
+- Use **Clear Cache** from the Maintenance page in [General settings](https://github.com/justin-delano/PlayniteAchievements/wiki/General) if the problem is library-wide.
+- Use the icon cache clear buttons from the same Maintenance page if the issue is icon-only.
 - For RetroAchievements matching problems, rebuild the hash index from [RetroAchievements settings](https://github.com/justin-delano/PlayniteAchievements/wiki/RetroAchievements).
 
 ## Theme migration finished, but the theme still looks wrong
 
 - Restart Playnite first.
 - If the result is close but not right, try a different migration mode instead of layering manual edits on top immediately.
-- If the result is worse, use the revert option in [Theme Migration settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Migration).
+- If the result is worse, use the revert page described in [Theme Migration settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Migration).
 - For binding-level problems, use the [theme bindings docs](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Bindings).
 
 ## Legacy manual import skipped some entries
@@ -33,6 +33,6 @@
 ## What makes a good bug report?
 
 - Say which provider or workflow is failing.
-- Include the exact settings tab or Manage Achievements tab involved.
-- Pull logs from the extension data folder using **Open Folder** in [General settings](https://github.com/justin-delano/PlayniteAchievements/wiki/General).
-- If the issue looks database-related, export CSV from the same tab.
+- Include the exact settings page or Manage Achievements tab involved.
+- Pull logs from the extension data folder using **Open Folder** on the Maintenance page in [General settings](https://github.com/justin-delano/PlayniteAchievements/wiki/General).
+- If the issue looks database-related, export CSV from the same page.

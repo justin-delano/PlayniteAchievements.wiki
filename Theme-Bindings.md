@@ -24,7 +24,7 @@ Current modern controls:
 - `AchievementPieChartControl`
 - `AchievementBarChartControl`
 
-You can enable or disable these controls from [Display settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Display).
+You can enable or disable each control from its Desktop Theme Integration page in [Display settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Display).
 
 ## Toast Overrides
 

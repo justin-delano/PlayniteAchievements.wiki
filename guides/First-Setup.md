@@ -4,8 +4,8 @@ Use this once after install.
 
 1. Install the latest `.pext` from [Releases](https://github.com/justin-delano/PlayniteAchievements/releases/latest).
 2. Open `Settings -> Extensions -> Playnite Achievements`.
-3. In [General settings](https://github.com/justin-delano/PlayniteAchievements/wiki/General), pick your language and refresh defaults.
-4. Turn on the providers you actually use in [Settings tabs](https://github.com/justin-delano/PlayniteAchievements/wiki/Settings). Apple, Google Play, and Ubisoft are configured through [Exophase settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase).
+3. In [General settings](https://github.com/justin-delano/PlayniteAchievements/wiki/General), pick your language on the General page and refresh defaults on the Sync & Updates page.
+4. Turn on the providers you actually use in the [Platforms settings tab](https://github.com/justin-delano/PlayniteAchievements/wiki/Settings). Apple, Google Play, and Ubisoft are configured through [Exophase settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase).
 5. Open the achievements Overview and run your first refresh. On desktop, use the Overview or top-panel entry. In fullscreen mode, use the main menu item called **Achievements Overview**.
 6. Come back to [Display settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Display) or [Tag Sync](https://github.com/justin-delano/PlayniteAchievements/wiki/Tag-Sync) after data exists.
 
