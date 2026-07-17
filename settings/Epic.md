@@ -1,20 +1,20 @@
 ## What This Tab Does
 
-The Epic tab manages Epic authentication and exposes both the normal embedded login flow and the alternative code-based login flow.
+The Epic tab manages Epic authentication and exposes both the normal embedded sign-in flow and the alternative code-based sign-in flow.
 
 ## Options
 
 - **Enable this platform**: Turns Epic scanning on or off.
 - **Epic auth card**: Shows whether the current Epic session is valid.
-- **Login**: Starts the normal embedded Epic login flow.
-- **Alternative Login**: Opens the browser-based fallback flow and asks for the returned `authorizationCode`.
-- **Clear**: Clears the stored Epic session and tokens.
+- **Sign in**: Starts the normal embedded Epic sign-in flow.
+- **Alternative Sign-In**: Opens the browser-based fallback flow, has you sign in to Epic in your default browser, and asks you to paste the `authorizationCode` value from the page.
+- **Sign out**: Clears the stored Epic session and tokens.
 
 ## Common Setup Flow
 
 1. Enable the provider.
-2. Try the normal **Login** flow first.
-3. If the embedded browser flow fails, use **Alternative Login** and paste the returned code.
+2. Try the normal **Sign in** flow first.
+3. If the embedded browser flow fails, use **Alternative Sign-In** and paste the returned code.
 4. Verify the status card, then run a refresh.
 
 ## Related Docs
@@ -24,7 +24,7 @@ The Epic tab manages Epic authentication and exposes both the normal embedded lo
 
 ## Gotchas
 
-- If the embedded login window does not behave, use the alternative flow instead of trying to force the normal one.
+- If the embedded sign-in window does not behave, use the alternative flow instead of trying to force the normal one.
 - Clearing the Epic session is the fastest way to reset a bad token state.
 
 

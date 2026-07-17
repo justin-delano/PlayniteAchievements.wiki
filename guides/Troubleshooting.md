@@ -10,7 +10,7 @@
 - Clear the affected game's cache from [Manage Achievements -> Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview).
 - Use **Clear Cache** from the Maintenance page in [General settings](https://github.com/justin-delano/PlayniteAchievements/wiki/General) if the problem is library-wide.
 - Use the icon cache clear buttons from the same Maintenance page if the issue is icon-only.
-- For RetroAchievements matching problems, rebuild the hash index from [RetroAchievements settings](https://github.com/justin-delano/PlayniteAchievements/wiki/RetroAchievements).
+- For RetroAchievements matching problems, rebuild the file scan cache from [RetroAchievements settings](https://github.com/justin-delano/PlayniteAchievements/wiki/RetroAchievements).
 
 ## Theme migration finished, but the theme still looks wrong
 

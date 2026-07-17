@@ -15,7 +15,7 @@ You can turn each one on or off and rename it.
 
 ## Quick Setup
 
-1. Open the Tagging page in [General settings](https://github.com/justin-delano/PlayniteAchievements/wiki/General).
+1. Open the Tag Sync page in [General settings](https://github.com/justin-delano/PlayniteAchievements/wiki/General).
 2. Turn on **Enable Tag Sync**.
 3. Open the **Advanced** expander and keep the tag rows you want.
 4. Rename any tag names there if you do not want the defaults.

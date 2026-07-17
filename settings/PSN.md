@@ -1,16 +1,16 @@
 ## What This Tab Does
 
-The PSN tab handles the NPSSO-based PlayStation login flow and lets you verify or clear the current authentication state.
+The PSN tab handles the NPSSO-based PlayStation sign-in flow and lets you verify or clear the current authentication state.
 
 ## Options
 
 - **Enable this platform**: Turns PSN scanning on or off.
-- **NPSSO instructions**: Walks you through logging into PlayStation in a browser and pulling the `npsso` cookie from Sony's cookie endpoint.
+- **NPSSO instructions**: Walks you through signing in to PlayStation in a browser and pulling the `npsso` cookie from Sony's cookie endpoint. The endpoint page shows `{"npsso":"xxx"}`; copy only the `xxx` part.
 - **NPSSO field**: Stores the cookie value the plugin uses for PSN authentication.
 - **PSN auth card**: Shows whether the current token/session is valid.
 - **Check**: Verifies the current PSN state.
-- **Login**: Re-runs the PSN flow from the tab.
-- **Clear**: Clears the stored PSN authentication state.
+- **Sign in**: Re-runs the PSN flow from the tab.
+- **Sign out**: Clears the stored PSN authentication state.
 
 ## Common Setup Flow
 

@@ -7,7 +7,7 @@ The Achievement Order tab replaces provider order with your own custom per-game 
 - **Achievement list**: Shows the order that will be used for the game.
 - **Drag and drop**: Moves achievement rows to a new position.
 - **Multi-select**: Supports Shift and Ctrl selection before moving rows.
-- **Reset Order**: Removes the custom order and returns the game to provider order.
+- **Reset**: Removes the custom order and returns the game to provider order.
 
 ## What Persists Across Cache Clears
 

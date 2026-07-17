@@ -7,14 +7,14 @@ The Steam tab turns Steam scanning on or off and manages the Steam web authentic
 - **Enable this platform**: Turns Steam scanning on or off.
 - **Use SteamHunters for Categories**: When enabled, Steam refreshes use SteamHunters groups to fill official achievement category labels and Base/DLC types, and DLC categories get default category art from the Steam store (replaceable per game in Manage Achievements).
 - **Steam auth card**: Shows whether the current Steam session is valid.
-- **Login**: Starts the Steam login flow.
+- **Sign in**: Starts the Steam sign-in flow.
 - **Check**: Verifies the current Steam session.
-- **Clear**: Clears the stored Steam session data.
+- **Sign out**: Clears the stored Steam session data.
 
 ## Common Setup Flow
 
 1. Enable the platform.
-2. Run the Steam login flow.
+2. Click **Sign in** and finish the Steam sign-in flow.
 3. Use **Check** to verify the session.
 4. Run a refresh after the auth card verifies.
 
@@ -50,4 +50,4 @@ Scanning unowned friend games also requires the Friends tab's **Include unowned 
 ## Gotchas
 
 - Steam manual tracking and Steam refreshes both depend on the Steam session being valid.
-- If Steam starts returning private, unavailable, or logged-out achievement pages, clear the session and log in again.
+- If Steam starts returning private, unavailable, or signed-out achievement pages, sign out and sign in again.

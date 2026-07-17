@@ -6,7 +6,7 @@ The Manual tab controls the manual provider itself, the override that lets manua
 
 - **Enable this platform**: Turns the manual provider on or off.
 - **Enable Manual Tracking Override**: Lets manual tracking take over even when a game already has an official provider.
-- **Require Exophase Authentication**: Controls whether Exophase manual linking requires a logged-in Exophase session. When enabled, localized text is possible. When disabled, new Exophase manual links can work without authentication, but localization is not guaranteed.
+- **Require Exophase Authentication**: Controls whether Exophase manual linking uses your Exophase sign-in. When enabled, localized achievement text is possible. When disabled, no sign-in is needed, but text may be English only.
 - **Legacy folder**: Stores the folder used for legacy manual-link import.
 - **Browse**: Picks the legacy import folder.
 - **Import Legacy Manual Links**: Runs the add-only importer and shows a summary of what was imported or skipped.

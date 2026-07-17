@@ -14,8 +14,8 @@ The RetroAchievements tab handles account credentials, rarity and points display
 - **Enable fuzzy name matching**: Makes title fallback more forgiving when RetroAchievements has to match by game name instead of a clean local hash or platform match.
 - **Fetch RetroAchievements subsets**: Pulls subset achievement sets alongside the base set and merges them into the same game entry with distinct categories. Each subset category automatically receives the subset's official RetroAchievements game icon as its default category art. The base game category receives the base set's official RetroAchievements icon the same way for every scanned game, regardless of this setting. Per-game Category Art set in Manage Achievements wins over these defaults.
 - **Automatically assign capstone from win condition**: When enabled, RetroAchievements achievements marked as win conditions are auto-flagged as capstones during refresh. Manual capstones set in Manage Achievements still take precedence.
-- **Hash index max age (days)**: Controls how long the cached hash index can live before the plugin refreshes it.
-- **Rebuild Now**: Deletes the current hash index files so the next refresh rebuilds them cleanly.
+- **File Scan Cache Max Age (days)**: Controls how long the cached file scan cache (hash index) can live before the plugin refreshes it.
+- **Rebuild File Scan Cache**: Its button deletes the current file scan cache files so the next refresh rebuilds them cleanly.
 
 ## Common Setup Flow
 
@@ -36,5 +36,5 @@ The RetroAchievements tab handles account credentials, rarity and points display
 - Changing rarity mode or points mode changes how RetroAchievements data is presented, but cached games still need a refresh to reflect the new choice everywhere.
 - Changing automatic capstone assignment also requires a refresh before existing cached RetroAchievements games reflect the new behavior.
 - Fuzzy name matching only helps when the plugin falls back to title-based matching. It is not a replacement for a good ROM/disc match.
-- Rebuilding the hash index is usually a good first step when matching looks stale or obviously wrong.
+- Rebuilding the file scan cache is usually a good first step when matching looks stale or obviously wrong.
 - If one game still will not match correctly, use the per-game RetroAchievements Game ID override from [Manage Achievements -> Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Overrides).

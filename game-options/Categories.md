@@ -10,7 +10,7 @@ The Categories tab lets you organize achievements inside one game with category 
 - **Select All / Deselect All**: Bulk-selects rows.
 - **Reset**: Clears custom category overrides for the game.
 - **Bulk edit**: Opens the controls for assigning type flags and labels to the selected rows.
-- **Apply To Selected**: Applies the chosen label and type selection to the current selection.
+- **Apply to Selected**: Applies the chosen label and type selection to the current selection.
 - **Reset Selected**: Clears category data from the selected rows.
 - **Rename Label**: Renames an existing category label across the game.
 - **Category list**: Renames categories, sets category art, and drag-reorders categories into a custom display order. Its **Reset** button opens a dropdown with three selective actions — **Order**, **Name**, and **Category Art** — each clearing only that aspect of your category customizations, and each enabled only when that aspect actually has custom data.
@@ -31,7 +31,7 @@ For Steam games with the [Use SteamHunters for Categories](https://github.com/ju
 RetroAchievements games receive default art from RetroAchievements icons: the base game category receives the base set's official icon, and with subset fetching enabled each subset category receives the subset's official icon.
 Art you set here always wins over those provider defaults.
 Clearing custom art reverts to the provider default when one exists, and the preview shows that default as the revert target.
-Categories without any art fall back to the game's cover or icon; the per-grid display option **Fall back to game covers instead of game icons for categories without art** chooses which (see [Display settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Display)).
+Categories without any art fall back to the game's cover or icon; the per-grid display option **Use Game Covers When a Category Has No Art** chooses which (see [Display settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Display)).
 The fallback order everywhere is: your override, then the provider default, then the game cover or icon per that display option.
 
 ## What Persists Across Cache Clears

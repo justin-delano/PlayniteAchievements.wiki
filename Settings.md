@@ -9,9 +9,9 @@ The [General](https://github.com/justin-delano/PlayniteAchievements/wiki/General
 
 - **General**: plugin description, quick links, and language.
 - **Sync & Updates**: background updates, in-game polling, and refresh defaults.
-- **Notifications**: toasts, toast appearance, and unlock screenshots.
+- **Notifications**: unlock notifications, notification appearance, and unlock screenshots.
 - **Hotkeys**: keyboard shortcuts for the plugin windows.
-- **Tagging**: Playnite tag sync.
+- **Tag Sync**: Playnite tag sync.
 - **Maintenance**: cache clearing and troubleshooting utilities.
 
 ## Platforms
@@ -45,7 +45,7 @@ Per-friend options for Steam are described on the [Steam](https://github.com/jus
 
 The [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display) tab has a searchable page list covering every plugin surface:
 
-- **General**, **Appearance**, **Overview**, **Friends Overview**, **Friends Achievements** (shown when friends features are enabled), **View Achievements Window**, and **StartPage** pages.
+- **General**, **Appearance**, **Overview**, **Friends Overview**, **Friends Achievements** (shown when friends features are enabled), **View Achievements Window**, and **Start Page** pages.
 - A **Desktop Theme Integration** group with one page per shared theme control.
 - A **Theme Migration** group with the [Theme Migration](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Migration) and revert pages.
 

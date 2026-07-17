@@ -6,15 +6,15 @@ In practice:
 
 - Exophase is the data source when it claims a game.
 - The game is still grouped under the effective platform provider, such as Steam, Battle.net, Google Play, Apple, EA, Xbox, Ubisoft, or RetroAchievements.
-- Login is required for Exophase tracking and Exophase manual linking.
+- Signing in is required for Exophase tracking and Exophase manual linking.
 
 ## Options
 
 - **Enable this platform**: Turns the Exophase provider on or off.
 - **Exophase auth card**: Shows whether the current Exophase session is ready.
-- **Login**: Starts the Exophase login flow.
+- **Sign in**: Starts the Exophase sign-in flow.
 - **Check**: Verifies the current Exophase session.
-- **Clear**: Clears the stored Exophase session.
+- **Sign out**: Clears the stored Exophase session.
 - **Managed Platforms**: Chooses which platform groups Exophase should auto-claim. The current UI exposes Steam, PlayStation, Xbox, GOG, Epic Games, Battle.net, EA, Google Play, Apple, Ubisoft, and RetroAchievements.
 
 ## How Claiming Works
@@ -47,7 +47,7 @@ Exophase friend data comes from Exophase's public JSON API rather than page scra
 ## Common Setup Flow
 
 1. Enable the provider.
-2. Log in before you expect Exophase refreshes or Exophase manual linking to work.
+2. Sign in before you expect Exophase refreshes or Exophase manual linking to work.
 3. Check only the platform groups you actually want Exophase to manage automatically.
 4. Use Manage Achievements for one-off include choices or per-game Exophase overrides when a single game needs different behavior.
 
@@ -59,7 +59,7 @@ Exophase friend data comes from Exophase's public JSON API rather than page scra
 
 ## Gotchas
 
-- Enabling Exophase is not enough by itself. Refreshes and Exophase manual linking still need a valid login.
-- Metadata toggles in EA, RPCS3, ShadPS4, Xenia, and Xbox settings require a valid Exophase login.
+- Enabling Exophase is not enough by itself. Refreshes and Exophase manual linking still need a valid sign-in.
+- Metadata toggles in EA, RPCS3, ShadPS4, Xenia, and Xbox settings require a valid Exophase sign-in.
 - Apple, Google Play, and Ubisoft are configured here, not in standalone settings pages.
 - Provider-based lists stay grouped under the effective platform bucket, not under a separate Exophase bucket.

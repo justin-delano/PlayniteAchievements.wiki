@@ -1,7 +1,7 @@
 ## What This Tab Does
 
 The General tab controls plugin-wide behavior: language, refresh defaults, notifications, hotkeys, tag sync, and maintenance utilities.
-It uses a page list on the left with six pages: General, Sync & Updates, Notifications, Hotkeys, Tagging, and Maintenance.
+It uses a page list on the left with six pages: General, Sync & Updates, Notifications, Hotkeys, Tag Sync, and Maintenance.
 
 ## General Page
 
@@ -10,34 +10,34 @@ It uses a page list on the left with six pages: General, Sync & Updates, Notific
 
 ## Sync & Updates Page
 
-- **Enable Background Periodic Updates**: Lets the plugin refresh in the background on a schedule.
-- **Hours Between Updates**: Sets the interval used by background periodic updates.
-- **Enable Background Friends Refreshes (Recent)**: Runs a Recent friends refresh in the background on its own schedule. This is off by default, with its own **Hours Between Updates** interval (default 24) on the same row.
-- **Poll achievements while a game is running**: Refreshes the running game on a timer so unlocks show up while you play. This is on by default for fresh installs.
-- **Poll interval (seconds)**: Sets how often in-game polling runs.
-- **Also refresh friends who own the running game**: Lets in-game polling refresh friend data too. This is off by default.
-- **Friend refresh every N polls**: Runs the friend portion only on every Nth poll.
-- **Friends per refresh (0 = all)**: Caps how many friends each friend-refresh pass touches.
-- **Default Overview Refresh Mode**: Sets which refresh mode the Overview's refresh button uses (Recent, Full, Installed, Favorites, or Missing).
-- **Recent games to refresh**: Controls how many games the Recent refresh mode targets.
+- **Enable Background Periodic Refreshes**: Lets the plugin refresh in the background on a schedule.
+- **Hours Between Refreshes**: Sets the interval used by background periodic refreshes.
+- **Enable Background Friends Refreshes (Recent)**: Runs a Recent friends refresh in the background on its own schedule. This is off by default, with its own **Hours Between Refreshes** interval (default 24) on the same row.
+- **Poll Achievements While a Game Is Running**: Refreshes the running game on a timer so unlocks show up while you play. This is on by default for fresh installs.
+- **Poll Interval (seconds)**: Sets how often in-game polling runs.
+- **Also Refresh Friends Who Own the Running Game**: Lets in-game polling refresh friend data too. This is off by default.
+- **Friend Refresh Every N Polls**: Runs the friend portion only on every Nth poll.
+- **Friends per Refresh (0 = all)**: Caps how many friends each friend-refresh pass touches.
+- **Default Overview Refresh Mode**: Sets which refresh mode the Overview's refresh button uses (Recent Refresh, Full Refresh, Installed Refresh, Favorites Refresh, or Missing Refresh).
+- **Recent Games to Refresh**: Controls how many games the Recent Refresh mode targets.
 
 An **Advanced** expander holds the less common refresh options:
 
-- **Include hidden games in bulk refreshes**: Controls whether bulk refreshes include games marked hidden in Playnite. Explicit user-targeted refreshes still include hidden games.
+- **Include Hidden Games in Bulk Refreshes**: Controls whether bulk refreshes include games marked hidden in Playnite. Explicit user-targeted refreshes still include hidden games.
 - **Include unplayed games**: Lets refresh targeting include games with `0` playtime. Turn it off if you want playtime-filtered scopes to skip games you have not launched yet.
 - **Enable parallel platform refresh**: Runs providers in parallel. Turn it off if you want deterministic sequential refresh order.
 
 ## Notifications Page
 
-- **Enable Plugin Notifications**: Master switch for plugin toasts.
-- **Show Toast for Periodic Updates**: Shows a completion toast for background updates.
-- **Show Toast for Refresh Completion/Failure**: Shows a toast when refresh or rebuild work finishes or fails.
-- **Show achievement unlock toasts**: Shows a toast when you unlock an achievement.
-- **Show friend unlock toasts**: Shows a toast when a tracked friend unlocks an achievement. This is on by default for fresh installs.
-- **Toast preview**: A live mockup of the toast, with buttons that fire example toasts for each rarity tier, a completion, and a friend unlock.
-- **Toast duration (seconds)** / **Toasts per wave** / **Toast position**: Control how long toasts stay up, how many show at once, and which screen corner they use.
-- **Appearance checkboxes**: Choose which parts the toast shows: header, achievement name, description, game name, category, rarity badge, rarity percent, rarity glow, and rarity-colored name.
-- **Save a screenshot when you unlock an achievement**: Captures a screenshot on unlock and saves it to the chosen directory.
+- **Enable Notifications**: Master switch for plugin notifications.
+- **Show notification for periodic refreshes**: Shows a completion notification for background refreshes.
+- **Show notification for refresh completion/failure**: Shows a notification when refresh work finishes or fails.
+- **Show Achievement Unlock Notifications**: Shows a notification when you unlock an achievement.
+- **Show Friend Unlock Notifications**: Shows a notification when a tracked friend unlocks an achievement. This is on by default for fresh installs.
+- **Notification preview**: A live mockup of the notification, with buttons that fire example notifications for each rarity tier, a completion, and a friend unlock.
+- **Notification Duration (seconds)** / **Concurrent Notifications** / **Notification Position**: Control how long notifications stay up, how many show at once, and which screen corner they use.
+- **Appearance checkboxes**: Choose which parts the notification shows: header, achievement name, description, game name, category, rarity badge, rarity percent, rarity glow, and rarity-colored name.
+- **Save a Screenshot When You Unlock an Achievement**: Captures a screenshot on unlock and saves it to the chosen folder.
 
 ## Hotkeys Page
 
@@ -46,7 +46,7 @@ An **Advanced** expander holds the less common refresh options:
 - **Shortcut rows**: Bind and reset shortcuts for View Achievements, Manage Achievements, the Achievements Overview, and opening the plugin settings (default `Ctrl+Alt+P`).
 - **Category grouping shortcut**: Flips category mode on and off (default `C`). It fires window-wide while the active window shows an achievement grid whose category toggle is available.
 
-## Tagging Page
+## Tag Sync Page
 
 - **Enable Tag Sync**: Turns on Playnite tag integration for achievement state.
 - **Set Completion Status for Completed Games**: Lets tag sync also drive Playnite's completion status for completed games.

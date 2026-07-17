@@ -16,7 +16,7 @@ Most providers take an ID or slug you type in. A couple take a fixed selection, 
 
 ID or slug:
 
-- **Steam**: Steam AppID.
+- **Steam**: Steam App ID.
 - **RetroAchievements**: RetroAchievements Game ID.
 - **Epic**: Epic Game ID.
 - **GOG**: GOG Product ID.
@@ -24,9 +24,9 @@ ID or slug:
 - **Xbox**: Xbox Title ID (8-character hex or decimal).
 - **EA**: EA Offer ID.
 - **ShadPS4**: ShadPS4 Match ID.
-- **RPCS3**: RPCS3 NP Comm ID.
-- **Xenia**: Xenia TitleID.
-- **Exophase**: Exophase game ID or slug (leave empty to auto-detect by name).
+- **RPCS3**: RPCS3 NP Communication ID.
+- **Xenia**: Xenia Title ID.
+- **Exophase**: Exophase Game ID or Slug (leave empty to auto-detect by name).
 
 Pick a title from a list:
 
