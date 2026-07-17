@@ -41,19 +41,27 @@ All existing static lists remain supported.
 | `InstalledRefreshCommand` | `ICommand` | Refreshes installed games. |
 | `SetDynamicAchievementsGameCommand` | `ICommand` | Changes the selected-game dynamic achievement list game. Accepts a game id key from `DynamicAchievementGameOptions`. |
 | `SetDynamicAchievementsFilterCommand` | `ICommand` | Changes the selected-game dynamic list filter. Accepts achievement filter keys or combined filter keys. |
+| `SetDynamicAchievementsCategoryTypeFilterCommand` | `ICommand` | Changes the selected-game dynamic list category type facet. Accepts `All` or a category type key. |
+| `SetDynamicAchievementsCategoryLabelFilterCommand` | `ICommand` | Changes the selected-game dynamic list category label facet. Accepts `All` or a category label present in the current game. |
 | `SortDynamicAchievementsCommand` | `ICommand` | Changes the selected-game dynamic list sort. Accepts selected-game achievement sort keys. |
 | `SetDynamicAchievementsSortDirectionCommand` | `ICommand` | Changes the selected-game dynamic list direction. Accepts `Ascending` or `Descending`. |
 | `FilterDynamicLibraryAchievementsByProviderCommand` | `ICommand` | Filters the dynamic all-game achievement list by provider. Accepts `All` or an effective provider key such as `Steam`, `Epic`, `GOG`, `BattleNet`, `EA`, `Xbox`, `PSN`, `RetroAchievements`, `Apple`, `GooglePlay`, `Ubisoft`, `Hoyoverse`, `RPCS3`, `Xenia`, `ShadPS4`, or `Manual`. |
 | `SetDynamicLibraryAchievementsFilterCommand` | `ICommand` | Changes the dynamic all-game achievement list filter. Accepts achievement filter keys or combined filter keys. |
+| `SetDynamicLibraryAchievementsCategoryTypeFilterCommand` | `ICommand` | Changes the dynamic all-game achievement list category type facet. Accepts `All` or a category type key. |
 | `SortDynamicLibraryAchievementsCommand` | `ICommand` | Changes the dynamic library-achievement sort. Accepts library achievement sort keys. |
 | `SetDynamicLibraryAchievementsSortDirectionCommand` | `ICommand` | Changes the dynamic library-achievement direction. Accepts `Ascending` or `Descending`. |
+| `SetDynamicFriendAchievementsCategoryTypeFilterCommand` | `ICommand` | Changes the dynamic friend achievement list category type facet. Accepts `All` or a category type key. |
 | `FilterDynamicGameSummariesByProviderCommand` | `ICommand` | Filters the dynamic Game Summaries list by provider. Accepts `All` or an effective provider key such as `Steam`, `Epic`, `GOG`, `BattleNet`, `EA`, `Xbox`, `PSN`, `RetroAchievements`, `Apple`, `GooglePlay`, `Ubisoft`, `Hoyoverse`, `RPCS3`, `Xenia`, `ShadPS4`, or `Manual`. |
 | `SetDynamicGameSummariesFilterCommand` | `ICommand` | Changes the dynamic Game Summaries filter. Accepts game summary filter keys or combined filter keys. |
 | `SortDynamicGameSummariesCommand` | `ICommand` | Changes the dynamic Game Summaries sort. Accepts game summary sort keys. |
 | `SetDynamicGameSummariesSortDirectionCommand` | `ICommand` | Changes the dynamic Game Summaries direction. Accepts `Ascending` or `Descending`. |
+| `SetDynamicCategorySummariesFilterCommand` | `ICommand` | Changes the dynamic Category Summaries filter. Accepts `All`, `Completed`, or `Incomplete`. |
+| `SortDynamicCategorySummariesCommand` | `ICommand` | Changes the dynamic Category Summaries sort. Accepts `Default`, `Name`, or `Progress`. |
+| `SetDynamicCategorySummariesSortDirectionCommand` | `ICommand` | Changes the dynamic Category Summaries direction. Accepts `Ascending` or `Descending`. |
 | `ResetDynamicAchievementsCommand` | `ICommand` | Resets the selected-game dynamic list to its default keys. |
 | `ResetDynamicLibraryAchievementsCommand` | `ICommand` | Resets the dynamic all-game achievement list to its default keys. |
 | `ResetDynamicGameSummariesCommand` | `ICommand` | Resets the dynamic Game Summaries list to its default keys. |
+| `ResetDynamicCategorySummariesCommand` | `ICommand` | Resets the dynamic Category Summaries list to its default keys. |
 
 ## Per-Game Fields
 
@@ -103,6 +111,8 @@ These bindings expose one binding-first list for the selected game. For ComboBox
 | `DynamicAchievements` | `List<AchievementDetail>` | Dynamic selected-game achievement list. `Default` resolves to `AchievementDefaultOrder` (provider/custom order), not the canonical `Achievements` list. |
 | `DynamicAchievementsFilterKey` | `string` | Current filter key or combined filter key. |
 | `DynamicAchievementsFilterLabel` | `string` | Localized label for the current filter key. |
+| `DynamicAchievementsCategoryLabelFilterKey` | `string` | Current category label filter: `All` or a category label of the current game. |
+| `DynamicAchievementsCategoryLabelFilterLabel` | `string` | Localized label for the current category label filter. |
 | `DynamicAchievementsSortKey` | `string` | Current selected-game achievement sort key. |
 | `DynamicAchievementsSortLabel` | `string` | Localized label for the current sort key. |
 | `DynamicAchievementsSortDirectionKey` | `string` | Current direction key: `Ascending` or `Descending`. |
@@ -111,12 +121,15 @@ These bindings expose one binding-first list for the selected game. For ComboBox
 Default state:
 
 - `DynamicAchievementsFilterKey = All`
+- `DynamicAchievementsCategoryLabelFilterKey = All`
 - `DynamicAchievementsSortKey = Default`
 - `DynamicAchievementsSortDirectionKey = Descending`
 
 Notes:
 
 - `DynamicAchievementsSortDirectionKey` is stored even when `DynamicAchievementsSortKey = Default`, but direction does not affect the list until the sort key changes to `UnlockTime` or `Rarity`.
+- `DynamicAchievementsCategoryLabelFilterKey` only accepts labels present in the current game; other values are rejected, and the key resets to `All` when the selected game changes to a game that lacks the label.
+- The category label facet is applied on top of, but is not part of, the combined filter expression in `DynamicAchievementsFilterKey`. Its data-driven options live in `DynamicAchievementCategoryLabelFilterOptions`, documented on [Dynamic Lists](https://github.com/justin-delano/PlayniteAchievements/wiki/Dynamic-Lists).
 - The writable grouped filter keys and option collections are documented on [Dynamic Lists](https://github.com/justin-delano/PlayniteAchievements/wiki/Dynamic-Lists).
 
 ## Library Summary Collections
@@ -205,6 +218,34 @@ Default state:
 - `DynamicGameSummariesSortKey = LastUnlock`
 - `DynamicGameSummariesSortDirectionKey = Descending`
 
+## Dynamic Category Summary View
+
+These bindings expose a per-category rollup of the selected game's achievements as `GameAchievementSummary` items, so existing game card templates render category cards unchanged. For ComboBox examples, option collections, writable keys, and the complete key list, see [Dynamic Lists](https://github.com/justin-delano/PlayniteAchievements/wiki/Dynamic-Lists).
+
+| Path | Type | Meaning |
+| --- | --- | --- |
+| `DynamicCategorySummaries` | `ObservableCollection<GameAchievementSummary>` | One summary item per distinct category label of the selected game. |
+| `HasCategorySummaries` | `bool` | `false` (with an empty list) when the selected game has fewer than two distinct category labels. |
+| `DynamicCategorySummariesFilterKey` | `string` | Current filter key: `All`, `Completed`, or `Incomplete`. |
+| `DynamicCategorySummariesFilterLabel` | `string` | Localized label for the current filter key. |
+| `DynamicCategorySummariesSortKey` | `string` | Current sort key: `Default`, `Name`, or `Progress`. |
+| `DynamicCategorySummariesSortLabel` | `string` | Localized label for the current sort key. |
+| `DynamicCategorySummariesSortDirectionKey` | `string` | Current direction key: `Ascending` or `Descending`. |
+| `DynamicCategorySummariesSortDirectionLabel` | `string` | Localized label for the current direction key. |
+
+Default state:
+
+- `DynamicCategorySummariesFilterKey = All`
+- `DynamicCategorySummariesSortKey = Default`
+- `DynamicCategorySummariesSortDirectionKey = Descending`
+
+Notes:
+
+- On each item, `Name` is the localized category label and `CoverImagePath` is the category's art when it has any, falling back to the shared game cover or icon.
+- `Progress`, the trophy bucket counts, the rarity stats objects, `IsCompleted`, `UnlockedCount`, and `AchievementCount` describe only that category's achievements.
+- `OpenAchievementWindow` opens the game's achievement window.
+- The `Default` sort key preserves the game's custom category order regardless of direction.
+
 ## Global Achievement Lists
 
 Each item in these lists is an `AchievementDetail`.
@@ -286,6 +327,7 @@ Notes:
 - `OpenAchievementWindow` and `OpenViewAchievementsWindow` are per-item. They open the View Achievements window for that specific game, not the Overview.
 - `OpenManageAchievementsWindow` is per-item. It opens Manage Achievements for that specific game.
 - `Progress` is an integer. It is floored during summary creation, except a fully completed game is forced to `100`.
+- `CoverImagePath` resolves to the user's summary-art category override when one is set for the game: override art first, then the category's provider-default art, then the usual cover/icon fallback. The `CoverImageObject` and `CoverImageObjectCached` aliases follow it.
 - `LastUnlockDate` can be `DateTime.MinValue` when the game has no recorded unlock time yet.
 - `ProviderKey` uses the effective provider key, so Exophase-managed platform data groups under the platform themes expect.
 - Bind the nested stats members you need, for example `Common.Unlocked`, `RareAndUltraRare.Total`, or `Overall.Locked`.
