@@ -14,8 +14,8 @@ The RetroAchievements tab handles account credentials, rarity and points display
 - **Enable fuzzy name matching**: Makes title fallback more forgiving when RetroAchievements has to match by game name instead of a clean local hash or platform match.
 - **Fetch RetroAchievements subsets**: Pulls subset achievement sets alongside the base set and merges them into the same game entry with distinct categories. Each subset category automatically receives the subset's official RetroAchievements game icon as its default category art. The base game category receives the base set's official RetroAchievements icon the same way for every scanned game, regardless of this setting. Per-game Category Art set in Manage Achievements wins over these defaults.
 - **Automatically assign capstone from win condition**: When enabled, RetroAchievements achievements marked as win conditions are auto-flagged as capstones during refresh. Manual capstones set in Manage Achievements still take precedence.
-- **File Scan Cache Max Age (days)**: Controls how long the cached file scan cache (hash index) can live before the plugin refreshes it.
-- **Rebuild File Scan Cache**: Its button deletes the current file scan cache files so the next refresh rebuilds them cleanly.
+- **File Scan Cache Max Age (days)**: Controls how long the file scan cache can live before the plugin rebuilds it.
+- **Rebuild File Scan Cache**: The **Rebuild Now** button deletes the current file scan cache files so the next refresh rebuilds them cleanly.
 
 ## Common Setup Flow
 
