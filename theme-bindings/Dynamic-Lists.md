@@ -385,6 +385,8 @@ Known provider keys:
 
 Exophase-managed platform data uses the effective platform key when possible. For example, Exophase Battle.net data groups under `BattleNet`.
 
+Manually tracked games resolve the same way when their link identifies a platform, for example a Steam manual link groups under `Steam`. Manual games without a resolvable platform stay under `Manual`.
+
 ## Commands
 
 ComboBoxes should usually use writable key bindings. Commands still exist for buttons, segmented controls, or theme actions.

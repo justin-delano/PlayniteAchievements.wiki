@@ -162,7 +162,7 @@ Notes:
 - `GoldCount` includes both rare and ultra-rare unlocks.
 - `SilverCount` maps to uncommon unlocks.
 - `BronzeCount` maps to common unlocks.
-- `ProviderKey` uses the effective provider key, so Exophase-managed platform data groups under the platform themes expect.
+- `ProviderKey` uses the effective provider key, so Exophase-managed platform data and manually tracked games with a resolvable link platform group under the platform themes expect.
 - `CoverImagePath` reflects the user's "use for game summaries" category art override automatically: override art first, then the category's provider-default art, then the usual cover/icon fallback. The `CoverImageObject` and `CoverImageObjectCached` aliases follow it, so items in `AllGamesWithAchievements` and the other summary collections pick up the override without theme changes.
 - The stats objects are the full per-game rarity surface. Use bindings like `Rare.Unlocked` or `Overall.Total` when you need more than the compatibility buckets.
 

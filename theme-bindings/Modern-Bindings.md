@@ -157,7 +157,7 @@ Each item in these collections is a `GameAchievementSummary`.
 | `RPCS3Games` | `ObservableCollection<GameAchievementSummary>` | Games tracked through RPCS3 integration. |
 | `XeniaGames` | `ObservableCollection<GameAchievementSummary>` | Games tracked through Xenia integration. |
 | `ShadPS4Games` | `ObservableCollection<GameAchievementSummary>` | Games tracked through ShadPS4 integration. |
-| `ManualGames` | `ObservableCollection<GameAchievementSummary>` | Games using the manual provider. |
+| `ManualGames` | `ObservableCollection<GameAchievementSummary>` | Games using the manual provider whose link does not resolve to a platform. |
 
 Sorting notes:
 
@@ -165,6 +165,7 @@ Sorting notes:
 - `GameSummariesAsc` and `CompletedGamesAsc` sort by `LastUnlockDate` ascending, then progress, then name.
 - Provider lists sort by newest unlock first.
 - Exophase-managed Battle.net, EA, Google Play, Apple, and Ubisoft titles still flow into `BattleNetGames`, `EAGames`, `GooglePlayGames`, `AppleGames`, and `UbisoftGames` because grouping uses the effective platform key, not the Exophase provider key.
+- Manually tracked games flow into the platform collection their link resolves to, for example `SteamGames` for a Steam manual link. Only manual games without a resolvable platform stay in `ManualGames`.
 
 ## Dynamic Library Achievement View
 
@@ -329,7 +330,7 @@ Notes:
 - `Progress` is an integer. It is floored during summary creation, except a fully completed game is forced to `100`.
 - `CoverImagePath` resolves to the user's summary-art category override when one is set for the game: override art first, then the category's provider-default art, then the usual cover/icon fallback. The `CoverImageObject` and `CoverImageObjectCached` aliases follow it.
 - `LastUnlockDate` can be `DateTime.MinValue` when the game has no recorded unlock time yet.
-- `ProviderKey` uses the effective provider key, so Exophase-managed platform data groups under the platform themes expect.
+- `ProviderKey` uses the effective provider key, so Exophase-managed platform data and manually tracked games with a resolvable link platform group under the platform themes expect.
 - Bind the nested stats members you need, for example `Common.Unlocked`, `RareAndUltraRare.Total`, or `Overall.Locked`.
 - The shared summary type still carries legacy trophy bucket fields for compatibility, but those fields are intentionally omitted from the modern contract. Use the stats objects above in modern layouts.
 
@@ -363,7 +364,7 @@ These are the fields most themes use:
 | `ProgressDenom` | `int?` | Target value for tracked progress achievements. |
 | `TrophyType` | `string` | Provider-specific trophy type, mainly PSN. |
 | `IsCapstone` | `bool` | Marks a completion achievement. |
-| `ProviderKey` | `string` | Effective provider key used on theme-facing lists. Exophase-managed platform data resolves to the platform key. |
+| `ProviderKey` | `string` | Effective provider key used on theme-facing lists. Exophase-managed platform data and manual links with a resolvable platform resolve to the platform key. |
 | `Game` | `Game` | Parent Playnite game. Mainly useful on all-game lists. |
 | `Game.Name` | `string` | Game title for all-game lists. |
 

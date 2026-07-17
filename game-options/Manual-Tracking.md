@@ -20,6 +20,16 @@ The Manual Tracking tab links a Playnite game to an external achievement source 
 - Stored unlock states and manual unlock times persist.
 - Unlinking removes the manual link and the manual unlock-time data tied to it.
 
+## How Manual Games Display Their Provider
+
+- A manually tracked game derives its display provider from the linked source.
+- A Steam manual link displays with Steam's provider name, icon, and color.
+- An Exophase manual link resolves the platform from the Exophase slug, so for example a `-steam` slug displays as Steam, `-ps5` as PlayStation Network, `-xbox-360` as Xbox, and `-uplay` as Ubisoft.
+- If no platform can be resolved from the link, the game keeps displaying as Manual.
+- The derived platform is where the game appears in overview and sidebar provider grouping and filters, theme integration provider buckets, and unlock toasts.
+- Internally the game still belongs to the manual provider, so refresh targeting, this tab, and unlink flows are unchanged.
+- Existing manual links pick this up automatically on their next refresh. No migration or user action is needed.
+
 ## How It Interacts With Settings
 
 - The [Manual settings page](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual) controls whether the manual provider is enabled at all.
