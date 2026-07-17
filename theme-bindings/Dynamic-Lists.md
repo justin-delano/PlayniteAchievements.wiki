@@ -118,6 +118,7 @@ Current labels:
 | --- | --- |
 | `DynamicAchievementsGameLabel` | Current selected game label. |
 | `DynamicAchievementsFilterLabel` | Current filter label. |
+| `DynamicAchievementsCategoryLabelFilterLabel` | Current category label filter label. |
 | `DynamicAchievementsSortLabel` | Current sort label. |
 | `DynamicAchievementsSortDirectionLabel` | Current direction label. |
 
@@ -130,7 +131,13 @@ Filter dropdowns:
 | Progress | `DynamicAchievementProgressFilterOptions` | `DynamicAchievementsProgressFilterKey` |
 | Rarity | `DynamicAchievementRarityFilterOptions` | `DynamicAchievementsRarityFilterKey` |
 | Trophy | `DynamicAchievementTrophyFilterOptions` | `DynamicAchievementsTrophyFilterKey` |
+| Category type | `DynamicAchievementCategoryTypeFilterOptions` | `DynamicAchievementsCategoryTypeFilterKey` |
+| Category label | `DynamicAchievementCategoryLabelFilterOptions` | `DynamicAchievementsCategoryLabelFilterKey` |
 | Customization | `DynamicAchievementCustomizationFilterOptions` | `DynamicAchievementsCustomizationFilterKey` |
+
+The category label dropdown is data-driven for the current game. `DynamicAchievementCategoryLabelFilterOptions` contains `All` first, then one option per category label of the selected game, ordered by the game's custom category order, with per-label counts. The `Default` label option is localized.
+
+`DynamicAchievementsCategoryLabelFilterKey` accepts `All` or a category label present in the current game. Labels that do not exist in the current game are rejected. The key resets to `All` when the selected game changes to a game that lacks the label. Unlike the grouped filters above, the category label facet is not part of the combined filter expression in `DynamicAchievementsFilterKey`.
 
 Sort dropdowns:
 
@@ -176,6 +183,7 @@ Filter dropdowns:
 | Progress | `DynamicAchievementProgressFilterOptions` | `DynamicLibraryAchievementsProgressFilterKey` |
 | Rarity | `DynamicAchievementRarityFilterOptions` | `DynamicLibraryAchievementsRarityFilterKey` |
 | Trophy | `DynamicAchievementTrophyFilterOptions` | `DynamicLibraryAchievementsTrophyFilterKey` |
+| Category type | `DynamicLibraryAchievementCategoryTypeFilterOptions` | `DynamicLibraryAchievementsCategoryTypeFilterKey` |
 | Customization | `DynamicAchievementCustomizationFilterOptions` | `DynamicLibraryAchievementsCustomizationFilterKey` |
 
 Sort dropdowns:
@@ -248,6 +256,48 @@ Labels and defaults:
 
 `ResetDynamicGameSummariesCommand` returns this list to its default keys.
 
+## Category Summary List
+
+Use this when you want a per-category rollup of the selected game's achievements.
+
+```xml
+<ItemsControl ItemsSource="{Binding DynamicCategorySummaries}" />
+```
+
+Each item has the same game-summary shape as `DynamicGameSummaries`, so existing game card templates render category cards unchanged. `Name` is the localized category label, and `CoverImagePath` is the category's art when it has any, falling back to the shared game cover or icon. `Progress`, `GoldCount`/`SilverCount`/`BronzeCount`, the rarity stats objects, `IsCompleted`, `UnlockedCount`, and `AchievementCount` describe only that category's achievements. `OpenAchievementWindow` opens the game's achievement window.
+
+A category counts as completed when every achievement in it is unlocked, or when it contains the game's unlocked capstone achievement.
+
+`HasCategorySummaries` gates the section. It is `false`, and `DynamicCategorySummaries` is empty, when the selected game has fewer than two distinct category labels.
+
+Filter dropdowns:
+
+| UI | ItemsSource | SelectedValue |
+| --- | --- | --- |
+| Completion | `DynamicCategorySummariesFilterOptions` | `DynamicCategorySummariesFilterKey` |
+
+Sort dropdowns:
+
+| UI | ItemsSource | SelectedValue |
+| --- | --- | --- |
+| Sort | `DynamicCategorySummariesSortOptions` | `DynamicCategorySummariesSortKey` |
+| Direction | `DynamicCategorySummariesSortDirectionOptions` | `DynamicCategorySummariesSortDirectionKey` |
+
+Labels and defaults:
+
+| Binding | Meaning |
+| --- | --- |
+| `DynamicCategorySummariesFilterLabel` | Current filter label. |
+| `DynamicCategorySummariesSortLabel` | Current sort label. |
+| `DynamicCategorySummariesSortDirectionLabel` | Current direction label. |
+| `DynamicCategorySummariesDefaultFilterKey` | Default filter key. Built-in default: `All`. |
+| `DynamicCategorySummariesDefaultSortKey` | Default sort key. Built-in default: `Default`. |
+| `DynamicCategorySummariesDefaultSortDirectionKey` | Default direction key. Built-in default: `Descending`. |
+
+The `Default` sort key preserves the game's custom category order regardless of direction. Direction only affects the `Name` and `Progress` sorts.
+
+`ResetDynamicCategorySummariesCommand` returns this list to its default keys.
+
 ## Default State
 
 Each dynamic list has current keys and default keys.
@@ -268,7 +318,10 @@ Achievement filter option collections expose these keys:
 | Progress | `All`, `InProgress`, `NoProgress` |
 | Rarity | `All`, `Common`, `Uncommon`, `Rare`, `UltraRare` |
 | Trophy | `All`, `Platinum`, `Gold`, `Silver`, `Bronze` |
+| Category type | `All`, `Base`, `DLC`, `Singleplayer`, `Multiplayer`, `Collectable`, `Missable`, `Difficulty`, `Stackable`, `Softcore`, `Hardcore` |
 | Customization | `All`, `HasNotes`, `Capstone` |
+
+The category type facet is available on the selected-game list (`DynamicAchievementsCategoryTypeFilterKey`), the library list (`DynamicLibraryAchievementsCategoryTypeFilterKey`), and the friend achievement list (`DynamicFriendAchievementsCategoryTypeFilterKey`, with options in `DynamicFriendAchievementCategoryTypeFilterOptions`).
 
 Game summary filter option collections expose these keys:
 
@@ -276,6 +329,12 @@ Game summary filter option collections expose these keys:
 | --- | --- |
 | Progress | `All`, `Completed`, `Incomplete`, `NotStarted` |
 | Activity | `All`, `Played`, `Unplayed` |
+
+Category summary filter option collections expose these keys:
+
+| Set | Keys |
+| --- | --- |
+| Completion | `All`, `Completed`, `Incomplete` |
 
 ## Combining Filters
 
@@ -292,6 +351,8 @@ You can also write a combined filter key directly:
 
 Filters from different groups are combined with AND logic. Multiple keys from the same group use OR logic. For example, `Locked+Rare+UltraRare` means locked achievements that are rare or ultra rare.
 
+Category type keys join the same grammar. For example, `Locked+Base+DLC` means locked achievements whose category type is base or DLC. An achievement with a multi-valued category type such as `Base|DLC` matches either key.
+
 ## Sort Keys
 
 Selected-game achievement sort keys:
@@ -305,6 +366,10 @@ Library achievement sort keys:
 Game summary sort keys:
 
 `Name`, `Provider`, `Progress`, `LastUnlock`, `LastPlayed`, `UnlockedCount`, `AchievementCount`
+
+Category summary sort keys:
+
+`Default`, `Name`, `Progress`
 
 Sort direction keys:
 
@@ -328,19 +393,27 @@ ComboBoxes should usually use writable key bindings. Commands still exist for bu
 | --- | --- |
 | `SetDynamicAchievementsGameCommand` | Game id key from `DynamicAchievementGameOptions`. |
 | `SetDynamicAchievementsFilterCommand` | Achievement filter key or combined filter key. |
+| `SetDynamicAchievementsCategoryTypeFilterCommand` | `All` or category type key. |
+| `SetDynamicAchievementsCategoryLabelFilterCommand` | `All` or a category label of the current game. |
 | `SortDynamicAchievementsCommand` | Selected-game achievement sort key. |
 | `SetDynamicAchievementsSortDirectionCommand` | `Ascending` or `Descending`. |
 | `FilterDynamicLibraryAchievementsByProviderCommand` | `All` or provider key. |
 | `SetDynamicLibraryAchievementsFilterCommand` | Achievement filter key or combined filter key. |
+| `SetDynamicLibraryAchievementsCategoryTypeFilterCommand` | `All` or category type key. |
 | `SortDynamicLibraryAchievementsCommand` | Library achievement sort key. |
 | `SetDynamicLibraryAchievementsSortDirectionCommand` | `Ascending` or `Descending`. |
+| `SetDynamicFriendAchievementsCategoryTypeFilterCommand` | `All` or category type key. |
 | `FilterDynamicGameSummariesByProviderCommand` | `All` or provider key. |
 | `SetDynamicGameSummariesFilterCommand` | Game summary filter key or combined filter key. |
 | `SortDynamicGameSummariesCommand` | Game summary sort key. |
 | `SetDynamicGameSummariesSortDirectionCommand` | `Ascending` or `Descending`. |
+| `SetDynamicCategorySummariesFilterCommand` | Category summary filter key. |
+| `SortDynamicCategorySummariesCommand` | Category summary sort key. |
+| `SetDynamicCategorySummariesSortDirectionCommand` | `Ascending` or `Descending`. |
 | `ResetDynamicAchievementsCommand` | No parameter. |
 | `ResetDynamicLibraryAchievementsCommand` | No parameter. |
 | `ResetDynamicGameSummariesCommand` | No parameter. |
+| `ResetDynamicCategorySummariesCommand` | No parameter. |
 
 ## Current Limits
 
