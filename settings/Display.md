@@ -16,6 +16,7 @@ Depending on the surface, the block offers:
 - **Show Rarity Glow on Unlocked Icons**: Adds rarity-based glow to unlocked achievement icons.
 - **Color Names by Rarity**: Tints achievement names with their rarity color.
 - **Game metadata**: Shows the Platform, Playtime, and Region line under game names in Game Summaries grids.
+- **Show Name Above Progress Bar**: Renders the game name (or the category name in Category Summaries grids) inside the Progress column cell, above the progress bar. The name follows the Progress column's configured cell text alignment. Off by default.
 - **Show Completion Border**: Adds completion border styling for completed games.
 - **Show column headers**: Toggles the grid's column headers.
 - **Show control bar**: Toggles the grid's control bar.
