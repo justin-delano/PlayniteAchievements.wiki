@@ -45,9 +45,7 @@ A theme that merely drops the file into its folder without merging it has no eff
 The template's `DataContext` is an `AchievementToastViewModel`.
 The toast renders in a plugin-owned window that inherits `Application.Current.Resources`, so `{DynamicResource ...}` (the theme's brushes/styles) and `{ThemeFile ...}` (files relative to the theme root) both resolve normally inside the template.
 
-Supported bindings include `HeaderText`, `TitleText`, `Description`, `GameName`, `Category`, `IconPath`, `FriendAvatar`, `BadgeImage`, `PercentText`, `TitleBrush`, `AccentBrush`, `Rarity`, `IsCompleted`, `IsCapstone`, `ProviderKey`, `ProviderName`, `ProviderColorHex`, and the `Show*` visibility flags.
-`IsCompleted` is true when the unlock is a capstone achievement or when the game is at 100% completion — this is the flag that drives the plugin's completed styling (completed badge, completed accent color).
-`IsCapstone` is a narrower legacy alias kept for older templates: it is true only when the unlocked achievement itself is the designated capstone, not when the game reaches 100% through an ordinary achievement.
+Supported bindings include `HeaderText`, `TitleText`, `Description`, `GameName`, `Category`, `IconPath`, `FriendAvatar`, `BadgeImage`, `PercentText`, `TitleBrush`, `AccentBrush`, `Rarity`, `IsCapstone`, `ProviderKey`, `ProviderName`, `ProviderColorHex`, and the `Show*` visibility flags.
 Unlock timestamps (local time, current-culture formatting) are exposed as `UnlockDateText` (date), `UnlockTimeText` (time, empty for date-only providers), `UnlockDateTimeText` (combined), and `HasUnlockTime`; toast templates that render the datetime should gate it on `ShowUnlockTime` (the *Unlock Time* appearance toggle), and the frame additionally exposes `FrameShowHeaderDateSeparator` for its header row.
 
 ## Per-provider styling
@@ -76,7 +74,7 @@ The view model exposes the unlocking provider as bindable properties, so one tem
 There are two ways to show rarity in the toast:
 
 1. Bind `Image.Source` to `BadgeImage` — a plugin-generated `ImageSource` (vector badge, or trophy/completed art) that needs no theme assets.
-2. Drive your own visuals from the `Rarity` enum and the `IsCompleted` flag with triggers. `Rarity` is a `RarityTier` enum (`Common`, `Uncommon`, `Rare`, `UltraRare`); completion is not a rarity tier — a completion unlock still reports its underlying `Rarity`, so gate completion art on `IsCompleted` (which takes precedence). Use the legacy `IsCapstone` alias only if the art should appear exclusively on the designated capstone achievement rather than on any unlock in a completed game.
+2. Drive your own visuals from the `Rarity` enum and the `IsCapstone` flag with triggers. `Rarity` is a `RarityTier` enum (`Common`, `Uncommon`, `Rare`, `UltraRare`); capstone unlocks are not a rarity tier — a capstone still reports its underlying `Rarity`, so gate capstone art on `IsCapstone` (which takes precedence).
 
 To swap per-tier **raster** images the theme ships, reference them with `{ThemeFile ...}` — the path is resolved against the theme root, so `Images/Rare.png` means `<theme>/Images/Rare.png`, regardless of where the override file itself lives:
 
@@ -88,7 +86,7 @@ To swap per-tier **raster** images the theme ships, reference them with `{ThemeF
             <Style.Triggers>
                 <MultiDataTrigger>
                     <MultiDataTrigger.Conditions>
-                        <Condition Binding="{Binding IsCompleted}" Value="False"/>
+                        <Condition Binding="{Binding IsCapstone}" Value="False"/>
                         <Condition Binding="{Binding Rarity}" Value="Rare"/>
                     </MultiDataTrigger.Conditions>
                     <Setter Property="Visibility" Value="Visible"/>
@@ -175,7 +173,7 @@ The frame template uses its own key and its own override file, a sibling of the 
 Resolution precedence matches the toast: a key found in the theme's loaded (merged) resources wins, then a standalone `PlayniteAchievements/ScreenshotFrame.xaml` in the theme directory is parsed directly, then the plugin's bundled default frame is used.
 Merging via `{ThemeFile 'PlayniteAchievements/ScreenshotFrame.xaml'}` from `Views/Main.xaml` (like the toast) is the recommended path.
 
-The frame's `DataContext` is the same `AchievementToastViewModel` as the toast, so all bindings above — including `IsCompleted` and `ProviderKey`/`ProviderName`/`ProviderColorHex` — work identically.
+The frame's `DataContext` is the same `AchievementToastViewModel` as the toast, so all bindings above — including `ProviderKey`/`ProviderName`/`ProviderColorHex` — work identically.
 
 Sizing contract: the frame is laid out on a virtual canvas that is always **1080 DIPs tall**, with width scaled to the screenshot's aspect ratio (a 16:9 capture gives a 1920x1080 canvas, ultrawide gives a wider one), then rendered at the screenshot's exact pixel size.
 Fixed values like `Margin="40"` or `FontSize="28"` therefore occupy the same fraction of the image at 1080p and 4K.
