@@ -44,7 +44,6 @@ The choice affects display only; sorting always uses the underlying date, so a c
 An **Advanced** expander holds the icon-cache and hidden-achievement options:
 
 - **Use separate locked icons when available**: Downloads and stores provider-supplied locked icons when they differ from the unlocked icon.
-- **Preserve full-resolution achievement icons**: Stores original-size cached icons instead of only the optimized `128px` cache.
 - **Reveal locked icon**: Shows the real locked icon instead of the locked fallback presentation.
 - **Reveal hidden icon / title / description**: Shows hidden achievement details before reveal, with a live grid preview above the checkboxes.
 - **Show (Hidden Achievement) suffix**: Appends a hidden marker to the title when the title itself stays hidden.

@@ -60,9 +60,7 @@ An **Advanced** expander holds the per-tag configuration grid, where you enable 
 
 - **Clear Cache**: Deletes cached achievement data so the next refresh rebuilds it from providers.
 - **Clear unowned friend data**: Deletes cached friend data for games you do not own.
-- **Clear All Icon Cache**: Deletes all cached achievement icons without wiping the achievement database.
-- **Clear Compressed Icon Cache**: Clears the optimized `128px` icon cache only.
-- **Clear Full-Resolution Icon Cache**: Clears only the original-size icon cache used when full-resolution icon preservation is enabled.
+- **Clear All Icon Cache**: Deletes all cached achievement icons without wiping the achievement database. Icons are always cached at their original resolution and re-download on the next refresh.
 - **Clear Locked Icon Cache**: Clears cached provider-supplied locked icons and their references.
 - **Reset Landing Page**: Shows the first-time setup page again the next time you open the Overview.
 - **Export CSV**: Exports database tables for debugging.
