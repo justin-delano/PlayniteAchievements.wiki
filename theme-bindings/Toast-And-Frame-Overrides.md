@@ -45,26 +45,23 @@ A theme that merely drops the file into its folder without merging it has no eff
 The template's `DataContext` is an `AchievementToastViewModel`.
 The toast renders in a plugin-owned window that inherits `Application.Current.Resources`, so `{DynamicResource ...}` (the theme's brushes/styles) and `{ThemeFile ...}` (files relative to the theme root) both resolve normally inside the template.
 
-Supported bindings include `HeaderText`, `TitleText`, `Description`, `GameName`, `Category`, `IconPath`, `IconSource`, `UsesCompletedBadgeIcon`, `FriendAvatar`, `BadgeImage`, `PercentText`, `TitleBrush`, `AccentBrush`, `Rarity`, `IsCapstone`, `IsCompleted`, `IsGameCompletionNotification`, `CompletedBrush`, `CompletedGlowEffect`, `CompletedBadgeImage`, `RarityBrush`, `ProviderKey`, `ProviderName`, `ProviderColorHex`, and the `Show*`/`FrameShow*` visibility flags.
+Supported bindings include `HeaderText`, `TitleText`, `Description`, `GameName`, `Category`, `IconPath`, `FriendAvatar`, `FriendDisplayName`, `BadgeImage`, `PercentText`, `TitleBrush`, `AccentBrush`, `Rarity`, `IsCapstone`, `IsCompleted`, `CompletedBrush`, `CompletedGlowEffect`, `FrameCompletedGlowEffect`, `CompletedBadgeImage`, `RarityBrush`, `ProviderKey`, `ProviderName`, `ProviderColorHex`, and the `Show*`/`FrameShow*` visibility flags.
 Unlock timestamps (local time, current-culture formatting) are exposed as `UnlockDateText` (date), `UnlockTimeText` (time, empty for date-only providers), `UnlockDateTimeText` (combined), and `HasUnlockTime`; toast templates that render the datetime should gate it on `ShowUnlockTime` (the *Unlock Time* appearance toggle), and the frame additionally exposes `FrameShowHeaderDateSeparator` for its header row.
-
-Use `IconSource` for the main icon if your template needs to support game-completion notifications. For normal achievement unlocks it resolves to the same value as `IconPath`; for the standalone completion notification it resolves to the plugin-generated completed-game badge, and `UsesCompletedBadgeIcon` is true. `IconPath` remains the unlocked achievement icon path/URL and can be empty on the standalone completion notification.
-
-`BadgeImage` is the secondary rarity/trophy/capstone badge image. On the standalone completion notification it is `null` and `ShowBadge`/`FrameShowBadge` are false — the completed-game badge is already the main icon there.
 
 ## Completion notifications and styling
 
 When a game reaches completion (every achievement unlocked, or the capstone unlocked), the plugin fires a standalone "Congratulations! Game Complete!" notification in its own wave after the unlock toasts. The order within a poll tick is always: your unlock toasts, your completion toast, friends' unlock toasts, friends' completion toasts (several completions of the same kind can stack in one wave).
 
-Three state flags describe the completion moment, and they are always available:
+The view model stays deliberately dumb about completion. Exactly two flags describe the state:
 
-- `IsCapstone` — this unlock is the designated capstone achievement. Never set on the standalone completion notification.
-- `IsCompleted` — this notification belongs to the game's completion moment: the unlock batch that pushed the game to complete, and the standalone completion notification.
-- `IsGameCompletionNotification` — only the standalone completion notification.
+- `IsCapstone` — this unlock is the designated capstone achievement. Never set on the completion notification.
+- `IsCompleted` — this is the standalone completion notification. Regular unlocks, including the one that pushed the game to 100%, report false.
 
-The completion palette is likewise always available, whatever kind of notification the template is showing: `CompletedBrush` (the user-configured completed color), `CompletedGlowEffect` (a soft completed-color glow), `CompletedBadgeImage` (the completed-game badge art), and `RarityBrush` (the plain rarity color with no capstone/completion override).
+Everything else about how a completion notification looks — the completed-game badge replacing the icon, the "Congratulations!" header, the "Game Complete!" title, the completed accent and glow, the forced game name — is plain trigger logic inside the bundled templates in the plugin's `AchievementResources.xaml`. Nothing is hidden in code: copy the bundled template into your override and every completion decision is visible and editable as a `DataTrigger` on `IsCompleted`.
 
-The recommended pattern is one template for everything: bind the plugin-computed properties (`IconSource`, `AccentBrush`, `TitleBrush`, `BadgeImage`, the glow effects) for the bundled behavior, and add `DataTrigger`s on the flags wherever you want your own completion treatment. Because the palette is always exposed, a trigger can restyle any element without waiting for the plugin to compute it:
+To feed those triggers, a completion palette is always available, whatever kind of notification the template is showing: `CompletedBrush` (the user-configured completed color), `CompletedGlowEffect` / `FrameCompletedGlowEffect` (a soft completed-color glow honoring the toast/frame rarity-glow toggles), `CompletedBadgeImage` (the completed-game badge art), and `RarityBrush` (the plain rarity color with no capstone override). The completion strings are ordinary localization resources (`LOCPlayAch_Toast_Congratulations`, `LOCPlayAch_Toast_GameComplete`, and the friend suffix `LOCPlayAch_Toast_CompletedTheGame` composed after `FriendDisplayName`), referenced with `{DynamicResource}` straight from the template.
+
+The pattern, exactly as the bundled template uses it — base values in `Style` `Setter`s, completion overrides in a trigger:
 
 ```xml
 <Border x:Name="AccentStrip">
@@ -72,8 +69,7 @@ The recommended pattern is one template for everything: bind the plugin-computed
         <Style TargetType="Border">
             <Setter Property="Background" Value="{Binding AccentBrush}"/>
             <Style.Triggers>
-                <!-- Your own completion treatment; remove to keep the bundled look. -->
-                <DataTrigger Binding="{Binding IsGameCompletionNotification}" Value="True">
+                <DataTrigger Binding="{Binding IsCompleted}" Value="True">
                     <Setter Property="Background" Value="{Binding CompletedBrush}"/>
                 </DataTrigger>
             </Style.Triggers>
@@ -82,7 +78,7 @@ The recommended pattern is one template for everything: bind the plugin-computed
 </Border>
 ```
 
-Set the base value with a `Style` `Setter` (not as an element attribute), otherwise the local attribute value outranks every trigger.
+Set the base value with a `Style` `Setter` (not as an element attribute), otherwise the local attribute value outranks every trigger. A template with no `IsCompleted` triggers simply renders the completion notification like a plain toast (header "Achievement unlocked", empty icon fallback), so themes opt in to exactly as much completion styling as they want.
 
 ## Per-provider styling
 
@@ -134,7 +130,7 @@ Use one `Image` whose `Source` is chosen by triggers (a later matching trigger w
                 <DataTrigger Binding="{Binding IsCapstone}" Value="True">
                     <Setter Property="Source" Value="{ThemeFile 'Images/Capstone.png'}"/>
                 </DataTrigger>
-                <DataTrigger Binding="{Binding IsGameCompletionNotification}" Value="True">
+                <DataTrigger Binding="{Binding IsCompleted}" Value="True">
                     <Setter Property="Source" Value="{ThemeFile 'Images/GameComplete.png'}"/>
                 </DataTrigger>
             </Style.Triggers>
@@ -226,10 +222,10 @@ Root your template in a `Grid` with no fixed size so it stretches to the canvas;
 
 Two constraints specific to offscreen rendering:
 
-- Images must load synchronously: bind `Image.Source` directly (e.g. `Source="{Binding IconSource}"` or `{ThemeFile ...}` assets). Do not use `helpers:AsyncImage.Uri` and avoid remote URLs — asynchronously loaded images render blank in the composited output.
+- Images must load synchronously: bind `Image.Source` directly (e.g. `Source="{Binding IconPath}"`, `Source="{Binding CompletedBadgeImage}"`, or `{ThemeFile ...}` assets). Do not use `helpers:AsyncImage.Uri` and avoid remote URLs — asynchronously loaded images render blank in the composited output.
 - The frame is drawn over a live game screenshot, not over Playnite's UI. Theme brushes via `{DynamicResource}` still resolve, but check contrast against arbitrary game footage — the bundled default uses a translucent dark bar with light text for that reason.
 
-Completion notifications also produce a framed screenshot when the *Framed* variant is enabled — only the framed variant, since a clean or with-toast shot would duplicate the completing unlock wave's captures moments earlier. The same template renders it; `IconSource` resolves to the completed-game badge and the completion flags let the template restyle it.
+Completion notifications also produce a framed screenshot when the *Framed* variant is enabled — only the framed variant, since a clean or with-toast shot would duplicate the completing unlock wave's captures moments earlier. The same template renders it; the bundled frame's `IsCompleted` triggers swap in the completed-game badge and texts, and a custom frame restyles it the same way.
 
 The bundled default frame has its own *Frame appearance* toggles, independent of the toast's (header, name, description, category, game name, badge, percent, glow, rarity-colored name).
 The view model exposes them as frame-scoped bindings: `FrameShowHeader`, `FrameShowName`, `FrameShowDescription`, `FrameShowCategory`, `FrameShowGameName`, `FrameShowBadge`, `FrameShowPercent`, `FrameShowGameCategorySeparator`, `FrameShowUnlockTime`, `FrameShowHeaderDateSeparator`, `FrameShowShineBorder`, `FrameTitleBrush`, and `FrameRarityGlowEffect` — bind these in frame templates (the toast's `Show*` flags follow the toast settings instead). The badge image is the shared `BadgeImage`, and the completion palette (`CompletedBrush`, `CompletedGlowEffect`, `CompletedBadgeImage`, `RarityBrush`) is available here exactly as in the toast.
