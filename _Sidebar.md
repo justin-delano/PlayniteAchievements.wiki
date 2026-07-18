@@ -48,6 +48,7 @@
 - [Theme Bindings Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Bindings)
 - [Dynamic Lists](https://github.com/justin-delano/PlayniteAchievements/wiki/Dynamic-Lists)
 - [Modern Bindings](https://github.com/justin-delano/PlayniteAchievements/wiki/Modern-Bindings)
+- [Toast and Frame Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Toast-And-Frame-Overrides)
 
 ## Contributing
 

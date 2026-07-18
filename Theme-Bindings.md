@@ -26,9 +26,9 @@ Current modern controls:
 
 You can enable or disable each control from its Desktop Theme Integration page in [Display settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Display).
 
-## Toast Overrides
+## Toast and Frame Overrides
 
-The unlock toast is separately overridable. A theme replaces the toast body template (`PlayAch.Template.AchievementToast`) and, optionally, the slide-in, slide-out, and countdown-bar animations (the `PlayAch.Storyboard.Toast*` keys) by defining those keys in a `ResourceDictionary` it **merges into its own resources** — for example a `PlayniteAchievements/AchievementToast.xaml` file referenced from the theme's `Constants.xaml`. Merely dropping the file into the theme folder without merging it has no effect. When the theme does not define the key, the bundled default is used. See the repository's `docs/theme-toast-overrides.md` for the keys, supported bindings, and which animation values the plugin supplies at runtime.
+The unlock toast and the framed unlock screenshot are separately overridable. A theme replaces the toast body template (`PlayAch.Template.AchievementToast`), the screenshot frame template (`PlayAch.Template.ScreenshotFrame`), and, optionally, the slide-in, slide-out, and countdown-bar animations (the `PlayAch.Storyboard.Toast*` keys) by defining those keys in a `ResourceDictionary` it **merges into its own resources**. Merely dropping the file into the theme folder without merging it has no effect. When the theme does not define the key, the bundled default is used. See [Toast and Frame Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Toast-And-Frame-Overrides) for the keys, supported bindings (including the `IsCompleted` completion flag), and which animation values the plugin supplies at runtime.
 
 ## Related
 
