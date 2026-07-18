@@ -39,6 +39,15 @@ An **Advanced** expander holds the less common refresh options:
 - **Appearance checkboxes**: Choose which parts the notification shows: header, achievement name, description, game name, category, rarity badge, rarity percent, rarity glow, and rarity-colored name.
 - **Save a Screenshot When You Unlock an Achievement**: Captures a screenshot on unlock and saves it to the chosen folder.
 
+An **Unlock recordings** group saves a short video clip of each unlock. It requires a user-supplied `ffmpeg.exe`; the plugin never downloads one.
+
+- **Save a Video Clip When You Unlock an Achievement**: Master switch for unlock recordings.
+- **ffmpeg path** / **Test**: Points at your ffmpeg build. Test validates the build, probes which encoders and capture filters it supports, and runs 1-second capture smoke tests.
+- **Recording folder**: Where clips are saved. Leave blank to save recordings to the screenshot folder.
+- **Seconds Recorded Before the Unlock** / **Frame Rate (FPS)** / **Resolution** / **Encoder**: Control how much lead-in each clip keeps and its frame rate, resolution, and H.264 encoder. The encoder's **Automatic** option picks from the encoders your ffmpeg build supports.
+- **Capture Method**: Picks the ffmpeg screen-capture backend. **Automatic** prefers DirectX (ddagrab) when your ffmpeg build supports it (ffmpeg 5.0 or newer) and falls back to GDI (gdigrab) otherwise; ddagrab is preferred because gdigrab's per-frame GDI capture makes the visible mouse cursor flicker on screen for the whole capture session. If an Automatic-resolved ddagrab capture dies at runtime (for example under Remote Desktop or on some hybrid-GPU laptops), the session restarts on gdigrab. Explicit **GDI (gdigrab)** and **DirectX (ddagrab)** selections are always used exactly as chosen.
+- **Record sound**: Records everything your PC is playing, not just the game (music and voice chat included).
+
 ## Hotkeys Page
 
 - **Enable achievement hotkeys**: Master switch for the plugin's keyboard shortcuts.
