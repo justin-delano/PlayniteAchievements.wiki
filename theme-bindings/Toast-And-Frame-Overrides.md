@@ -188,7 +188,8 @@ Two constraints specific to offscreen rendering:
 
 The bundled default frame has its own *Frame appearance* toggles, independent of the toast's (header, name, description, category, game name, badge, percent, glow, rarity-colored name).
 The view model exposes them as frame-scoped bindings: `FrameShowHeader`, `FrameShowName`, `FrameShowDescription`, `FrameShowCategory`, `FrameShowGameName`, `FrameShowBadge`, `FrameShowPercent`, `FrameShowGameCategorySeparator`, `FrameShowShineBorder`, `FrameTitleBrush`, and `FrameRarityGlowEffect` — bind these in frame templates (the toast's `Show*` flags follow the toast settings instead).
-The default frame also includes a Playnite Achievements branding block so shared screenshots identify their source; the branding art is available to themes at `pack://application:,,,/PlayniteAchievements;component/Resources/BrandingIcon.png`.
+The default frame also includes a Playnite Achievements branding block so shared screenshots identify their source; it uses the plugin logo, available to themes as `DrawingImage` resources in the plugin's `AchievementResources.xaml` (`PlayAch.Image.Logo`, plus `PlayAch.Image.LogoDark`, `PlayAch.Image.LogoGold`, and `PlayAch.Image.LogoWhite` variants, and the monochrome `PlayAch.Geometry.Logo` silhouette for brush-your-own uses).
+The legacy raster branding art remains available at `pack://application:,,,/PlayniteAchievements;component/Resources/BrandingIcon.png`.
 
 ## Related
 
