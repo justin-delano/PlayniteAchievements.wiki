@@ -9,17 +9,20 @@ Use it when provider icons are missing, mismatched, or you want custom images fo
 - **Unlocked and Locked previews**: Show live previews of how each icon variant will render.
 - **Unlocked and Locked override fields**: Accept absolute `http://` or `https://` URLs, managed local files, and local images you drag in.
 - **Browse (`...`)**: Opens a file picker for supported local image files.
-- **Clear field button**: Clears the current unlocked or locked override value for that row.
-- **Revert Changes**: Discards unsaved edits and restores the last saved override state.
-- **Clear Overrides**: Blanks all override values in the current editing session.
-- **Save**: Writes the current override set for this game.
+- **Clear field button**: Clears the current unlocked or locked override value for that row, reverting that variant to the provider icon.
 - **Open Icons Folder**: Opens this game's managed icons folder under the plugin data path.
+
+## How Changes Apply
+
+There is no save button.
+Each override commits when the input completes: on focus loss, Enter, file selection, drag-and-drop, or clear.
+Shortly after an editing burst, the changed icons are applied silently in the background; no refresh runs and no progress window appears.
+An invalid value stays pending in the row with an inline error and is not saved; the last valid value remains in effect until the text is fixed or cleared.
 
 ## What Persists Across Cache Clears
 
-- Saved icon overrides persist as per-game custom data.
+- Icon overrides persist as per-game custom data.
 - Local file overrides are copied into plugin-managed storage, so they still work if the original source file moves.
-- Unsaved edits do not persist.
 - Clearing this game's custom data removes saved icon overrides.
 
 ## How It Interacts With Global Settings
@@ -39,5 +42,4 @@ Use it when provider icons are missing, mismatched, or you want custom images fo
 - This tab needs cached achievements for the current game; if none are cached, there are no rows to edit.
 - Override values must be valid absolute `http://` or `https://` URLs, or valid managed local files.
 - Selecting a local file copies it into plugin-managed storage immediately.
-- **Clear Overrides** only stages removals until you click **Save**.
 - **Open Icons Folder** requires a valid extension data path.
