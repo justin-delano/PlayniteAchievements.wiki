@@ -6,7 +6,7 @@ It uses a page list on the left with six pages: General, Sync & Updates, Notific
 ## General Page
 
 - **Quick links**: Buttons that jump straight to the Display tab, the Platforms tab, and the Theme Migration page.
-- **Language**: Sets the language requested from providers that support localized achievement text. Providers fall back when that language is not available.
+- **Language**: Sets the language requested from providers that support localized achievement text. Providers fall back when that language is not available. This language also controls how the plugin formats numbers and percentages, such as thousands separators in count, points, and score columns and percent values in score cards (German shows `1.234` and `12,3 %`, English shows `1,234` and `12.3%`). If the language value is unset or unknown, formatting falls back to the OS regional format. Changing the language applies to newly opened plugin windows and views immediately; already-open long-lived views update when they rebuild.
 
 ## Sync & Updates Page
 
@@ -97,3 +97,4 @@ An **Advanced** expander holds the per-tag configuration grid, where you enable 
 - Tag sync works better after you already have refresh data in cache.
 - Changing refresh defaults here affects the baseline behavior. Custom Refresh only overrides the refresh options it exposes per run.
 - Hidden-game handling here only affects bulk targeting. It does not change per-game exclusion state or tag sync state.
+- The Language setting defaults to English, so number and percent formatting defaults to en-US even on a non-English OS until you pick your language.
