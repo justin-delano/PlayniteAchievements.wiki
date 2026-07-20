@@ -65,6 +65,8 @@ An **Unlock recordings** group saves a short video clip of each unlock. It requi
 
 An **Advanced** expander holds the per-tag configuration grid, where you enable and rename the built-in tags for Has Achievements, In Progress, Completed, No Achievements, Customized, Not Customized, Excluded, and Excluded from Summaries.
 
+Default tag names follow Playnite's display language. On each launch, any tag name that still matches a shipped default (in any language the plugin ships) is updated to the current language's default, and the matching tags in your library are renamed in place; games keep their tags, only the visible name changes. Names you customized here are never touched; a name counts as customized when it does not match any shipped language's default for that tag type, so any edit (even removing the `[PA] ` prefix or adding a character) makes it stick.
+
 ## Maintenance Page
 
 - **Clear Cache**: Deletes cached achievement data so the next refresh rebuilds it from providers.

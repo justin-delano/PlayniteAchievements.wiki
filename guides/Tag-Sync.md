@@ -12,6 +12,7 @@ Use this if you want normal Playnite tags to follow achievement state.
 - Excluded from Summaries
 
 You can turn each one on or off and rename it.
+Default tag names follow Playnite's display language.
 
 ## Quick Setup
 
@@ -29,6 +30,7 @@ You can turn each one on or off and rename it.
 - Game refreshes keep tags up to date after that.
 - Per-game changes like exclusions and capstones can update tags too.
 - Changing the completion-status option re-syncs completed games.
+- Changing Playnite's display language updates default tag names on the next launch. Any tag name that still matches a shipped default (in any language the plugin ships) becomes the current language's default, and the matching tags in your library are renamed in place; games keep their tags, only the visible name changes.
 
 ## Buttons
 
@@ -38,6 +40,7 @@ You can turn each one on or off and rename it.
 ## Good To Know
 
 - **Remove All Tags** does not disable Tag Sync. If Tag Sync stays on, later refreshes can add those tags back.
+- A tag name counts as customized when it does not match any shipped language's default for that tag type. Customized names are never re-localized, so to keep a default-looking name permanently, edit it in any way (for example, remove the `[PA] ` prefix or add a character).
 - Tags only reflect the achievement data the plugin already has.
 - **Customized** and **Not Customized** come from per-game custom data.
 - **Excluded** and **Excluded from Summaries** come from [Manage Achievements -> Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Overrides).
