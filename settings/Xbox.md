@@ -1,35 +1,32 @@
-## What This Tab Does
+## What this tab does
 
-The Xbox tab manages the Microsoft account sign-in for Xbox Live data and includes the optional smaller-icon download mode.
+The Xbox tab manages the Microsoft account sign-in for Xbox Live data and includes an optional smaller-icon download mode.
 
 ## Options
 
 - **Enable this platform**: Turns Xbox scanning on or off.
-- **Xbox auth card**: Shows whether the current Xbox session is valid.
-- **Sign in**: Starts the Microsoft account sign-in flow.
-- **Sign out**: Clears the stored Xbox session.
-- **Use Exophase for Metadata**: Keeps native achievement data but uses Exophase to fill missing metadata. This requires Exophase authentication.
-- **Download Smaller Icons**: Requests lower-resolution Xbox icons to reduce image download cost.
+- **Sign in**: Starts the Microsoft account sign-in.
+- **Sign out**: Clears the stored Xbox sign-in.
+- **Download Smaller Icons**: Requests 128px Xbox icons instead of full resolution. Enable this if Xbox icon downloads are slow.
+- **Use Exophase for Metadata**: Keeps native achievement data but fills missing metadata from Exophase. This requires an Exophase sign-in.
 
-## Common Setup Flow
+The status area next to the sign-in buttons shows whether the current Xbox sign-in is valid.
 
-1. Enable the provider.
-2. Click **Sign in** and finish the Microsoft account flow.
+## Common setup flow
+
+1. Enable the platform.
+2. Click **Sign in** and finish the Microsoft account sign-in.
 3. If Xbox artwork is slow on your setup, enable **Download Smaller Icons**.
-4. Run a refresh after the auth card verifies.
+4. Run a refresh once the status area confirms the sign-in.
 
-## Related Docs
+## Related docs
 
 - [Custom Refresh guide](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom-Refresh)
 - [Troubleshooting and FAQ](https://github.com/justin-delano/PlayniteAchievements/wiki/Troubleshooting)
 
 ## Gotchas
 
-- The smaller-icon option only changes artwork download behavior. It does not change achievement coverage or matching logic.
-- Exophase metadata requires [Exophase settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase) to be authenticated.
-
-
-
-
+- The smaller-icon option only changes artwork downloads. It does not change which achievements are found or how games are matched.
+- Exophase metadata requires the [Exophase settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase) to be signed in.
 
 

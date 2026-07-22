@@ -1,8 +1,8 @@
-## What This Tab Does
+## What this tab does
 
-The Overview tab is the status page for one game. It shows the active provider, library source, last update time, completion state, capstone state, manual tracking state, exclusions, provider overrides, and custom-data tools.
+The Overview tab is the status page for one game. It shows the active provider, library source, last update time, completion state, capstone state, manual tracking state, exclusions, provider overrides, and Custom Data tools.
 
-## What The Controls Do
+## What the controls do
 
 - **Provider and Library Source**: Show where the current achievement data came from.
 - **Last Updated (Local)**: Shows the most recent local update time for cached data.
@@ -18,12 +18,12 @@ The Overview tab is the status page for one game. It shows the active provider, 
 - **Provider Override status**: Shows the current provider override state.
 - **Custom Data**: Exports this game's stored custom data as `.PA` or `.PA.ZIP`, imports `.PA` or `.PA.ZIP` data, or clears the game's stored custom data.
 
-## What Persists Across Cache Clears
+## What persists across cache clears
 
-- The tab itself is mostly a status surface.
+- The tab itself is mostly a status page.
 - Per-game custom data persists across cache clears. That includes manual links, capstones, category changes, filters, notes, custom order, icon overrides, provider overrides, and locked-icon overrides.
 
-## Custom Data Files
+## Custom Data files
 
 - `.PA` export is link-only. It stores references and text custom data but omits local image files.
 - `.PA.ZIP` export includes the custom data plus local image packages for icon overrides and category art.
@@ -31,7 +31,7 @@ The Overview tab is the status page for one game. It shows the active provider, 
 - Category art from `.PA.ZIP` files exported before the single Category Art slot existed is not imported; re-set it in [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories).
 - Bulk-refresh exclusions and summary exclusions are never exported and are never changed by import.
 
-## Related Docs
+## Related docs
 
 - [Manual Tracking](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual-Tracking)
 - [Capstones](https://github.com/justin-delano/PlayniteAchievements/wiki/Capstones)

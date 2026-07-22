@@ -1,6 +1,6 @@
 Use this if you want normal Playnite tags to follow achievement state.
 
-## Tags You Can Use
+## Tags you can use
 
 - Has Achievements
 - In Progress
@@ -14,7 +14,7 @@ Use this if you want normal Playnite tags to follow achievement state.
 You can turn each one on or off and rename it.
 Default tag names follow Playnite's display language.
 
-## Quick Setup
+## Quick setup
 
 1. Open the Tag Sync page in [General settings](https://github.com/justin-delano/PlayniteAchievements/wiki/General).
 2. Turn on **Enable Tag Sync**.
@@ -23,7 +23,7 @@ Default tag names follow Playnite's display language.
 5. Turn on **Set Completion Status for Completed Games** if you also want completed games to get a Playnite completion status. A **Completion Status** picker appears under the checkbox so you can choose any of your Playnite completion statuses; leaving it on **Default** uses the status named `Completed`.
 6. Click **Apply & Sync** if you changed tag names or enabled or disabled individual tag rows.
 
-## What Updates On Its Own
+## What updates on its own
 
 - Turning **Enable Tag Sync** on runs a full tag sync.
 - Turning it off removes the plugin's managed tags.
@@ -37,7 +37,7 @@ Default tag names follow Playnite's display language.
 - **Apply & Sync**: Saves any pending tag name edits, re-tags the library, and cleans up old managed tag names.
 - **Remove All Tags**: Removes the plugin's managed tags from all games right now.
 
-## Good To Know
+## Good to know
 
 - **Remove All Tags** does not disable Tag Sync. If Tag Sync stays on, later refreshes can add those tags back.
 - A tag name counts as customized when it does not match any shipped language's default for that tag type. Customized names are never re-localized, so to keep a default-looking name permanently, edit it in any way (for example, remove the `[PA] ` prefix or add a character).
@@ -46,7 +46,7 @@ Default tag names follow Playnite's display language.
 - **Excluded** and **Excluded from Summaries** come from [Manage Achievements -> Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Overrides).
 - Hidden Playnite games are not auto-tagged as excluded. Hidden-game bulk-scan behavior is a separate global refresh setting.
 
-## Related Docs
+## Related docs
 
 - [General settings](https://github.com/justin-delano/PlayniteAchievements/wiki/General)
 - [Manage Achievements: Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Overrides)

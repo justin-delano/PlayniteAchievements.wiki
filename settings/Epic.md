@@ -1,6 +1,6 @@
-## What This Tab Does
+## What this tab does
 
-The Epic tab manages Epic authentication and exposes both the normal embedded sign-in flow and the alternative code-based sign-in flow.
+The Epic tab manages Epic sign-in and offers both the normal embedded sign-in flow and an alternative code-based flow for when the embedded one fails.
 
 ## Options
 
@@ -10,14 +10,14 @@ The Epic tab manages Epic authentication and exposes both the normal embedded si
 - **Alternative Sign-In**: Opens the browser-based fallback flow, has you sign in to Epic in your default browser, and asks you to paste the `authorizationCode` value from the page.
 - **Sign out**: Clears the stored Epic session and tokens.
 
-## Common Setup Flow
+## Common setup flow
 
-1. Enable the provider.
+1. Enable this platform.
 2. Try the normal **Sign in** flow first.
 3. If the embedded browser flow fails, use **Alternative Sign-In** and paste the returned code.
 4. Verify the status card, then run a refresh.
 
-## Related Docs
+## Related docs
 
 - [Custom Refresh guide](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom-Refresh)
 - [Troubleshooting and FAQ](https://github.com/justin-delano/PlayniteAchievements/wiki/Troubleshooting)

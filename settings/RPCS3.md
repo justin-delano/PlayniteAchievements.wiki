@@ -1,22 +1,23 @@
-## What This Tab Does
+## What this tab does
 
-The RPCS3 tab points the plugin at the RPCS3 installation so it can derive the trophy data paths it needs.
+The RPCS3 tab points the plugin at your RPCS3 executable so it can find the trophy data it reads.
 
 ## Options
 
 - **Enable this platform**: Turns RPCS3 trophy scanning on or off.
-- **Use Exophase for Metadata**: Keeps native achievement data but uses Exophase to fill missing metadata. This requires Exophase authentication.
-- **RPCS3 executable path**: Stores the path to `rpcs3.exe`.
+- **Executable Path**: The path to `rpcs3.exe`.
 - **Browse**: Opens a file picker for the executable.
-- **Status card**: Shows whether the plugin can resolve the expected RPCS3 state from that path.
+- **Use Exophase for Metadata**: Keeps native achievement data but fills missing metadata from Exophase. This requires an Exophase sign-in.
 
-## Common Setup Flow
+The status card above the path shows whether the plugin can find the trophy data from that path.
 
-1. Enable the provider.
+## Common setup flow
+
+1. Enable the platform.
 2. Point the tab at `rpcs3.exe`.
-3. Verify the status card, then refresh the games you want to import.
+3. Confirm the status card, then refresh the games you want to import.
 
-## Related Docs
+## Related docs
 
 - [Custom Refresh guide](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom-Refresh)
 - [Troubleshooting and FAQ](https://github.com/justin-delano/PlayniteAchievements/wiki/Troubleshooting)
@@ -25,12 +26,8 @@ The RPCS3 tab points the plugin at the RPCS3 installation so it can derive the t
 
 - The tab expects the executable path, not just the install folder.
 - If RPCS3 is moved after setup, update the path here before troubleshooting anything else.
-- Games added through the EmuLibrary add-on can be refreshed while uninstalled: the plugin decodes the game's EmuLibrary id to locate its source files (for example on the original drive or network share).
+- Games added through the EmuLibrary add-on can be refreshed while uninstalled: the plugin uses the game's EmuLibrary id to locate its source files, for example on the original drive or network share.
 - A refresh that cannot locate a game's trophy data leaves previously fetched achievements in place instead of clearing them.
-- Exophase metadata requires [Exophase settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase) to be authenticated.
-
-
-
-
+- Exophase metadata requires the [Exophase settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase) to be signed in.
 
 

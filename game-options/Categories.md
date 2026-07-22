@@ -1,8 +1,8 @@
-## What This Tab Does
+## What this tab does
 
 The Categories tab lets you organize achievements inside one game with category labels and category-type flags. Those labels and types then show up in filters elsewhere in the plugin.
 
-## What The Controls Do
+## What the controls do
 
 - **Search box**: Filters the current game's achievements.
 - **Filter by Category Type**: Filters rows by type. The current UI supports Default, Base, DLC, Singleplayer, Multiplayer, Collectable, Missable, Difficulty, Stackable, Softcore, and Hardcore. Softcore and Hardcore are assigned automatically to unlocked RetroAchievements achievements based on how they were earned, so they appear in filters but not in the manual type-assignment menu.
@@ -15,7 +15,7 @@ The Categories tab lets you organize achievements inside one game with category 
 - **Rename Label**: Renames an existing category label across the game.
 - **Category list**: Renames categories, sets category art, and drag-reorders categories into a custom display order. Its **Reset** button opens a dropdown with three selective actions — **Order**, **Name**, and **Category Art** — each clearing only that aspect of your category customizations, and each enabled only when that aspect actually has custom data.
 
-## Category Ordering
+## Category ordering
 
 Every surface that groups or filters by category (the Overview category view, the View Achievements window, modern theme grids, and the category filter dropdowns) uses the same order.
 By default, categories appear in the order they first appear in the game's achievement list: the provider's definition order, or your custom order from the [Achievement Order](https://github.com/justin-delano/PlayniteAchievements/wiki/Achievement-Order) tab when one exists.
@@ -24,28 +24,28 @@ Drag-reordering categories in this tab overrides that default order on every sur
 Category groups do not reorder when you re-sort the achievement grid columns.
 In category-grouped views, the category list's name column is headed **Category**, and clicking its column headers cycles ascending, descending, and back to the default category order.
 
-## Category Art
+## Category art
 
 Each category has a single **Category Art** slot in the category list, with a preview, a URL or file path box, a browse button, drag-and-drop support, and a clear button.
 For Steam games with the [Use SteamHunters for Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Steam) setting enabled, DLC categories receive default wide banner art from the Steam store during refreshes.
 RetroAchievements games receive default art from RetroAchievements icons: the base game category receives the base set's official icon, and with subset fetching enabled each subset category receives the subset's official icon.
 Art you set here always wins over those provider defaults.
 Clearing custom art reverts to the provider default when one exists, and the preview shows that default as the revert target.
-Categories without any art fall back to the game's cover or icon; the per-grid display option **Use Game Covers When a Category Has No Art** chooses which (see [Display settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Display)).
+Categories without any art fall back to the game's cover or icon; the display option **Use Covers Instead of Icons for Missing Art** chooses which (see [Display settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Display)).
 The fallback order everywhere is: your override, then the provider default, then the game cover or icon per that display option.
 
-## What Persists Across Cache Clears
+## What persists across cache clears
 
 - Category labels persist across cache clears.
 - Category-type overrides persist across cache clears.
 
-## How It Interacts With Filters
+## How it interacts with filters
 
 - Categories organize achievements. They do not hide achievements by themselves.
 - Use [Filters](https://github.com/justin-delano/PlayniteAchievements/wiki/Filters) when you want to remove achievements from achievement views or only exclude them from summaries.
 - Overview and View Achievements filters use the category data you define here.
 
-## Related Docs
+## Related docs
 
 - [Filters](https://github.com/justin-delano/PlayniteAchievements/wiki/Filters)
 - [Achievement Order](https://github.com/justin-delano/PlayniteAchievements/wiki/Achievement-Order)

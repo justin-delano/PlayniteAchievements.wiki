@@ -2,7 +2,7 @@ This page covers the legacy theme contract exposed on the `PluginSettings` root 
 
 Use these bindings for legacy layouts, Aniki ReMake compatibility, older `Plugin*` controls, and migrated SuccessStory-style themes. Legacy names stay supported as-is.
 
-## Selected Game Context
+## Selected game context
 
 | Path | Type | Meaning |
 | --- | --- | --- |
@@ -30,7 +30,7 @@ Use these bindings for legacy layouts, Aniki ReMake compatibility, older `Plugin
 | `FullRefreshCommand` | `ICommand` | Refreshes all configured sources. |
 | `InstalledRefreshCommand` | `ICommand` | Refreshes installed games. |
 
-## Per-Game Legacy Fields
+## Per-game legacy fields
 
 | Path | Type | Meaning |
 | --- | --- | --- |
@@ -51,7 +51,7 @@ Use these bindings for legacy layouts, Aniki ReMake compatibility, older `Plugin
 | `RareAndUltraRare` | `AchievementRarityStats` | Shared combined rare + ultra-rare stats object. |
 | `NoCommon` | `AchievementRarityStats` | Legacy alias that currently points at `Uncommon`. Keep this as-is. |
 
-## Overview And Game Summaries Fields
+## Overview and game summaries fields
 
 | Path | Type | Meaning |
 | --- | --- | --- |
@@ -83,7 +83,7 @@ Compatibility notes:
 - The legacy trophy buckets are compatibility buckets, not a universal provider trophy model.
 - `PlatinumTrophies` is the number of completed games, not a count of provider-modern platinum trophies.
 
-## Shared Rarity Totals on Root
+## Shared rarity totals on root
 
 These use modern-style names, but they are still available on the root object for legacy layouts that want the richer stats surface.
 
@@ -96,7 +96,7 @@ These use modern-style names, but they are still available on the root object fo
 | `TotalRareAndUltraRare` | `AchievementRarityStats` | Library-wide combined rare + ultra-rare stats. |
 | `TotalOverall` | `AchievementRarityStats` | Library-wide aggregate across all rarity-classified achievements. |
 
-## Legacy Feature Flags
+## Legacy feature flags
 
 Older `Plugin*` controls may still check these switches. They are always `true`.
 
@@ -184,8 +184,8 @@ Fields legacy themes commonly bind:
 | `Hidden` | `bool` | Raw hidden flag. |
 | `IsHidden` | `bool` | Legacy alias for `Hidden`. |
 | `Percent` | `double?` | Global unlock percent, normalized to `0-100`. |
-| `HasRarity` | `bool` | `true` when rarity data exists. |
-| `Rarity` | `RarityTier?` | Computed rarity tier. |
+| `HasRarityPercent` | `bool` | `true` when a real rarity percentage exists. |
+| `Rarity` | `RarityTier` | Computed rarity tier. |
 | `RarityText` | `string` | Short display label for rarity. |
 | `GamerScore` | `int` | Compatibility score bucket used by some older fullscreen themes. |
 | `Points` | `int?` | Provider point value, if available. |

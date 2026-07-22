@@ -1,6 +1,6 @@
-## What This Tab Does
+## What this tab does
 
-The Battle.net tab enables Battle.net achievement tracking and stores the character or profile fields the provider needs.
+The Battle.net tab enables Battle.net achievement tracking and stores the World of Warcraft character details and Blizzard API credentials it needs.
 
 ## Options
 
@@ -8,10 +8,11 @@ The Battle.net tab enables Battle.net achievement tracking and stores the charac
 - **Character status**: Shows whether the WoW Region, Realm, and Character are all set.
 - **Region / Realm / Character**: Identifies which World of Warcraft character to track.
 - **Combine achievements from every character on the account**: Merges achievements across all characters on the account instead of just the one above.
+- **Use Data for Azeroth for WoW Rarity**: Fills global achievement rarity percentages from the Data for Azeroth website while keeping the achievement data read from Blizzard's API. On by default.
 - **Client ID / Client Secret / Redirect URI**: The Blizzard API client credentials the official achievement API requires.
 - **Sign in / Check / Sign out**: Signs in to Blizzard, re-checks the current sign-in status, or clears the stored session.
 
-## Common Setup Flow
+## Common setup flow
 
 Reading WoW achievements uses Blizzard's official API, which needs a free API client tied to your Battle.net account. You only have to set this up once.
 
@@ -23,7 +24,7 @@ Reading WoW achievements uses Blizzard's official API, which needs a free API cl
 6. Click Sign in and approve access when your browser opens.
 7. Confirm both status cards are green, then refresh the affected games.
 
-## Related Docs
+## Related docs
 
 - [Custom Refresh guide](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom-Refresh)
 - [Manage Achievements: Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Overrides)

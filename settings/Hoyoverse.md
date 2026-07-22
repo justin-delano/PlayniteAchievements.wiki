@@ -1,4 +1,4 @@
-## What This Tab Does
+## What this tab does
 
 The HoYoverse tab imports achievement definitions and optional unlock state for supported HoYoverse games.
 
@@ -12,7 +12,7 @@ The HoYoverse tab imports achievement definitions and optional unlock state for 
 - **Browse**: Picks the export file for the matching game.
 - **How to Get the JSON**: Shows the StarDB importer and `stardb-exporter` instructions.
 
-## Supported Export Files
+## Supported export files
 
 - raw `stardb-exporter` JSON
 - StarDB JSON
@@ -21,7 +21,7 @@ The HoYoverse tab imports achievement definitions and optional unlock state for 
 - Star Rail Station `.dat`
 - rng.moe JSON
 
-## Common Setup Flow
+## Common setup flow
 
 1. Enable the platform.
 2. Enable each HoYoverse game you want to track.
@@ -29,7 +29,7 @@ The HoYoverse tab imports achievement definitions and optional unlock state for 
 4. Save the export as a file and select it in the matching row.
 5. Refresh the affected games.
 
-## Related Docs
+## Related docs
 
 - [Custom Refresh guide](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom-Refresh)
 - [Manage Achievements: Notes](https://github.com/justin-delano/PlayniteAchievements/wiki/Notes)

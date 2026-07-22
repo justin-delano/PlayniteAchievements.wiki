@@ -1,6 +1,6 @@
 - [Home](https://github.com/justin-delano/PlayniteAchievements/wiki/Home)
 
-## Start Here
+## Start here
 
 - [First Setup](https://github.com/justin-delano/PlayniteAchievements/wiki/First-Setup)
 - [Guides](https://github.com/justin-delano/PlayniteAchievements/wiki/Guides)
@@ -13,6 +13,7 @@
 
 - [Settings Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Settings)
 - [General](https://github.com/justin-delano/PlayniteAchievements/wiki/General)
+- [Friends](https://github.com/justin-delano/PlayniteAchievements/wiki/Friends)
 - [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display)
 - [Theme Migration](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Migration)
 - [Steam](https://github.com/justin-delano/PlayniteAchievements/wiki/Steam)
@@ -23,12 +24,13 @@
 - [PSN](https://github.com/justin-delano/PlayniteAchievements/wiki/PSN)
 - [Xbox](https://github.com/justin-delano/PlayniteAchievements/wiki/Xbox)
 - [RetroAchievements](https://github.com/justin-delano/PlayniteAchievements/wiki/RetroAchievements)
-- [RPCS3](https://github.com/justin-delano/PlayniteAchievements/wiki/RPCS3)
 - [ShadPS4](https://github.com/justin-delano/PlayniteAchievements/wiki/ShadPS4)
 - [Xenia](https://github.com/justin-delano/PlayniteAchievements/wiki/Xenia)
+- [RPCS3](https://github.com/justin-delano/PlayniteAchievements/wiki/RPCS3)
 - [Manual](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual)
 - [Exophase](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase)
 - [HoYoverse](https://github.com/justin-delano/PlayniteAchievements/wiki/Hoyoverse)
+- [Final Fantasy XIV](https://github.com/justin-delano/PlayniteAchievements/wiki/Ffxiv)
 
 ## Manage Achievements
 
@@ -43,7 +45,7 @@
 - [Icons](https://github.com/justin-delano/PlayniteAchievements/wiki/Icons)
 - [Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Overrides)
 
-## Theme Authors
+## Theme authors
 
 - [Theme Bindings Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Bindings)
 - [Dynamic Lists](https://github.com/justin-delano/PlayniteAchievements/wiki/Dynamic-Lists)

@@ -1,14 +1,15 @@
-## What This Tab Does
+## What this tab does
 
-The General tab controls plugin-wide behavior: language, refresh defaults, notifications, hotkeys, tag sync, and maintenance utilities.
+The General tab controls plugin-wide behavior: language, friends features, refresh defaults, notifications, hotkeys, tag sync, and maintenance utilities.
 It uses a page list on the left with six pages: General, Sync & Updates, Notifications, Hotkeys, Tag Sync, and Maintenance.
 
-## General Page
+## General page
 
 - **Quick links**: Buttons that jump straight to the Display tab, the Platforms tab, and the Theme Migration page.
+- **Enable Friends Features**: Turns friends support on or off. When off, it hides all friends-related settings, the Friends Overview, and the friend achievement menus.
 - **Language**: Sets the language requested from providers that support localized achievement text. Providers fall back when that language is not available. This language also controls how the plugin formats numbers and percentages, such as thousands separators in count, points, and score columns and percent values in score cards (German shows `1.234` and `12,3 %`, English shows `1,234` and `12.3%`). If the language value is unset or unknown, formatting falls back to the OS regional format. Changing the language applies to newly opened plugin windows and views immediately; already-open long-lived views update when they rebuild.
 
-## Sync & Updates Page
+## Sync & Updates page
 
 - **Enable Background Periodic Refreshes**: Lets the plugin refresh in the background on a schedule.
 - **Hours Between Refreshes**: Sets the interval used by background periodic refreshes.
@@ -27,7 +28,7 @@ An **Advanced** expander holds the less common refresh options:
 - **Include unplayed games**: Lets refresh targeting include games with `0` playtime. Turn it off if you want playtime-filtered scopes to skip games you have not launched yet.
 - **Enable parallel platform refresh**: Runs providers in parallel. Turn it off if you want deterministic sequential refresh order.
 
-## Notifications Page
+## Notifications page
 
 - **Enable Notifications**: Master switch for plugin notifications.
 - **Show notification for periodic refreshes**: Shows a completion notification for background refreshes.
@@ -48,14 +49,14 @@ An **Unlock recordings** group saves a short video clip of each unlock. It requi
 - **Capture Method**: Picks the ffmpeg screen-capture backend. **Automatic** prefers DirectX (ddagrab) when your ffmpeg build supports it (ffmpeg 5.0 or newer) and falls back to GDI (gdigrab) otherwise; ddagrab is preferred because gdigrab's per-frame GDI capture makes the visible mouse cursor flicker on screen for the whole capture session. If an Automatic-resolved ddagrab capture dies at runtime (for example under Remote Desktop or on some hybrid-GPU laptops), the session restarts on gdigrab. Explicit **GDI (gdigrab)** and **DirectX (ddagrab)** selections are always used exactly as chosen.
 - **Record sound**: Records everything your PC is playing, not just the game (music and voice chat included).
 
-## Hotkeys Page
+## Hotkeys page
 
 - **Enable achievement hotkeys**: Master switch for the plugin's keyboard shortcuts.
 - **Enable global hotkeys**: Lets the shortcuts work even when Playnite is not focused.
 - **Shortcut rows**: Bind and reset shortcuts for View Achievements, Manage Achievements, the Achievements Overview, and opening the plugin settings (default `Ctrl+Alt+P`).
 - **Category grouping shortcut**: Flips category mode on and off (default `C`). It fires window-wide while the active window shows an achievement grid whose category toggle is available.
 
-## Tag Sync Page
+## Tag Sync page
 
 - **Enable Tag Sync**: Turns on Playnite tag integration for achievement state.
 - **Set Completion Status for Completed Games**: Lets tag sync also drive Playnite's completion status for completed games.
@@ -67,7 +68,7 @@ An **Advanced** expander holds the per-tag configuration grid, where you enable 
 
 Default tag names follow Playnite's display language. On each launch, any tag name that still matches a shipped default (in any language the plugin ships) is updated to the current language's default, and the matching tags in your library are renamed in place; games keep their tags, only the visible name changes. Names you customized here are never touched; a name counts as customized when it does not match any shipped language's default for that tag type, so any edit (even removing the `[PA] ` prefix or adding a character) makes it stick.
 
-## Maintenance Page
+## Maintenance page
 
 - **Clear Cache**: Deletes cached achievement data so the next refresh rebuilds it from providers.
 - **Clear unowned friend data**: Deletes cached friend data for games you do not own.
@@ -77,7 +78,7 @@ Default tag names follow Playnite's display language. On each launch, any tag na
 - **Export CSV**: Exports database tables for debugging.
 - **Open Folder**: Opens the extension data folder so you can get logs and cache files quickly.
 
-## Common Setup Flow
+## Common setup flow
 
 1. Pick your achievement language first on the General page.
 2. On Sync & Updates, decide whether you want background updates, in-game polling, recent refresh targeting, and the advanced refresh options.
@@ -85,7 +86,7 @@ Default tag names follow Playnite's display language. On each launch, any tag na
 4. Enable tag sync only after you are happy with the tag names you want in Playnite.
 5. Use the Maintenance page only when you are fixing stale data, stale icons, or gathering files for troubleshooting.
 
-## Related Docs
+## Related docs
 
 - [Display settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Display)
 - [Custom Refresh guide](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom-Refresh)

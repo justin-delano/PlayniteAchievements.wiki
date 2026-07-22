@@ -1,25 +1,25 @@
-## What This Tab Does
+## What this tab does
 
 The Capstones tab lets you choose the achievement that should count as the game's completion marker. Unlocking a capstone achievement marks the game as completed.
 
-## What The Controls Do
+## What the controls do
 
 - **Current Capstone**: Shows the active capstone selection.
 - **Search box**: Filters the achievement list.
 - **Marker selector**: Sets the current capstone directly from the list.
 - **Rarity and points columns**: Help you pick the right marker when a game has a large list.
 
-## What Persists Across Cache Clears
+## What persists across cache clears
 
 - Manual capstone selection persists across cache clears because it is stored as a per-game override.
 
-## How It Interacts With Settings
+## How it interacts with settings
 
 - Provider data affects which achievements are available to pick.
 - PSN and RetroAchievements data can already imply a natural capstone, but this tab still lets you replace that choice.
 - RetroAchievements can automatically assign capstones from win-condition achievements during refresh when that setting is enabled.
 
-## Related Docs
+## Related docs
 
 - [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview)
 - [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories)

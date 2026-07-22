@@ -1,6 +1,6 @@
 Use this once after install.
 
-## Quick Path
+## Quick path
 
 1. Install the latest `.pext` from [Releases](https://github.com/justin-delano/PlayniteAchievements/releases/latest).
 2. Open `Settings -> Extensions -> Playnite Achievements`.
@@ -9,12 +9,12 @@ Use this once after install.
 5. Open the achievements Overview and run your first refresh. On desktop, use the Overview or top-panel entry. In fullscreen mode, use the main menu item called **Achievements Overview**.
 6. Come back to [Display settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Display) or [Tag Sync](https://github.com/justin-delano/PlayniteAchievements/wiki/Tag-Sync) after data exists.
 
-## If You Are Moving From Legacy
+## If you are moving from legacy
 
 - Import manual links first from [Manual settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual) if you already used manual tracking.
 - Run [Theme Migration](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Migration) before editing old theme files by hand.
 
-## Good Next Pages
+## Good next pages
 
 - [Custom Refresh](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom-Refresh)
 - [Manage Achievements](https://github.com/justin-delano/PlayniteAchievements/wiki/Manage-Achievements)

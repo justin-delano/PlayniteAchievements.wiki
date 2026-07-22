@@ -1,4 +1,4 @@
-## What This Tab Does
+## What this tab does
 
 The Exophase tab controls how Exophase claims games and how Exophase-backed data is presented in the plugin.
 
@@ -17,7 +17,7 @@ In practice:
 - **Sign out**: Clears the stored Exophase session.
 - **Managed Platforms**: Chooses which platform groups Exophase should auto-claim. The current UI exposes Steam, PlayStation, Xbox, GOG, Epic Games, Battle.net, EA, Google Play, Apple, Ubisoft, and RetroAchievements.
 
-## How Claiming Works
+## How claiming works
 
 Exophase can take over a game when all of the following are true:
 
@@ -27,7 +27,7 @@ Exophase can take over a game when all of the following are true:
 
 When Exophase claims a game, the data still lands under its platform group. That keeps provider-based views grouped under Steam, GOG, Epic, Battle.net, EA, Google Play, Apple, PlayStation, Xbox, Ubisoft, or RetroAchievements instead of creating a separate Exophase summary bucket.
 
-## Per-Game Exophase Override
+## Per-game Exophase override
 
 Manage Achievements includes a provider override for edge cases.
 
@@ -35,7 +35,7 @@ Manage Achievements includes a provider override for edge cases.
 - The override value accepts an Exophase game ID or slug.
 - Unchecked managed platforms can still be included one game at a time through Manage Achievements.
 
-## How Friend Refreshes Work
+## How friend refreshes work
 
 Exophase friend data comes from Exophase's public JSON API rather than page scraping:
 
@@ -44,14 +44,14 @@ Exophase friend data comes from Exophase's public JSON API rather than page scra
 - Achievement schemas (names, descriptions, icons, rarity) are fetched from the game page once per game and shared across all friends. Full and selected-game refreshes re-fetch schemas for every discovered game, which also refreshes rarity percentages; lighter scopes reuse the cached schema. The refresh commands in the Friends overview force a schema re-fetch on demand.
 - If a friend owns several trophy lists for the same game (for example PS4 and PS5 versions), the list with the most unlocks is merged onto your library entry and the other list is shown as a separate friend-only game.
 
-## Common Setup Flow
+## Common setup flow
 
 1. Enable the provider.
 2. Sign in before you expect Exophase refreshes or Exophase manual linking to work.
 3. Check only the platform groups you actually want Exophase to manage automatically.
 4. Use Manage Achievements for one-off include choices or per-game Exophase overrides when a single game needs different behavior.
 
-## Related Docs
+## Related docs
 
 - [Manage Achievements: Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Overrides)
 - [Manual Tracking](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual-Tracking)

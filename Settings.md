@@ -16,30 +16,45 @@ The [General](https://github.com/justin-delano/PlayniteAchievements/wiki/General
 
 ## Platforms
 
-The Platforms tab has one searchable page per provider:
+The Platforms tab has one searchable page per provider, grouped as it is in the settings window:
+
+Stores & Launchers:
 
 - [Steam](https://github.com/justin-delano/PlayniteAchievements/wiki/Steam)
 - [Epic](https://github.com/justin-delano/PlayniteAchievements/wiki/Epic)
 - [GOG](https://github.com/justin-delano/PlayniteAchievements/wiki/GOG)
 - [Battle.net](https://github.com/justin-delano/PlayniteAchievements/wiki/BattleNet)
 - [EA](https://github.com/justin-delano/PlayniteAchievements/wiki/EA)
+
+Console & Mobile:
+
 - [PSN](https://github.com/justin-delano/PlayniteAchievements/wiki/PSN)
 - [Xbox](https://github.com/justin-delano/PlayniteAchievements/wiki/Xbox)
+
+Emulators & Retro:
+
 - [RetroAchievements](https://github.com/justin-delano/PlayniteAchievements/wiki/RetroAchievements)
-- [RPCS3](https://github.com/justin-delano/PlayniteAchievements/wiki/RPCS3)
 - [ShadPS4](https://github.com/justin-delano/PlayniteAchievements/wiki/ShadPS4)
 - [Xenia](https://github.com/justin-delano/PlayniteAchievements/wiki/Xenia)
+- [RPCS3](https://github.com/justin-delano/PlayniteAchievements/wiki/RPCS3)
+
+Manual & Aggregators:
+
 - [Manual](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual)
 - [Exophase](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase)
 - [HoYoverse](https://github.com/justin-delano/PlayniteAchievements/wiki/Hoyoverse)
 
-Apple, Google Play, and Ubisoft do not have standalone settings pages. Configure them through [Exophase](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase).
+Other:
+
+- [Final Fantasy XIV](https://github.com/justin-delano/PlayniteAchievements/wiki/Ffxiv)
+
+Apple, Google Play, and Ubisoft appear under Console & Mobile and Stores & Launchers but have no standalone settings pages. Configure them through [Exophase](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase), which supplies their data.
 
 ## Friends
 
-The Friends tab manages friend achievement tracking across providers.
+The [Friends](https://github.com/justin-delano/PlayniteAchievements/wiki/Friends) tab manages friend achievement tracking across providers.
+It discovers friends, adds and merges accounts, and per friend lets you set a nickname, pick an avatar, choose which platforms an Exophase account contributes, and ignore or remove accounts.
 Its **Include unowned games in refresh** checkbox (off by default) controls whether friend refreshes may scan games you do not own: when off, the Full friend refresh scope is hidden everywhere and every friend refresh only covers games in your library.
-Per-friend options for Steam are described on the [Steam](https://github.com/justin-delano/PlayniteAchievements/wiki/Steam) page.
 
 ## Display
 

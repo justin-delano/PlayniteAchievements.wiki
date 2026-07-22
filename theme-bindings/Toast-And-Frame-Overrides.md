@@ -54,7 +54,7 @@ A few notes on the data bindings: `TrophyType` is the canonical trophy tier for 
 
 When a game reaches completion (every achievement unlocked, or the capstone unlocked), the plugin fires a standalone "Congratulations! Game Complete!" notification in its own wave after the unlock toasts. The order within a poll tick is always: your unlock toasts, your completion toast, friends' unlock toasts, friends' completion toasts (several completions of the same kind can stack in one wave).
 
-The view model stays deliberately dumb about completion. Three flags describe the moment:
+The view model carries no completion logic of its own. Three flags describe the moment:
 
 - `IsCapstone` — this unlock is the designated capstone achievement.
 - `IsCompletionAchievement` — this real unlock made the game complete (all achievements unlocked, or the capstone unlocked). Computed for your own unlocks and friend unlocks alike; trigger on it to restyle the unlock that finished the game.
@@ -232,8 +232,9 @@ Completion notifications run the full notification pipeline like any other own u
 
 The bundled default frame has its own *Frame appearance* toggles, independent of the toast's (header, name, description, category, game name, badge, percent, glow, rarity-colored name).
 The view model exposes them as frame-scoped bindings: `FrameShowHeader`, `FrameShowName`, `FrameShowDescription`, `FrameShowCategory`, `FrameShowGameName`, `FrameShowBadge`, `FrameShowPercent`, `FrameShowGameCategorySeparator`, `FrameShowUnlockTime`, `FrameShowHeaderDateSeparator`, `FrameShowShineBorder`, `FrameTitleBrush`, and `FrameRarityGlowEffect` — bind these in frame templates (the toast's `Show*` flags follow the toast settings instead). The badge image is the shared `BadgeImage`, and the completion palette (`CompletedBrush`, `CompletedGlowEffect`, `CompletedBadgeImage`, `RarityBrush`) is available here exactly as in the toast.
-The default frame also includes a Playnite Achievements branding block so shared screenshots identify their source; it uses the plugin logo, available to themes as `DrawingImage` resources in the plugin's `AchievementResources.xaml` (`PlayAch.Image.Logo`, plus `PlayAch.Image.LogoDark`, `PlayAch.Image.LogoGold`, and `PlayAch.Image.LogoWhite` variants, and the monochrome `PlayAch.Geometry.Logo` silhouette for brush-your-own uses).
-The legacy raster branding art remains available at `pack://application:,,,/PlayniteAchievements;component/Resources/BrandingIcon.png`.
+The default frame also includes a Playnite Achievements branding block so shared screenshots identify their source; it uses the plugin logo `PlayAch.Image.Logo`, a `DrawingImage` defined in `LogoResources.xaml` and merged into `AchievementResources.xaml`, so a theme that merges `AchievementResources.xaml` can bind it directly.
+The logo is composed from the `PlayAch.Geometry.Logo.*` path geometries (`PlayAch.Geometry.Logo.Ring`, `PlayAch.Geometry.Logo.Trophy`, and the badge segments), so a theme can brush its own version from those geometries.
+The raster branding art is available at `pack://application:,,,/PlayniteAchievements;component/Resources/BrandingIcon.png`.
 
 ## Related
 

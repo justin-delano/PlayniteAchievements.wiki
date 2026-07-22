@@ -1,8 +1,8 @@
-## What It Is
+## What it is
 
 Custom Refresh is the one-off refresh builder. Use it when the built-in quick commands are close to what you want but not precise enough.
 
-## What You Can Control
+## What you can control
 
 - **Presets**: Load, save, save-as, and delete named refresh presets. Selecting a preset applies it immediately; **Load** stays available as an explicit way to re-apply the selected preset after tweaking individual options.
 - **Platforms**: Pick exactly which enabled providers should participate. The dialog shows whether each provider is ready, disabled, or not authenticated.
@@ -14,13 +14,13 @@ Custom Refresh is the one-off refresh builder. Use it when the built-in quick co
 - **Explicit includes bypass user exclusions**: Lets hand-picked games still run.
 - **Parallel execution override**: Forces or disables parallel provider execution for this run.
 
-## Good Uses
+## Good uses
 
 - Refresh only newly added games from two providers.
 - Rebuild a small set of broken games without touching the whole library.
 - Keep a saved preset for a heavy weekend refresh and a different one for daily quick passes.
 
-## Related Docs
+## Related docs
 
 - [General settings](https://github.com/justin-delano/PlayniteAchievements/wiki/General)
 - [Settings tabs](https://github.com/justin-delano/PlayniteAchievements/wiki/Settings)
@@ -29,7 +29,7 @@ Custom Refresh is the one-off refresh builder. Use it when the built-in quick co
 
 ## Gotchas
 
-- Custom Refresh uses the same provider enablement and authentication rules as the normal refresh pipeline.
+- Custom Refresh uses the same provider enablement and authentication rules as a normal refresh.
 - Apple, Google Play, and Ubisoft are managed through Exophase, so they do not appear as separate platform choices here.
 - Include unplayed override changes playtime-filtered scope selection. It does not change games you add explicitly.
 - Scoped runs follow the General setting for hidden Playnite games. Explicit includes and Library selected targets can still refresh hidden games, and there is no per-run hidden-game override.

@@ -1,45 +1,47 @@
-Adding a new provider or manual source expands what this plugin can do. This guide takes you through the steps required to implement and wire up a new `IDataProvider` or `IManualSource`.
+This guide covers implementing a new `IDataProvider` (an automatic scraper or API fetcher) or a new `IManualSource` (a searchable source for manual linking).
 
-## Adding a New Data Provider
+## Adding a data provider
 
-`IDataProvider` represents an automatic data scraper or API fetcher. When adding one:
+1. Implement the provider
 
-1. **Implement `IDataProvider`**
-   Create your provider in `source/Providers/YourProvider/YourDataProvider.cs`. It dictates its own name, key, logic for whether it can parse a particular game (`IsCapable`), and handles the core `RefreshAsync` loop.
-   You must implement:
-   - `ProviderName`, `ProviderKey`, `ProviderIconKey` and `ProviderColorHex`.
-   - `IsCapable(Game game)` to determine if it should trigger on a specific game.
-   - `IsAuthenticated` if you have login criteria.
-   - `RefreshAsync(...)` to pull and map the achievement data.
+   Create `source/Providers/YourProvider/YourProviderDataProvider.cs`. Extend `DataProviderBase<YourProviderSettings>` and implement `IDataProvider`. `DataProviderBase` supplies default `GetSettings` and `ApplySettings` implementations backed by your settings type.
 
-2. **Add an Icon**
-   Open `source/Providers/ProviderIcons.xaml` and add a new geometry (like `x:Key="ProviderIconYourNewKey"`).
-   Match this to what you set your `ProviderIconKey` to be in code.
+   The interface requires:
+   - `ProviderName`, `ProviderKey`, `ProviderIconKey`, and `ProviderColorHex`.
+   - `IsCapable(Game game)` to decide whether the provider handles a given game.
+   - `IsAuthenticated`, reporting only whether credentials are present (the enabled state is tracked separately by `ProviderRegistry`).
+   - `AuthSession`, returning an `ISessionManager` when the provider has external auth, or `null` otherwise.
+   - `Friends`, returning an `IFriendsProvider` when the provider supports friends, or `null` otherwise.
+   - `RefreshAsync(...)` to fetch and map achievement data, reporting progress through the `onGameStarting` and `onGameCompleted` callbacks.
+   - `CreateSettingsView()`, returning a `ProviderSettingsViewBase` for the settings UI, or `null` when the provider needs no custom UI.
 
-3. **Register the Provider**
-   Open `source/Providers/ProviderInitializationStrategy.cs` and add it to the `List<IDataProvider>` within `CreateProviders()`. This ensures the plugin discovers it.
+2. Add authentication (if needed)
 
-4. **Add Settings (Optional but Recommended)**
-   If your provider needs configuration (like an Enable toggle or API keys):
-   - Add properties to `source/Models/Settings/PersistedSettings.cs` (e.g., `YourProviderEnabled`).
-   - Sync the state in `source/Providers/ProviderRegistry.cs` so the core logic respects the toggle.
-   - Add UI for it in `source/Views/SettingsControl.xaml` and link it to the settings view models.
+   For providers with a login, implement `ISessionManager` and return the instance from `AuthSession`. It handles `ProbeAuthStateAsync` (reading auth state from the source of truth), `AuthenticateInteractiveAsync` (interactive login via WebView or browser), and `ClearSession`.
 
-## Adding a New Manual Source
+3. Add an icon
 
-`IManualSource` represents unstructured sources you can search through dynamically from the Manual Tracking menus.
+   Add a geometry to `source/Providers/ProviderIcons.xaml` with an `x:Key` that matches the provider's `ProviderIconKey` (for example `x:Key="ProviderIconYourNewKey"`).
 
-1. **Implement `IManualSource`**
-   Create a class in `source/Providers/Manual/YourManualSource.cs` implementing `IManualSource`. Handle `SearchGamesAsync` to discover items, and `GetAchievementsAsync` to return fresh achievement objects when paired.
+4. Add settings
 
-2. **Register the Source**
-   Open `source/Providers/Manual/ManualAchievementsProvider.cs`. Add your new source:
-   - Declare an instance of your new manual source class as a private readonly field.
-   - Initialize it in the provider's constructor.
-   - Inside `GetSourceByKey()`, add it to the switch map for `link.SourceKey`.
-   - Update `GetAllSources()` to reflect your newly added source.
+   Create `source/Providers/YourProvider/YourProviderSettings.cs` extending `ProviderSettingsBase`, override `ProviderKey`, and add any configuration properties. `ProviderSettingsBase` provides JSON serialization; `ProviderRegistry` handles persistence and three-way merge during edit sessions. For a settings screen, add a `ProviderSettingsViewBase` (a XAML view plus code-behind, as in `EpicSettingsView`) and return it from `CreateSettingsView()`.
 
-## Testing Your Implementation
+Registration is automatic. `ProviderRegistry` discovers every non-abstract `IDataProvider` in the assembly by reflection and constructs it, injecting constructor parameters it recognizes: `ILogger`, `PlayniteAchievementsSettings`, `IPlayniteAPI`, a plugin-data path string, or any registered shared service. There is no provider list to edit.
 
-- Build the project from the root folder.
-- Drop the `.pext` into Playnite or load the extension via Playnite's Developer mode.
+## Adding a manual source
+
+`IManualSource` represents a source you can search on demand from the Manual Tracking UI.
+
+1. Implement the source
+
+   Create `source/Providers/Manual/YourManualSource.cs` implementing `IManualSource`. Provide `SourceKey`, `SourceName`, `IsAuthenticated`, and `AuthSession`, then implement `SearchGamesAsync` to discover games, `GetAchievementsAsync` to return achievement objects for a linked game, and `ResolveProviderPlatformKey` to map a source game to the provider key used for display.
+
+2. Register the source
+
+   Add an instance to the `_sources` list in the `ManualSourceRegistry` constructor (`source/Providers/Manual/ManualSourceRegistry.cs`). `GetSourceByKey` and `GetAllSources` derive from that list. If the source needs post-processing after a fetch (such as applying rarity), wire it into `GetPostProcessorByKey`.
+
+## Testing your implementation
+
+- Build the solution (`source/PlayniteAchievements.sln`) or the project (`source/PlayniteAchievements.csproj`).
+- Load the built extension via Playnite's Developer mode, or pack a `.pext` and install it in Playnite.

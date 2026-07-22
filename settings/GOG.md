@@ -1,6 +1,6 @@
-## What This Tab Does
+## What this tab does
 
-The GOG tab is a straightforward authentication tab. It exists to turn the provider on and manage the stored GOG sign-in session.
+The GOG tab turns GOG scanning on or off and manages the stored GOG sign-in session.
 
 ## Options
 
@@ -9,20 +9,20 @@ The GOG tab is a straightforward authentication tab. It exists to turn the provi
 - **Sign in**: Starts the GOG sign-in flow.
 - **Sign out**: Clears the stored GOG session.
 
-## Common Setup Flow
+## Common setup flow
 
-1. Enable the provider.
+1. Enable this platform.
 2. Click **Sign in** and finish the browser flow.
 3. Verify the auth card, then include GOG in your next refresh.
 
-## Related Docs
+## Related docs
 
 - [Custom Refresh guide](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom-Refresh)
 - [Troubleshooting and FAQ](https://github.com/justin-delano/PlayniteAchievements/wiki/Troubleshooting)
 
 ## Gotchas
 
-- This tab does not have extra provider-specific tuning. If GOG stops working, the usual fix is to sign in again or sign out and start over.
+- This tab has no options beyond sign-in. If GOG stops working, sign in again, or sign out and start over.
 
 
 

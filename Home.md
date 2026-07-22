@@ -1,13 +1,13 @@
 Start here if you just installed the plugin.
 
-## Quick Start
+## Quick start
 
 1. [First Setup](https://github.com/justin-delano/PlayniteAchievements/wiki/First-Setup)
 2. [Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Settings)
 3. [Custom Refresh](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom-Refresh)
 4. [Troubleshooting](https://github.com/justin-delano/PlayniteAchievements/wiki/Troubleshooting)
 
-## Most Common Tasks
+## Most common tasks
 
 - Sign in and provider setup: [Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Settings)
 - Open the achievements Overview on desktop or fullscreen: [First Setup](https://github.com/justin-delano/PlayniteAchievements/wiki/First-Setup)
@@ -21,6 +21,6 @@ Start here if you just installed the plugin.
 - [Migrating From Legacy](https://github.com/justin-delano/PlayniteAchievements/wiki/Migrating-From-Legacy)
 - [Theme Migration](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Migration)
 
-## Theme Authors
+## Theme authors
 
 - [Theme Bindings](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Bindings)

@@ -1,8 +1,8 @@
-## What This Tab Does
+## What this tab does
 
 The Notes tab stores personal notes on individual achievements for one game.
 
-## What The Controls Do
+## What the controls do
 
 - **Search box**: Filters by achievement name, description, API name, note text, category label, or category type.
 - **State filter**: Shows All, With Notes, or Without Notes.
@@ -21,12 +21,12 @@ Notes support these markers:
 - `*italic*`
 - `__underline__`
 
-## What Persists Across Cache Clears
+## What persists across cache clears
 
 - Achievement notes persist as per-game custom data.
 - Clearing this game's custom data removes saved notes.
 
-## Related Docs
+## Related docs
 
 - [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview)
 - [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories)

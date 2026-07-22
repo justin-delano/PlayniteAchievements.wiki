@@ -6,7 +6,7 @@ For new sortable or filterable theme UI, use [Dynamic Lists](https://github.com/
 
 All existing static lists remain supported.
 
-## Selected Game Context
+## Selected game context
 
 | Path | Type | Meaning |
 | --- | --- | --- |
@@ -63,7 +63,7 @@ All existing static lists remain supported.
 | `ResetDynamicGameSummariesCommand` | `ICommand` | Resets the dynamic Game Summaries list to its default keys. |
 | `ResetDynamicCategorySummariesCommand` | `ICommand` | Resets the dynamic Category Summaries list to its default keys. |
 
-## Per-Game Fields
+## Per-game fields
 
 | Path | Type | Meaning |
 | --- | --- | --- |
@@ -85,7 +85,7 @@ All existing static lists remain supported.
 | `UltraRare` | `AchievementRarityStats` | Stats for the ultra-rare rarity tier. |
 | `RareAndUltraRare` | `AchievementRarityStats` | Combined stats for the rare and ultra-rare tiers. |
 
-## ModernTheme-Only Fields
+## ModernTheme-only fields
 
 These are exposed under `ModernTheme.*`, not as root aliases.
 
@@ -102,7 +102,7 @@ Selected-game order notes:
 - `DynamicAchievements` with `SortKey = Default` resolves to `AchievementDefaultOrder`.
 - Shared modern controls whose default sort mode is `None` also preserve their source order, so binding them to `AchievementDefaultOrder` or default-sorted `DynamicAchievements` keeps provider/custom order intact.
 
-## Dynamic Selected-Game Achievement View
+## Dynamic selected-game achievement view
 
 These bindings expose one binding-first list for the selected game. For ComboBox examples, option collections, writable keys, and the complete key list, see [Dynamic Lists](https://github.com/justin-delano/PlayniteAchievements/wiki/Dynamic-Lists).
 
@@ -132,7 +132,7 @@ Notes:
 - The category label facet is applied on top of, but is not part of, the combined filter expression in `DynamicAchievementsFilterKey`. Its data-driven options live in `DynamicAchievementCategoryLabelFilterOptions`, documented on [Dynamic Lists](https://github.com/justin-delano/PlayniteAchievements/wiki/Dynamic-Lists).
 - The writable grouped filter keys and option collections are documented on [Dynamic Lists](https://github.com/justin-delano/PlayniteAchievements/wiki/Dynamic-Lists).
 
-## Library Summary Collections
+## Library summary collections
 
 Each item in these collections is a `GameAchievementSummary`.
 
@@ -167,7 +167,7 @@ Sorting notes:
 - Exophase-managed Battle.net, EA, Google Play, Apple, and Ubisoft titles still flow into `BattleNetGames`, `EAGames`, `GooglePlayGames`, `AppleGames`, and `UbisoftGames` because grouping uses the effective platform key, not the Exophase provider key.
 - Manually tracked games flow into the platform collection their link resolves to, for example `SteamGames` for a Steam manual link. Only manual games without a resolvable platform stay in `ManualGames`.
 
-## Dynamic Library Achievement View
+## Dynamic library achievement view
 
 These bindings expose one binding-first all-game achievement list. For ComboBox examples, option collections, writable keys, and the complete key list, see [Dynamic Lists](https://github.com/justin-delano/PlayniteAchievements/wiki/Dynamic-Lists).
 
@@ -196,7 +196,7 @@ Heavy-list note:
 - Themes should still behave when the list is temporarily empty during lightweight overview refreshes.
 - The writable grouped filter keys and option collections are documented on [Dynamic Lists](https://github.com/justin-delano/PlayniteAchievements/wiki/Dynamic-Lists).
 
-## Dynamic Game Summary View
+## Dynamic game summary view
 
 These bindings expose one binding-first Game Summaries list. For ComboBox examples, option collections, writable keys, and the complete key list, see [Dynamic Lists](https://github.com/justin-delano/PlayniteAchievements/wiki/Dynamic-Lists).
 
@@ -219,7 +219,7 @@ Default state:
 - `DynamicGameSummariesSortKey = LastUnlock`
 - `DynamicGameSummariesSortDirectionKey = Descending`
 
-## Dynamic Category Summary View
+## Dynamic category summary view
 
 These bindings expose a per-category rollup of the selected game's achievements as `GameAchievementSummary` items, so existing game card templates render category cards unchanged. For ComboBox examples, option collections, writable keys, and the complete key list, see [Dynamic Lists](https://github.com/justin-delano/PlayniteAchievements/wiki/Dynamic-Lists).
 
@@ -247,7 +247,83 @@ Notes:
 - `OpenAchievementWindow` opens the game's achievement window.
 - The `Default` sort key preserves the game's custom category order regardless of direction.
 
-## Global Achievement Lists
+## Dynamic friend views
+
+These bindings expose the friend surface: a friend list, a per-friend game summary list, and a per-friend-game achievement list, all driven by a shared three-level scope (provider, then friend, then game). Reading any friend binding builds the friend runtime state on demand, so themes that never bind friend data pay no cost. For ComboBox examples, option collections, filter/sort key vocabularies, and the complete command list, see [Dynamic Lists](https://github.com/justin-delano/PlayniteAchievements/wiki/Dynamic-Lists).
+
+Friend scope:
+
+| Path | Type | Meaning |
+| --- | --- | --- |
+| `DynamicFriendScopeProviderKey` | `string` | Current provider scope key: `All` or a provider key. |
+| `DynamicFriendScopeProviderLabel` | `string` | Localized label for the current provider scope. |
+| `DynamicFriendScopeUserKey` | `string` | Current friend scope key: `All` or a friend user key. |
+| `DynamicFriendScopeUserLabel` | `string` | Localized label for the current friend scope. |
+| `DynamicFriendScopeGameKey` | `string` | Current friend game scope key: `All` or a game key. |
+| `DynamicFriendScopeGameLabel` | `string` | Localized label for the current friend game scope. |
+| `DynamicFriendScopeSummary` | `FriendSummaryItem` | The currently scoped friend as a single item for a whole-library rollup, or `null` in the all-friends scope. |
+
+All three scope keys default to `All`.
+
+Friend lists:
+
+| Path | Type | Meaning |
+| --- | --- | --- |
+| `DynamicFriendSummaries` | `ObservableCollection<FriendSummaryItem>` | Friends within the provider scope. |
+| `DynamicFriendGameSummaries` | `ObservableCollection<FriendGameAchievementSummary>` | Games for the scoped friend, or the aggregate across friends when no single friend is scoped. |
+| `DynamicFriendAchievements` | `ObservableCollection<FriendAchievementDisplayItem>` | Achievements for the scoped friend and game. |
+
+Friend summary keys:
+
+| Path | Type | Meaning |
+| --- | --- | --- |
+| `DynamicFriendSummariesFilterKey` | `string` | Current filter key or combined filter key. |
+| `DynamicFriendSummariesFilterLabel` | `string` | Localized label for the current filter key. |
+| `DynamicFriendSummariesLastUnlockFilterKey` | `string` | Last-unlock facet: `All`, `HasLastUnlock`, or `NoLastUnlock`. |
+| `DynamicFriendSummariesSortKey` | `string` | Current friend summary sort key. |
+| `DynamicFriendSummariesSortLabel` | `string` | Localized label for the current sort key. |
+| `DynamicFriendSummariesSortDirectionKey` | `string` | Current direction key: `Ascending` or `Descending`. |
+| `DynamicFriendSummariesSortDirectionLabel` | `string` | Localized label for the current direction key. |
+
+Default state: filter `All`, sort `LastUnlock`, direction `Descending`.
+
+Friend game summary keys:
+
+| Path | Type | Meaning |
+| --- | --- | --- |
+| `DynamicFriendGameSummariesFilterKey` | `string` | Current filter key or combined filter key. |
+| `DynamicFriendGameSummariesFilterLabel` | `string` | Localized label for the current filter key. |
+| `DynamicFriendGameSummariesProgressFilterKey` | `string` | Progress facet key. |
+| `DynamicFriendGameSummariesActivityFilterKey` | `string` | Activity facet key. |
+| `DynamicFriendGameSummariesSortKey` | `string` | Current friend game summary sort key. |
+| `DynamicFriendGameSummariesSortLabel` | `string` | Localized label for the current sort key. |
+| `DynamicFriendGameSummariesSortDirectionKey` | `string` | Current direction key: `Ascending` or `Descending`. |
+| `DynamicFriendGameSummariesSortDirectionLabel` | `string` | Localized label for the current direction key. |
+
+Default state: filter `All`, sort `LastUnlock`, direction `Descending`. This list reuses the game summary filter and sort key vocabularies.
+
+Friend achievement keys:
+
+| Path | Type | Meaning |
+| --- | --- | --- |
+| `DynamicFriendAchievementsFilterKey` | `string` | Current filter key or combined filter key. |
+| `DynamicFriendAchievementsFilterLabel` | `string` | Localized label for the current filter key. |
+| `DynamicFriendAchievementsStatusFilterKey` | `string` | Status facet key. |
+| `DynamicFriendAchievementsProgressFilterKey` | `string` | Progress facet key. |
+| `DynamicFriendAchievementsRarityFilterKey` | `string` | Rarity facet key. |
+| `DynamicFriendAchievementsTrophyFilterKey` | `string` | Trophy facet key. |
+| `DynamicFriendAchievementsCategoryTypeFilterKey` | `string` | Category type facet key. |
+| `DynamicFriendAchievementsCustomizationFilterKey` | `string` | Customization facet key. |
+| `DynamicFriendAchievementsSortKey` | `string` | Current friend achievement sort key. |
+| `DynamicFriendAchievementsSortLabel` | `string` | Localized label for the current sort key. |
+| `DynamicFriendAchievementsSortDirectionKey` | `string` | Current direction key: `Ascending` or `Descending`. |
+| `DynamicFriendAchievementsSortDirectionLabel` | `string` | Localized label for the current direction key. |
+
+Default state: filter `All`, sort `UnlockTime`, direction `Descending`. This list reuses the library achievement filter and sort key vocabularies and has no category label facet.
+
+`ResetDynamicFriendScopeCommand` resets the scope. Unlike the other dynamic views, the friend lists expose no per-list default-key properties or per-list reset commands.
+
+## Global achievement lists
 
 Each item in these lists is an `AchievementDetail`.
 
@@ -272,7 +348,7 @@ Heavy-list note:
 - The `Top3`, `Top5`, and `Top10` recent lists are kept during lightweight overview refreshes.
 - If you need the full heavy lists, build the layout so it still behaves when those collections are temporarily empty.
 
-## Library Totals
+## Library totals
 
 | Path | Type | Meaning |
 | --- | --- | --- |

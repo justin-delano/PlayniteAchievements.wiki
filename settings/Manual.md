@@ -1,4 +1,4 @@
-## What This Tab Does
+## What this tab does
 
 The Manual tab controls the manual provider itself, the override that lets manual tracking replace official provider data, the Exophase-auth rule for manual links, and the import path used to bring manual links over from a legacy setup.
 
@@ -12,7 +12,7 @@ The Manual tab controls the manual provider itself, the override that lets manua
 - **Import Legacy Manual Links**: Runs the add-only importer and shows a summary of what was imported or skipped.
 - **Import status panel**: Shows running state, completion summary, skip counts, and failure reasons.
 
-## Common Setup Flow
+## Common setup flow
 
 1. Enable the provider.
 2. Decide whether you want Exophase manual links to require authentication.
@@ -20,7 +20,7 @@ The Manual tab controls the manual provider itself, the override that lets manua
 4. Turn on **Enable Manual Tracking Override** only if you deliberately want manual data to replace provider data on some games.
 5. Do the actual game-by-game linking from Manage Achievements.
 
-## Related Docs
+## Related docs
 
 - [Manual Tracking tab](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual-Tracking)
 - [Migrating From Legacy](https://github.com/justin-delano/PlayniteAchievements/wiki/Migrating-From-Legacy)

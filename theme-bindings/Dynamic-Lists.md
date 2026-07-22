@@ -1,4 +1,4 @@
-# (WIP) Dynamic Lists
+# Dynamic lists
 
 Dynamic Lists are the recommended way for fullscreen themes to show achievement and game lists that users can sort or filter from the theme UI.
 
@@ -6,7 +6,7 @@ Use Dynamic Lists when you want dropdowns for providers, games, rarity, progress
 
 Dynamic Lists are built from the current achievement data each time they change. They do not rely on the older pre-sorted static lists.
 
-## Option Items
+## Option items
 
 Every dynamic dropdown option has these fields:
 
@@ -28,7 +28,7 @@ For normal ComboBoxes, bind `SelectedValue` to a writable `*Key` property and se
 
 Do not bind `SelectedItem` unless you intentionally want the whole option object. For theme UI, `SelectedValue` is the safer path because the selected value is always the stable key.
 
-## Showing Counts
+## Showing counts
 
 Options with counts can use an item template.
 
@@ -49,7 +49,7 @@ Options with counts can use an item template.
 </ComboBox>
 ```
 
-## Showing Only Some Options
+## Showing only some options
 
 Use the smallest option collection that matches your UI. For example, use `DynamicAchievementRarityFilterOptions` if the ComboBox should only show rarity filters, not every achievement filter.
 
@@ -77,7 +77,7 @@ The same pattern works for provider subsets:
 </ComboBox>
 ```
 
-## Binding From Templates
+## Binding from templates
 
 If the current `DataContext` is the Playnite Achievements settings object, plain bindings work:
 
@@ -94,7 +94,7 @@ ItemsSource="{Binding ThemeBindings.DynamicAchievementRarityFilterOptions,
 
 `ThemeBindings` exposes the full root binding surface. `ModernBindings` and `LegacyBindings` are also available on Playnite Achievements theme controls, but Dynamic Lists are easiest through `ThemeBindings`.
 
-## Selected-Game Achievement List
+## Selected-game achievement list
 
 Use this when you want one achievement list for a selected game. It can also be switched to another tracked game with a game dropdown.
 
@@ -156,7 +156,7 @@ Built-in defaults:
 
 `ResetDynamicAchievementsCommand` returns this list to its default keys.
 
-## Library Achievement List
+## Library achievement list
 
 Use this when you want one achievement list across all tracked games.
 
@@ -208,7 +208,7 @@ Labels and defaults:
 
 `ResetDynamicLibraryAchievementsCommand` returns this list to its default keys.
 
-## Game Summary List
+## Game summary list
 
 Use this when you want a list of games with achievement progress.
 
@@ -256,7 +256,7 @@ Labels and defaults:
 
 `ResetDynamicGameSummariesCommand` returns this list to its default keys.
 
-## Category Summary List
+## Category summary list
 
 Use this when you want a per-category rollup of the selected game's achievements.
 
@@ -298,7 +298,105 @@ The `Default` sort key preserves the game's custom category order regardless of 
 
 `ResetDynamicCategorySummariesCommand` returns this list to its default keys.
 
-## Default State
+## Friend lists
+
+The friend surface adds three linked dynamic lists driven by a shared scope: a friend list, a per-friend game summary list, and a per-friend-game achievement list. Reading any friend binding builds the friend runtime state on demand, so themes that never bind friend data pay no cost.
+
+### Friend scope
+
+The scope is a three-level cascade: a provider (which friend service), a user (which friend), then a game. Each level has a writable key, a read-only label, and a data-driven option collection. All three default to `All`.
+
+| Level | SelectedValue | Label | ItemsSource |
+| --- | --- | --- | --- |
+| Provider | `DynamicFriendScopeProviderKey` | `DynamicFriendScopeProviderLabel` | `DynamicFriendScopeProviderOptions` |
+| User (friend) | `DynamicFriendScopeUserKey` | `DynamicFriendScopeUserLabel` | `DynamicFriendScopeUserOptions` |
+| Game | `DynamicFriendScopeGameKey` | `DynamicFriendScopeGameLabel` | `DynamicFriendScopeGameOptions` |
+
+The provider, user, and game option collections are data-driven from the friends present in the current runtime state. Bind to them so the theme only shows scope values that exist.
+
+`DynamicFriendScopeSummary` exposes the currently scoped friend as a single `FriendSummaryItem`, so a theme can show that friend's whole-library rarity/trophy rollup next to their scoped achievements. It is `null` in the all-friends scope.
+
+`ResetDynamicFriendScopeCommand` returns the scope to its defaults. Unlike the other dynamic lists, the friend lists do not expose per-list default-key properties or per-list reset commands; the scope reset is the single reset entry point.
+
+### Friend summary list
+
+```xml
+<ItemsControl ItemsSource="{Binding DynamicFriendSummaries}" />
+```
+
+Each item is a `FriendSummaryItem`.
+
+Filter dropdowns:
+
+| UI | ItemsSource | SelectedValue |
+| --- | --- | --- |
+| One broad filter dropdown | `DynamicFriendSummariesFilterOptions` | `DynamicFriendSummariesFilterKey` |
+| Last unlock | `DynamicFriendSummaryLastUnlockFilterOptions` | `DynamicFriendSummariesLastUnlockFilterKey` |
+
+Sort dropdowns:
+
+| UI | ItemsSource | SelectedValue |
+| --- | --- | --- |
+| Sort | `DynamicFriendSummariesSortOptions` | `DynamicFriendSummariesSortKey` |
+| Direction | `DynamicFriendSummariesSortDirectionOptions` | `DynamicFriendSummariesSortDirectionKey` |
+
+Labels: `DynamicFriendSummariesFilterLabel`, `DynamicFriendSummariesSortLabel`, `DynamicFriendSummariesSortDirectionLabel`. Default state: filter `All`, sort `LastUnlock`, direction `Descending`.
+
+### Friend game summary list
+
+```xml
+<ItemsControl ItemsSource="{Binding DynamicFriendGameSummaries}" />
+```
+
+Each item is a `FriendGameAchievementSummary`. It shows the scoped friend's games, or the aggregate across friends when no single friend is scoped.
+
+Filter dropdowns:
+
+| UI | ItemsSource | SelectedValue |
+| --- | --- | --- |
+| One broad filter dropdown | `DynamicFriendGameSummariesFilterOptions` | `DynamicFriendGameSummariesFilterKey` |
+| Progress | `DynamicFriendGameProgressFilterOptions` | `DynamicFriendGameSummariesProgressFilterKey` |
+| Activity | `DynamicFriendGameActivityFilterOptions` | `DynamicFriendGameSummariesActivityFilterKey` |
+
+Sort dropdowns:
+
+| UI | ItemsSource | SelectedValue |
+| --- | --- | --- |
+| Sort | `DynamicFriendGameSummariesSortOptions` | `DynamicFriendGameSummariesSortKey` |
+| Direction | `DynamicFriendGameSummariesSortDirectionOptions` | `DynamicFriendGameSummariesSortDirectionKey` |
+
+Labels: `DynamicFriendGameSummariesFilterLabel`, `DynamicFriendGameSummariesSortLabel`, `DynamicFriendGameSummariesSortDirectionLabel`. Default state: filter `All`, sort `LastUnlock`, direction `Descending`. This list reuses the game summary progress, activity, and sort key vocabularies.
+
+### Friend achievement list
+
+```xml
+<ItemsControl ItemsSource="{Binding DynamicFriendAchievements}" />
+```
+
+Each item is a `FriendAchievementDisplayItem`.
+
+Filter dropdowns:
+
+| UI | ItemsSource | SelectedValue |
+| --- | --- | --- |
+| One broad filter dropdown | `DynamicFriendAchievementsFilterOptions` | `DynamicFriendAchievementsFilterKey` |
+| Status | `DynamicFriendAchievementStatusFilterOptions` | `DynamicFriendAchievementsStatusFilterKey` |
+| Progress | `DynamicFriendAchievementProgressFilterOptions` | `DynamicFriendAchievementsProgressFilterKey` |
+| Rarity | `DynamicFriendAchievementRarityFilterOptions` | `DynamicFriendAchievementsRarityFilterKey` |
+| Trophy | `DynamicFriendAchievementTrophyFilterOptions` | `DynamicFriendAchievementsTrophyFilterKey` |
+| Category type | `DynamicFriendAchievementCategoryTypeFilterOptions` | `DynamicFriendAchievementsCategoryTypeFilterKey` |
+| Customization | `DynamicFriendAchievementCustomizationFilterOptions` | `DynamicFriendAchievementsCustomizationFilterKey` |
+
+Sort dropdowns:
+
+| UI | ItemsSource | SelectedValue |
+| --- | --- | --- |
+| Sort | `DynamicFriendAchievementsSortOptions` | `DynamicFriendAchievementsSortKey` |
+| Direction | `DynamicFriendAchievementsSortDirectionOptions` | `DynamicFriendAchievementsSortDirectionKey` |
+
+Labels: `DynamicFriendAchievementsFilterLabel`, `DynamicFriendAchievementsSortLabel`, `DynamicFriendAchievementsSortDirectionLabel`. Default state: filter `All`, sort `UnlockTime`, direction `Descending`. This list reuses the library achievement filter and sort key vocabularies. It has no category label facet.
+
+## Default state
 
 Each dynamic list has current keys and default keys.
 
@@ -308,7 +406,7 @@ Default keys are the state the list should start from, or return to after a rese
 
 Defaults apply until the user changes that dynamic list. After the user changes it, changing a default key does not interrupt their current selection. Use the matching reset command when you want the current selection to return to the default.
 
-## Filter Keys
+## Filter keys
 
 Achievement filter option collections expose these keys:
 
@@ -336,7 +434,15 @@ Category summary filter option collections expose these keys:
 | --- | --- |
 | Completion | `All`, `Completed`, `Incomplete` |
 
-## Combining Filters
+Friend summary filter option collections expose these keys:
+
+| Set | Keys |
+| --- | --- |
+| Last unlock | `All`, `HasLastUnlock`, `NoLastUnlock` |
+
+The friend game summary list reuses the game summary progress and activity keys, and the friend achievement list reuses the achievement status, progress, rarity, trophy, category type, and customization keys.
+
+## Combining filters
 
 Separate grouped ComboBoxes compose a multi-filter automatically. For example, if the status ComboBox writes `Locked` and the rarity ComboBox writes `Rare`, the list behaves like `Locked+Rare`.
 
@@ -353,7 +459,7 @@ Filters from different groups are combined with AND logic. Multiple keys from th
 
 Category type keys join the same grammar. For example, `Locked+Base+DLC` means locked achievements whose category type is base or DLC. An achievement with a multi-valued category type such as `Base|DLC` matches either key.
 
-## Sort Keys
+## Sort keys
 
 Selected-game achievement sort keys:
 
@@ -371,17 +477,25 @@ Category summary sort keys:
 
 `Default`, `Name`, `Progress`
 
+Friend summary sort keys:
+
+`Name`, `Provider`, `LastUnlock`, `UnlockedCount`, `SharedGamesCount`
+
+The friend game summary list reuses the game summary sort keys, and the friend achievement list reuses the library achievement sort keys.
+
 Sort direction keys:
 
 `Descending`, `Ascending`
 
-## Provider Keys
+## Provider keys
 
 Provider dropdowns are data-driven. Bind to `DynamicLibraryAchievementsProviderOptions` or `DynamicGameSummariesProviderOptions` when possible so the theme only shows providers that exist in the user's library and can show counts.
 
 Known provider keys:
 
 `All`, `Steam`, `Epic`, `GOG`, `BattleNet`, `EA`, `Ubisoft`, `PSN`, `Xbox`, `GooglePlay`, `Apple`, `RetroAchievements`, `RPCS3`, `ShadPS4`, `Xenia`, `Manual`, `Exophase`, `Hoyoverse`
+
+`FFXIV` is also a valid provider key. It surfaces under its own effective key rather than folding into another platform, and it has no dedicated static provider collection (there is no `FfxivGames` collection alongside `SteamGames`, `GOGGames`, and the rest). Because the provider dropdown option collections are data-driven from the keys actually present, `FFXIV` appears as its own option in `DynamicGameSummariesProviderOptions` and `DynamicLibraryAchievementsProviderOptions`, and is accepted by the `DynamicGameSummariesProviderKey` and `DynamicLibraryAchievementsProviderKey` filters.
 
 Exophase-managed platform data uses the effective platform key when possible. For example, Exophase Battle.net data groups under `BattleNet`.
 
@@ -404,7 +518,31 @@ ComboBoxes should usually use writable key bindings. Commands still exist for bu
 | `SetDynamicLibraryAchievementsCategoryTypeFilterCommand` | `All` or category type key. |
 | `SortDynamicLibraryAchievementsCommand` | Library achievement sort key. |
 | `SetDynamicLibraryAchievementsSortDirectionCommand` | `Ascending` or `Descending`. |
+| `SetDynamicFriendScopeProviderCommand` | `All` or provider key. |
+| `SetDynamicFriendScopeUserCommand` | `All` or a friend key from `DynamicFriendScopeUserOptions`. |
+| `SetDynamicFriendScopeGameCommand` | `All` or a game key from `DynamicFriendScopeGameOptions`. |
+| `ResetDynamicFriendScopeCommand` | No parameter. |
+| `FilterDynamicFriendSummariesByRunningGameCommand` | No parameter. Scopes the friend view to the currently running game. |
+| `FilterDynamicFriendGameSummariesByRunningGameCommand` | No parameter. Scopes the friend view to the currently running game. |
+| `FilterDynamicFriendAchievementsByRunningGameCommand` | No parameter. Scopes the friend view to the currently running game. |
+| `SetDynamicFriendSummariesFilterCommand` | Friend summary filter key or combined filter key. |
+| `SetDynamicFriendSummariesLastUnlockFilterCommand` | `All`, `HasLastUnlock`, or `NoLastUnlock`. |
+| `SortDynamicFriendSummariesCommand` | Friend summary sort key. |
+| `SetDynamicFriendSummariesSortDirectionCommand` | `Ascending` or `Descending`. |
+| `SetDynamicFriendGameSummariesFilterCommand` | Game summary filter key or combined filter key. |
+| `SetDynamicFriendGameSummariesProgressFilterCommand` | `All` or a game progress key. |
+| `SetDynamicFriendGameSummariesActivityFilterCommand` | `All` or a game activity key. |
+| `SortDynamicFriendGameSummariesCommand` | Game summary sort key. |
+| `SetDynamicFriendGameSummariesSortDirectionCommand` | `Ascending` or `Descending`. |
+| `SetDynamicFriendAchievementsFilterCommand` | Achievement filter key or combined filter key. |
+| `SetDynamicFriendAchievementsStatusFilterCommand` | `All` or a status key. |
+| `SetDynamicFriendAchievementsProgressFilterCommand` | `All` or a progress key. |
+| `SetDynamicFriendAchievementsRarityFilterCommand` | `All` or a rarity key. |
+| `SetDynamicFriendAchievementsTrophyFilterCommand` | `All` or a trophy key. |
 | `SetDynamicFriendAchievementsCategoryTypeFilterCommand` | `All` or category type key. |
+| `SetDynamicFriendAchievementsCustomizationFilterCommand` | `All` or a customization key. |
+| `SortDynamicFriendAchievementsCommand` | Library achievement sort key. |
+| `SetDynamicFriendAchievementsSortDirectionCommand` | `Ascending` or `Descending`. |
 | `FilterDynamicGameSummariesByProviderCommand` | `All` or provider key. |
 | `SetDynamicGameSummariesFilterCommand` | Game summary filter key or combined filter key. |
 | `SortDynamicGameSummariesCommand` | Game summary sort key. |
@@ -417,7 +555,7 @@ ComboBoxes should usually use writable key bindings. Commands still exist for bu
 | `ResetDynamicGameSummariesCommand` | No parameter. |
 | `ResetDynamicCategorySummariesCommand` | No parameter. |
 
-## Current Limits
+## Current limits
 
 There is one state per dynamic list. Multiple ComboBoxes can control the same list and stay in sync, but two independent `DynamicLibraryAchievements` or `DynamicGameSummaries` lists with different provider filters at the same time are not separate yet.
 

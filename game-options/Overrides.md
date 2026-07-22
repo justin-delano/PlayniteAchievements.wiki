@@ -1,8 +1,8 @@
-## What This Tab Does
+## What this tab does
 
 The Overrides tab is where you fix cases that do not belong in a global setting. It handles game-level exclusions, summary exclusions, separate locked-icon behavior, and provider overrides.
 
-## What The Controls Do
+## What the controls do
 
 - **Exclude from tracking**: Removes the game from bulk tracking and lets you include it again later.
 - **Exclude from summaries**: Keeps the game out of Overview and all-games summary data without removing per-game tracking entirely.
@@ -10,7 +10,7 @@ The Overrides tab is where you fix cases that do not belong in a global setting.
 - **Provider Override**: Forces this game to use one supported achievement provider, or clears the override to use automatic matching.
 - **Provider value**: Stores the provider-specific ID or slug when the selected override needs one.
 
-## Provider Override Values
+## Provider override values
 
 Most providers take an ID or slug you type in. A couple take a fixed selection, and FFXIV takes no value at all.
 
@@ -37,14 +37,14 @@ No value:
 
 - **FFXIV**: forces the game to be treated as Final Fantasy XIV (data comes from your configured character).
 
-## What Persists Across Cache Clears
+## What persists across cache clears
 
 - Tracking exclusions persist.
 - Summary exclusions persist.
 - Separate locked-icon overrides persist.
 - Provider overrides persist.
 
-## How It Interacts With Settings
+## How it interacts with settings
 
 - The [General settings](https://github.com/justin-delano/PlayniteAchievements/wiki/General) tab can globally include or skip hidden Playnite games during bulk refreshes, but it does not change this game's exclusion state.
 - The [Display settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Display) tab controls the global default for separate locked icons before a per-game override steps in.
@@ -52,7 +52,7 @@ No value:
 - The [Exophase settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase) tab decides which platform groups Exophase auto-claims before a per-game override steps in.
 - Provider settings still control account-level behavior even when a game-specific override exists.
 
-## Related Docs
+## Related docs
 
 - [Display settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Display)
 - [Icons](https://github.com/justin-delano/PlayniteAchievements/wiki/Icons)

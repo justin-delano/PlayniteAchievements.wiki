@@ -1,32 +1,39 @@
 Use this index only if you are editing a theme.
 
-## Current Bindings
+## Current bindings
 
 - [Dynamic Lists](https://github.com/justin-delano/PlayniteAchievements/wiki/Dynamic-Lists) - recommended for new sortable and filterable theme lists.
 - [Modern Bindings](https://github.com/justin-delano/PlayniteAchievements/wiki/Modern-Bindings)
 
-## Legacy Names
+## Legacy names
 
 - [Legacy Bindings](https://github.com/justin-delano/PlayniteAchievements/wiki/Legacy-Bindings)
 
-## Shared Desktop Theme Controls
+## Shared desktop theme controls
 
-Current modern controls:
+These are the theme-facing element names registered for the modern (`Achievement*`) family. Use the element name (without the `Control` suffix) in theme XAML.
 
-- `AchievementCompactListControl`
-- `AchievementDataGridControl`
-- `AchievementCompactUnlockedListControl`
-- `AchievementCompactLockedListControl`
-- `AchievementProgressBarControl`
-- `AchievementStatsControl`
-- `AchievementButtonControl`
-- `AchievementViewItemControl`
-- `AchievementPieChartControl`
-- `AchievementBarChartControl`
+- `AchievementButton`
+- `AchievementProgressBar`
+- `AchievementCompactList`
+- `AchievementCompactUnlockedList`
+- `AchievementCompactLockedList`
+- `AchievementBarChart`
+- `AchievementPieChart`
+- `AchievementChart` (legacy alias that resolves to `AchievementBarChart`)
+- `AchievementStats`
+- `AchievementDataGrid`
+- `AchievementViewItem`
+- `AchievementFriendSummariesGrid`
+- `AchievementFriendGameSummariesGrid`
+- `AchievementFriendAchievementsGrid`
+- `AchievementToast`
 
-You can enable or disable each control from its Desktop Theme Integration page in [Display settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Display).
+The SuccessStory-compatible `Plugin*` element names are listed on [Legacy Bindings](https://github.com/justin-delano/PlayniteAchievements/wiki/Legacy-Bindings).
 
-## Toast and Frame Overrides
+You can enable or disable most of these controls from their Desktop Theme Integration page in [Display settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Display). The `AchievementToast` override is covered in the section below.
+
+## Toast and frame overrides
 
 The unlock toast, the separate game-completion notification, and the framed unlock/completion screenshot are overridable. A theme replaces the toast body template (`PlayAch.Template.AchievementToast`), the screenshot frame template (`PlayAch.Template.ScreenshotFrame`), and, optionally, the slide-in, slide-out, and countdown-bar animations (the `PlayAch.Storyboard.Toast*` keys) by defining those keys in a `ResourceDictionary` it **merges into its own resources**. Merely dropping the file into the theme folder without merging it has no effect. When the theme does not define the key, the bundled default is used. See [Toast and Frame Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Toast-And-Frame-Overrides) for the keys, the `IsGameCompleted`/`IsCompletionAchievement` completion contract and palette, and which animation values the plugin supplies at runtime.
 
