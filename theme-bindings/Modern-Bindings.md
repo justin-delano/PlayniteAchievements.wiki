@@ -246,6 +246,7 @@ Default state:
 Notes:
 
 - On each item, `Name` is the localized category label and `CoverImagePath` is the category's art when it has any, falling back to the shared game cover or icon.
+- Each item also exposes the `IsBaseCategory`, `IsDlcCategory`, `IsSubsetCategory`, and `IsUpdateCategory` booleans, so a card can trigger on its category type without string-matching the localized `Name`. Exactly one is `true` per card when the category has a group-based type; all are `false` for a category with no group membership.
 - `Progress`, the trophy bucket counts, the rarity stats objects, `IsCompleted`, `UnlockedCount`, and `AchievementCount` describe only that category's achievements.
 - `OpenAchievementWindow` opens the game's achievement window.
 - The `Default` sort key preserves the game's custom category order regardless of direction.
@@ -386,6 +387,10 @@ All summary collections on this page use `GameAchievementSummary`.
 | `CoverImageObjectCached` | `string` | Alias for `CoverImagePath`. |
 | `Progress` | `int` | Integer completion percent from `0` to `100`. |
 | `IsCompleted` | `bool` | Provider-aware completion flag for the game. |
+| `IsBaseCategory` | `bool` | `true` only on a dynamic category summary card that represents the base-game achievement category. `false` on ordinary per-game summaries. |
+| `IsDlcCategory` | `bool` | `true` only on a dynamic category summary card that represents a DLC category. `false` on ordinary per-game summaries. |
+| `IsSubsetCategory` | `bool` | `true` only on a dynamic category summary card that represents a subset category, such as a RetroAchievements subset. `false` on ordinary per-game summaries. |
+| `IsUpdateCategory` | `bool` | `true` only on a dynamic category summary card that represents an update category. `false` on ordinary per-game summaries. |
 | `LastUnlockDate` | `DateTime` | Most recent unlock time for that game. |
 | `ProviderKey` | `string` | Effective provider key used for theme filtering, for example `BattleNet` for Exophase-managed Battle.net data. |
 | `ProviderName` | `string` | Localized provider or platform display name. |
@@ -454,7 +459,8 @@ These are the fields most themes use:
 
 `CategoryType` notes:
 
-- Canonical values currently include `Default`, `Base`, `DLC`, `Singleplayer`, `Multiplayer`, `Collectable`, `Missable`, `Difficulty`, `Stackable`, `Softcore`, and `Hardcore`.
+- Canonical values currently include `Default`, `Base`, `DLC`, `Update`, `Subset`, `Singleplayer`, `Multiplayer`, `Collectable`, `Missable`, `Difficulty`, `Stackable`, `Softcore`, and `Hardcore`.
+- `Update` is assigned automatically to Steam achievements that SteamHunters reports in a post-launch update group, carried as the multi-value `Base|Update`. `Subset` is assigned automatically to RetroAchievements achievements belonging to a subset rather than the base set, and can carry a multi-value such as `Subset|Hardcore`. Both are also manually assignable like `Base` and `DLC`.
 - `Softcore` and `Hardcore` are assigned automatically to unlocked RetroAchievements achievements based on the mode they were earned in. They are not manually assignable.
 - Per-achievement hiding and summary exclusion are managed through [Manage Achievements -> Filters](https://github.com/justin-delano/PlayniteAchievements/wiki/Filters), not category types.
 - Theme-facing modern lists are built from visible achievements, so fully filtered achievements are removed before they reach `Achievements`, `DynamicAchievements`, and the all-game achievement lists.

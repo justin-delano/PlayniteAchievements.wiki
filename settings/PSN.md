@@ -29,5 +29,6 @@ The status area next to these buttons shows whether the current sign-in is valid
 
 - NPSSO is a browser cookie. When it expires or stops validating, fetch a new one.
 - PSN trophy views and capstones populate only after a full refresh has built the game's trophy data.
+- PSN games with additional trophy groups now show each trophy group as its own named category card, using the group's title as the category label. This includes the base game's trophy group (whose title is typically the game name); if a group has no title, its trophies fall back to the localized Default category.
 
 

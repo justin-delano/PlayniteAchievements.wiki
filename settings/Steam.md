@@ -5,7 +5,7 @@ The Steam tab turns Steam scanning on or off and manages the Steam web authentic
 ## Options
 
 - **Enable this platform**: Turns Steam scanning on or off.
-- **Use SteamHunters for Categories**: When enabled, Steam refreshes use SteamHunters groups to fill official achievement category labels and Base/DLC types, and DLC categories get default category art from the Steam store (replaceable per game in Manage Achievements).
+- **Use SteamHunters for Categories**: When enabled, Steam refreshes use SteamHunters groups to fill official achievement category labels and category types, and DLC categories get default category art from the Steam store (replaceable per game in Manage Achievements). A SteamHunters group tied to a Steam DLC types its achievements as `DLC`; a group without one is a post-launch game update, whose achievements are typed as `Base|Update` because an update is free content added to the base game. Ungrouped base-game achievements stay `Base`.
 - **Steam auth card**: Shows whether the current Steam session is valid.
 - **Sign in**: Starts the Steam sign-in flow.
 - **Check**: Verifies the current Steam session.
