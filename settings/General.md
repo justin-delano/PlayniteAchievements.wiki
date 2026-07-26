@@ -38,7 +38,9 @@ An **Advanced** expander holds the less common refresh options:
 - **Notification preview**: A live mockup of the notification, with buttons that fire example notifications for each rarity tier, a completion, and a friend unlock.
 - **Notification Duration (seconds)** / **Concurrent Notifications** / **Notification Position**: Control how long notifications stay up, how many show at once, and which screen corner they use.
 - **Appearance checkboxes**: Choose which parts the notification shows: header, achievement name, description, game name, category, rarity badge, rarity percent, rarity glow, and rarity-colored name.
-- **Save a Screenshot When You Unlock an Achievement**: Captures a screenshot on unlock and saves it to the chosen folder.
+- **Save a Screenshot When You Unlock an Achievement**: Captures a screenshot on unlock and saves it to the chosen folder. Variant checkboxes (**Clean**, **With notification visible**, **Framed**) pick which images each unlock produces.
+- **Filename suffixes**: One textbox per variant sets the suffix appended to that variant's filename (defaults: `clean`, `notification`, `framed`). Screenshots are saved as `<folder>\Game\NNN_AchievementName_<suffix>.png`. A blank suffix means no suffix at all; invalid filename characters are replaced with underscores. If suffixes make two files share a name, the later one gets ` (2)`, ` (3)`, and so on.
+- **Screenshot folder**: Where unlock screenshots are saved.
 
 An **Unlock recordings** group saves a short video clip of each unlock. It requires a user-supplied `ffmpeg.exe`; the plugin never downloads one.
 
