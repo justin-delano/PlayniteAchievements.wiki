@@ -26,6 +26,7 @@ The status card above the path shows whether the plugin can find the trophy data
 
 - The tab expects the executable path, not just the install folder.
 - If RPCS3 is moved after setup, update the path here before troubleshooting anything else.
+- A `dev_hdd0` relocated through RPCS3's virtual file system settings (`config/vfs.yml`) is followed automatically; trophy data is read from wherever RPCS3 actually writes it.
 - Games added through the EmuLibrary add-on can be refreshed while uninstalled: the plugin uses the game's EmuLibrary id to locate its source files, for example on the original drive or network share.
 - A refresh that cannot locate a game's trophy data leaves previously fetched achievements in place instead of clearing them.
 - Exophase metadata requires the [Exophase settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase) to be signed in.
