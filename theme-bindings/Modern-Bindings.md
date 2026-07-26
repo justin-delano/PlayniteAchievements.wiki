@@ -94,6 +94,9 @@ These are exposed under `ModernTheme.*`, not as root aliases.
 | `ModernTheme.SelectedGameId` | `Guid?` | Selected game id, or `null` when no game is selected. |
 | `ModernTheme.HasCustomAchievementOrder` | `bool` | `true` when the selected game has a custom achievement order. |
 | `ModernTheme.AllAchievementDisplayItems` | `List<AchievementDisplayItem>` | Display-ready achievement rows used internally by the shared modern controls. Bind to `Achievements` or `DynamicAchievements` for normal theme layouts. |
+| `ModernTheme.SelectedGameSummary` | `GameSummaryItem` | Display-ready summary row for the selected game, used by the shared `AchievementDataGrid` control's game summary header row. `null` when the selected game has no achievement data. |
+
+The shared `AchievementDataGrid` element renders a game summary header row above the achievement grid whenever the selected game has achievement data, mirroring the View Achievements window's top summary row. Existing theme XAML needs no changes; the row's appearance and columns are configured on the Achievement Grid page in [Display settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Display).
 
 Selected-game order notes:
 
