@@ -71,6 +71,11 @@ An **Advanced** expander holds the advanced theme resources, where individual co
 - **Small Slice Handling**: Controls whether very small pie slices stay exact, are hidden, or are rounded up for readability.
 - Grid options editors for the **Game Summaries** grid, the **Recent Achievements** grid, and the **Selected Game** grid.
 
+When a game is selected, the selected-game achievements header shows a **Compare** selector next to the game name whenever friends features are enabled and at least one friend has cached achievement data for that game.
+Picking a friend adds a second row to every achievement's Unlocked cell with the friend's small avatar and their unlock date in the grid's date display mode, or a dimmed Locked label when they have not unlocked it; the row's tooltip shows the friend's name and the exact unlock time.
+Picking **None** clears the comparison.
+The selection is session-only and resets when the selected game changes.
+
 ## Friends Overview page
 
 Grid options editors for every friends surface:
@@ -79,6 +84,12 @@ Grid options editors for every friends surface:
 - The **Game Summaries** grid for all friends.
 - The **Game Summaries** grid for the selected friend.
 - The friends **recent achievements** grid.
+
+When a game is selected, the Friend Summaries grid is titled with that game's name; when a friend is selected, the Game Summaries grid is titled with that friend's name.
+Each title is followed by a ✕ button that clears that selection, and the titles revert to **Friend Summaries** and **Game Summaries** with no ✕ when nothing is selected.
+When both a friend and a game are selected, the achievements section header is titled with the friend and game names and its ✕ clears both selections.
+That header also offers a **Compare** selector listing the other friends with cached data for the selected game.
+Picking one adds their avatar and unlock date (or a dimmed Locked label) as a second row in each achievement's Unlocked cell, comparing the selected friend against them; the selection is session-only and resets when the friend or game selection changes.
 
 ## Friends Achievements page
 
@@ -95,11 +106,15 @@ The window's top summary row follows this page's column and appearance settings 
 Column layouts for each summary-row state are adjustable through the header right-click menu.
 The summary row's right-click context menu holds the Refresh, Open Game in Library, Manage Achievements, Clear Data, and Exclude actions, the same menu as the View Achievements window's summary row.
 When a friend is selected, the achievements grid offers a **Categories** toggle in its control bar, with a breadcrumb header to navigate back out of a category, and shows **Avatar** and **Friend** columns by default.
+The friends list pane is titled with the game's name, and the achievements header shows the selected friend's name followed by a ✕ button that clears the friend selection.
 
 ## View Achievements Window page
 
 This page was previously named Library.
 It holds grid options editors for the View Achievements window: the **Game Summaries** grid and the single-game **Achievements** grid.
+
+When the window shows a single game, a **Compare** selector appears above the achievements grid whenever at least one friend has cached achievement data for that game.
+It works the same way as the Overview's compare selector: the chosen friend's avatar and unlock date (or a dimmed Locked label) appear as a second row in each achievement's Unlocked cell, and the selection resets when the game changes.
 
 ## Start Page page
 
