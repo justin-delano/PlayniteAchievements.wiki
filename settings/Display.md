@@ -128,6 +128,7 @@ It works the same way as the Overview's compare dropdown: the chosen friend's av
 Each shared theme control gets its own page with an enable switch, its options, and a live preview: Achievement Grid, Compact List, Compact Unlocked List, Compact Locked List, Progress Bar, Stats, Button, View Item, Pie Chart, and Bar Chart.
 The enable switch controls whether migrated or modern themes can use that control.
 The Achievement Grid page also hosts the grid options for the shared theme grid, including its max height, default sort, and the **Show Control Bar** toggle for the control bar inside the theme grid.
+When the control bar is shown, it ends with the same **Compare** dropdown as the Overview's selected-game grid, scoped to the theme's selected game and gated the same way (friends features enabled and at least one friend with cached achievement data for that game).
 The theme grid shows a game summary header row above the achievements, mirroring the View Achievements window's top summary row.
 The row appears whenever the selected game has achievement data and hides when there is no data or the control is disabled; there is no separate show/hide toggle.
 The page's **Game Summaries** subsection, between the achievement grid options and the Category Grid subsection, holds the header row's own grid options editor (cover images, game metadata, completion glow, column headers, row height, and date display), with defaults matching the View Achievements summary row (icons rather than covers).
