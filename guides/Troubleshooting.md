@@ -29,6 +29,7 @@
 
 - Use global managed-platform settings when a whole platform group should go through Exophase.
 - Use per-game Exophase overrides only for edge cases.
+- A per-game Exophase override assigns the game to Exophase exclusively: no other provider refreshes it, so local unlock data (for example RPCS3 trophies) stays at 0%. If an emulator game shows the right trophy list but no unlocks, remove its Exophase override so the native provider can read local progress.
 
 ## What makes a good bug report?
 
