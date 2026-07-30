@@ -1,18 +1,25 @@
 Use this page to find the setting you need quickly.
 
-The settings window has four top tabs: **General**, **Platforms**, **Friends**, and **Display**.
-The General, Platforms, and Display tabs use a page list on the left; select a page to see its settings on the right.
+The settings window has five top tabs: **General**, **Notifications**, **Platforms**, **Friends**, and **Display**.
+The General, Notifications, Platforms, and Display tabs use a page list on the left; select a page to see its settings on the right.
 
 ## General
 
-The [General](https://github.com/justin-delano/PlayniteAchievements/wiki/General) tab has six pages:
+The [General](https://github.com/justin-delano/PlayniteAchievements/wiki/General) tab has five pages:
 
 - **General**: plugin description, quick links, and language.
 - **Sync & Updates**: background updates, in-game polling, and refresh defaults.
-- **Notifications**: unlock notifications, notification appearance, and unlock screenshots.
 - **Hotkeys**: keyboard shortcuts for the plugin windows.
 - **Tag Sync**: Playnite tag sync.
 - **Maintenance**: cache clearing and troubleshooting utilities.
+
+## Notifications
+
+The [Notifications](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications) tab has three pages:
+
+- **General**: unlock and refresh notifications, toast behavior, and the per-platform behavior-overrides grid.
+- **Appearance**: per-surface toast and frame customization (shown fields, text line order, fonts, header text, background image, and badge images), with a Default or per-platform style, and Export/Import buttons to save and share a style as a `.pastyle` or `.pastyle.zip` file.
+- **Screenshots & recordings**: unlock screenshot variants and ffmpeg recording settings.
 
 ## Platforms
 

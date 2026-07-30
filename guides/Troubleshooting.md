@@ -12,6 +12,13 @@
 - Use the icon cache clear buttons from the same Maintenance page if the issue is icon-only.
 - For RetroAchievements matching problems, rebuild the file scan cache from [RetroAchievements settings](https://github.com/justin-delano/PlayniteAchievements/wiki/RetroAchievements).
 
+## My custom toast or frame appearance changes do not show up
+
+- Custom badge images, background images, header text, shown fields, and text line order come from the Notifications -> Appearance settings page.
+- If those changes do not appear, the active theme is probably providing its own toast or frame template, which ignores the plugin's per-user appearance customization.
+- Turn off **Allow the theme to style this surface** for that surface on the Appearance page to fall back to the bundled plugin template, which honors your customization.
+- Alternatively, the theme must adopt the plugin's appearance bindings; see [Toast and Frame Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Toast-And-Frame-Overrides).
+
 ## Theme migration finished, but the theme still looks wrong
 
 - Restart Playnite first.

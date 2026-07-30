@@ -1,7 +1,8 @@
 ## What this tab does
 
-The General tab controls plugin-wide behavior: language, friends features, refresh defaults, notifications, hotkeys, tag sync, and maintenance utilities.
-It uses a page list on the left with six pages: General, Sync & Updates, Notifications, Hotkeys, Tag Sync, and Maintenance.
+The General tab controls plugin-wide behavior: language, friends features, refresh defaults, hotkeys, tag sync, and maintenance utilities.
+It uses a page list on the left with five pages: General, Sync & Updates, Hotkeys, Tag Sync, and Maintenance.
+Notification, screenshot, and recording settings moved to their own [Notifications](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications) tab.
 
 ## General page
 
@@ -27,29 +28,6 @@ An **Advanced** expander holds the less common refresh options:
 - **Include Hidden Games in Bulk Refreshes**: Controls whether bulk refreshes include games marked hidden in Playnite. Explicit user-targeted refreshes still include hidden games.
 - **Include unplayed games**: Lets refresh targeting include games with `0` playtime. Turn it off if you want playtime-filtered scopes to skip games you have not launched yet.
 - **Enable parallel platform refresh**: Runs providers in parallel. Turn it off if you want deterministic sequential refresh order.
-
-## Notifications page
-
-- **Enable Notifications**: Master switch for plugin notifications.
-- **Show notification for periodic refreshes**: Shows a completion notification for background refreshes.
-- **Show notification for refresh completion/failure**: Shows a notification when refresh work finishes or fails.
-- **Show Achievement Unlock Notifications**: Shows a notification when you unlock an achievement.
-- **Show Friend Unlock Notifications**: Shows a notification when a tracked friend unlocks an achievement. This is on by default for fresh installs.
-- **Notification preview**: A live mockup of the notification, with buttons that fire example notifications for each rarity tier, a completion, and a friend unlock.
-- **Notification Duration (seconds)** / **Concurrent Notifications** / **Notification Position**: Control how long notifications stay up, how many show at once, and which screen corner they use.
-- **Appearance checkboxes**: Choose which parts the notification shows: header, achievement name, description, game name, category, rarity badge, rarity percent, rarity glow, and rarity-colored name.
-- **Save a Screenshot When You Unlock an Achievement**: Captures a screenshot on unlock and saves it to the chosen folder. Variant checkboxes (**Clean**, **With notification visible**, **Framed**) pick which images each unlock produces.
-- **Filename suffixes**: One textbox per variant sets the suffix appended to that variant's filename (defaults: `clean`, `notification`, `framed`). Screenshots are saved as `<folder>\Game\NNN_AchievementName_<suffix>.png`. A blank suffix means no suffix at all; invalid filename characters are replaced with underscores. If suffixes make two files share a name, the later one gets ` (2)`, ` (3)`, and so on.
-- **Screenshot folder**: Where unlock screenshots are saved.
-
-An **Unlock recordings** group saves a short video clip of each unlock. It requires a user-supplied `ffmpeg.exe`; the plugin never downloads one.
-
-- **Save a Video Clip When You Unlock an Achievement**: Master switch for unlock recordings.
-- **ffmpeg path** / **Test**: Points at your ffmpeg build. Test validates the build, probes which encoders and capture filters it supports, and runs 1-second capture smoke tests.
-- **Recording folder**: Where clips are saved. Leave blank to save recordings to the screenshot folder.
-- **Seconds Recorded Before the Unlock** / **Frame Rate (FPS)** / **Resolution** / **Encoder**: Control how much lead-in each clip keeps and its frame rate, resolution, and H.264 encoder. The encoder's **Automatic** option picks from the encoders your ffmpeg build supports.
-- **Capture Method**: Picks the ffmpeg screen-capture backend. **Automatic** prefers DirectX (ddagrab) when your ffmpeg build supports it (ffmpeg 5.0 or newer) and falls back to GDI (gdigrab) otherwise; ddagrab is preferred because gdigrab's per-frame GDI capture makes the visible mouse cursor flicker on screen for the whole capture session. If an Automatic-resolved ddagrab capture dies at runtime (for example under Remote Desktop or on some hybrid-GPU laptops), the session restarts on gdigrab. Explicit **GDI (gdigrab)** and **DirectX (ddagrab)** selections are always used exactly as chosen.
-- **Record sound**: Records everything your PC is playing, not just the game (music and voice chat included).
 
 ## Hotkeys page
 
@@ -91,6 +69,7 @@ Default tag names follow Playnite's display language. On each launch, any tag na
 ## Related docs
 
 - [Display settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Display)
+- [Notifications settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications)
 - [Custom Refresh guide](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom-Refresh)
 - [Tag Sync guide](https://github.com/justin-delano/PlayniteAchievements/wiki/Tag-Sync)
 - [Troubleshooting and FAQ](https://github.com/justin-delano/PlayniteAchievements/wiki/Troubleshooting)

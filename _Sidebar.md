@@ -13,6 +13,7 @@
 
 - [Settings Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Settings)
 - [General](https://github.com/justin-delano/PlayniteAchievements/wiki/General)
+- [Notifications](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications)
 - [Friends](https://github.com/justin-delano/PlayniteAchievements/wiki/Friends)
 - [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display)
 - [Theme Migration](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Migration)

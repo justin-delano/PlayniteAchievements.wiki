@@ -39,14 +39,28 @@ The override file must be a `ResourceDictionary` that directly defines this temp
 </ResourceDictionary>
 ```
 
-The plugin looks for the template key among the loaded theme resources; when the theme does not define it, the bundled default template is used.
+The plugin looks for the template key among the loaded theme resources; when the theme does not define it, the plugin falls back to an installed user custom template (see [Custom template (plugin-owned)](#custom-template-plugin-owned) below) and otherwise to the bundled default template.
 A theme that merely drops the file into its folder without merging it has no effect — the dictionary must be merged so Playnite loads it.
+
+When a theme defines the template, that template controls the surface's layout, so the plugin's per-user appearance customization on the Notifications -> Appearance page (shown fields, text line order, font family, header text edits, the toast background image, and badge image replacements) applies only to the extent the theme's template binds the properties below.
+The user can bypass a theme's template per surface with the *Allow the theme to style this surface* toggle on that page: turning it off forces the bundled default template, which does honor every appearance setting.
+A theme that wants to keep working with the appearance customization should bind the surface style properties listed below rather than hardcoding its own layout.
 
 The template's `DataContext` is an `AchievementToastViewModel`.
 The toast renders in a plugin-owned window that inherits `Application.Current.Resources`, so `{DynamicResource ...}` (the theme's brushes/styles) and `{ThemeFile ...}` (files relative to the theme root) both resolve normally inside the template.
 
 Supported bindings include `HeaderText`, `TitleText`, `Description`, `GameName`, `GameIconPath`, `GameCoverPath`, `Category`, `IconPath`, `FriendAvatar`, `FriendDisplayName`, `BadgeImage`, `PercentText`, `TitleBrush`, `AccentBrush`, `Rarity`, `TrophyType`, `HasTrophy`, `IsHardcore`, `UnlockedCount`, `TotalCount`, `Points`, `ScaledPoints`, `IsCapstone`, `IsCompletionAchievement`, `IsGameCompleted`, `CompletedBrush`, `CompletedGlowEffect`, `FrameCompletedGlowEffect`, `CompletedBadgeImage`, `RarityBrush`, `ProviderKey`, `ProviderName`, `ProviderColorHex`, and the `Show*`/`FrameShow*` visibility flags.
 Unlock timestamps (local time, current-culture formatting) are exposed as `UnlockDateText` (date), `UnlockTimeText` (time, empty for date-only providers), `UnlockDateTimeText` (combined), and `HasUnlockTime`; toast templates that render the datetime should gate it on `ShowUnlockTime` (the *Unlock Time* appearance toggle), and the frame additionally exposes `FrameShowHeaderDateSeparator` for its header row.
+
+The provider icon (right side of the bundled toast and frame) is exposed as `ProviderIconKey` (a geometry key rendered through `ProviderIconConverter` with `ProviderColorHex`), gated on `ShowProviderIcon` / `FrameShowProviderIcon`.
+For a template that just wants to show the platform icon, `ProviderIcon` is a ready-to-bind, provider-tinted `ImageSource` — bind `Image.Source="{Binding ProviderIcon}"` directly, with no converter (it loads synchronously, so it works in the offscreen frame render too).
+The rarity badge has three placements the Appearance page chooses between with a dropdown: the icon-column footer (`ShowBadge` / `FrameShowBadge`), inline before the achievement name (`ShowInlineBadge` / `FrameShowInlineBadge`), and a larger badge on the right that replaces the provider icon (`ShowRightBadge` / `FrameShowRightBadge`); while the right-side badge shows, `ShowProviderIcon` / `FrameShowProviderIcon` report false so the two never overlap.
+The rarity percent has its own placement dropdown and sits either under the icon (`ShowPercent` / `FrameShowPercent`) or under the right-side badge (`ShowRightPercent` / `FrameShowRightPercent`).
+Render sizes are exposed per surface so a theme template can match the user's size settings: `ToastIconSize` / `FrameIconSize` (achievement icon), `ToastBadgeSize` / `FrameBadgeSize` (footer and inline badge), `ToastRightBadgeSize` / `FrameRightBadgeSize` (the larger right-side badge), and `ToastProviderIconSize` / `FrameProviderIconSize` (provider icon); a single user rarity-badge size setting drives the badge sizes so a badge is the same size wherever it sits.
+The bundled templates also honor the Appearance page's per-user customization through these bindings, which a theme template can adopt: `ToastLines` / `FrameLines` (the user's ordered, per-line-sized text lines as `ToastLineDescriptor` items), `ToastFontFamily` / `FrameFontFamily` (the chosen font, or the theme body family when unset), `ToastBadgeSource` / `FrameBadgeImage` (the badge slot's user image or the drawn badge), and, for the toast only, `ToastBackgroundImagePath` with `HasToastBackground` for a user background image (frames never get one).
+When a toast background image is set (`HasToastBackground` true), the bundled toast drops its opaque card surface and border so the image's own alpha — including transparent or rounded corners — defines the card shape, and the drop shadow or border glow wraps the image instead of a solid rectangle; this is automatic with no setting of its own.
+A subtle content drop shadow (`PlayAch.Effect.ContentShadow` in `AchievementResources.xaml`) sits behind the text, badges, and logos on both surfaces for legibility over arbitrary backgrounds, and a theme that merges `AchievementResources.xaml` can apply it the same way.
+The bundled templates render the provider-icon column and the toast background image; a theme's own template shows neither unless it binds these properties itself.
 
 A few notes on the data bindings: `TrophyType` is the canonical trophy tier for trophy-based providers — exactly `Platinum`, `Gold`, `Silver`, or `Bronze` (normalized casing, so `DataTrigger Value="Platinum"` always matches) and empty when the unlock has no trophy. `UnlockedCount`/`TotalCount` are the game's progress after this unlock (compose them for a "27/40" line). `Points`/`ScaledPoints` are provider-specific scores and null when the provider has none. `GameIconPath`/`GameCoverPath` are absolute local paths to the Playnite game's icon and cover art (null when the game has none, e.g. in the settings previews) — local files, so frame templates may bind `Image.Source` to them directly. Completion notifications carry the triggering achievement's unlock time in the `Unlock*Text` bindings (empty when the provider supplies no timestamps).
 
@@ -214,7 +228,7 @@ The frame template uses its own key and its own override file, a sibling of the 
 - Key: `PlayAch.Template.ScreenshotFrame`
 - File: `PlayniteAchievements/ScreenshotFrame.xaml` inside the theme
 
-Resolution precedence matches the toast: a key found in the theme's loaded (merged) resources wins, then a standalone `PlayniteAchievements/ScreenshotFrame.xaml` in the theme directory is parsed directly, then the plugin's bundled default frame is used.
+Resolution precedence matches the toast: a key found in the theme's loaded (merged) resources wins, then a standalone `PlayniteAchievements/ScreenshotFrame.xaml` in the theme directory is parsed directly, then an installed user custom frame template (see [Custom template (plugin-owned)](#custom-template-plugin-owned)), then the plugin's bundled default frame.
 Merging via `{ThemeFile 'PlayniteAchievements/ScreenshotFrame.xaml'}` from `Views/Main.xaml` (like the toast) is the recommended path.
 
 The frame's `DataContext` is the same `AchievementToastViewModel` as the toast, so all bindings above — including `ProviderKey`/`ProviderName`/`ProviderColorHex` — work identically.
@@ -230,13 +244,32 @@ Two constraints specific to offscreen rendering:
 
 Completion notifications run the full notification pipeline like any other own unlock: they produce whichever screenshot variants are enabled (clean, with notification visible, framed) and a recording clip, named "Game Complete!". The same frame template renders their framed screenshot; the bundled frame's `IsGameCompleted` triggers swap in the completed-game badge and texts, and a custom frame restyles it the same way.
 
-The bundled default frame has its own *Frame appearance* toggles, independent of the toast's (header, name, description, category, game name, badge, percent, glow, rarity-colored name).
-The view model exposes them as frame-scoped bindings: `FrameShowHeader`, `FrameShowName`, `FrameShowDescription`, `FrameShowCategory`, `FrameShowGameName`, `FrameShowBadge`, `FrameShowPercent`, `FrameShowGameCategorySeparator`, `FrameShowUnlockTime`, `FrameShowHeaderDateSeparator`, `FrameShowShineBorder`, `FrameTitleBrush`, and `FrameRarityGlowEffect` — bind these in frame templates (the toast's `Show*` flags follow the toast settings instead). The badge image is the shared `BadgeImage`, and the completion palette (`CompletedBrush`, `CompletedGlowEffect`, `CompletedBadgeImage`, `RarityBrush`) is available here exactly as in the toast.
+The bundled default frame has its own *Frame appearance* toggles, independent of the toast's (header, name, description, category, game name, badge, percent, glow, rarity-colored name, provider icon).
+The view model exposes them as frame-scoped bindings: `FrameShowHeader`, `FrameShowName`, `FrameShowDescription`, `FrameShowCategory`, `FrameShowGameName`, `FrameShowBadge`, `FrameShowInlineBadge`, `FrameShowRightBadge`, `FrameShowPercent`, `FrameShowRightPercent`, `FrameShowGameCategorySeparator`, `FrameShowUnlockTime`, `FrameShowHeaderDateSeparator`, `FrameShowShineBorder`, `FrameShowProviderIcon`, `FrameTitleBrush`, and `FrameRarityGlowEffect` — bind these in frame templates (the toast's `Show*` flags follow the toast settings instead). The badge image is the shared `BadgeImage`, and the completion palette (`CompletedBrush`, `CompletedGlowEffect`, `CompletedBadgeImage`, `RarityBrush`) is available here exactly as in the toast.
 The default frame also includes a Playnite Achievements branding block so shared screenshots identify their source; it uses the plugin logo `PlayAch.Image.Logo`, a `DrawingImage` defined in `LogoResources.xaml` and merged into `AchievementResources.xaml`, so a theme that merges `AchievementResources.xaml` can bind it directly.
 The logo is composed from the `PlayAch.Geometry.Logo.*` path geometries (`PlayAch.Geometry.Logo.Ring`, `PlayAch.Geometry.Logo.Trophy`, and the badge segments), so a theme can brush its own version from those geometries.
 The raster branding art is available at `pack://application:,,,/PlayniteAchievements;component/Resources/BrandingIcon.png`.
 
+## Custom template (plugin-owned)
+
+A theme override is the right tool when a theme wants to ship its own notification look, but it lives inside the theme and stops applying when you switch themes.
+For a look that follows you regardless of the active theme, install a user custom template: a plugin-owned template file stored in the plugin's own user-data folder and resolved independently of whatever theme is loaded.
+
+The two tiers combine into one resolution order, most specific first: a template key found in the active theme's loaded (merged) resources, then the active theme's override file (`PlayniteAchievements/AchievementToast.xaml` or `PlayniteAchievements/ScreenshotFrame.xaml`), then your installed custom template, then the plugin's bundled default.
+Turning off *Allow the theme to style this surface* skips both theme tiers, so the custom template — or, absent one, the bundled default — wins.
+
+A custom template is authored exactly like a theme override file, because the plugin loads it through WPF's native `ResourceDictionary` `Source` loader, the same mechanism as the bundled default.
+It must be a `ResourceDictionary` defining the surface's template key (`PlayAch.Template.AchievementToast` or `PlayAch.Template.ScreenshotFrame`), and it may merge `AchievementResources.xaml` by pack URI for the PlayAch brushes, converters, badges, and helpers.
+Because it is loaded as loose XAML rather than compiled into an assembly, every `clr-namespace` reference must be assembly-qualified: use `xmlns:vm="clr-namespace:PlayniteAchievements.ViewModels;assembly=PlayniteAchievements"`, never a bare `clr-namespace:...` without the `;assembly=PlayniteAchievements` suffix.
+Omitting the assembly is the classic loose-XAML authoring mistake; the plugin validates the file when it is installed and rejects it with an error if the template key is missing or the XAML fails to load, so a bad file can never break notifications.
+
+Custom templates are scoped the same way the appearance style is: a global default, a per-provider template, and a per-game template, resolved most specific first (game, then provider, then global).
+They are stored under `<PluginUserData>/custom_templates/` in `global/`, `providers/<ProviderKey>/`, and `games/<GameId>/` subfolders, each holding an `AchievementToast.xaml` and/or a `ScreenshotFrame.xaml`.
+You install a custom template by importing a notification style package (`.pastyle.zip`) that carries one, and remove it with the *Remove custom template* buttons; both act on the platform or game scope currently selected on the Notifications Appearance page.
+See [Export, import, and custom templates](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications#export-import-and-custom-templates) for that flow.
+
 ## Related
 
 - [Theme Bindings Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Bindings)
+- [Notification settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications)
 - [Display settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Display)
