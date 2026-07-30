@@ -69,8 +69,9 @@ Authoring a custom template is covered on the [Toast and Frame Overrides](https:
 ## Screenshots & recordings page
 
 - **Save a Screenshot When You Unlock an Achievement**: Captures a screenshot on unlock and saves it to the chosen folder. Variant checkboxes (**Clean**, **With notification visible**, **Framed**) pick which images each unlock produces.
-- **Minimum rarity to capture**: Limits screenshots to achievements at or above the selected rarity. **All** preserves the default behavior. In a burst containing several unlocks, only qualifying achievements receive screenshot files.
-- **Always capture game completion unlocks**: Lets completing achievements, capstones, and the standalone game-complete notification bypass the screenshot rarity filter. This is on by default.
+- **Per-variant capture filters**: Each enabled variant has its own **Minimum rarity to capture** dropdown and its own **Always capture game completion unlocks** checkbox, nested under that variant's checkbox. The three variants are filtered independently, so a single unlock can produce, for example, a Framed screenshot but not a Clean one when they use different rarity floors.
+- **Minimum rarity to capture** (per variant): Limits that variant to achievements at or above the selected rarity. **All** preserves the default behavior. In a burst containing several unlocks, only qualifying achievements receive that variant's screenshot files.
+- **Always capture game completion unlocks** (per variant): Lets completing achievements, capstones, and the standalone game-complete notification bypass that variant's rarity filter. This is on by default. Configurations from earlier versions used a single shared screenshot threshold; on first load its value seeds all three variant thresholds so existing behavior is preserved.
 - **Filename suffixes**: One textbox per variant sets the suffix appended to that variant's filename (defaults: `clean`, `notification`, `framed`). Screenshots are saved as `<folder>\Game\NNN_AchievementName_<suffix>.png`. A blank suffix means no suffix at all; invalid filename characters are replaced with underscores. If suffixes make two files share a name, the later one gets ` (2)`, ` (3)`, and so on.
 - **Screenshot folder**: Where unlock screenshots are saved.
 
