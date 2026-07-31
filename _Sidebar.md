@@ -22,6 +22,7 @@
 - [GOG](https://github.com/justin-delano/PlayniteAchievements/wiki/GOG)
 - [Battle.net](https://github.com/justin-delano/PlayniteAchievements/wiki/BattleNet)
 - [EA](https://github.com/justin-delano/PlayniteAchievements/wiki/EA)
+- [Game Jolt](https://github.com/justin-delano/PlayniteAchievements/wiki/GameJolt)
 - [PSN](https://github.com/justin-delano/PlayniteAchievements/wiki/PSN)
 - [Xbox](https://github.com/justin-delano/PlayniteAchievements/wiki/Xbox)
 - [RetroAchievements](https://github.com/justin-delano/PlayniteAchievements/wiki/RetroAchievements)

@@ -32,6 +32,7 @@ Stores & Launchers:
 - [GOG](https://github.com/justin-delano/PlayniteAchievements/wiki/GOG)
 - [Battle.net](https://github.com/justin-delano/PlayniteAchievements/wiki/BattleNet)
 - [EA](https://github.com/justin-delano/PlayniteAchievements/wiki/EA)
+- [Game Jolt](https://github.com/justin-delano/PlayniteAchievements/wiki/GameJolt)
 
 Console & Mobile:
 

@@ -38,6 +38,12 @@
 - Use per-game Exophase overrides only for edge cases.
 - A per-game Exophase override assigns the game to Exophase exclusively: no other provider refreshes it, so local unlock data (for example RPCS3 trophies) stays at 0%. If an emulator game shows the right trophy list but no unlocks, remove its Exophase override so the native provider can read local progress.
 
+## Game Jolt shows no trophies for a game
+
+- Confirm Game Jolt is enabled and signed in on its page in the Platforms settings tab. Game Jolt exposes nothing without a session, so only your own unlocked trophies are read.
+- Game Jolt only matches games from the Game Jolt Library extension (whose game id is the numeric Game Jolt id) or games given a manual numeric Game Jolt game ID in [Manage Achievements -> Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Overrides).
+- For any other game, set its numeric Game Jolt game ID in Manage Achievements -> Overrides, then refresh.
+
 ## What makes a good bug report?
 
 - Say which provider or workflow is failing.
