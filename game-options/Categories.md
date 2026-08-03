@@ -89,4 +89,4 @@ The fallback order everywhere is: your override, then the provider default, then
 - Categories are per-game, not global taxonomies for your whole library.
 - Bulk edits are safer if you filter first instead of selecting from the full list blindly.
 - Custom category icon and cover images set before the single Category Art slot existed are not carried over; re-set Category Art here for those categories.
-- Category art from `.PA.ZIP` files exported before the Category Art change is not restored on import.
+- Category art from `.pa` packages exported before the Category Art change is not restored on import.

@@ -30,8 +30,16 @@
 
 - Custom badge images, background images, header text, shown fields, and text line order come from the Notifications -> Appearance settings page.
 - If those changes do not appear, the active theme is probably providing its own toast or frame template, which ignores the plugin's per-user appearance customization.
-- Turn off **Allow the theme to style this surface** for that surface on the Appearance page to fall back to the bundled plugin template, which honors your customization.
+- Turn off **Use my theme's design when available** for that surface on the Appearance page to fall back to the plugin template, which honors your customization.
 - Alternatively, the theme must adopt the plugin's appearance bindings; see [Toast and Frame Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Toast-And-Frame-Overrides).
+
+## My custom badge images or header texts disappeared after updating
+
+- Badge images and header texts used to be shared between the notification and the screenshot frame; they are now stored separately per surface.
+- Settings saved before that change lose their custom badge images and header texts, so re-set them on each surface's Badge images and Header text cards on the Notifications -> Appearance page.
+- Older presets and exported style files lose them too; re-save your presets and re-export shared style files after re-setting them.
+- Style files also changed format: exports are now zip packages named `.panotif` (notification), `.paframe` (frame), or `.pastyle` (both surfaces). Old exports with a `.zip` suffix (such as `.pastyle.zip`) still import, but the retired plain-JSON `.pastyle` files do not.
+- Per-game custom data exports similarly consolidated on a single `.pa` zip package that always bundles images; old `.pa.zip` files still import.
 
 ## Theme migration finished, but the theme still looks wrong
 

@@ -18,7 +18,7 @@ The [General](https://github.com/justin-delano/PlayniteAchievements/wiki/General
 The [Notifications](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications) tab has three pages:
 
 - **General**: unlock and refresh notifications, toast behavior, and the per-platform behavior-overrides grid.
-- **Appearance**: per-surface toast and frame customization (shown fields, text line order, fonts, header text, background image, and badge images), with a Default or per-platform style, and Export/Import buttons to save and share a style as a `.pastyle` or `.pastyle.zip` file.
+- **Appearance**: per-surface notification and screenshot-frame customization (shown fields, rarity badge and glow placement, sizes, text line order, fonts, header texts, background image, and badge images), with a Default or per-platform style, per-surface presets, and share buttons that exchange styles as `.panotif`, `.paframe`, or `.pastyle` packages.
 - **Screenshots & recordings**: unlock screenshot variants and ffmpeg recording settings.
 
 ## Platforms

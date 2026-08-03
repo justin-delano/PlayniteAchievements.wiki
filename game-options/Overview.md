@@ -16,7 +16,7 @@ The Overview tab is the status page for one game. It shows the active provider, 
 - **Playnite Game ID**: Shows the current Playnite game ID.
 - **Exclusion status**: Shows whether the game is excluded from bulk refreshes or summaries.
 - **Provider Override status**: Shows the current provider override state.
-- **Custom Data**: Exports this game's stored custom data as `.PA` or `.PA.ZIP`, imports `.PA` or `.PA.ZIP` data, or clears the game's stored custom data.
+- **Custom Data**: Exports this game's stored custom data as a `.pa` file, imports a `.pa` file, or clears the game's stored custom data.
 
 ## What persists across cache clears
 
@@ -25,10 +25,9 @@ The Overview tab is the status page for one game. It shows the active provider, 
 
 ## Custom Data files
 
-- `.PA` export is link-only. It stores references and text custom data but omits local image files.
-- `.PA.ZIP` export includes the custom data plus local image packages for icon overrides and category art.
-- Import applies the file to the current game.
-- Category art from `.PA.ZIP` files exported before the single Category Art slot existed is not imported; re-set it in [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories).
+- A `.pa` file is a zip package bundling the game's custom data with its local image files — icon overrides, category art, and per-game notification images — so images always travel with the export.
+- Import applies the file to the current game; legacy exports named `.pa.zip` still import.
+- Category art from packages exported before the single Category Art slot existed is not imported; re-set it in [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories).
 - Bulk-refresh exclusions and summary exclusions are never exported and are never changed by import.
 
 ## Related docs

@@ -29,7 +29,7 @@ An invalid value stays pending in the row with an inline error and is not saved;
 
 - [Display settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Display) still control global icon behavior such as separate locked icons and cache strategy.
 - Per-game icon overrides from this tab take precedence for the achievements you override.
-- Export and import behavior follows the custom-data workflow on [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview): `.PA` is link-only and `.PA.ZIP` carries local image packages.
+- Export and import behavior follows the custom-data workflow on [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview): a `.pa` file is a zip package that carries the local icon override images.
 
 ## Related docs
 
