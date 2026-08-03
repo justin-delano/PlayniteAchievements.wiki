@@ -43,8 +43,9 @@
 - [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories)
 - [Filters](https://github.com/justin-delano/PlayniteAchievements/wiki/Filters)
 - [Notes](https://github.com/justin-delano/PlayniteAchievements/wiki/Notes)
-- [Achievement Order](https://github.com/justin-delano/PlayniteAchievements/wiki/Achievement-Order)
+- [Order](https://github.com/justin-delano/PlayniteAchievements/wiki/Achievement-Order)
 - [Icons](https://github.com/justin-delano/PlayniteAchievements/wiki/Icons)
+- [Notifications](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications)
 - [Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Overrides)
 
 ## Theme authors
