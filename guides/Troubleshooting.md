@@ -26,10 +26,58 @@
 - That first grab establishes the baseline for already-earned achievements, so the plugin suppresses the backlog rather than firing a notification for every past unlock.
 - Subsequent unlocks notify normally.
 
-## My custom toast or frame appearance changes do not show up
+## I enabled unlock recordings but get no clips
+
+- The game window must become resolvable within about 60 seconds of launch; when it never does, recording is skipped for that session.
+- The drive holding the plugin's extension data needs at least 2 GB free at game start, because the rolling capture buffer lives there.
+- A recording folder or a screenshot folder must be set on the Notifications -> Screenshots & recordings page; a blank recording folder falls back to the screenshot folder.
+- Recording needs Windows 10 version 1903 or newer with the H.264 encoder present; Windows N/KN editions need the Media Feature Pack installed.
+- The game window must not be minimized; the capture follows the game window, and a minimized window stops rendering.
+- Check the platform's **Recordings** override in the per-platform grid in [Notifications settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications); **Off** disables clips for that platform.
+- Check the recording group's **Rarities to capture** selection; unlocks outside the selected rarities produce no clip.
+
+## Recording was turned off for this session
+
+- The notification reads "Unlock recording was turned off for this session. Check the free disk space and the plugin log."
+- It fires when no output folder can be resolved, when the buffer drive has under 2 GB free at game start or drops under 500 MB while recording, or when the Windows capture and encoding stack is unavailable (see the checklist above).
+- It appears at most once per game session; the plugin log names the specific cause.
+
+## Windows draws a colored border around my game while recording
+
+- That border is the operating system's screen-capture indicator, and it is never part of the captured pixels.
+- On Windows 11 22H2 and newer the plugin requests borderless capture access and removes the border.
+- Older builds do not allow removing it, so the border stays while the capture runs.
+
+## "Game audio only" records everything or records nothing
+
+- The Game audio only source needs Windows 10 build 19041 (20H1) or newer; on older builds the plugin falls back to full system audio with only a log entry, no notification.
+- Per-process audio activation can also fail on supported builds, and that case falls back to full system audio the same way.
+- If the audio recorder cannot start at all, clips are saved without sound rather than being dropped.
+
+## A clip in the capture gallery will not play
+
+- The capture viewer shows "This clip can't be played. Windows Media Player components may be missing."
+- Windows N/KN editions without the Media Feature Pack are missing the components needed to play the clips; install the Media Feature Pack.
+
+## My ffmpeg path, Encoder, or Capture Method settings disappeared after updating
+
+- Recording no longer uses ffmpeg: clips are captured in-process with Windows graphics capture and encoded with Media Foundation.
+- The ffmpeg path, Encoder, and Capture Method settings were removed along with it, and no `ffmpeg.exe` needs to be installed or configured.
+
+## HDR games look wrong in screenshots or clips
+
+- Captures from an HDR display are tone-mapped to SDR automatically; the saved image or clip is a standard SDR file, not an HDR one.
+- The tone-map normalizes by the monitor's SDR white level, so it accounts for the Windows "SDR content brightness" setting and regular content keeps its on-screen exposure while HDR highlights are rolled off.
+
+## The "with notification visible" screenshot is missing but Clean and Framed were saved
+
+- The with-notification variant composites the real on-screen notification over the game capture, so it requires a notification to actually show for that unlock.
+- With unlock notifications disabled, or the platform's notification override set to **Off**, nothing in the unlock's wave shows a notification, so only the Clean and Framed variants are produced.
+
+## My custom notification or frame appearance changes do not show up
 
 - Custom badge images, background images, header text, shown fields, and text line order come from the Notifications -> Appearance settings page.
-- If those changes do not appear, the active theme is probably providing its own toast or frame template, which ignores the plugin's per-user appearance customization.
+- If those changes do not appear, the active theme is probably providing its own notification or frame template, which ignores the plugin's per-user appearance customization.
 - Turn off **Use my theme's design when available** for that surface on the Appearance page to fall back to the plugin template, which honors your customization.
 - Alternatively, the theme must adopt the plugin's appearance bindings; see [Toast and Frame Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Toast-And-Frame-Overrides).
 
@@ -40,6 +88,17 @@
 - Older presets and exported style files lose them too; re-save your presets and re-export shared style files after re-setting them.
 - Style files also changed format: exports are now zip packages named `.panotif` (notification), `.paframe` (frame), or `.pastyle` (both surfaces). Old exports with a `.zip` suffix (such as `.pastyle.zip`) still import, but the retired plain-JSON `.pastyle` files do not.
 - Per-game custom data exports similarly consolidated on a single `.pa` zip package that always bundles images; old `.pa.zip` files still import.
+
+## My badge images and custom text disappeared after Reset to default
+
+- **Reset to default** returns the selected appearance surface to its built-in default: it deletes that surface's badge images, the notification background image, and its custom header texts, and removes any installed custom template.
+- This is by design and is confirmed before it runs; there is no undo afterward.
+- To keep a snapshot you can return to, save a preset or export a style file before resetting.
+
+## The notification card got smaller when I enabled the border glow
+
+- The border glow reserves a wider margin around the card inside the notification window so the glow is never clipped, which insets the card body slightly.
+- This is intended; turn the glow off or adjust the card's size settings on the Notifications -> Appearance page if the smaller card bothers you.
 
 ## Theme migration finished, but the theme still looks wrong
 
