@@ -1,23 +1,25 @@
 ## What this tab does
 
-The Notifications tab controls the unlock notification toast, the framed unlock screenshot, and unlock recordings.
-It uses a page list on the left with three pages: General, Appearance, and Screenshots & recordings.
+The Notifications tab controls unlock notifications, unlock screenshots, and unlock recordings.
+It uses a page list on the left with three pages: General, Appearance, and Screenshots & Recordings.
 Notification settings were previously a single Notifications page under the General tab.
 
 ## General page
 
-- **Enable Notifications**: Master switch for plugin notifications.
-- **Show Achievement Unlock Notifications**: Shows a toast when you unlock an achievement.
-- **Show Friend Unlock Notifications**: Shows a toast when a tracked friend unlocks an achievement. This is on by default for fresh installs.
-- **Show notification for periodic refreshes**: Shows a completion notification for background refreshes.
-- **Show notification for refresh completion/failure**: Shows a notification when refresh work finishes or fails.
-- **Notification Duration (seconds)** / **Concurrent Notifications** / **Notification Position**: Control how long toasts stay up, how many show at once, and which screen corner they use.
+- **Enable notifications**: Master switch for plugin notifications.
+- **Show my unlock notifications**: Shows a notification when you unlock an achievement.
+- **Show friend unlock notifications**: Shows a notification when a tracked friend unlocks an achievement. This is on by default for fresh installs, and the checkbox is hidden entirely when Friends features are disabled.
+- **Notify on periodic refreshes**: Shows a completion notification for background refreshes.
+- **Notify when a refresh finishes or fails**: Shows a notification when refresh work finishes or fails.
+- A **Behavior** card holds **Duration (seconds)**, **Concurrent notifications**, and **Position**: how long notifications stay up, how many show at once, and which screen corner they use.
 
 The live preview and example-notification test buttons live on the Appearance page, not here.
 
-A per-platform behavior-overrides grid lists one row per platform and controls whether that platform fires notifications and captures, independent of how they look.
-Each cell is **Inherit** (follow the global setting above), **On**, or **Off**, with columns for unlock toasts, friend unlock toasts, screenshots (a popup with the clean, with-toast, and framed variants), and recordings.
-A platform with every cell on Inherit follows the global switches, so new platforms inherit automatically.
+A **Per-platform settings** grid lists one row per platform and controls whether that platform fires notifications and captures, independent of how they look.
+Its hint sums up the semantics: "Default" follows the settings above, and the master toggles always win.
+Each cell is **Default** (follow the global setting above), **On**, or **Off**, with columns **Unlock Notifications**, **Friend Notifications**, **Screenshots** (a popup with a cell per variant: Clean, With notification visible, and Framed), and **Recordings**.
+The Friend Notifications column is hidden when Friends features are disabled.
+A platform with every cell on Default follows the global switches, so new platforms inherit automatically.
 
 ## Appearance page
 
@@ -32,37 +34,43 @@ Each sub-tab shows:
 - A source summary line naming, in words, where the previewed style comes from: the current scope (the global style, a platform's style, or this game's style) and the look (the plugin's look, your theme's look, or an imported template).
 - A live preview of the surface. The frame preview shows only the bottom half of the frame's 1080p canvas (the frame's content is bottom-anchored) and fits the tab's width.
 - An **Example unlock** selector choosing which sample the preview and test buttons use: one per rarity tier, a completion achievement, a game completion, and — on the Notification tab only — a friend unlock.
-- **Plugin** and **Theme** buttons that fire the example on screen using the plugin's template or the active theme's template.
+- **Plugin** and **Theme** buttons that fire the example on screen using the plugin's template or the active theme's template. The **Theme** button is disabled when the active theme ships no template for that surface, and a fired test always matches the preview because pending edits are flushed first.
+
+The Screenshot frame tab also offers a **Preview frame on screen** button; the on-screen preview dismisses on click, on Esc, or after 10 seconds.
 
 ### Platform card
 
 Choose **Default** to edit the appearance every platform inherits, or pick a platform and check **Customize for this platform** to give it its own full copy of the appearance settings.
 A platform either follows the default appearance or owns a complete custom copy.
+Unchecking **Customize for this platform** reverts it to the default appearance after a confirmation that warns its custom images will be deleted.
 In a game's own Notifications tab, the same card offers a per-game customize checkbox instead.
 
 ### General card
 
-- **Use my theme's design when available**: One checkbox per surface. When on, a theme that ships its own notification or frame template styles that surface; turn it off to use the plugin template and your appearance customization instead. See [Toast and Frame Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Toast-And-Frame-Overrides).
-- **Reset to default**: Resets the active surface to its built-in default after confirmation, clearing your style edits and removing any custom template installed for the current scope.
+- **Use my theme's design when available**: One checkbox per surface. When on, a theme that ships its own notification or frame template styles that surface; turn it off to use the plugin template and your appearance customization instead. At platform scope these checkboxes are global: they stay editable with any platform selected and apply to all platforms at once. Only in a game's own Notifications tab do they become per-game, saved with that game's override. See [Toast and Frame Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Toast-And-Frame-Overrides).
+- **Reset to default**: Resets the active surface to its built-in default after confirmation: it clears your style edits, deletes the surface's five managed badge images (and, on the notification surface, the background image), resets all custom header texts to their defaults, and removes any custom template installed for the current scope. It silently does nothing when the selected platform is not customized.
 - **Export default template (.xaml)**: Saves the surface's bundled default template to a loose XAML file — a working, theme-independent starting point for authoring a custom template.
 
 ### Presets card
 
 A preset dropdown with **Apply**, **Save preset**, and delete buttons keeps several named looks per surface, and the style share buttons live in the same card.
+The dropdown's first entry is an empty placeholder; **Apply** and the delete button stay disabled until a preset is selected, and both ask for confirmation before acting.
 
 A preset captures only the sub-tab you are viewing when you save — the notification surface or the screenshot frame — never both surfaces at once.
 It holds that surface's style settings, badge images, and header texts; a notification preset also carries the background image.
 If the currently-selected scope has a custom template installed for that surface, the preset includes the template too.
 
 The dropdown lists only presets saved for the surface you are viewing, so switching sub-tabs swaps the list.
-**Save preset** prompts for a name (up to 64 characters, up to 50 presets per surface); saving under an existing name asks before overwriting it.
+**Save preset** prompts for a name (up to 64 characters, up to 50 presets per surface), pre-filled with the selected preset's name; saving under an existing name asks before overwriting it.
 The delete button removes the selected preset.
 
 **Apply** targets the currently-selected scope — the global default, a platform's customized copy, or, in a game's own Notifications tab, that game — and replaces only the preset's surface.
+Applying a preset to a platform still following the **Default** style creates that platform's own customized copy first, exactly like importing a style file.
+In a game's own Notifications tab, applying a preset or importing a style creates the game's override even when the per-game customize checkbox was unchecked.
 Applying a preset that carries no custom template removes any custom template installed for that surface and scope, so the applied look always matches what was saved.
 The theme-styling checkboxes are never affected by presets.
 
-Preset files are standard style packages stored in the plugin's user data folder under `notification_style_presets\toast` and `notification_style_presets\frame`, so you can copy one to share it, and anyone can apply a shared file through the regular **Import Style** button.
+Preset files are standard style packages stored in the plugin's user data folder under `notification_style_presets\toast` and `notification_style_presets\frame` — always with the `.pastyle` extension, in the frame folder too — so you can copy one to share it, and anyone can apply a shared file through the regular **Import Style** button.
 
 ### Sharing styles
 
@@ -74,6 +82,7 @@ Three buttons in the Presets card exchange styles as files:
 
 Every style file is a zip package that bundles the style's referenced images under an `images/` folder, so the look transfers intact between machines: each carried surface's five badge images, plus the background image for the notification surface.
 On import the bundled images are copied into the plugin's managed storage and the file's stored image paths are ignored, so machine-specific paths never carry over.
+Managed images live under `notification_images` in the plugin's user data folder — `global` for the default style, `providers\<key>` for a platform's copy, and `games\<guid>` for a game's override — with fixed per-slot filenames; importing a style or applying a preset prunes slot files the replaced style no longer references.
 A style file holds the surface style: visibility toggles, badge and percent placement, glow display, render sizes, card sizing, timer-bar color, text line order, fonts, badge images, and header texts.
 It deliberately excludes anything edited outside the Appearance page, so rarity colors, the theme-styling checkboxes, and notification placement or timing never travel with the file.
 
@@ -94,34 +103,78 @@ Authoring a custom template is covered on the [Toast and Frame Overrides](https:
 
 The remaining cards edit the surface selected in the pinned tabs.
 Every setting in them is stored per surface — including the badge images and header texts — so the notification and the frame each keep their own copy of everything below.
+Edits persist automatically on a short (about half a second) debounce and are flushed before test fires, exports, and preset saves, so a fired example or an exported file always matches the preview.
 
 - **Display**: Toggles for which parts the surface shows: header, achievement name, description, game name, category, unlock time, and the platform (provider) icon. The Notification tab adds **Left rarity accent** and **Timer bar** toggles plus a **Timer bar color** (blank follows the default progress color; **Pick** and **Reset** buttons manage it). The Screenshot frame tab adds **Vignette**, a dropdown controlling the darkening drawn around the screenshot behind the frame's text: **Full** (the default: a circular radial edge vignette plus a bottom contrast wash), **Bottom** (only the bottom contrast wash), and **None** (the raw screenshot, which can make text harder to read on bright shots).
-- **Rarity**: A **Rarity colored name** checkbox, plus three dropdowns. **Rarity badge** placement has four choices: **None**, **Badge under icon**, **Inline badge** (before the achievement name), and **Large badge on right**; the large right-side badge takes the place of the provider icon, so the provider icon is hidden while it shows. **Rarity percent** placement has three choices: **None**, **Under icon**, and **Under badge**; **Under badge** places the percent beneath the badge only when the badge is set to **Large badge on right**, otherwise the percent stays under the icon. **Rarity glow** picks where the rarity-colored glow renders: **Icon**, **Notification** (a border glow around the card), **Both**, or **None** on the notification, and **Icon** or **None** on the frame.
+- **Rarity**: A **Rarity-colored name** checkbox, plus three dropdowns. **Rarity badge** placement has four choices: **None**, **Badge under icon**, **Inline badge** (before the achievement name), and **Large badge on right**; the large right-side badge takes the place of the provider icon, so the provider icon is hidden while it shows and the Display card's platform icon checkbox is disabled while this placement is selected. **Rarity percent** placement has three choices: **None**, **Under icon**, and **Under badge**; **Under badge** places the percent beneath the badge only when the badge is set to **Large badge on right**, otherwise the percent stays under the icon. **Rarity glow** picks where the rarity-colored glow renders: **Icon**, **Notification** (a border glow around the card), **Both**, or **None** on the notification, and **Icon** or **None** on the frame.
 - **Size**: Numeric fields for the achievement icon, rarity badge, rarity percent, and platform icon render sizes, plus **Line padding**. A blank field uses the surface's built-in default, and the rarity badge size applies to the badge in every placement, the inline badge included. **Line padding** sets the uniform vertical gap between every text line on the surface. The Notification tab adds the card dimensions (**Width**, **Height**, **Left padding**, **Right padding**). A **Name line offset** slider indents the achievement-name line (a negative value indents the other lines instead, so the name line never slides under the icon).
-- **Text lines**: Drag to reorder the text lines, each with its own font size, and pick a **Font family** below (or leave it on the theme default).
-- **Badge images**: Five slots replace the built-in badge art for the Common, Uncommon, Rare, and UltraRare rarity tiers and for Completion, separately per surface. A custom rarity image also replaces the PSN trophy badge.
-- **Background image** (Notification tab only): Pick a PNG, JPG, or GIF to sit behind the notification; animated GIFs play, and a dark overlay preserves text readability. Frames never get a background image. When a background image is set, the card's own opaque surface and border drop away so the image's own alpha — including transparent or rounded corners — defines the card shape, and the drop shadow or border glow wraps the image; this happens automatically with no setting of its own. The image's dimensions are shown with a **Fit card to image** button that sets the card size to match.
-- **Header text**: Edit the header wording for four cases: achievement unlocked, friend unlocked, game completed, and friend completed the game. The friend rows appear on the Notification tab only, since friend unlocks never produce screenshots. A blank field follows the localized default and re-localizes automatically until you type your own text; `{0}` in the friend formats is the friend's name, and edits commit with the **Apply** button rather than per keystroke.
+- **Text lines**: Drag to reorder the text lines — multiple selected rows drag together — each with its own font size, and pick a **Font family** below (or leave it on the theme default).
+- **Badge images**: Five slots replace the built-in badge art for the Common, Uncommon, Rare, and UltraRare rarity tiers and for Completion, separately per surface. A custom rarity image also replaces the PSN trophy badge, and the Completion image also replaces the capstone-unlock badge art. Each slot accepts a browsed image file (PNG, JPG, or GIF) or a drag-and-drop of an image file or an image dragged straight from a browser. A badge renders only when the unlock actually carries rarity, trophy, or capstone data.
+- **Background image** (Notification tab only): Pick a PNG, JPG, or GIF to sit behind the notification; animated GIFs play, and a dark overlay preserves text readability. The box accepts the same drag-and-drop as the badge slots. Frames never get a background image. When a background image is set, the card's own opaque surface and border drop away so the image's own alpha — including transparent or rounded corners — defines the card shape, and the drop shadow or border glow wraps the image; this happens automatically with no setting of its own. The image's dimensions are shown with a **Fit card to image** button that sets the card size to match.
+- **Header text**: Edit the header wording for four cases: achievement unlocked, friend unlocked, game completed, and friend completed the game. The friend rows appear on the Notification tab only, since friend unlocks never produce screenshots. A blank field follows the localized default and re-localizes automatically until you type your own text. `{0}` in the friend formats is the friend's name; a friend header without `{0}` shows an inline error and the invalid value is not saved. Edits commit with the **Apply** button rather than per keystroke.
 
-## Screenshots & recordings page
+### Visual behavior notes
 
-- **Save a Screenshot When You Unlock an Achievement**: Captures a screenshot on unlock and saves it to the chosen folder. Variant checkboxes (**Clean**, **With notification visible**, **Framed**) pick which images each unlock produces.
-- **Per-variant capture filters**: Each enabled variant has its own **Minimum rarity to capture** dropdown and its own **Always capture game completion unlocks** checkbox, nested under that variant's checkbox. The three variants are filtered independently, so a single unlock can produce, for example, a Framed screenshot but not a Clean one when they use different rarity floors.
-- **Minimum rarity to capture** (per variant): Limits that variant to achievements at or above the selected rarity. **All** preserves the default behavior. In a burst containing several unlocks, only qualifying achievements receive that variant's screenshot files.
-- **Always capture game completion unlocks** (per variant): Lets completing achievements, capstones, and the standalone game-complete notification bypass that variant's rarity filter. This is on by default. Configurations from earlier versions used a single shared screenshot threshold; on first load its value seeds all three variant thresholds so existing behavior is preserved.
-- **Filename suffixes**: One textbox per variant sets the suffix appended to that variant's filename (defaults: `clean`, `notification`, `framed`). Screenshots are saved as `<folder>\Game\NNN_AchievementName_<suffix>.png`. A blank suffix means no suffix at all; invalid filename characters are replaced with underscores. If suffixes make two files share a name, the later one gets ` (2)`, ` (3)`, and so on.
-- **Screenshot folder**: Where unlock screenshots are saved.
+- The timer bar is a pure bottom overlay that never enlarges the card: it spans the full card width, ignoring the side paddings, and draws over the bottom of the content if **Height** is set too small.
+- The left rarity accent is a full-height spine on the card's very left edge.
+- Rarity glows pulse only while **Animate Rarity Glows** on the Display settings page is on.
+- Enabling the border glow (**Rarity glow** set to **Notification** or **Both**) reserves a margin around the card for the glow to draw in, so the card body insets slightly; Common-rarity unlocks get no border glow.
+- The thin gold outline around the icon in the settings preview marks the icon's bounds for editing and never appears on live notifications.
+- Animated GIF badge images animate in notifications but contribute only their first frame to the screenshot frame.
 
-An **Unlock recordings** group saves a short video clip of each unlock. It requires a user-supplied `ffmpeg.exe`; the plugin never downloads one.
+## Screenshots & Recordings page
 
-- **Save a Video Clip When You Unlock an Achievement**: Master switch for unlock recordings.
-- **ffmpeg path** / **Test**: Points at your ffmpeg build. Test validates the build, probes which encoders and capture filters it supports, and runs 1-second capture smoke tests.
-- **Recording folder**: Where clips are saved. Leave blank to save recordings to the screenshot folder.
-- **Seconds Recorded Before the Unlock** / **Frame Rate (FPS)** / **Resolution** / **Encoder**: Control how much lead-in each clip keeps and its frame rate, resolution, and H.264 encoder. The encoder's **Automatic** option picks from the encoders your ffmpeg build supports.
-- **Capture Method**: Picks the ffmpeg screen-capture backend. **Automatic** prefers DirectX (ddagrab) when your ffmpeg build supports it (ffmpeg 5.0 or newer) and falls back to GDI (gdigrab) otherwise; ddagrab is preferred because gdigrab's per-frame GDI capture makes the visible mouse cursor flicker on screen for the whole capture session. If an Automatic-resolved ddagrab capture dies at runtime (for example under Remote Desktop or on some hybrid-GPU laptops), the session restarts on gdigrab. Explicit **GDI (gdigrab)** and **DirectX (ddagrab)** selections are always used exactly as chosen.
-- **Minimum rarity to capture**: Limits exported clips to achievements at or above the selected rarity. **All** preserves the default behavior.
-- **Always capture game completion unlocks**: Lets completing achievements, capstones, and the standalone game-complete notification bypass the recording rarity filter. This is on by default.
-- **Record sound**: Records everything your PC is playing, not just the game (music and voice chat included).
+### Unlock screenshots
+
+- **Save a screenshot on each unlock**: Captures a screenshot on unlock and saves it to the chosen folder. Variant checkboxes (**Clean**, **With notification visible**, **Framed**) pick which images each unlock produces.
+- **Per-variant capture filters**: Each enabled variant has its own **Rarities to capture** selector and its own **Always capture completion unlocks** checkbox, nested under that variant's checkbox. The three variants are filtered independently, so a single unlock can produce, for example, a Framed screenshot but not a Clean one.
+- **Rarities to capture** (per variant): A checkable menu of the four rarity tiers — Common, Uncommon, Rare, and Ultra Rare — where a tier is captured only when it is checked. Membership is exact rather than a floor: you can capture only Ultra Rare unlocks, or Common and Rare with a gap in between. The button's summary reads **All**, **None**, or the comma-separated list of checked tiers.
+- **Always capture completion unlocks** (per variant): Lets completing achievements, capstones, and the standalone game-complete notification bypass that variant's rarity filter. This is on by default.
+- **Filename suffixes**: One textbox per variant sets the suffix appended to that variant's filename (defaults: `clean`, `notification`, `framed`). Screenshots are saved as `<folder>\Game\NNN_AchievementName_<suffix>.png`, where NNN is zero-padded to the width of the game's achievement count (minimum 3 digits). A blank suffix means no suffix at all; invalid filename characters are replaced with underscores. If suffixes make two files share a name, the later one gets ` (2)`, ` (3)`, and so on.
+- **Screenshot folder**: Where unlock screenshots are saved. It doubles as the recordings root when the recording folder is blank, and as the root the capture gallery scans.
+
+Screenshots do not require notifications: with notifications disabled, the Clean and Framed variants are still produced.
+The **With notification visible** variant needs a real notification on screen, so it is dropped for unlocks that show none.
+Capture follows the game window's client area (retargeting if the window changes), works while the game is unfocused or covered by other windows, but not while it is minimized; HDR desktops are tone-mapped to correct SDR.
+Screenshots are off by default, and of the three variants only **With notification visible** starts checked.
+
+### Unlock recordings
+
+An **Unlock recordings** card saves a short video clip of each unlock.
+Recording is built into the plugin (Windows.Graphics.Capture plus Media Foundation); no external tools are required or downloaded.
+
+Requirements and disk use:
+
+- Windows 10 version 1903 or newer.
+- The hardware H.264 encoder, which is absent on Windows N/KN editions without the Media Feature Pack. There is no software fallback: when recording is unavailable, it is skipped for the session with a single notification — "Unlock recording was turned off for this session. Check the free disk space and the plugin log."
+- Starting a session needs at least 2 GB free on the drive holding the plugin's user data; capture stops when free space drops below 500 MB. The rolling buffer lives under `RecordingBuffer` in the plugin's user data folder and is capped at 2 GB.
+- If both the recording folder and the screenshot folder are blank, the session is skipped with the same notification.
+
+Settings:
+
+- **Save a clip on each unlock**: Master switch for unlock recordings. Off by default.
+- **Rarities to capture** / **Always capture completion unlocks**: The same exact-membership rarity selector and completion bypass the screenshot variants use, with recordings' own independent selection.
+- **Recording folder**: Where clips are saved. The hint says it: "Blank = use the screenshot folder."
+- **Seconds before unlock**: How much lead-in each clip keeps before the unlock. The default is 15, and values are silently clamped to 5–60.
+- **Frame rate (FPS)**: Defaults to 30 and is silently clamped to 10–60.
+- **Resolution**: **Native** keeps the game window's resolution; **1080p** and **720p** cap the clip's height, downscaling only (never upscaling) while preserving the aspect ratio. The default is Native.
+- **Record sound**: Off by default. When on, an **Audio source** dropdown picks **Full system audio** (everything your PC is playing, music and voice chat included — the default) or **Game audio only** (just the game's process tree via Windows application loopback, which requires Windows 10 build 19041+ and silently falls back to full system audio when unsupported or on failure). An **Include microphone** checkbox (off by default) mixes the default microphone on top of either source.
+
+How clips come out:
+
+- Encoding always uses the hardware H.264 encoder (NVENC, QuickSync, or AMF). Clips are H.264/AAC MP4 files saved as `<recordings root>\<Game>\NNN_AchievementName.mp4`, with NNN zero-padded like the screenshots.
+- The notification is composited into the clip — per-window capture cannot see the separate notification window — so it appears burned into recordings.
+- Clip length is not directly settable: it is the pre-roll plus however long the notification stays on screen, so the General page's **Duration** setting also lengthens every clip. Export is a stream copy (no re-encode), and the trim start snaps to the previous keyframe, so clips can carry up to about one second of extra lead.
+- Capture follows the game window like screenshots do: it works unfocused or occluded but not minimized, and HDR is tone-mapped to correct SDR.
+- Only one game records at a time; the most recently started game owns the capture session.
+- On Windows 11 releases before 22H2 a colored capture border may appear around the game while recording; the plugin suppresses it where the OS allows.
+
+### Viewing captures
+
+- **Captures column**: Both the achievement grid and the game-summaries grid have a **Captures** column holding a play-glyph button, hidden unless the row actually has captures. The column is visible by default on your own-data surfaces (desktop theme grids, Overview, View Achievements) and never appears on friend surfaces; toggle it like any column through the grid's column right-click menu.
+- **View Captures menu items**: A **View Captures** entry appears in the Playnite game context menu (only when the game has captures), in the game summary row context menu (present but disabled when the game has none), and in the achievement row options menu.
+- **Gallery viewer**: The captures window offers variant tabs — Clean, Notification, Framed, and Video — showing only the variants actually present. Opened for a single achievement it shows just that achievement's captures; opened for a game it adds previous/next navigation across achievements with an `n / m` position readout. Video clips play in the window with play, pause, and stop controls, a **Fullscreen** button opens the current image or clip full screen, and Left/Right/Space keyboard navigation and controller navigation work throughout. A variant with nothing to show reads "No captures of this type."
+- There is no capture index: the plugin re-parses the filenames under the capture folders, so renaming files or changing a variant's filename suffix after captures exist changes what the gallery groups and what the Captures column detects. The `Test` subfolder, which holds test-fire captures, is excluded.
 
 ## Related docs
 
@@ -132,9 +185,9 @@ An **Unlock recordings** group saves a short video clip of each unlock. It requi
 
 ## Gotchas
 
-- The per-platform behavior grid decides whether a platform fires notifications and captures; the Appearance page decides how they look. They are independent.
+- The per-platform settings grid decides whether a platform fires notifications and captures; the Appearance page decides how they look. They are independent.
 - A platform follows the default appearance until you choose **Customize for this platform**, after which it keeps a full independent copy.
-- If your custom badges, background, header text, or line order do not appear, the active theme is likely providing its own toast or frame template. Turn off **Use my theme's design when available** for that surface, or the theme must adopt the plugin's bindings.
+- If your custom badges, background, header text, or line order do not appear, the active theme is likely providing its own notification or frame template. Turn off **Use my theme's design when available** for that surface, or the theme must adopt the plugin's bindings.
 - An installed custom template controls its surface's layout the same way a theme template does, so appearance toggles apply only to the extent the template binds them. Use **Reset to default** on the General card to remove a surface's custom template (along with its style edits), reverting to the theme template or bundled default.
 - Badge images and header texts became per-surface; settings, presets, and style files from before that change lose their custom badge images and header texts, so re-set them on each surface (and re-save presets) after updating.
-- Unlock recordings do nothing until you point the plugin at an `ffmpeg.exe` and pass the Test.
+- Recording quietly turns itself off for the session — with one notification — when the machine cannot record (Windows older than 10 1903, a missing H.264 encoder on N/KN editions, low disk space) or when both capture folders are blank; the plugin log names the reason.
