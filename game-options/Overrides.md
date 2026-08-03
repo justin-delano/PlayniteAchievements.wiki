@@ -4,7 +4,7 @@ The Overrides tab is where you fix cases that do not belong in a global setting.
 
 ## What the controls do
 
-- **Exclude from tracking**: Removes the game from bulk tracking and lets you include it again later.
+- **Exclude from tracking**: Removes the game from bulk tracking and lets you include it again later. Exclusion also suppresses in-game polling for the game, the refresh that runs when the game closes, and the auto-refresh of newly imported games; a manual single-game refresh can still force an excluded game.
 - **Exclude from summaries**: Keeps the game out of Overview and all-games summary data without removing per-game tracking entirely.
 - **Always use separate locked icons for this game**: Forces this game to download and use separate locked icons when providers expose them. If you leave it off, the game follows the global Display setting.
 - **Provider Override**: Forces this game to use one supported achievement provider, or clears the override to use automatic matching.
@@ -23,6 +23,7 @@ ID or slug:
 - **PSN**: PSN NP Communication ID (for example, NPWR12345_00).
 - **Xbox**: Xbox Title ID (8-character hex or decimal).
 - **EA**: EA Offer ID.
+- **Game Jolt**: Game Jolt Game ID (numeric). A per-game override wins over the game id supplied by the Game Jolt Library plugin.
 - **ShadPS4**: ShadPS4 Match ID.
 - **RPCS3**: RPCS3 NP Communication ID.
 - **Xenia**: Xenia Title ID.

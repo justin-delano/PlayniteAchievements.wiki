@@ -33,6 +33,8 @@ The selector works on a single right-clicked achievement, and in this tab it als
 
 The top-of-tab bulk editor is additive: its Type selector and **Apply to Selected** stamp the chosen types onto the selection without removing any existing types, whereas the row context menu's **Type** selector both adds and removes.
 
+The tab's achievement list live-sorts: category edits update the affected cells in place, and an edited row repositions to its new sorted spot only while a column sort is active, leaving the list order untouched otherwise.
+
 ## Merging categories
 
 Clicking a row's **Merge** button opens a small popup showing the source category as read-only text and a dropdown for picking a target category from every other category in the game.
