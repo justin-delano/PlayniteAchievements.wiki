@@ -35,6 +35,14 @@ The choice affects display only; sorting always uses the underlying date, so a c
 - **Date only**: short date with the time omitted, e.g. `6/15/2023`.
 - **Relative**: a bucketed label relative to now: Today, Yesterday, This Week, This Month, This Year, or a year count for older dates (e.g. `1 year ago`, `8 years ago`, by calendar year).
 
+### Grid cell behavior
+
+A few grid cell behaviors are always on and have no toggle:
+
+- Zero-valued cells render blank instead of `0` where zero means no data: score and points cells, and friend count cells such as shared games and unlocked counts. A missing trophy type renders a blank Trophy cell, and the Default category type and label render blank in Type and Category cells.
+- Grid cells show hover tooltips: the achievement title with its description on name cells, the friend name on friend cells, the game name on game cells, progress counts on progress cells, the exact unlock date on date cells, and the trophy tier or rarity detail on badge and percent cells.
+- The grid scrollbar reveals when the pointer is over the grid body or the grid has keyboard focus.
+
 ## General page
 
 The **Grid Defaults** card sets the defaults that supported grids start from:
@@ -43,7 +51,7 @@ The **Grid Defaults** card sets the defaults that supported grids start from:
 - **Unlock date format / Playtime format**: Set the default date display mode (see the modes above) and whether playtime shows hours and minutes or hours only.
 - **Round Rarity Percentages**: Shows every rarity percentage rounded to the nearest whole percent, with values under 1% displayed as `<1%`. This is display-only and off by default; stored percent values are unaffected.
 - **Color Completed Progress Bars**: Fills the progress bars of fully completed games with the completed badge **Gradient start** and **Gradient end** colors from the Appearance page. When it is off, completed games' progress bars use the normal fill color like every other game. This applies to every game and category summary grid, including the Overview, the View Achievements window, friends grids, Start Page widgets, and theme controls. On by default.
-- **Animate Rarity Glows**: Gently fades the rarity glow on unlocked achievement icons in and out as a subtle opacity pulse. It applies everywhere rarity glows appear, including the achievement grid, the Overview, per-game and friends lists, the Modern compact list, the Legacy SuccessStory-compatible lists, and the live desktop unlock notification. It does not animate the fullscreen unlock notification, which is rendered offscreen and captured as a static image. This is purely cosmetic and on by default; turn it off to render glows at static full opacity.
+- **Animate Rarity Glows**: Gently fades the rarity glow on unlocked achievement icons in and out as a subtle opacity pulse. It applies everywhere rarity glows appear, including the achievement grid, the Overview, per-game and friends lists, the Modern compact list, the Legacy SuccessStory-compatible lists, and the live desktop unlock notification. In the live desktop notification it also pulses the card border glow, not just the icon glow, when the notification style's **Rarity glow** is set to Notification or Both. It does not animate the fullscreen unlock notification, which is rendered offscreen and captured as a static image. This is purely cosmetic and on by default; turn it off to render glows at static full opacity.
 - **Show Top Menu Bar Button**: Adds the desktop top-panel entry that opens the achievements Overview.
 
 Outside the card, **Show Friend Spoilers** reveals friend achievement details you have not earned yourself; while it is off, those details stay masked.
@@ -87,11 +95,17 @@ Grid options editors for every friends surface:
 - The **Game Summaries** grid for the selected friend.
 - The friends **recent achievements** grid.
 
+The Friend Summaries grid's control bar pairs its search box with a **Platform** multi-select dropdown that filters the friend list by provider.
+The Game Summaries grid's control bar has two dropdowns after its search box: a **Platform** filter grouped by display provider using the same labels as the grid's Platform column, and an **Ownership** filter with **Owned** and **Unowned** options.
+
 When a game is selected, the Friend Summaries grid is titled with that game's name; when a friend is selected, the Game Summaries grid is titled with that friend's name.
 Each title is followed by a ✕ button that clears that selection, and the titles revert to **Friend Summaries** and **Game Summaries** with no ✕ when nothing is selected.
 When both a friend and a game are selected, the achievements section header is titled with the friend and game names and its ✕ clears both selections.
-The pair view's achievement grid control bar ends with the same **Compare** dropdown, listing the other friends with cached data for the selected game (the selected friend is excluded).
+The pair view's achievement grid control bar has **Unlocked**, **Locked**, and **Hidden** toggle buttons before the **Compare** dropdown; the Unlocked and Locked toggles appear only when the pair has both unlocked and locked rows, and the Hidden toggle additionally requires hidden locked rows.
+The control bar ends with the same **Compare** dropdown, listing the other friends with cached data for the selected game (the selected friend is excluded).
 Picking one adds their avatar and unlock date (or a dimmed Locked label) as a second row in each achievement's Unlocked cell, comparing the selected friend against them; clicking the currently selected friend again clears the comparison, and the selection is session-only and resets when the friend or game selection changes.
+
+Friends marked as favorites on the [Friends settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Friends) page are starred across the friends surfaces: the Friend Summaries grid shows a star column whose gutter collapses entirely when no listed friend is favorited, the achievement grid's Friend column stars favorited friends, and the Compare dropdown renders a star gutter with favorited friends ordered first.
 
 ## Friends Achievements page
 
@@ -106,7 +120,10 @@ It holds grid options editors for every grid in that window:
 
 The window's top summary row follows this page's column and appearance settings (headers, cover images, row height, and game metadata) rather than the View Achievements settings, and switches between an aggregate all-friends row and the selected friend's row when a friend is selected.
 Column layouts for each summary-row state are adjustable through the header right-click menu.
-The summary row's right-click context menu holds the Refresh, Open Game in Library, Manage Achievements, Clear Data, and Exclude actions, the same menu as the View Achievements window's summary row.
+The summary row's right-click context menu holds **Refresh Game**, **Open Game in Library**, and **Manage Achievements**, plus a **Maintenance** submenu containing **Clear Data** and the exclusion actions.
+The exclusion items are stateful toggles: their labels flip between Include and Exclude based on the game's current state (for example **Exclude from Summaries** becomes **Include in Summaries**).
+The View Achievements window's summary row shows the same menu with an added **View Captures** item, disabled when the game has no saved captures (captures are covered on the [Notifications settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications) page).
+The Playnite library's right-click game menu groups the same Clear Data and stateful exclusion actions under a **PlayniteAchievements -> Maintenance** submenu.
 When a friend is selected, the achievements grid offers a **Categories** toggle in its control bar, with a breadcrumb header to navigate back out of a category, and shows **Avatar** and **Friend** columns by default.
 The friends list pane is titled with the game's name, and the achievements header shows the selected friend's name followed by a ✕ button that clears the friend selection.
 
@@ -132,6 +149,7 @@ The Achievement Grid page also hosts the grid options for the shared theme grid,
 When the control bar is shown, it ends with the same **Compare** dropdown as the Overview's selected-game grid, scoped to the theme's selected game and gated the same way (friends features enabled and at least one friend with cached achievement data for that game).
 The theme grid shows a game summary header row above the achievements, mirroring the View Achievements window's top summary row.
 The row appears whenever the selected game has achievement data and hides when there is no data or the control is disabled; there is no separate show/hide toggle.
+Right-clicking the header row opens the same game context menu as the View Achievements window's summary row: **Refresh Game**, **Open Game in Library**, **Manage Achievements**, **View Captures** (disabled when the game has no saved captures), and a **Maintenance** submenu with **Clear Data** and the stateful exclusion toggles.
 The page's **Game Summaries** subsection, between the achievement grid options and the Category Grid subsection, holds the header row's own grid options editor (cover images, game metadata, completion glow, column headers, row height, and date display), with defaults matching the View Achievements summary row (icons rather than covers).
 Column visibility, width, order, and alignment for the header row are adjusted through the column right-click menu on the grid itself, like other summary grids.
 The page's preview renders a mock summary row above the preview grid.
@@ -153,7 +171,7 @@ See [Theme Migration](https://github.com/justin-delano/PlayniteAchievements/wiki
 
 - Display toggles change what the UI renders. They do not remove cached data.
 - The pie center percentage always uses exact counts, so it can differ from the visible slices when small slices are hidden or rounded.
-- The fullscreen build has a separate main menu entry called **Achievements Overview** because fullscreen does not have the normal desktop top-panel entry.
+- The fullscreen build has a separate main menu entry called **Achievements Overview** because fullscreen does not have the normal desktop top-panel entry. It also has an **Open Plugin Settings** main menu entry that hosts the settings UI in a managed popout window, because fullscreen cannot open Playnite's native plugin-settings dialog; closing that window saves.
 - Global icon options here set defaults. Use [Manage Achievements -> Icons](https://github.com/justin-delano/PlayniteAchievements/wiki/Icons) when you need per-achievement overrides for one game.
 - Cover image usage is a presentation choice, not a provider-matching choice.
 - The completion glow only appears in friends grids scoped to a single friend (the selected friend's game list and drilled friend category grids); grids that aggregate multiple friends never show it.
