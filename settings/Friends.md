@@ -38,6 +38,8 @@ Selected rows are the target of the Merge Selected and Ignore Selected buttons b
 
 The Favorite column has a checkbox per person that pins that person ahead of everyone else in the friend lists.
 Marking someone favorite moves them to the top of the Friends overview grid under every sort column and direction, the theme's dynamic friend bindings, and the View Friends Achievements friend picker.
+Favorites can also be toggled from a friend row's right-click menu, where **Add to Favorites** or **Remove from Favorites** appears in both the Friends overview grid and the Friends' Achievements window.
+Toggling a merged person from the menu applies to all of their accounts, and favorited friends are marked with a star.
 For a merged person the favorite applies to the whole person, and it is remembered per friend.
 
 The Name column shows the friend's avatar next to an editable name box.
