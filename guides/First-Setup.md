@@ -6,7 +6,7 @@ Use this once after install.
 2. Open `Settings -> Extensions -> Playnite Achievements`.
 3. In [General settings](https://github.com/justin-delano/PlayniteAchievements/wiki/General), pick your language on the General page and refresh defaults on the Sync & Updates page.
 4. Turn on the providers you actually use in the [Platforms settings tab](https://github.com/justin-delano/PlayniteAchievements/wiki/Settings). Apple, Google Play, and Ubisoft are configured through [Exophase settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase). [Game Jolt](https://github.com/justin-delano/PlayniteAchievements/wiki/GameJolt) needs a browser sign-in and only tracks games from the Game Jolt Library extension or games given a manual Game Jolt game ID.
-5. Open the achievements Overview and run your first refresh. On desktop, use the Overview or top-panel entry. In fullscreen mode, use the main menu item called **Achievements Overview**.
+5. Open the achievements Overview and run your first refresh. On desktop, use the Overview or top-panel entry. In fullscreen mode, use the main menu item called **Achievements Overview**; fullscreen also has a main menu item called **Open Plugin Settings** for reaching the settings without switching to desktop mode.
 6. Come back to [Display settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Display) or [Tag Sync](https://github.com/justin-delano/PlayniteAchievements/wiki/Tag-Sync) after data exists.
 
 ## If you are moving from legacy

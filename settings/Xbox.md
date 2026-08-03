@@ -12,6 +12,11 @@ The Xbox tab manages the Microsoft account sign-in for Xbox Live data and includ
 
 The status area next to the sign-in buttons shows whether the current Xbox sign-in is valid.
 
+## Game matching and icons
+
+PC and Xbox Game Pass games match the Xbox provider: games from the Xbox library plugin, games whose platform name contains "Game Pass" (which covers games imported by third-party Game Pass importers), and games whose library source is named Xbox, Xbox Game Pass, or Microsoft Store.
+Xbox achievement icons are cropped to a centered square after download, because Xbox achievement art is not always square; existing cached icons that are not square are also normalized when the icon cache is repopulated during a refresh.
+
 ## Common setup flow
 
 1. Enable the platform.
