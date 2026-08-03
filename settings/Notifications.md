@@ -70,6 +70,24 @@ When importing a package that carries templates, the plugin asks separately whic
 An installed custom template applies to the scope the import targeted (global, platform, or game), and the **Remove custom notification template** and **Remove custom frame template** buttons remove the template for the currently-selected scope, reverting that surface to the active theme's template (if any) or the bundled default.
 Authoring a custom template is covered on the [Toast and Frame Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Toast-And-Frame-Overrides#custom-template-plugin-owned) page.
 
+### Appearance presets
+
+A **Presets** row sits below the **Export** and **Import** buttons, with a preset dropdown and **Apply**, **Save preset**, and delete buttons, so you can keep several named looks and switch between them without juggling files.
+
+A preset captures only the sub-tab you are viewing when you save — the notification surface or the screenshot frame — never both surfaces at once.
+It holds that surface's style settings; a notification-surface preset also carries the background image, badge images, and header texts.
+If the currently-selected scope has a custom template installed for that surface, the preset includes the template too.
+
+The dropdown lists only presets saved for the surface you are viewing, so switching sub-tabs swaps the list.
+**Save preset** prompts for a name (up to 64 characters, up to 50 presets per surface); saving under an existing name asks before overwriting it.
+The delete button removes the selected preset.
+
+**Apply** targets the currently-selected scope — the global default, a platform's customized copy, or, in a game's own Notifications tab, that game — and replaces only the current surface's appearance.
+Applying a preset that carries no custom template removes any custom template installed for that surface and scope, so the applied look always matches what was saved.
+The theme-styling toggles are never affected by presets.
+
+Preset files are standard `.pastyle.zip` packages stored in the plugin's user data folder under `notification_style_presets\toast` and `notification_style_presets\frame`, so you can copy one to share it, and anyone can apply a shared file through the regular **Import** button.
+
 ## Screenshots & recordings page
 
 - **Save a Screenshot When You Unlock an Achievement**: Captures a screenshot on unlock and saves it to the chosen folder. Variant checkboxes (**Clean**, **With notification visible**, **Framed**) pick which images each unlock produces.
