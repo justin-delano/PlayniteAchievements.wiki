@@ -275,7 +275,7 @@ Friend lists:
 
 | Path | Type | Meaning |
 | --- | --- | --- |
-| `DynamicFriendSummaries` | `ObservableCollection<FriendSummaryItem>` | Friends within the provider scope. |
+| `DynamicFriendSummaries` | `ObservableCollection<FriendSummaryItem>` | Friends within the provider scope. Friends marked favorite in the Friends settings tab are pinned ahead of non-favorites under every sort key and direction. |
 | `DynamicFriendGameSummaries` | `ObservableCollection<FriendGameAchievementSummary>` | Games for the scoped friend, or the aggregate across friends when no single friend is scoped. |
 | `DynamicFriendAchievements` | `ObservableCollection<FriendAchievementDisplayItem>` | Achievements for the scoped friend and game. |
 

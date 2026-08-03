@@ -29,7 +29,16 @@ The friend is added to the list and their Exophase roster is fetched so their da
 ## The friends list
 
 The table at the bottom lists everyone being tracked, whether active or ignored, one row per person.
-Ignored friends sort to the end, and the hint above the table is a reminder that ignoring a friend skips them during refreshes.
+A search box sits above the table; type any part of a name, nickname, provider, or account id and the list narrows to the matching people, which makes it easier to find the two accounts of one person before merging them.
+The search is case-insensitive and only filters the view, so it does not change who is tracked.
+Favorites are pinned to the top and ignored friends sort to the end, and the hint above the table is a reminder that ignoring a friend skips them during refreshes.
+
+The selection column has a checkbox on each row plus a select-all checkbox in its header that ticks or clears every row currently visible under the search filter.
+Selected rows are the target of the Merge Selected and Ignore Selected buttons below the table.
+
+The Favorite column has a checkbox per person that pins that person ahead of everyone else in the friend lists.
+Marking someone favorite moves them to the top of the Friends overview grid under every sort column and direction, the theme's dynamic friend bindings, and the View Friends Achievements friend picker.
+For a merged person the favorite applies to the whole person, and it is remembered per friend.
 
 The Name column shows the friend's avatar next to an editable name box.
 Type a nickname to override the display name; leave it empty to fall back to the account's own name, which is shown faintly as a placeholder.
@@ -56,6 +65,10 @@ Tick the selection checkbox on two or more friends from different platforms, the
 Merging requires at least two friends from different platforms; a merged person keeps a shared nickname and a chosen avatar and shows all their accounts together.
 Use Unmerge on a merged row to split it back into separate friends.
 
+Next to Merge Selected is a single Ignore Selected button that ignores every selected person at once, with the same effect as ticking their per-account Ignore boxes: they are skipped during refreshes and their cached achievement data is deleted.
+When most of the selected rows are already ignored the button reads Un-ignore Selected instead and clears the flag, and the freed friends are re-fetched on the next refresh.
+Neither action asks for confirmation.
+
 ## Related docs
 
 - [Custom Refresh guide](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom-Refresh)
@@ -68,3 +81,5 @@ Use Unmerge on a merged row to split it back into separate friends.
 - With Include unowned games in refresh off, the Full scope is hidden and friend refreshes stay limited to games you own.
 - Use Exophase for Steam friend ownership needs the Exophase provider enabled before it does anything.
 - Remove is limited to manually added friends; ignore auto-discovered friends you no longer want scanned.
+- The search box and the header select-all act only on the visible list; select-all ticks or clears just the rows matching the current search.
+- Ignore Selected deletes the selected friends' cached achievement data just like the per-account Ignore checkbox; un-ignoring only clears the flag and the data returns on the next refresh.

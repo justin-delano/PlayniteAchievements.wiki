@@ -33,8 +33,10 @@ An **Advanced** expander holds the less common refresh options:
 
 - **Enable achievement hotkeys**: Master switch for the plugin's keyboard shortcuts.
 - **Enable global hotkeys**: Lets the shortcuts work even when Playnite is not focused.
+- **Per-hotkey checkboxes**: Every shortcut row now has its own enable/disable checkbox, so each hotkey is individually toggleable in addition to the two master switches above. A hotkey whose checkbox is unchecked is neither registered globally nor handled in-app.
 - **Shortcut rows**: Bind and reset shortcuts for View Achievements, Manage Achievements, the Achievements Overview, and opening the plugin settings (default `Ctrl+Alt+P`).
 - **Category grouping shortcut**: Flips category mode on and off (default `C`). It fires window-wide while the active window shows an achievement grid whose category toggle is available.
+- **Fire last-earned notification**: Replays the full notification flow for a recently-earned achievement (default `Ctrl+Alt+T`). It shows the on-screen notification, captures the screenshot, and records the clip when recording is enabled and a capture session is active (that is, when a game is actually running). When a game is currently running, it fires for that game's most-recently-earned achievement. When no game is running, it fires for the library-wide most-recently-earned achievement across all games, matching the Overview "recent achievements" ordering. Its screenshot and clip are written to a separate `Test` subfolder of the configured capture directory so they do not mix with a game's genuine unlock captures. It is individually toggleable and registered globally, so it works while a game is focused. This is a testing and preview convenience.
 
 ## Tag Sync page
 

@@ -30,7 +30,7 @@ Each sub-tab offers:
 - **Shown fields**: Toggles for which parts the surface shows, such as the header, achievement name, description, game name, category, rarity glow, rarity-colored name, unlock time, and the provider icon.
 - **Rarity badge**: A placement dropdown for the rarity or trophy badge with four choices: **None**, **Badge under icon**, **Inline badge** (before the achievement name), and **Large badge on right**. The large right-side badge takes the place of the provider icon, so the provider icon is hidden while it shows.
 - **Rarity percent**: A placement dropdown for the rarity percent with three choices: **None**, **Under icon**, and **Under badge**. **Under badge** places the percent beneath the badge only when the badge is set to **Large badge on right**; otherwise the percent stays under the icon.
-- **Size**: Numeric fields for the achievement icon, rarity badge, and provider icon render sizes. A blank field uses the surface's built-in default, and the rarity badge size applies to the badge in every placement.
+- **Size**: Numeric fields for the achievement icon, rarity badge, and provider icon render sizes, plus **Line padding**. A blank field uses the surface's built-in default, and the rarity badge size applies to the badge in every placement. **Line padding** sets the uniform vertical gap between every text line — the header or date-time, achievement name, description, and game or category — on both the toast and the frame; all lines share this single spacing value.
 - **Text line order**: Drag to reorder the text lines, each with its own font size.
 - **Font family**: Pick a font, or leave it on the theme default.
 - **Header text**: Edit the header wording for four cases: achievement unlocked, friend unlocked, game completed, and friend completed the game. A blank field follows the localized default and re-localizes automatically until you type your own text.
@@ -41,6 +41,10 @@ The Toast sub-tab adds:
 
 - **Background image**: Pick a PNG, JPG, or GIF to sit behind the toast; animated GIFs play, and a dark overlay preserves text readability. Frames never get a background image. When a background image is set, the card's own opaque surface and border drop away so the image's own alpha — including transparent or rounded corners — defines the card shape, and the drop shadow or border glow wraps the image; this happens automatically with no setting of its own.
 - **Badge images**: Five slots replace the built-in badge art for the Common, Uncommon, Rare, and UltraRare rarity tiers and for Completion. A custom rarity image also replaces the PSN trophy badge.
+
+The Screenshot frame sub-tab adds:
+
+- **Vignette**: A dropdown controlling the darkening drawn around the screenshot behind the frame's text, with three choices: **Full**, **Bottom**, and **None**. **Full** is the default and preserves the original look, a circular radial edge vignette plus a bottom contrast wash behind the text. **Bottom** keeps only the bottom contrast wash and drops the radial edge darkening. **None** applies no darkening at all, leaving the raw screenshot, which can make text harder to read on bright shots. This setting exists on the frame only; the toast has no vignette.
 
 The background image, badge images, and header text are shared across the toast and the frame; the shown fields, text line order, and font family are per surface.
 The provider icon appears on the right side of the toast and frame and is toggled with its shown-field toggle.

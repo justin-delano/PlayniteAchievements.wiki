@@ -17,6 +17,30 @@ The RetroAchievements tab handles your account credentials, rarity and points di
 - **File Scan Cache Max Age (days)**: How long the file scan cache can live before the plugin rebuilds it.
 - **Rebuild File Scan Cache**: The **Rebuild Now** button deletes the current file scan cache so the next refresh rebuilds it.
 
+## Instant in-game unlock notifications via emulator logs
+
+RetroAchievements normally surfaces in-game unlock notifications through a live web-API feed that the plugin polls roughly every five seconds while a game is running.
+When the plugin finds a usable emulator log, it switches that game to tailing the emulator's own log file instead, so the notification appears the instant the emulator records the unlock rather than on the next poll.
+This is a per-game decision: a game with a readable log uses log tracking, and a game without one keeps the live web-API feed.
+There is no enable/disable toggle for this behavior; log tracking is always used when a usable log is detected, and the full refresh that runs when the game closes remains the authoritative backstop either way.
+
+The supported emulators are RetroArch, Dolphin, PCSX2, PPSSPP, and DuckStation.
+These are all rcheevos-based and write an `Awarding achievement <id>` line to their log that the plugin watches for.
+DuckStation is best-effort because its log format is inconsistent; treat it as experimental.
+
+For any of this to work you must enable "log to file" in the emulator itself, since the plugin can only read a log the emulator is writing.
+The plugin auto-detects each emulator's default log file path.
+If your emulator writes its log somewhere other than the default, use the per-emulator override rows on this settings tab to point the plugin at the correct log path.
+There is one override row per supported emulator, and each row is optional; leave it blank to use the auto-detected default.
+
+### Enabling logging per emulator
+
+- **RetroArch**: Open Settings > Logging, turn Logging Verbosity ON, set Frontend Logging Level to 1 (Info), and turn Log to File ON. Default log: `<RetroArch install>\Logs\retroarch.log`.
+- **Dolphin**: Open View > Show Log Configuration, set Verbosity to Info, check Logger Outputs > Write to File, and check Log Types > Achievements. Default log: `Documents\Dolphin Emulator\Logs\dolphin.log` (portable installs use `<install>\User\Logs\dolphin.log`).
+- **PCSX2**: Open Tools and enable File Logging. Default log: `Documents\PCSX2\Logs\emulog.txt` (portable installs use `<install>\logs\emulog.txt`).
+- **PPSSPP**: Open Settings > Developer Tools, turn on Log to File, and set Achievements to Info. Default log: `<install>\memstick\PSP\SYSTEM\DUMP\log.txt` (or the matching path under `Documents\PPSSPP\`).
+- **DuckStation**: Enable achievement/RAIntegration logging. Default log: `Documents\DuckStation\RACache\RALog.txt` or `Documents\DuckStation\duckstation.log`. This emulator is experimental and its log format is inconsistent.
+
 ## Common setup flow
 
 1. Enable the platform.

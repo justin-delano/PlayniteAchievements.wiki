@@ -12,6 +12,20 @@
 - Use the icon cache clear buttons from the same Maintenance page if the issue is icon-only.
 - For RetroAchievements matching problems, rebuild the file scan cache from [RetroAchievements settings](https://github.com/justin-delano/PlayniteAchievements/wiki/RetroAchievements).
 
+## Instant RetroAchievements notifications are not appearing
+
+- Instant notifications require log-to-file to be enabled in the emulator; confirm it is on and that the emulator is actually writing a log. See the per-emulator steps in [RetroAchievements settings](https://github.com/justin-delano/PlayniteAchievements/wiki/RetroAchievements).
+- If the emulator writes its log to a non-default location, set the matching per-emulator log-path override on the RetroAchievements settings tab so the plugin tails the right file.
+- Only RetroArch, Dolphin, PCSX2, PPSSPP, and DuckStation are supported, and DuckStation is experimental with an inconsistent log format.
+- When no usable log is found, the game silently falls back to the live web-API feed, so unlock notifications still appear, just on the roughly five-second poll instead of instantly.
+- Either way, the full refresh that runs when the game closes reconciles the game's complete state, so a missed instant notification does not leave your data wrong.
+
+## I got no notifications the first time I refreshed a game
+
+- The first data grab after installing the plugin or clearing a game intentionally shows no notifications.
+- That first grab establishes the baseline for already-earned achievements, so the plugin suppresses the backlog rather than firing a notification for every past unlock.
+- Subsequent unlocks notify normally.
+
 ## My custom toast or frame appearance changes do not show up
 
 - Custom badge images, background images, header text, shown fields, and text line order come from the Notifications -> Appearance settings page.

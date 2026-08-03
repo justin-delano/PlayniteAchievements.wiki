@@ -342,6 +342,8 @@ Sort dropdowns:
 
 Labels: `DynamicFriendSummariesFilterLabel`, `DynamicFriendSummariesSortLabel`, `DynamicFriendSummariesSortDirectionLabel`. Default state: filter `All`, sort `LastUnlock`, direction `Descending`.
 
+Friends marked favorite in the [Friends settings tab](https://github.com/justin-delano/PlayniteAchievements/wiki/Friends) are pinned to the front of this list ahead of non-favorites under every sort key and direction.
+
 ### Friend game summary list
 
 ```xml
