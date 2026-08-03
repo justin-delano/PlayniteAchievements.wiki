@@ -483,6 +483,8 @@ Friend summary sort keys:
 
 `Name`, `Provider`, `LastUnlock`, `UnlockedCount`, `SharedGamesCount`
 
+`DynamicFriendSummaries` pins friends marked favorite ahead of non-favorites regardless of the active sort key and direction; the sort applies within each group.
+
 The friend game summary list reuses the game summary sort keys, and the friend achievement list reuses the library achievement sort keys.
 
 Sort direction keys:
@@ -495,9 +497,9 @@ Provider dropdowns are data-driven. Bind to `DynamicLibraryAchievementsProviderO
 
 Known provider keys:
 
-`All`, `Steam`, `Epic`, `GOG`, `BattleNet`, `EA`, `Ubisoft`, `PSN`, `Xbox`, `GooglePlay`, `Apple`, `RetroAchievements`, `RPCS3`, `ShadPS4`, `Xenia`, `Manual`, `Exophase`, `Hoyoverse`
+`All`, `Steam`, `Epic`, `GOG`, `BattleNet`, `EA`, `Ubisoft`, `GameJolt`, `PSN`, `Xbox`, `GooglePlay`, `Apple`, `RetroAchievements`, `RPCS3`, `ShadPS4`, `Xenia`, `Manual`, `Exophase`, `Hoyoverse`
 
-`FFXIV` is also a valid provider key. It surfaces under its own effective key rather than folding into another platform, and it has no dedicated static provider collection (there is no `FfxivGames` collection alongside `SteamGames`, `GOGGames`, and the rest). Because the provider dropdown option collections are data-driven from the keys actually present, `FFXIV` appears as its own option in `DynamicGameSummariesProviderOptions` and `DynamicLibraryAchievementsProviderOptions`, and is accepted by the `DynamicGameSummariesProviderKey` and `DynamicLibraryAchievementsProviderKey` filters.
+`FFXIV` is also a valid provider key. Like `GameJolt`, it surfaces under its own effective key rather than folding into another platform, and each has a dedicated static provider collection (`FFXIVGames` and `GameJoltGames`, listed on [Modern Bindings](https://github.com/justin-delano/PlayniteAchievements/wiki/Modern-Bindings)). Because the provider dropdown option collections are data-driven from the keys actually present, both appear as their own options in `DynamicGameSummariesProviderOptions` and `DynamicLibraryAchievementsProviderOptions`, and are accepted by the `DynamicGameSummariesProviderKey` and `DynamicLibraryAchievementsProviderKey` filters.
 
 Exophase-managed platform data uses the effective platform key when possible. For example, Exophase Battle.net data groups under `BattleNet`.
 

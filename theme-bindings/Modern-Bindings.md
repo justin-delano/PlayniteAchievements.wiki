@@ -162,6 +162,8 @@ Each item in these collections is a `GameAchievementSummary`.
 | `RPCS3Games` | `ObservableCollection<GameAchievementSummary>` | Games tracked through RPCS3 integration. |
 | `XeniaGames` | `ObservableCollection<GameAchievementSummary>` | Games tracked through Xenia integration. |
 | `ShadPS4Games` | `ObservableCollection<GameAchievementSummary>` | Games tracked through ShadPS4 integration. |
+| `GameJoltGames` | `ObservableCollection<GameAchievementSummary>` | Games with Game Jolt achievements. |
+| `FFXIVGames` | `ObservableCollection<GameAchievementSummary>` | Games with Final Fantasy XIV achievements. |
 | `ManualGames` | `ObservableCollection<GameAchievementSummary>` | Games using the manual provider whose link does not resolve to a platform. |
 
 Sorting notes:
