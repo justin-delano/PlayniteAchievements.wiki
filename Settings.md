@@ -1,7 +1,7 @@
 Use this page to find the setting you need quickly.
 
-The settings window has five top tabs: **General**, **Notifications**, **Platforms**, **Friends**, and **Display**.
-The General, Notifications, Platforms, and Display tabs use a page list on the left; select a page to see its settings on the right.
+The settings window has five top tabs: **General**, **Platforms**, **Friends**, **Display**, and **Notifications**.
+The General, Platforms, Display, and Notifications tabs use a page list on the left; select a page to see its settings on the right.
 
 ## General
 
@@ -17,9 +17,9 @@ The [General](https://github.com/justin-delano/PlayniteAchievements/wiki/General
 
 The [Notifications](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications) tab has three pages:
 
-- **General**: unlock and refresh notifications, toast behavior, and the per-platform behavior-overrides grid.
+- **General**: unlock and refresh notifications, notification behavior, and the per-platform behavior-overrides grid.
 - **Appearance**: per-surface notification and screenshot-frame customization (shown fields, rarity badge and glow placement, sizes, text line order, fonts, header texts, background image, and badge images), with a Default or per-platform style, per-surface presets, and share buttons that exchange styles as `.panotif`, `.paframe`, or `.pastyle` packages.
-- **Screenshots & recordings**: unlock screenshot variants and ffmpeg recording settings.
+- **Screenshots & Recordings**: unlock screenshot variants and recording settings.
 
 ## Platforms
 
