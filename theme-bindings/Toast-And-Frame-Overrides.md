@@ -215,11 +215,11 @@ The plugin takes the first `DoubleAnimation` from each storyboard and applies it
 Some values are supplied at runtime and override whatever the storyboard declares, because they depend on live state WPF markup cannot express:
 
 - Slide in/out: the animation's `From`/`To` are set at runtime to the toast window's off-screen and resting positions (which depend on the live game-window position and the configured toast corner). The `Duration` and `EasingFunction` are yours to change.
-- Countdown: the `Duration` is set at runtime to the toast's display time (the *Toast duration* setting) so the bar depletes exactly as the toast dismisses. The animation must drive the bar's `ScaleX` (this is a contract); `From`/`To` and `EasingFunction` are yours to change.
+- Countdown: the `Duration` is set at runtime to the toast's display time (the *Duration (seconds)* setting on the Notifications General page) so the bar depletes exactly as the toast dismisses. The animation must drive the bar's `ScaleX` (this is a contract); `From`/`To` and `EasingFunction` are yours to change.
 
 ## Position and duration
 
-The toast corner and display time default to the plugin's *Toast position* and *Toast duration* settings.
+The toast corner and display time default to the plugin's *Position* and *Duration (seconds)* settings on the Notifications General page.
 A theme can override either by declaring these resources in the same merged dictionary; the plugin setting is used whenever the theme omits the key:
 
 ```xml
