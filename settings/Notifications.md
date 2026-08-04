@@ -12,6 +12,7 @@ Notification settings were previously a single Notifications page under the Gene
 - **Notify on periodic refreshes**: Shows a completion notification for background refreshes.
 - **Notify when a refresh finishes or fails**: Shows a notification when refresh work finishes or fails.
 - A **Behavior** card holds **Duration (seconds)**, **Concurrent notifications**, and **Position**: how long notifications stay up, how many show at once, and which screen corner they use.
+- **Vibrate controller on notification** (in the same Behavior card, off by default) pulses all connected XInput-compatible controllers for about 400 ms whenever a notification appears — your own unlocks, friend unlocks, and the Appearance page's test buttons alike. **Vibration strength (%)** sets the pulse intensity from 0 to 100 (default 50); since test fires also vibrate, you can tune the strength live. If XInput is unavailable on the machine, vibration silently turns itself off for the session.
 
 The live preview and example-notification test buttons live on the Appearance page, not here.
 
