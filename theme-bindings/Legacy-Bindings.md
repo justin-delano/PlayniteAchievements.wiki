@@ -98,18 +98,21 @@ These use modern-style names, but they are still available on the root object fo
 
 ## Legacy feature flags
 
-Older `Plugin*` controls may still check these switches. They are always `true`.
+Themes may bind container visibility to these switches.
+Each flag tracks the corresponding theme-control enable setting under Settings → Display → Theme Controls, updating live when the setting changes.
+All settings default to enabled, so the flags are `true` unless the user disables a control.
+The legacy `Plugin*` controls also collapse themselves (reserving no space) when their setting is disabled.
 
-| Path | Type | Meaning |
+| Path | Type | Tracks setting |
 | --- | --- | --- |
-| `EnableIntegrationCompact` | `bool` | Always `true`. |
-| `EnableIntegrationButton` | `bool` | Always `true`. |
-| `EnableIntegrationViewItem` | `bool` | Always `true`. |
-| `EnableIntegrationCompactUnlocked` | `bool` | Always `true`. |
-| `EnableIntegrationCompactLocked` | `bool` | Always `true`. |
-| `EnableIntegrationList` | `bool` | Always `true`. |
-| `EnableIntegrationUserStats` | `bool` | Always `true`. |
-| `EnableIntegrationChart` | `bool` | Always `true`. |
+| `EnableIntegrationCompact` | `bool` | Compact list control. |
+| `EnableIntegrationButton` | `bool` | Button control. |
+| `EnableIntegrationViewItem` | `bool` | View item control. |
+| `EnableIntegrationCompactUnlocked` | `bool` | Compact unlocked list control. |
+| `EnableIntegrationCompactLocked` | `bool` | Compact locked list control. |
+| `EnableIntegrationList` | `bool` | Data grid (list) control. |
+| `EnableIntegrationUserStats` | `bool` | Stats control. |
+| `EnableIntegrationChart` | `bool` | Bar chart control. |
 
 ## `AchievementRarityStats`
 
