@@ -18,6 +18,7 @@ Default also appears only in filters; it marks achievements with no assigned typ
 - **Merge column**: Each row in the category list has a per-row **Merge** button that folds that category into another one. The button is disabled when the game has only one category.
 
 The Default category cannot be renamed or merged away; it is the fallback bucket for achievements without an explicit category, so its rename field and Merge button are disabled.
+The Default row is always listed in the category list, even when every achievement has an explicit provider category and the bucket is empty (shown with 0/0 progress), so you can set its Category Art and select its "use for game summaries" radio ahead of time.
 Merging another category into Default remains available as a way to un-categorize its achievements.
 
 ## Per-achievement Type, Set Label, and Clear menu
