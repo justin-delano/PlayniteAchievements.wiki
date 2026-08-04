@@ -144,7 +144,8 @@ It works the same way as the Overview's compare dropdown: the chosen friend's av
 ## Desktop Theme Integration pages
 
 Each shared theme control gets its own page with an enable switch, its options, and a live preview: Achievement Grid, Compact List, Compact Unlocked List, Compact Locked List, Progress Bar, Stats, Button, View Item, Pie Chart, and Bar Chart.
-The enable switch controls whether migrated or modern themes can use that control.
+The enable switch controls whether themes can use that control; a disabled control collapses and reserves no space.
+Each switch also applies to the control's SuccessStory-compatible `Plugin*` counterpart in legacy themes, and the matching legacy feature flag binding tracks it (see [Legacy Bindings](https://github.com/justin-delano/PlayniteAchievements/wiki/Legacy-Bindings)).
 The Achievement Grid page also hosts the grid options for the shared theme grid, including its max height, default sort, and the **Show Control Bar** toggle for the control bar inside the theme grid.
 When the control bar is shown, it ends with the same **Compare** dropdown as the Overview's selected-game grid, scoped to the theme's selected game and gated the same way (friends features enabled and at least one friend with cached achievement data for that game).
 The theme grid shows a game summary header row above the achievements, mirroring the View Achievements window's top summary row.
