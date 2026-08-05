@@ -1,5 +1,15 @@
 <a href="https://github.com/justin-delano/PlayniteAchievements/wiki/Home">
-  <img align="left" src="https://raw.githubusercontent.com/justin-delano/PlayniteAchievements/main/Images/big-icon.png" alt="Playnite Achievements" height="50" />
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/justin-delano/PlayniteAchievements/main/BrandingPackage/01-logo-dark-backgrounds/04-wordmark-horizontal/png/pa-horizontal-wordmark-master-icon-white-text.png"
+    >
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/justin-delano/PlayniteAchievements/main/BrandingPackage/02-logo-light-backgrounds/04-wordmark-horizontal/png/pa-horizontal-wordmark-master-icon-navy-text.png"
+    >
+    <img align="left" src="https://raw.githubusercontent.com/justin-delano/PlayniteAchievements/main/BrandingPackage/01-logo-dark-backgrounds/04-wordmark-horizontal/png/pa-horizontal-wordmark-master-icon-white-text.png" alt="Playnite Achievements" height="50" />
+  </picture>
 </a>
 
 <a href="https://ko-fi.com/justindelano">
