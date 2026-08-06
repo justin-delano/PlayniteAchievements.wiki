@@ -19,10 +19,13 @@ The RetroAchievements tab handles your account credentials, rarity and points di
 
 ## Instant in-game unlock notifications via emulator logs
 
-RetroAchievements normally surfaces in-game unlock notifications through a live web-API feed that the plugin polls roughly every five seconds while a game is running.
-When the plugin finds a usable emulator log, it switches that game to tailing the emulator's own log file instead, so the notification appears the instant the emulator records the unlock rather than on the next poll.
-This is a per-game decision: a game with a readable log uses log tracking, and a game without one keeps the live web-API feed.
-There is no enable/disable toggle for this behavior; log tracking is always used when a usable log is detected, and the full refresh that runs when the game closes remains the authoritative backstop either way.
+RetroAchievements surfaces in-game unlock notifications through a live web-API feed that the plugin polls roughly every five seconds while a game is running.
+When the plugin also finds a usable emulator log, it tails that log alongside the feed, so the notification appears the instant the emulator records the unlock rather than on the next poll.
+Both run together: the log is the fast path, and the web-API feed keeps polling as a safety net for anything the log does not report, such as an emulator that stops writing its log mid-session.
+An unlock seen by both paths is only recorded and announced once.
+
+A game without a readable log simply uses the web-API feed on its own.
+There is no enable/disable toggle for this behavior; log tracking is always added when a usable log is detected, and the full refresh that runs when the game closes remains the authoritative backstop either way.
 
 The supported emulators are RetroArch, Dolphin, PCSX2, PPSSPP, and DuckStation.
 These are all rcheevos-based and write an `Awarding achievement <id>` line to their log that the plugin watches for.

@@ -25,7 +25,7 @@
 - Instant notifications require log-to-file to be enabled in the emulator; confirm it is on and that the emulator is actually writing a log. See the per-emulator steps in [RetroAchievements settings](https://github.com/justin-delano/PlayniteAchievements/wiki/RetroAchievements).
 - If the emulator writes its log to a non-default location, set the matching per-emulator log-path override on the RetroAchievements settings tab so the plugin tails the right file.
 - Only RetroArch, Dolphin, PCSX2, PPSSPP, and DuckStation are supported, and DuckStation is experimental with an inconsistent log format.
-- When no usable log is found, the game silently falls back to the live web-API feed, so unlock notifications still appear, just on the roughly five-second poll instead of instantly.
+- The live web-API feed keeps polling every five seconds regardless, so unlock notifications still appear even when log tailing is not working, just on that poll instead of instantly.
 - Either way, the full refresh that runs when the game closes reconciles the game's complete state, so a missed instant notification does not leave your data wrong.
 
 ## I got no notifications the first time I refreshed a game
