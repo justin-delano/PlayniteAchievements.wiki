@@ -108,6 +108,13 @@
 - The border glow reserves a wider margin around the card inside the notification window so the glow is never clipped, which insets the card body slightly.
 - This is intended; turn the glow off or adjust the card's size settings on the Notifications -> Appearance page if the smaller card bothers you.
 
+## Notifications only appear in one corner at high display scaling
+
+- Reported on a 4K display at 200% scaling: the top-left position works but the other three corners show nothing.
+- The three corners that subtract the card's size from the screen's right or bottom edge land off-screen when the display scale the notification is measured at and the scale its position is applied at disagree; top-left is unaffected because it is always measured from the top-left of the screen.
+- The plugin now checks where the notification window actually landed and corrects it, so if this still happens, the log records one `[Toast] Placement corrected` line per notification followed by a line describing every monitor.
+- Include both lines in a bug report, along with how many displays you have and the scaling set on each.
+
 ## Theme migration finished, but the theme still looks wrong
 
 - Restart Playnite first.
