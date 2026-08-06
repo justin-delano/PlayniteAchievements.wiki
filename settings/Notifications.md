@@ -10,14 +10,17 @@ Notification settings were previously a single Notifications page under the Gene
 - **Enable notifications**: Master switch for plugin notifications.
 - **Show my unlock notifications**: Shows a notification when you unlock an achievement.
 - **Show friend unlock notifications**: Shows a notification when a tracked friend unlocks an achievement. This is on by default for fresh installs, and the checkbox is hidden entirely when Friends features are disabled.
-- **Notify on periodic refreshes**: Shows a completion notification for background refreshes.
-- **Notify when a refresh finishes or fails**: Shows a notification when refresh work finishes or fails.
 - A **Behavior** card holds **Duration (seconds)**, **Concurrent notifications**, and **Position**: how long notifications stay up, how many show at once, and which screen corner they use.
 - **Vibrate controller on notification** (in the same Behavior card, off by default) pulses all connected controllers whenever a notification appears — your own unlocks, friend unlocks, and the Appearance page's test buttons alike. **Vibration strength (%)** sets the pulse intensity from 0 to 100 (default 50), and **Vibration duration (ms)** sets the pulse length: the slider covers 100–2000 ms and the text box accepts values up to 5000 (default 650). A **Test** button next to the sliders pulses at the current settings so you can tune both without waiting for an unlock.
 
 Supported controllers: any XInput-compatible pad (Xbox pads, and anything routed through Steam Input or DS4Windows), plus DualSense, DualSense Edge, DualShock 4, and the 2026 Steam Controller, which are driven directly over USB or Bluetooth and need no third-party driver.
 A pad that is both connected directly and routed through XInput emulation is reached twice and pulses twice; that is harmless.
 If a controller does not vibrate, press **Test** and check `ExtensionsData\<plugin-guid>\playniteachievements.log` for the `HID vibration controllers:` line, which lists every pad that was found along with any unrecognized Sony or Valve device. If XInput is unavailable on the machine, that backend silently turns itself off for the session and the others keep working.
+
+Background refreshes report only when something went wrong: a provider failed, or a provider needs re-authentication.
+A clean refresh finishes silently, so a refresh notification always means something wants attention.
+This is not configurable — turning off **Enable notifications** silences it along with everything else.
+Earlier versions had **Notify on periodic refreshes** and **Notify when a refresh finishes or fails** checkboxes; the first notified on every completed background refresh, and the second never did anything.
 
 The live preview and example-notification test buttons live on the Appearance page, not here.
 

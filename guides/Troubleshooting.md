@@ -7,11 +7,12 @@
 
 ## A platform's session expired but I was never told
 
-- The "authentication has expired or is invalid" notification is raised only by a refresh of a single selected game, such as the game menu's refresh, the single-game view, or Manage Achievements.
-- Automatic refreshes stay silent: the in-game poll, the refresh that runs when a game closes, the new-game import refresh, the periodic background refresh, and any bulk refresh.
+- The dedicated per-platform "authentication has expired or is invalid" notification is raised only by a refresh of a single selected game, such as the game menu's refresh, the single-game view, or Manage Achievements.
+- Automatic refreshes do not raise that one: the in-game poll, the refresh that runs when a game closes, the new-game import refresh, the periodic background refresh, and any bulk refresh.
 - This keeps an expired session from re-posting the notification every poll while you are playing, which it previously did every few seconds even after you dismissed it.
+- The periodic background refresh is the exception in one direction: when it finishes having faulted — a platform failed, or a platform needs re-authentication — it posts a single refresh-failure notification naming what went wrong. A clean periodic refresh stays silent.
 - To check a platform's state directly, open its page in the Platforms settings tab, which shows live authentication status.
-- A bulk or periodic refresh that hit an expired session still says so in its completion status, and the plugin log records every suppressed failure with the platform name.
+- A bulk refresh that hit an expired session still says so in its completion status, and the plugin log records every suppressed failure with the platform name.
 
 ## My data looks stale or obviously wrong
 
