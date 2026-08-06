@@ -1,8 +1,9 @@
 ## What this tab does
 
 The Notifications tab controls unlock notifications, unlock screenshots, and unlock recordings.
-It uses a page list on the left with three pages: General, Appearance, and Screenshots & Recordings.
-Notification settings were previously a single Notifications page under the General tab.
+It uses a page list on the left with two pages: General and Appearance.
+The three features are siblings on the General page, each with its own master switch. None of them depends on the others, so screenshots and recordings behave identically whether or not notifications are shown.
+Notification settings were previously a single Notifications page under the General tab, and screenshots and recordings previously lived on their own Screenshots & Recordings page.
 
 ## General page
 
@@ -22,7 +23,7 @@ The live preview and example-notification test buttons live on the Appearance pa
 
 A **Per-platform settings** grid lists one row per platform and controls whether that platform fires notifications and captures, independent of how they look.
 Its hint sums up the semantics: "Default" follows the settings above, and the master toggles always win.
-Each cell is **Default** (follow the global setting above), **On**, or **Off**, with columns **Unlock Notifications**, **Friend Notifications**, **Screenshots** (a popup with a cell per variant: Clean, With notification visible, and Framed), and **Recordings**.
+Each cell is **Default** (follow the global setting above), **On**, or **Off**, with columns **Unlock Notifications**, **Friend Notifications**, **Screenshots** (a popup with a cell per variant: Clean, With notification, and Framed), and **Recordings**.
 The Friend Notifications column is hidden when Friends features are disabled.
 A platform with every cell on Default follows the global switches, so new platforms inherit automatically.
 
@@ -132,17 +133,16 @@ Edits persist automatically on a short (about half a second) debounce and are fl
 
 ### Unlock screenshots
 
-- **Save a screenshot on each unlock**: Captures a screenshot on unlock and saves it to the chosen folder. Variant checkboxes (**Clean**, **With notification visible**, **Framed**) pick which images each unlock produces.
+- **Save a screenshot on each unlock**: Captures a screenshot on unlock and saves it to the chosen folder. Variant checkboxes (**Clean**, **With notification**, **Framed**) pick which images each unlock produces.
 - **Per-variant capture filters**: Each enabled variant has its own **Rarities to capture** selector and its own **Always capture completion unlocks** checkbox, nested under that variant's checkbox. The three variants are filtered independently, so a single unlock can produce, for example, a Framed screenshot but not a Clean one.
 - **Rarities to capture** (per variant): A checkable menu of the four rarity tiers — Common, Uncommon, Rare, and Ultra Rare — where a tier is captured only when it is checked. Membership is exact rather than a floor: you can capture only Ultra Rare unlocks, or Common and Rare with a gap in between. The button's summary reads **All**, **None**, or the comma-separated list of checked tiers.
 - **Always capture completion unlocks** (per variant): Lets completing achievements, capstones, and the standalone game-complete notification bypass that variant's rarity filter. This is on by default.
 - **Filename suffixes**: One textbox per variant sets the suffix appended to that variant's filename (defaults: `clean`, `notification`, `framed`). Screenshots are saved as `<folder>\Game\NNN_AchievementName_<suffix>.png`, where NNN is zero-padded to the width of the game's achievement count (minimum 3 digits). A blank suffix means no suffix at all; invalid filename characters are replaced with underscores. If suffixes make two files share a name, the later one gets ` (2)`, ` (3)`, and so on.
 - **Screenshot folder**: Where unlock screenshots are saved. It doubles as the recordings root when the recording folder is blank, and as the root the capture gallery scans.
 
-Screenshots do not require notifications: with notifications disabled, the Clean and Framed variants are still produced.
-The **With notification visible** variant needs a real notification on screen, so it is dropped for unlocks that show none.
+Screenshots do not require notifications. With notifications disabled all three variants are still produced, **With notification** included: the notification card is rendered off-screen purely for the composite, so the saved image looks the same either way.
 Capture follows the game window's client area (retargeting if the window changes), works while the game is unfocused or covered by other windows, but not while it is minimized; HDR desktops are tone-mapped to correct SDR.
-Screenshots are off by default, and of the three variants only **With notification visible** starts checked.
+Screenshots are off by default, and of the three variants only **With notification** starts checked.
 
 ### Unlock recordings
 
@@ -169,8 +169,8 @@ Settings:
 How clips come out:
 
 - Encoding always uses the hardware H.264 encoder (NVENC, QuickSync, or AMF). Clips are H.264/AAC MP4 files saved as `<recordings root>\<Game>\NNN_AchievementName.mp4`, with NNN zero-padded like the screenshots.
-- The notification is composited into the clip — per-window capture cannot see the separate notification window — so it appears burned into recordings.
-- Clip length is not directly settable: it is the pre-roll plus however long the notification stays on screen, so the General page's **Duration** setting also lengthens every clip. Export is a stream copy (no re-encode), and the trim start snaps to the previous keyframe, so clips can carry up to about one second of extra lead.
+- The notification is composited into the clip — per-window capture cannot see the separate notification window — so it appears burned into recordings. This happens with notifications disabled too, from a card rendered off-screen for the purpose. Such clips carry no unlock chime, since none was played.
+- Clip length is not directly settable: it is the pre-roll plus the notification's display duration, so the General page's **Duration** setting also lengthens every clip, whether or not the notification is shown. Export is a stream copy (no re-encode), and the trim start snaps to the previous keyframe, so clips can carry up to about one second of extra lead.
 - Capture follows the game window like screenshots do: it works unfocused or occluded but not minimized, and HDR is tone-mapped to correct SDR.
 - Only one game records at a time; the most recently started game owns the capture session.
 - On Windows 11 releases before 22H2 a colored capture border may appear around the game while recording; the plugin suppresses it where the OS allows.

@@ -38,7 +38,7 @@
 
 - The game window must become resolvable within about 60 seconds of launch; when it never does, recording is skipped for that session.
 - The drive holding the plugin's extension data needs at least 2 GB free at game start, because the rolling capture buffer lives there.
-- A recording folder or a screenshot folder must be set on the Notifications -> Screenshots & recordings page; a blank recording folder falls back to the screenshot folder.
+- A recording folder or a screenshot folder must be set on the Notifications -> General page; a blank recording folder falls back to the screenshot folder.
 - Recording needs Windows 10 version 1903 or newer with the H.264 encoder present; Windows N/KN editions need the Media Feature Pack installed.
 - The game window must not be minimized; the capture follows the game window, and a minimized window stops rendering.
 - Check the platform's **Recordings** override in the per-platform grid in [Notifications settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications); **Off** disables clips for that platform.
@@ -77,10 +77,12 @@
 - Captures from an HDR display are tone-mapped to SDR automatically; the saved image or clip is a standard SDR file, not an HDR one.
 - The tone-map normalizes by the monitor's SDR white level, so it accounts for the Windows "SDR content brightness" setting and regular content keeps its on-screen exposure while HDR highlights are rolled off.
 
-## The "with notification visible" screenshot is missing but Clean and Framed were saved
+## The "with notification" screenshot is missing but Clean and Framed were saved
 
-- The with-notification variant composites the real on-screen notification over the game capture, so it requires a notification to actually show for that unlock.
-- With unlock notifications disabled, or the platform's notification override set to **Off**, nothing in the unlock's wave shows a notification, so only the Clean and Framed variants are produced.
+- Disabling notifications is not the cause. The notification card is rendered off-screen for the composite, so this variant is produced whether or not a notification is shown.
+- Check that variant's own **Rarities to capture** and **Always capture completion unlocks**: the three variants filter independently, so this one can be excluded while the others pass.
+- Check the platform's **Screenshots** override on the per-platform grid, which has a separate cell per variant.
+- Otherwise the card could not be rendered or the game window could not be resolved for that unlock; `ExtensionsData\<plugin-guid>\playniteachievements.log` records both.
 
 ## My custom notification or frame appearance changes do not show up
 

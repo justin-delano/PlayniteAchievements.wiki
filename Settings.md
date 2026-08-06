@@ -15,11 +15,10 @@ The [General](https://github.com/justin-delano/PlayniteAchievements/wiki/General
 
 ## Notifications
 
-The [Notifications](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications) tab has three pages:
+The [Notifications](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications) tab has two pages:
 
-- **General**: unlock and refresh notifications, notification behavior, and the per-platform behavior-overrides grid.
+- **General**: the three unlock-event features as siblings — on-screen notifications (plus refresh notifications and notification behavior), unlock screenshots, and unlock recordings — followed by the per-platform behavior-overrides grid. Each feature has its own master switch and works independently of the others.
 - **Appearance**: per-surface notification and screenshot-frame customization (shown fields, rarity badge and glow placement, sizes, text line order, fonts, header texts, background image, and badge images), with a Default or per-platform style, per-surface presets, and share buttons that exchange styles as `.panotif`, `.paframe`, or `.pastyle` packages.
-- **Screenshots & Recordings**: unlock screenshot variants and recording settings.
 
 ## Platforms
 
