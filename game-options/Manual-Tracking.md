@@ -11,24 +11,33 @@ The Manual Tracking tab links a Playnite game to an external achievement source 
 - **Unlock time editor**: Lets you store a date and time for unlocked achievements.
 - **Select All / Deselect All**: Marks every achievement in the linked list unlocked or locked at once.
 - **Filter achievements**: Narrows the edit grid when a linked game has a long list.
-- **Save**: Writes the manual unlock state and timestamps.
+- **Platform**: Chooses which platform the game displays as. It sits in the footer, between the manual source label and the Unlink button.
+- **Save**: Writes the manual unlock state, timestamps, and the chosen display platform.
 - **Unlink Manual Tracking**: Removes the current manual link.
 
 ## What persists across cache clears
 
 - The manual link itself persists.
 - Stored unlock states and manual unlock times persist.
-- Unlinking removes the manual link and the manual unlock-time data tied to it.
+- The chosen display platform persists with the link, and travels with the game's custom data export and import.
+- Unlinking removes the manual link, the manual unlock-time data tied to it, and the chosen display platform, so a fresh link starts at Default.
 
 ## How manual games display their provider
 
-- A manually tracked game derives its display provider from the linked source.
+- A manually tracked game derives its display provider from the linked source unless you choose one yourself with the **Platform** dropdown.
 - A Steam manual link displays with Steam's provider name, icon, and color.
 - An Exophase manual link resolves the platform from the Exophase slug, so for example a `-steam` slug displays as Steam, `-ps5` as PlayStation Network, `-xbox-360` as Xbox, and `-uplay` as Ubisoft.
 - If no platform can be resolved from the link, the game keeps displaying as Manual.
 - The derived platform is where the game appears in overview and sidebar provider grouping and filters, theme provider grouping, and unlock notifications.
 - The game is still tracked as a manual link, so refreshing, this tab, and unlinking work the same way.
 - Existing manual links pick this up automatically on their next refresh. No user action is needed.
+
+## Choosing the display platform
+
+- The **Platform** dropdown overrides the detection above. Its first entry is **Default**, which keeps the derived platform, and the rest of the list is every achievement platform the plugin supports, listed by name.
+- The choice applies when you press Save. Canceling out of the edit stage discards it along with any other unsaved edits, and no refresh is needed for it to take effect.
+- Choosing a platform changes display only. The link's source is unchanged, so achievement data still comes from the manual source you linked.
+- This is the setting to reach for when an Exophase slug carries no recognizable platform and the game would otherwise stay labeled Manual, or when you want a manual link attributed to the platform you actually play the game on.
 
 ## How it interacts with settings
 
@@ -50,3 +59,4 @@ The Manual Tracking tab links a Playnite game to an external achievement source 
 - If you use Exophase as the manual source with authentication disabled, the link can still work, but localized text is not guaranteed.
 - Manual games linked to Exophase before the achievement key-format change (legacy name-based keys to stable id-based keys) resolve unlock state through a shared resolver used by both refreshes and this tab's editor, so previously-linked games show and persist as unlocked instead of appearing locked.
 - If a linked source has no achievements, the edit stage cannot build anything useful.
+- The **Platform** dropdown is not the same as the platform override on the [Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Overrides) tab. This one only changes how the game is displayed; that one forces which provider fetches the data.
