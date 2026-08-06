@@ -69,7 +69,8 @@ An **Advanced** expander holds the icon-cache and hidden-achievement options:
 - **Appearance presets**: Apply a preset badge color scheme or reset everything back to defaults.
 - **Badge colors**: Configure the rarity badges: **Use Uniform Rarity Badges** keeps one badge shape across tiers, **Use Trophies for Rarity** switches badges to trophy icons, and per-tier color pickers cover rarity, the completed badge, and trophy colors. The completed badge **Gradient start** and **Gradient end** colors (defaults `#9C27B0` and `#2196F3`) also color the completion glow and the completed progress bars in summary grids.
 
-An **Advanced** expander holds the advanced theme resources, where individual colors can follow Playnite's theme, use a custom color, or be transparent.
+An **Advanced** expander holds the advanced theme resources, where each entry can follow Playnite's theme or use a custom value, and colors can also be transparent.
+**Text font** is a searchable dropdown that lists weight variants alongside the base families and previews each entry in its own font; the three text-size entries are editable dropdowns, so a size that is not listed can still be typed.
 
 ## Overview page
 
