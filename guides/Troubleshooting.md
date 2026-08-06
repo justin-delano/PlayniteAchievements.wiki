@@ -5,6 +5,14 @@
 - Check whether the game was excluded from tracking or excluded from summaries in [Manage Achievements -> Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Overrides).
 - For provider-specific issues, re-check the relevant Platforms page under [Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Settings).
 
+## A platform's session expired but I was never told
+
+- The "authentication has expired or is invalid" notification is raised only by a refresh of a single selected game, such as the game menu's refresh, the single-game view, or Manage Achievements.
+- Automatic refreshes stay silent: the in-game poll, the refresh that runs when a game closes, the new-game import refresh, the periodic background refresh, and any bulk refresh.
+- This keeps an expired session from re-posting the notification every poll while you are playing, which it previously did every few seconds even after you dismissed it.
+- To check a platform's state directly, open its page in the Platforms settings tab, which shows live authentication status.
+- A bulk or periodic refresh that hit an expired session still says so in its completion status, and the plugin log records every suppressed failure with the platform name.
+
 ## My data looks stale or obviously wrong
 
 - Clear the affected game's cache from [Manage Achievements -> Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview).
