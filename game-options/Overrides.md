@@ -66,5 +66,6 @@ No value:
 
 - Summary exclusion is not the same as full exclusion. The game can still keep data and show up in direct per-game contexts.
 - Per-achievement filtering lives in [Filters](https://github.com/justin-delano/PlayniteAchievements/wiki/Filters), not here.
+- Provider override decides which provider fetches the data. Changing only the platform a manually tracked game is displayed as lives on [Manual Tracking](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual-Tracking), not here.
 - Custom data import and export live on [Manage Achievements -> Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview).
 - Use game-specific overrides sparingly. They are best for edge cases, not normal provider setup.
