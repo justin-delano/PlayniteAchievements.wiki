@@ -115,6 +115,15 @@
 - The plugin now checks where the notification window actually landed and corrects it, so if this still happens, the log records one `[Toast] Placement corrected` line per notification followed by a line describing every monitor.
 - Include both lines in a bug report, along with how many displays you have and the scaling set on each.
 
+## Plugin windows look blurry on a high-DPI display
+
+- Playnite itself is system-DPI aware, not per-monitor aware: it picks up one display scale when it starts and Windows stretches its windows to fit anywhere that scale does not apply.
+- The most common cause is a scaling change made while Playnite was already running. Windows warns about this ("Some apps won't respond to scaling changes until you close and reopen them"). Restart Playnite after changing any display's scaling.
+- The second cause is a second monitor set to a different scale than your primary. Plugin windows opened on it are stretched by Windows even though the primary looks fine.
+- The plugin now opens its own windows per-monitor aware when it detects that mismatch, so they stay sharp where the rest of Playnite does not. Restarting Playnite is still the fix for the stale-scale case.
+- If a plugin window is still blurry, the log records one `[Dpi] Popout` line each time one opens, giving the monitor scale, the scale Playnite renders at, and whether the per-monitor path was used. Include that line in a bug report along with the scaling set on each display.
+- Blurriness confined to the screenshot inside the captures gallery, with sharp text around it, is a different problem: that was a decode-size limit and is fixed.
+
 ## Theme migration finished, but the theme still looks wrong
 
 - Restart Playnite first.
