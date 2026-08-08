@@ -81,7 +81,7 @@ An **Advanced** expander holds the advanced theme resources, where each entry ca
 - **Small Slice Handling**: Controls whether very small pie slices stay exact, are hidden, or are rounded up for readability.
 - Grid options editors for the **Game Summaries** grid, the **Recent Achievements** grid, and the **Selected Game** grid.
 
-When a game is selected, the selected-game achievement grid's control bar (the row with the search box, the Type and Category dropdowns, and the Unlocked/Locked/Hidden toggle buttons) ends with a **Compare** dropdown whenever friends features are enabled and at least one friend has cached achievement data for that game.
+When a game is selected, the selected-game achievement grid's control bar (the row with the search box, the Type and Category dropdowns, and the Unlocked/Locked/Hidden toggle buttons) gains a **Compare** dropdown, placed between the Category dropdown and the toggle buttons, whenever friends features are enabled and at least one friend has cached achievement data for that game.
 The dropdown lists only the friends with cached data for that game.
 Picking a friend adds a second row to every achievement's Unlocked cell with the friend's small avatar and their unlock date in the grid's date display mode, or a dimmed Locked label when they have not unlocked it; the row's tooltip shows the friend's name and the exact unlock time.
 Picking a different friend switches the comparison to them, and clicking the currently selected friend again clears the comparison.
@@ -102,8 +102,8 @@ The Game Summaries grid's control bar has two dropdowns after its search box: a 
 When a game is selected, the Friend Summaries grid is titled with that game's name; when a friend is selected, the Game Summaries grid is titled with that friend's name.
 Each title is followed by a ✕ button that clears that selection, and the titles revert to **Friend Summaries** and **Game Summaries** with no ✕ when nothing is selected.
 When both a friend and a game are selected, the achievements section header is titled with the friend and game names and its ✕ clears both selections.
-The pair view's achievement grid control bar has **Unlocked**, **Locked**, and **Hidden** toggle buttons before the **Compare** dropdown; the Unlocked and Locked toggles appear only when the pair has both unlocked and locked rows, and the Hidden toggle additionally requires hidden locked rows.
-The control bar ends with the same **Compare** dropdown, listing the other friends with cached data for the selected game (the selected friend is excluded).
+The pair view's achievement grid control bar ends with **Unlocked**, **Locked**, and **Hidden** toggle buttons; the Unlocked and Locked toggles appear only when the pair has both unlocked and locked rows, and the Hidden toggle additionally requires hidden locked rows.
+Ahead of those toggles sits the same **Compare** dropdown, listing the other friends with cached data for the selected game (the selected friend is excluded).
 Picking one adds their avatar and unlock date (or a dimmed Locked label) as a second row in each achievement's Unlocked cell, comparing the selected friend against them; clicking the currently selected friend again clears the comparison, and the selection is session-only and resets when the friend or game selection changes.
 
 Friends marked as favorites on the [Friends settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Friends) page are starred across the friends surfaces: the Friend Summaries grid shows a star column whose gutter collapses entirely when no listed friend is favorited, the achievement grid's Friend column stars favorited friends, and the Compare dropdown renders a star gutter with favorited friends ordered first.
@@ -133,7 +133,7 @@ The friends list pane is titled with the game's name, and the achievements heade
 This page was previously named Library.
 It holds grid options editors for the View Achievements window: the **Game Summaries** grid and the single-game **Achievements** grid.
 
-When the window shows a single game, the achievements grid's control bar ends with the same **Compare** dropdown whenever at least one friend has cached achievement data for that game.
+When the window shows a single game, the achievements grid's control bar carries the same **Compare** dropdown, just ahead of the Unlocked/Locked/Hidden toggles, whenever at least one friend has cached achievement data for that game.
 It works the same way as the Overview's compare dropdown: the chosen friend's avatar and unlock date (or a dimmed Locked label) appear as a second row in each achievement's Unlocked cell, clicking the currently selected friend again clears the comparison, and the selection resets when the game changes.
 
 ## Start Page page
@@ -148,7 +148,7 @@ Each shared theme control gets its own page with an enable switch, its options, 
 The enable switch controls whether themes can use that control; a disabled control collapses and reserves no space.
 Each switch also applies to the control's SuccessStory-compatible `Plugin*` counterpart in legacy themes, and the matching legacy feature flag binding tracks it (see [Legacy Bindings](https://github.com/justin-delano/PlayniteAchievements/wiki/Legacy-Bindings)).
 The Achievement Grid page also hosts the grid options for the shared theme grid, including its max height, default sort, and the **Show Control Bar** toggle for the control bar inside the theme grid.
-When the control bar is shown, it ends with the same **Compare** dropdown as the Overview's selected-game grid, scoped to the theme's selected game and gated the same way (friends features enabled and at least one friend with cached achievement data for that game).
+When the control bar is shown, it carries the same **Compare** dropdown as the Overview's selected-game grid, in the same position ahead of the Unlocked/Locked/Hidden toggles, scoped to the theme's selected game and gated the same way (friends features enabled and at least one friend with cached achievement data for that game).
 The theme grid shows a game summary header row above the achievements, mirroring the View Achievements window's top summary row.
 The row appears whenever the selected game has achievement data and hides when there is no data or the control is disabled; there is no separate show/hide toggle.
 Right-clicking the header row opens the same game context menu as the View Achievements window's summary row: **Refresh Game**, **Open Game in Library**, **Manage Achievements**, **View Captures** (disabled when the game has no saved captures), and a **Maintenance** submenu with **Clear Data** and the stateful exclusion toggles.

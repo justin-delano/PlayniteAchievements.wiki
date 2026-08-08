@@ -98,7 +98,7 @@ These are exposed under `ModernTheme.*`, not as root aliases.
 
 The shared `AchievementDataGrid` element renders a game summary header row above the achievement grid whenever the selected game has achievement data, mirroring the View Achievements window's top summary row. Existing theme XAML needs no changes; the row's appearance and columns are configured on the Achievement Grid page in [Display settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Display).
 
-The element's control bar also ends with the same **Compare** dropdown as the Overview's selected-game grid, scoped to the theme's selected game and shown when friends features are enabled and at least one friend has cached achievement data for that game.
+The element's control bar also carries the same **Compare** dropdown as the Overview's selected-game grid, placed just ahead of the Unlocked/Locked/Hidden toggles, scoped to the theme's selected game and shown when friends features are enabled and at least one friend has cached achievement data for that game.
 
 Selected-game order notes:
 
