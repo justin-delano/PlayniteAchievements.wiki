@@ -126,6 +126,8 @@ The exclusion items are stateful toggles: their labels flip between Include and 
 The View Achievements window's summary row shows the same menu with an added **View Captures** item, disabled when the game has no saved captures (captures are covered on the [Notifications settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications) page).
 The Playnite library's right-click game menu groups the same Clear Data and stateful exclusion actions under a **PlayniteAchievements -> Maintenance** submenu.
 When a friend is selected, the achievements grid offers a **Categories** toggle in its control bar, with a breadcrumb header to navigate back out of a category, and shows **Avatar** and **Friend** columns by default.
+The control bar also carries a **Compare** dropdown, just ahead of the Unlocked/Locked/Hidden toggles, listing the other friends with cached data for the game (the selected friend is excluded).
+Picking one adds their avatar and unlock date (or a dimmed Locked label) as a second row in each achievement's Unlocked cell; clicking the currently selected friend again clears the comparison, and the selection is session-only and resets when the friend selection changes.
 The friends list pane is titled with the game's name, and the achievements header shows the selected friend's name followed by a ✕ button that clears the friend selection.
 
 ## View Achievements Window page
