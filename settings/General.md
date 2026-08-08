@@ -15,8 +15,8 @@ Notification, screenshot, and recording settings moved to their own [Notificatio
 - **Enable Background Periodic Refreshes**: Lets the plugin refresh in the background on a schedule.
 - **Hours Between Refreshes**: Sets the interval used by background periodic refreshes.
 - **Enable Background Friends Refreshes (Recent)**: Runs a Recent friends refresh in the background on its own schedule. This is off by default, with its own **Hours Between Refreshes** interval (default 24) on the same row.
-- **Poll Achievements While a Game Is Running**: Refreshes the running game on a timer so unlocks show up while you play. This is on by default for fresh installs.
-- **Poll Interval (seconds)**: Sets how often in-game polling runs.
+- **Poll Achievements While a Game Is Running**: Refreshes the running game on a timer so unlocks show up while you play. This is on by default for fresh installs, and runs whether or not you have finished first-time setup — it is the only path by which an unlock is noticed during play, so gating it would leave in-game notifications and unlock clips silently dead.
+- **Poll Interval (seconds)**: Sets how often in-game polling runs. Providers that can watch a local file — Steam, RetroAchievements with emulator logging, and the emulator providers — detect unlocks within a second regardless, and use this interval for their remote backstop instead.
 - **Also Refresh Friends Who Own the Running Game**: Lets in-game polling refresh friend data too. This is off by default.
 - **Friend Refresh Every N Polls**: Runs the friend portion only on every Nth poll.
 - **Friends per Refresh (0 = all)**: Caps how many friends each friend-refresh pass touches.

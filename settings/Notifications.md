@@ -157,7 +157,7 @@ Requirements and disk use:
 
 - Windows 10 version 1903 or newer.
 - The hardware H.264 encoder, which is absent on Windows N/KN editions without the Media Feature Pack. There is no software fallback: when recording is unavailable, it is skipped for the session with a single notification — "Unlock recording was turned off for this session. Check the free disk space and the plugin log."
-- Starting a session needs at least 2 GB free on the drive holding the plugin's user data; capture stops when free space drops below 500 MB. The rolling buffer lives under `RecordingBuffer` in the plugin's user data folder and is capped at 2 GB.
+- Starting a session needs at least 2 GB free on the drive holding the plugin's user data; capture stops when free space drops below 500 MB. The rolling buffer lives under `RecordingBuffer` in the plugin's user data folder, sized by the **Buffer size** setting below.
 - If both the recording folder and the screenshot folder are blank, the session is skipped with the same notification.
 
 Settings:
@@ -166,6 +166,7 @@ Settings:
 - **Rarities to capture** / **Always capture completion unlocks**: The same exact-membership rarity selector and completion bypass the screenshot variants use, with recordings' own independent selection.
 - **Recording folder**: Where clips are saved. The hint says it: "Blank = use the screenshot folder."
 - **Seconds before unlock**: How much lead-in each clip keeps before the unlock. The default is 15, and values are silently clamped to 5–60.
+- **Buffer size**: How much disk the rolling buffer may use — **256 MB**, **512 MB** (the default), **1 GB**, or **2 GB**. This is the buffer's size rather than its duration: how far back it reaches is whatever the budget buys at your capture settings, which is why one number works at every resolution. 512 MB is roughly six minutes at 1080p30 and about a minute at 4K60. Raise it if you record at high resolution or frame rate, or if the plugin log's `[RecordingHealth]` line shows a `span` shorter than you want. The budget covers video and audio together, is clamped down if the drive cannot spare that much, and is never allowed to shrink the buffer below one clip's worth of footage.
 - **Frame rate (FPS)**: Defaults to 30 and is silently clamped to 10–60.
 - **Resolution**: **Native** keeps the game window's resolution; **1080p** and **720p** cap the clip's height, downscaling only (never upscaling) while preserving the aspect ratio. The default is Native.
 - **Record sound**: Off by default. When on, an **Audio source** dropdown picks **Full system audio** (everything your PC is playing, music and voice chat included — the default) or **Game audio only** (just the game's process tree via Windows application loopback, which requires Windows 10 build 19041+ and silently falls back to full system audio when unsupported or on failure). An **Include microphone** checkbox (off by default) mixes the default microphone on top of either source.
@@ -175,6 +176,8 @@ How clips come out:
 - Encoding always uses the hardware H.264 encoder (NVENC, QuickSync, or AMF). Clips are H.264/AAC MP4 files saved as `<recordings root>\<Game>\NNN_AchievementName.mp4`, with NNN zero-padded like the screenshots.
 - The notification is composited into the clip — per-window capture cannot see the separate notification window — so it appears burned into recordings. This happens with notifications disabled too, from a card rendered off-screen for the purpose. Such clips carry no unlock chime, since none was played.
 - Clip length is not directly settable: it is the pre-roll plus the notification's display duration, so the General page's **Duration** setting also lengthens every clip, whether or not the notification is shown. Export is a stream copy (no re-encode), and the trim start snaps to the previous keyframe, so clips can carry up to about one second of extra lead.
+- Clips are built around the moment the achievement appeared on screen, not around the unlock time the platform reports. The two usually coincide, but some games mark an achievement internally well before committing it — during a cutscene, say — and only pop the notification later. Anchoring on the reported time would put the clip on the earlier, unrelated moment, so it is used only when its footage is still in the buffer; otherwise the clip follows what you saw. The unlock time shown in the achievement's details is always the platform's own value either way.
+- If the game window changes size mid-session, capture rebuilds at the new size and the clip is built from one side of the change — the side holding the unlock. Such a clip is shorter rather than corrupt, since a clip cannot mix resolutions.
 - Capture follows the game window like screenshots do: it works unfocused or occluded but not minimized, and HDR is tone-mapped to correct SDR.
 - Only one game records at a time; the most recently started game owns the capture session.
 - On Windows 11 releases before 22H2 a colored capture border may appear around the game while recording; the plugin suppresses it where the OS allows.

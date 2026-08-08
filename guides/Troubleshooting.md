@@ -44,6 +44,7 @@
 - The game window must not be minimized; the capture follows the game window, and a minimized window stops rendering.
 - Check the platform's **Recordings** override in the per-platform grid in [Notifications settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications); **Off** disables clips for that platform.
 - Check the recording group's **Rarities to capture** selection; unlocks outside the selected rarities produce no clip.
+- No clip can be produced for an unlock that was never noticed while the game ran, so confirm **Poll Achievements While a Game Is Running** is on. Unlocks found only by the refresh that runs after a game closes arrive too late to be clipped.
 
 ## Recording was turned off for this session
 
@@ -62,6 +63,19 @@
 - The Game audio only source needs Windows 10 build 19041 (20H1) or newer; on older builds the plugin falls back to full system audio with only a log entry, no notification.
 - Per-process audio activation can also fail on supported builds, and that case falls back to full system audio the same way.
 - If the audio recorder cannot start at all, clips are saved without sound rather than being dropped.
+
+## A clip shows the wrong moment, or is much shorter than expected
+
+- Clips are anchored on the moment the notification appeared, not on the unlock time the platform reports. Some games mark an achievement internally well before committing it — mid-cutscene, for instance — and only pop it later; the reported time then points at an unrelated moment, so it is used only while its footage is still in the buffer.
+- A clip that is only about as long as the notification's display duration, with no lead-in, means the buffer could not reach back to the anchor. Raise **Buffer size** on the Notifications -> General page.
+- The plugin log's `[RecordingTiming]` line shows the whole calculation: `unlock` (the platform's time), `detected` (when the plugin saw it), and the resulting `window`. A large `unlock->detect` gap with a short window is the case above.
+- `[RecordingHealth]` reports the buffer's `used` megabytes and `span` in seconds. If `span` is shorter than the gap you need, the buffer size is the setting to raise — high resolutions and frame rates consume the budget much faster.
+
+## Clips have game sound but no unlock chime
+
+- Fixed. The chime is captured on a separate Playnite-only track and mixed in at export; the file holding it was being read before it finished writing, so the mix was skipped and the clip kept only its game audio.
+- Clips recorded before the fix cannot be repaired — the chime was never written into them.
+- A clip still carries no chime when the notification itself was never sounded, which includes every clip captured with notifications disabled.
 
 ## A clip in the capture gallery will not play
 

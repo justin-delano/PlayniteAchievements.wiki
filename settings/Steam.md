@@ -31,6 +31,14 @@ Category Art you set per game in [Manage Achievements → Categories](https://gi
 Steam friend tracking is configured on the [Friends](https://github.com/justin-delano/PlayniteAchievements/wiki/Friends) settings tab, not here.
 That tab discovers Steam friends, adds and merges accounts, and controls whether friend refreshes may scan games you do not own.
 
+## In-game detection
+
+While a Steam game runs, unlocks are read from the Steam client's own local stats file rather than the web, so they are noticed within a second and without a network round trip.
+
+A remote read runs alongside it on the **Poll Interval** you set, covering the cases the local file cannot: a Steam install the plugin cannot locate, a game that has never written stats locally, or a stats file that stops updating mid-session. Games with no readable local stats are served by that remote read alone.
+
+Note that Steam records an achievement's unlock time when the game marks it, but only writes the file — and pops the overlay — when the game commits it. Most games do both at once; one that defers the commit can leave a gap of minutes between the two. The plugin log's `[SteamAch] In-game tracking for '<game>'` line at game start says which path is in use.
+
 ## Related docs
 
 - [Manual settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual)
