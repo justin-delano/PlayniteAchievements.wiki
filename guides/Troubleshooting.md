@@ -67,9 +67,9 @@
 ## A clip shows the wrong moment, or is much shorter than expected
 
 - Clips are anchored on the moment the notification appeared, not on the unlock time the platform reports. Some games mark an achievement internally well before committing it — mid-cutscene, for instance — and only pop it later; the reported time then points at an unrelated moment, so it is used only while its footage is still in the buffer.
-- A clip that is only about as long as the notification's display duration, with no lead-in, means the buffer could not reach back to the anchor. Raise **Buffer size** on the Notifications -> General page.
+- A clip that is only about as long as the notification's display duration, with no lead-in, means the buffer could not reach back to the anchor at all.
 - The plugin log's `[RecordingTiming]` line shows the whole calculation: `unlock` (the platform's time), `detected` (when the plugin saw it), and the resulting `window`. A large `unlock->detect` gap with a short window is the case above.
-- `[RecordingHealth]` reports the buffer's `used` megabytes and `span` in seconds. If `span` is shorter than the gap you need, the buffer size is the setting to raise — high resolutions and frame rates consume the budget much faster.
+- `[RecordingHealth]` reports the buffer's `used` megabytes and `span` in seconds. The buffer is fixed at 2 GB, which is more than two minutes even at the highest capture settings, so a short `span` normally means the session had not been running long enough to fill it yet.
 
 ## Clips have game sound but no unlock chime
 

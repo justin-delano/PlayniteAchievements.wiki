@@ -157,7 +157,7 @@ Requirements and disk use:
 
 - Windows 10 version 1903 or newer.
 - The hardware H.264 encoder, which is absent on Windows N/KN editions without the Media Feature Pack. There is no software fallback: when recording is unavailable, it is skipped for the session with a single notification — "Unlock recording was turned off for this session. Check the free disk space and the plugin log."
-- Starting a session needs at least 2 GB free on the drive holding the plugin's user data; capture stops when free space drops below 500 MB. The rolling buffer lives under `RecordingBuffer` in the plugin's user data folder, sized by the **Buffer size** setting below.
+- Starting a session needs at least 2 GB free on the drive holding the plugin's user data; capture stops when free space drops below 500 MB. The rolling buffer lives under `RecordingBuffer` in the plugin's user data folder and may use up to 2 GB — a ceiling rather than an allocation, so it only ever occupies what it has written, and it is reduced automatically when the drive cannot spare that much. How far back 2 GB reaches depends on your capture settings: roughly 26 minutes at 1080p30, about 4.5 at 4K60, and over two minutes even at the encoder's highest bitrate. There is nothing to configure.
 - If both the recording folder and the screenshot folder are blank, the session is skipped with the same notification.
 
 Settings:
@@ -166,7 +166,6 @@ Settings:
 - **Rarities to capture** / **Always capture completion unlocks**: The same exact-membership rarity selector and completion bypass the screenshot variants use, with recordings' own independent selection.
 - **Recording folder**: Where clips are saved. The hint says it: "Blank = use the screenshot folder."
 - **Seconds before unlock**: How much lead-in each clip keeps before the unlock. The default is 15, and values are silently clamped to 5–60.
-- **Buffer size**: How much disk the rolling buffer may use — **256 MB**, **512 MB** (the default), **1 GB**, or **2 GB**. This is the buffer's size rather than its duration: how far back it reaches is whatever the budget buys at your capture settings, which is why one number works at every resolution. 512 MB is roughly six minutes at 1080p30 and about a minute at 4K60. Raise it if you record at high resolution or frame rate, or if the plugin log's `[RecordingHealth]` line shows a `span` shorter than you want. The budget covers video and audio together, is clamped down if the drive cannot spare that much, and is never allowed to shrink the buffer below one clip's worth of footage.
 - **Frame rate (FPS)**: Defaults to 30 and is silently clamped to 10–60.
 - **Resolution**: **Native** keeps the game window's resolution; **1080p** and **720p** cap the clip's height, downscaling only (never upscaling) while preserving the aspect ratio. The default is Native.
 - **Record sound**: Off by default. When on, an **Audio source** dropdown picks **Full system audio** (everything your PC is playing, music and voice chat included — the default) or **Game audio only** (just the game's process tree via Windows application loopback, which requires Windows 10 build 19041+ and silently falls back to full system audio when unsupported or on failure). An **Include microphone** checkbox (off by default) mixes the default microphone on top of either source.
