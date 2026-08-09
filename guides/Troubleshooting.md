@@ -70,6 +70,13 @@
 - A clip that is only about as long as the notification's display duration, with no lead-in, means the buffer could not reach back to the anchor at all.
 - The plugin log's `[RecordingTiming]` line shows the whole calculation: `unlock` (the platform's time), `detected` (when the plugin saw it), and the resulting `window`. A large `unlock->detect` gap with a short window is the case above.
 - `[RecordingHealth]` reports the buffer's `used` megabytes and `span` in seconds. The buffer is fixed at 2 GB, which is more than two minutes even at the highest capture settings, so a short `span` normally means the session had not been running long enough to fill it yet.
+- Lowering **Quality** (or **Resolution**, or **Frame rate**) stretches that span, since the buffer is a fixed number of bytes rather than a fixed length of time.
+
+## My clips are too large
+
+- Lower **Quality** on the Notifications -> General page. **Native** is the default; **High**, **Medium** and **Low** cut the bitrate to roughly 83%, 67% and 42% of it, and the difference is largest at high resolutions and frame rates.
+- **Resolution** and **Frame rate** move the size much more sharply than Quality does, because bitrate is derived from both — capping a 4K60 capture at 1080p is a far bigger saving than any quality tier.
+- Clip *length* is the pre-roll plus the notification's display duration, so shortening either shortens every clip.
 
 ## Clips have game sound but no unlock chime
 
