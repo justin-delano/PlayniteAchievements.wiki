@@ -77,6 +77,12 @@ A template that renders the lines itself (the bundled templates use an `ItemsCon
 - Description line: `ShowDescription`, `MaxLines`, `LineBoxHeight`, `MaxTextHeight` (the clamp height for the wrapped-line budget).
 - Game/category line: `ShowGameName`, `ShowCategory`, `ShowSeparator`, `GameCategoryText` (the composed "game • category" string), `HasGameCategoryContent`.
 
+Every descriptor also exposes the whole-line emphasis the Appearance page's B/I/U/S toggles set — `FontWeight`, `FontStyle`, and `TextDecorations` — which a template binds on its `TextBlock` alongside `FontSize` and `FontFamily`.
+`IsBottomLine` marks the bottom-most line that actually renders, and `DescenderSlack` is the room (DIPs) reserved below it so descenders (p, q, g, y) are not clipped by the line host's bounds; `LeftIndentMargin` already carries that slack, so a template that binds the container margin gets this for free.
+
+The rarity percent text is not one of the reorderable lines — the bundled templates draw it themselves in whichever placement the user chose — but it has its own font values on `ToastRarityText` / `FrameRarityText`, exposed as the same descriptor members: bind `ToastRarityText.FontSize`, `.FontFamily`, `.FontWeight`, `.FontStyle`, and `.TextDecorations` so the percent honors the Rarity card's font family and emphasis options.
+The older `ToastRarityFontSize` / `FrameRarityFontSize` bindings still resolve to the same size for existing templates.
+
 The bundled title line colors the standalone completion notification's title with the descriptor's `CompletedTitleBrush` — which honors the surface's rarity-colored-name toggle (completed color when on, plain text when off) — not with `CompletedBrush`.
 When a toast background image is set (`HasToastBackground` true), the bundled toast drops its opaque card surface and border so the image's own alpha — including transparent or rounded corners — defines the card shape, and the drop shadow or border glow wraps the image instead of a solid rectangle; this is automatic with no setting of its own.
 A subtle content drop shadow (`PlayAch.Effect.ContentShadow` in `NotificationResources.xaml`) sits behind the text, badges, and logos on both surfaces for legibility over arbitrary backgrounds, and a theme that merges `NotificationResources.xaml` can apply it the same way.
