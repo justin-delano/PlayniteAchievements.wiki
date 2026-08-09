@@ -17,6 +17,17 @@ Supported controllers: any XInput-compatible pad (Xbox pads, and anything routed
 A pad that is both connected directly and routed through XInput emulation is reached twice and pulses twice; that is harmless.
 If a controller does not vibrate, press **Test** and check `ExtensionsData\<plugin-guid>\playniteachievements.log` for the `HID vibration controllers:` line, which lists every pad that was found along with any unrecognized Sony or Valve device. If XInput is unavailable on the machine, that backend silently turns itself off for the session and the others keep working.
 
+### Unlock sounds
+
+Unlock sounds come from the separate UniPlaySong extension, not from this plugin.
+This plugin only signals what kind of achievement was unlocked; UniPlaySong decides whether a sound plays and which audio file it is.
+If you hear nothing on an unlock, assign sounds in UniPlaySong rather than looking for a volume control here.
+
+- **Use the hidden achievement sound instead of the rarity sound** (in the Behavior card, off by default): when a hidden (secret) achievement unlocks, ask UniPlaySong for its hidden-achievement sound rather than the sound for that achievement's rarity. Leave it off until you have actually assigned a hidden sound in UniPlaySong — with nothing assigned, hidden unlocks go silent instead of falling back to the rarity sound. A hidden achievement that is also the game's capstone plays the hidden sound.
+
+When several achievements unlock at once only one sound plays for the whole batch, picked from the highest-ranked achievement in it.
+A capstone or game completion outranks everything, a hidden achievement outranks all four rarity tiers, and otherwise the rarest tier present wins.
+
 Background refreshes report only when something went wrong: a provider failed, or a provider needs re-authentication.
 A clean refresh finishes silently, so a refresh notification always means something wants attention.
 This is not configurable — turning off **Enable notifications** silences it along with everything else.
