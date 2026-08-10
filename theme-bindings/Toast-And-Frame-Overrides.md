@@ -74,7 +74,7 @@ A template that renders the lines itself (the bundled templates use an `ItemsCon
 
 - Header line: `ShowHeader`, `ShowUnlockTime`, `ShowDateSeparator`, `ShowFriendAvatar`, plus the surface-resolved header texts above.
 - Title line: `ShowName`, `TitleBrush`, `CompletedTitleBrush`, `ShowInlineBadge`, `InlineBadgeSource`, `InlineBadgeSize`.
-- Description line: `ShowDescription`, `MaxLines`, `LineBoxHeight`, `MaxTextHeight` (the clamp height for the wrapped-line budget).
+- Description line: `ShowDescription`, `MaxLines`, `LineBoxHeight` (one rendered line's height, read from the font's own designed line spacing), `MaxTextHeight` (the clamp height for the wrapped-line budget).
 - Game/category line: `ShowGameName`, `ShowCategory`, `ShowSeparator`, `GameCategoryText` (the composed "game • category" string), `HasGameCategoryContent`.
 
 Every descriptor also exposes the whole-line emphasis the Appearance page's B/I/U/S toggles set — `FontWeight`, `FontStyle`, and `TextDecorations` — which a template binds on its `TextBlock` alongside `FontSize` and `FontFamily`.
