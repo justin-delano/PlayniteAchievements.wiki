@@ -35,6 +35,13 @@
 - That first grab establishes the baseline for already-earned achievements, so the plugin suppresses the backlog rather than firing a notification for every past unlock.
 - Subsequent unlocks notify normally.
 
+## I got a second notification for an achievement I already unlocked
+
+- A refresh never removes an unlock the plugin has already recorded, so an achievement that has notified once does not notify again.
+- This matters after playing offline: the platform's servers can still report those achievements as locked for a while after you reconnect, and an unlock the plugin kept would otherwise look new again on your next session.
+- The plugin log notes each time it keeps an unlock the refreshed data reported as locked.
+- Because unlocks are kept, resetting your stats on the platform does not lock them again here. Use **Clear Data** on the game and refresh it when you want the plugin to take the platform's word from scratch.
+
 ## I enabled unlock recordings but get no clips
 
 - The game window must become resolvable within about 60 seconds of launch; when it never does, recording is skipped for that session.
