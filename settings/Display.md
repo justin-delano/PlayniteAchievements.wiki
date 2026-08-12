@@ -141,7 +141,10 @@ The friends list pane is titled with the game's name, and the achievements heade
 ## View Achievements Window page
 
 This page was previously named Library.
-It holds grid options editors for the View Achievements window: the **Game Summaries** grid and the single-game **Achievements** grid.
+It holds grid options editors for the View Achievements window: the **Game Summaries** grid, the single-game **Achievements** grid, and the **Category Grid** group with its **Hide Category Summary Row** toggle.
+
+The Game Summaries grid on this page always shows exactly one row, the game the window was opened for, and has no control bar, so it offers no **Show Control Bar**, **Max Rows**, or **Sort by** options.
+The Achievements grid's **Show Rarity Glow on Unlocked Icons**, **Color Names by Rarity**, and **Show Column Headers** options apply only to this window; they are independent of the Overview page's Selected Game Achievements grid.
 
 When the window shows a single game, the achievements grid's control bar carries the same **Compare** dropdown, just ahead of the Unlocked/Locked/Hidden toggles, whenever at least one friend has cached achievement data for that game.
 It works the same way as the Overview's compare dropdown: the chosen friend's avatar and unlock date (or a dimmed Locked label) appear as a second row in each achievement's Unlocked cell, your own avatar for that achievement's provider appears on the cell's top row, the tooltip names both sides, clicking the currently selected friend again clears the comparison, and the selection resets when the game changes.
