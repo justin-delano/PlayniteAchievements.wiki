@@ -28,6 +28,9 @@ The status card above the path shows whether the plugin can find the trophy data
 - If RPCS3 is moved after setup, update the path here before troubleshooting anything else.
 - A `dev_hdd0` relocated through RPCS3's virtual file system settings (`config/vfs.yml`) is followed automatically; trophy data is read from wherever RPCS3 actually writes it.
 - Games never booted in RPCS3 still get their full trophy list (all locked, with icons) read from the disc image or install folder; unlock data appears once RPCS3 creates the game's trophy folder on first boot.
+- Disc dumps are read as-is. An unextracted `.iso` works the same as an extracted folder, and the image may be referenced either by the game's install folder or by its ROM list.
+- An NPWR override also works for a game RPCS3 has never booted: the trophy list is read from the disc image or install folder for the set you name.
+- If the emulator attached to a game in Playnite points at a different RPCS3 copy than the one set here, and that copy holds no trophy profile, the plugin falls back to the installation configured on this tab.
 - A disc image holding several same-title trophy sets (multi-region dumps) is treated as ambiguous and left unmatched rather than guessing; set an NPWR override on the game to pick one.
 - Games added through the EmuLibrary add-on can be refreshed while uninstalled: the plugin uses the game's EmuLibrary id to locate its source files, for example on the original drive or network share.
 - A refresh that cannot locate a game's trophy data leaves previously fetched achievements in place instead of clearing them.
