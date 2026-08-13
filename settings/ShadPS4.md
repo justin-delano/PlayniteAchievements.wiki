@@ -35,6 +35,7 @@ The status card above the path shows whether the plugin can detect a supported t
 - If the status card is red, fix the folder or layout first. Refreshing will not repair a bad path or missing trophy files.
 - Games added through the EmuLibrary add-on can be refreshed while uninstalled: the plugin uses the game's EmuLibrary id to locate its source files, for example on the original drive or network share.
 - A refresh that cannot locate a game's trophy data leaves previously fetched achievements in place instead of clearing them.
+- Trophy names and descriptions follow the **Language** setting on the [General page](https://github.com/justin-delano/PlayniteAchievements/wiki/General), not ShadPS4's own console language. A game only has the languages its trophy pack shipped with; anything else falls back to the pack's default language. Changing the language takes effect on the next refresh of that game.
 - Exophase metadata requires the [Exophase settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase) to be signed in.
 
 
