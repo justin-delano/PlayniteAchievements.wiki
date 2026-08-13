@@ -21,6 +21,14 @@
 - Use the icon cache clear buttons from the same Maintenance page if the issue is icon-only.
 - For RetroAchievements matching problems, rebuild the file scan cache from [RetroAchievements settings](https://github.com/justin-delano/PlayniteAchievements/wiki/RetroAchievements).
 
+## The plugin's cached images take up a lot of disk space
+
+- Cached imagery is kept at whatever resolution the provider served, so a large library can run past a gigabyte. Achievement icons are normally by far the largest group.
+- Use **Compress Cached Images** on the Maintenance page in [General settings](https://github.com/justin-delano/PlayniteAchievements/wiki/General) to downscale the oversized files in place. Each button scans first and reports the current size on disk and the estimated size afterwards before anything is written.
+- Compressed files keep their existing name and format, so achievement icons keep working and a later refresh does not re-download the originals.
+- A group can report nothing to compress: files already at or below the selected size are skipped, as are animated images and formats the plugin cannot write back, and so is any file that re-encoding would not make smaller.
+- Compression is one-way. Use **Clear All Icon Cache** and run a refresh to get full-resolution icons back; custom icons have no source to re-download from and must be re-selected by hand.
+
 ## Instant RetroAchievements notifications are not appearing
 
 - Instant notifications require log-to-file to be enabled in the emulator; confirm it is on and that the emulator is actually writing a log. See the per-emulator steps in [RetroAchievements settings](https://github.com/justin-delano/PlayniteAchievements/wiki/RetroAchievements).
@@ -173,6 +181,15 @@
 - Use global managed-platform settings when a whole platform group should go through Exophase.
 - Use per-game Exophase overrides only for edge cases.
 - A per-game Exophase override assigns the game to Exophase exclusively: no other provider refreshes it, so local unlock data (for example RPCS3 trophies) stays at 0%. If an emulator game shows the right trophy list but no unlocks, remove its Exophase override so the native provider can read local progress.
+
+## An RPCS3 game shows no trophies
+
+- Check the status card on the [RPCS3 settings page](https://github.com/justin-delano/PlayniteAchievements/wiki/RPCS3). It has to find a user profile under the `dev_hdd0` that RPCS3 actually uses, not just a valid `rpcs3.exe`.
+- Disc dumps do not need extracting. A `.iso` is read in place, whether the game sits in the game's install folder or in its ROM list (as with EmuLibrary games).
+- The trophy list appears without ever booting the game; unlock progress appears only after RPCS3 itself has recorded trophies for the profile the plugin reads.
+- If the game carries an override for another provider, that provider refreshes it exclusively and RPCS3 never runs. See "When should I use Exophase overrides?" above.
+- An NPWR override is a last resort, not a requirement. Games are matched from the disc image or install folder on their own.
+- In the log (**Open Folder** on the Maintenance page), search for `[RPCS3]`. A line starting `[RPCS3] Context:` names the emulator, `dev_hdd0`, profile and trophy sets the refresh used; if it is missing, the plugin could not resolve an RPCS3 installation for that game at all.
 
 ## Game Jolt shows no trophies for a game
 
