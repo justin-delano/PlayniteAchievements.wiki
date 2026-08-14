@@ -23,6 +23,8 @@ Use these bindings for legacy layouts, Aniki ReMake compatibility, older `Plugin
 | `OpenFullscreenAchievementWindow` | `ICommand` | Opens the selected game's fullscreen View Achievements window. |
 | `OpenViewAchievementsWindow` | `ICommand` | Opens the View Achievements window. Accepts a game context or game id; falls back to the selected game. |
 | `OpenManageAchievementsWindow` | `ICommand` | Opens the Manage Achievements window. Accepts a game context or game id; falls back to the selected game. |
+| `ToggleAchievementCapstoneCommand` | `ICommand` | Sets the given achievement as its game's capstone, or clears the capstone when it is already the effective one. Requires an achievement context. See [Modern bindings](https://github.com/justin-delano/PlayniteAchievements/wiki/Modern-Bindings) for usage notes. |
+| `ToggleAchievementGoalCommand` | `ICommand` | Adds the given achievement to its game's goal list, or removes it when it is already a goal. Requires an achievement context. |
 | `SingleGameRefreshCommand` | `ICommand` | Refreshes achievement data for the selected game. |
 | `OpenAchievementWindow` | `ICommand` | Opens the Overview achievement window. |
 | `RecentRefreshCommand` | `ICommand` | Refreshes recently played games. |
@@ -196,7 +198,9 @@ Fields legacy themes commonly bind:
 | `ProgressNum` | `int?` | Current value for tracked progress achievements. |
 | `ProgressDenom` | `int?` | Target value for tracked progress achievements. |
 | `TrophyType` | `string` | Provider-specific trophy type, mainly PSN. |
-| `IsCapstone` | `bool` | Marks a completion achievement. |
+| `IsCapstone` | `bool` | Marks a completion achievement. Effective value: covers both a manually set capstone and a provider-assigned one. |
+| `IsGoal` | `bool` | `true` when the user has pinned this achievement as a goal. Always `false` once unlocked. |
+| `GoalOrderIndex` | `int` | Position in the game's goal list, or `int.MaxValue` when not a goal. |
 
 ## Example
 

@@ -33,6 +33,8 @@ All existing static lists remain supported.
 | `OpenFullscreenAchievementWindow` | `ICommand` | Opens the selected game's fullscreen View Achievements window. |
 | `OpenViewAchievementsWindow` | `ICommand` | Opens the View Achievements window. Accepts a game context or game id; falls back to the selected game. |
 | `OpenManageAchievementsWindow` | `ICommand` | Opens the Manage Achievements window. Accepts a game context or game id; falls back to the selected game. |
+| `ToggleAchievementCapstoneCommand` | `ICommand` | Sets the given achievement as its game's capstone, or clears the capstone when it is already the effective one. Requires an achievement context. |
+| `ToggleAchievementGoalCommand` | `ICommand` | Adds the given achievement to its game's goal list, or removes it when it is already a goal. Requires an achievement context. |
 | `SingleGameRefreshCommand` | `ICommand` | Refreshes achievement data for the selected game. |
 | `OpenAchievementWindow` | `ICommand` | Opens the Overview achievement window. |
 | `RecentRefreshCommand` | `ICommand` | Refreshes recently played games. |
@@ -62,6 +64,41 @@ All existing static lists remain supported.
 | `ResetDynamicLibraryAchievementsCommand` | `ICommand` | Resets the dynamic all-game achievement list to its default keys. |
 | `ResetDynamicGameSummariesCommand` | `ICommand` | Resets the dynamic Game Summaries list to its default keys. |
 | `ResetDynamicCategorySummariesCommand` | `ICommand` | Resets the dynamic Category Summaries list to its default keys. |
+
+### Capstone and goal toggles
+
+`ToggleAchievementCapstoneCommand` and `ToggleAchievementGoalCommand` are the only commands that write user data rather than change what a view shows, so they behave differently from the filter and sort commands above.
+
+Items in `DynamicAchievements` and `DynamicLibraryAchievements` carry their own copy of both commands, so inside those item templates you bind them with no `CommandParameter`:
+
+```xml
+<Button Content="Set as capstone"
+        Command="{Binding ToggleAchievementCapstoneCommand}" />
+<Button Content="Set as goal"
+        Command="{Binding ToggleAchievementGoalCommand}" />
+```
+
+A context menu declared inline on the row inherits the row's `DataContext` and binds the same way. A context menu declared as a shared resource does not, so it has to reach through the placement target:
+
+```xml
+<ContextMenu x:Key="AchievementRowMenu">
+  <MenuItem Header="Set as capstone"
+            IsCheckable="True"
+            IsChecked="{Binding PlacementTarget.DataContext.IsCapstone,
+                        RelativeSource={RelativeSource AncestorType=ContextMenu}, Mode=OneWay}"
+            Command="{Binding PlacementTarget.DataContext.ToggleAchievementCapstoneCommand,
+                      RelativeSource={RelativeSource AncestorType=ContextMenu}}" />
+</ContextMenu>
+```
+
+Notes:
+
+- Only the two dynamic lists carry per-item commands. In any other achievement list, bind the command from the settings root and pass the achievement explicitly with `CommandParameter="{Binding}"`, or the binding silently resolves to nothing.
+- Bind `IsCapstone` and `IsGoal` for check state. `IsCapstone` is the effective value, so it already accounts for both a manual capstone and a provider-assigned one.
+- The goal toggle is ignored on unlocked achievements, because unlocking retires a goal. Gate the control on `Unlocked` so it does not present a dead action.
+- Both toggles are ignored on friend achievement rows, which describe someone else's progress.
+- The toggle writes to disk and the theme lists are rebuilt afterwards, so a row repaints shortly after the click rather than instantly. Changes are coalesced, so a burst of toggles repaints once.
+- In Fullscreen, controller navigation reaches controls laid out in the view. Playnite drives input for theme-hosted content, so a pop-up context menu is not guaranteed to be reachable with a gamepad; prefer in-layout buttons or a toggled panel when targeting controller use.
 
 ## Per-game fields
 
@@ -99,6 +136,7 @@ These are exposed under `ModernTheme.*`, not as root aliases.
 The shared `AchievementDataGrid` element renders a game summary header row above the achievement grid whenever the selected game has achievement data, mirroring the View Achievements window's top summary row. Existing theme XAML needs no changes; the row's appearance and columns are configured on the Achievement Grid page in [Display settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Display).
 
 The element's control bar also carries the same **Compare** dropdown as the Overview's selected-game grid, placed just ahead of the Unlocked/Locked/Hidden toggles, scoped to the theme's selected game and shown when friends features are enabled and at least one friend has cached achievement data for that game.
+While a comparison is active, each Unlocked cell stacks two rows: your own cached avatar for that achievement's provider next to your unlock date, and the compare friend's avatar next to theirs (or a dimmed Locked label), with a tooltip over the cell naming both sides. A side with no cached avatar leaves its circle blank rather than collapsing it, so the rows stay aligned.
 
 Selected-game order notes:
 
@@ -451,7 +489,11 @@ These are the fields most themes use:
 | `ProgressNum` | `int?` | Current value for tracked progress achievements. |
 | `ProgressDenom` | `int?` | Target value for tracked progress achievements. |
 | `TrophyType` | `string` | Provider-specific trophy type, mainly PSN. |
-| `IsCapstone` | `bool` | Marks a completion achievement. |
+| `IsCapstone` | `bool` | Marks a completion achievement. Effective value: covers both a manually set capstone and a provider-assigned one. |
+| `IsGoal` | `bool` | `true` when the user has pinned this achievement as a goal. Always `false` once unlocked, since unlocking retires a goal. |
+| `GoalOrderIndex` | `int` | Position in the game's goal list, or `int.MaxValue` when not a goal. Orders the pinned block. |
+| `ToggleAchievementCapstoneCommand` | `ICommand` | Toggles this achievement as its game's capstone. Present on `DynamicAchievements` and `DynamicLibraryAchievements` items only. |
+| `ToggleAchievementGoalCommand` | `ICommand` | Toggles this achievement's goal membership. Present on `DynamicAchievements` and `DynamicLibraryAchievements` items only. |
 | `ProviderKey` | `string` | Effective provider key used on theme-facing lists. Exophase-managed platform data and manual links with a resolvable platform resolve to the platform key. |
 | `Game` | `Game` | Parent Playnite game. Mainly useful on all-game lists. |
 | `Game.Name` | `string` | Game title for all-game lists. |

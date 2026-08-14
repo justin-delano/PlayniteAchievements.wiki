@@ -54,11 +54,30 @@ Default tag names follow Playnite's display language. On each launch, any tag na
 
 - **Clear Cache**: Deletes cached achievement data so the next refresh rebuilds it from providers.
 - **Clear unowned friend data**: Deletes cached friend data for games you do not own.
-- **Clear All Icon Cache**: Deletes all cached achievement icons without wiping the achievement database. Icons are always cached at their original resolution and re-download on the next refresh.
+- **Clear All Icon Cache**: Deletes all cached achievement icons without wiping the achievement database. Icons are always cached at their original resolution and re-download on the next refresh, so this is also how you restore full-resolution icons after compressing them.
 - **Clear Locked Icon Cache**: Clears cached provider-supplied locked icons and their references.
 - **Reset Landing Page**: Shows the first-time setup page again the next time you open the Overview.
 - **Export CSV**: Exports database tables for debugging.
 - **Open Folder**: Opens the extension data folder so you can get logs and cache files quickly.
+
+### Compress Cached Images
+
+Achievement icons and other cached imagery are stored at whatever resolution the provider served, which on a large library can exceed a gigabyte.
+This card downscales the oversized ones in place to reclaim disk space.
+
+- **Maximum image size**: Sets the cap used by whichever button you press next: 64, 128, 256, or 512 px, defaulting to 128 px. The choice is not saved between visits to the settings page.
+- **Achievement icons**: Compresses cached achievement icons. This is normally by far the largest group.
+- **Category default art**: Compresses provider-supplied default images for achievement categories.
+- **Friend avatars and unowned game images**: Compresses friend avatars and images for games you do not own. These are usually already small, so most files are skipped.
+- **Custom icons**: Compresses your own icon and category images. Unlike the other groups, these cannot be restored by refreshing, because there is no source to download them from again.
+
+Pressing a button first scans that group and shows how many files exceed the cap, their current size on disk, and the estimated size afterwards.
+Nothing is written until that dialog is confirmed, and both the scan and the compression can be cancelled.
+
+Files at or below the selected size are left completely untouched, as are animated images (GIF and animated WebP) and any format the plugin cannot write back without changing its extension.
+A file is also left alone when re-encoding it would not actually make it smaller.
+
+Compression keeps each file's existing name and format, so achievement icons keep working and a later refresh does not re-download the originals — the space stays reclaimed.
 
 ## Common setup flow
 
@@ -66,7 +85,7 @@ Default tag names follow Playnite's display language. On each launch, any tag na
 2. On Sync & Updates, decide whether you want background updates, in-game polling, recent refresh targeting, and the advanced refresh options.
 3. Leave notifications on while you are getting set up.
 4. Enable tag sync only after you are happy with the tag names you want in Playnite.
-5. Use the Maintenance page only when you are fixing stale data, stale icons, or gathering files for troubleshooting.
+5. Use the Maintenance page only when you are fixing stale data, stale icons, reclaiming disk space, or gathering files for troubleshooting.
 
 ## Related docs
 
@@ -80,6 +99,7 @@ Default tag names follow Playnite's display language. On each launch, any tag na
 
 - Cache clearing removes cached achievement data. It does not replace provider setup or your normal settings workflow.
 - Icon-cache clears do not wipe the achievement database. They only force icon files to rebuild on the next refresh.
+- Compressing cached images is one-way. Restoring full-resolution images means clearing the icon cache and running a refresh, and custom icons must be re-selected by hand because nothing re-downloads them.
 - Tag sync works better after you already have refresh data in cache.
 - Changing refresh defaults here affects the baseline behavior. Custom Refresh only overrides the refresh options it exposes per run.
 - Hidden-game handling here only affects bulk targeting. It does not change per-game exclusion state or tag sync state.
