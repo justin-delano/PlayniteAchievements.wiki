@@ -61,7 +61,7 @@ Apple, Google Play, and Ubisoft appear under Console & Mobile and Stores & Launc
 
 The [Friends](https://github.com/justin-delano/PlayniteAchievements/wiki/Friends) tab manages friend achievement tracking across providers.
 It discovers friends, adds and merges accounts, and per friend lets you set a nickname, pick an avatar, choose which platforms an Exophase account contributes, and ignore or remove accounts.
-Its **Include unowned games in refresh** checkbox (off by default) controls whether friend refreshes may scan games you do not own: when off, the Full friend refresh scope is hidden everywhere and every friend refresh only covers games in your library.
+Its **Include unowned games in refresh** checkbox (off by default) controls whether friend refreshes may scan games you do not own: when off, the Full friend refresh scope is hidden everywhere and every friend refresh only covers games in your library; when on, Recent refreshes also pick up unowned games friends have played recently.
 
 ## Display
 

@@ -11,6 +11,11 @@ A checkbox appears for each platform that can supply a friend roster, currently 
 Check the platforms you want to pull from, then use Refresh Friends List to fetch the current roster from those platforms and update the table.
 This is a roster-only refresh: it pulls the list of friends and their names and avatars, not their games or achievements.
 
+The plugin also caches your own avatar for each platform that supports friends, currently Steam, RetroAchievements, and Exophase, stored beside the friend avatars and used by the compare view on the achievement grids to show your side of a comparison.
+Steam reads it from the profile page of the account resolved from the [Steam settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Steam), RetroAchievements derives it from the configured username without an extra request, and Exophase reads it from your own Exophase profile page.
+Refresh Friends List always re-fetches it, so it is what picks up a changed profile picture; an ordinary friend refresh only fetches it once, to fill in a missing avatar, and there is no separate schedule or expiry for it.
+If the fetch fails or the platform is not signed in, the friend refresh still completes normally and you are simply left without a cached avatar for that platform.
+
 Use Exophase for Steam friend ownership adds missing Steam games from a friend's merged Exophase profile when the plugin works out which Steam games that friend owns.
 It is only available when the Exophase provider is enabled.
 
@@ -19,6 +24,7 @@ It is only available when the Exophase provider is enabled.
 Include unowned games in refresh controls whether friend refreshes are allowed to scan games you do not own yourself, and it is off by default.
 While it is off, the Full friend-refresh scope is hidden everywhere in the plugin and every friend refresh only covers games in your own library; Full requests coming from the UI, a per-friend refresh, or a scheduled run are clamped down to the Shared scope.
 Turn it on to let Full refreshes reach into a friend's whole library and surface achievements for games you have never owned.
+With it on, the Recent scope also picks up unowned games a friend has played since the last refresh, so day-to-day Recent runs keep unowned achievements current without needing a Full pass.
 
 ## Add manual friend
 
@@ -80,7 +86,7 @@ Neither action asks for confirmation.
 ## Gotchas
 
 - Refresh Friends List only updates the roster; it does not scan games or achievements.
-- With Include unowned games in refresh off, the Full scope is hidden and friend refreshes stay limited to games you own.
+- With Include unowned games in refresh off, the Full scope is hidden and friend refreshes stay limited to games you own; with it on, Recent refreshes also cover unowned games friends have played recently.
 - Use Exophase for Steam friend ownership needs the Exophase provider enabled before it does anything.
 - Remove is limited to manually added friends; ignore auto-discovered friends you no longer want scanned.
 - The search box and the header select-all act only on the visible list; select-all ticks or clears just the rows matching the current search.
