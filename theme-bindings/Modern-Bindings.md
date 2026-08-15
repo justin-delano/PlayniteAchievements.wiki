@@ -480,6 +480,11 @@ These are the fields most themes use:
 | `CategoryType` | `string` | Canonical category type value(s), for example `Base`, `DLC`, or `Collectable`. Multiple values are pipe-delimited in the raw field. |
 | `Category` | `string` | Freeform category label. |
 | `CategoryArtPath` | `string` | Full path to the category's art image, or `null` when the category has no custom or provider art. |
+| `CleanCapturePath` | `string` | Full path to the achievement's saved clean unlock screenshot (`.png`), or `null` when none exists on disk. |
+| `NotificationCapturePath` | `string` | Full path to the unlock screenshot with the achievement's notification card composited in (`.png`), or `null` when none exists on disk. |
+| `FramedCapturePath` | `string` | Full path to the framed unlock screenshot, with the theme frame rendered over the clean capture (`.png`), or `null` when none exists on disk. |
+| `VideoCapturePath` | `string` | Full path to the unlock video clip (`.mp4`), or `null` when none exists on disk. |
+| `HasAnyCapture` | `bool` | `true` when any of the four capture paths is set. Intended for visibility triggers on capture-related UI. |
 | `Percent` | `double?` | Global unlock percent, normalized to `0-100`. |
 | `HasRarityPercent` | `bool` | `true` when a real rarity percentage exists. |
 | `Rarity` | `RarityTier` | Computed rarity tier. |
@@ -502,6 +507,12 @@ These are the fields most themes use:
 
 - `CategoryArtPath` replaces the former `CategoryIconPath` and `CategoryCoverPath` properties, which no longer exist; themes that bound either must rebind to `CategoryArtPath`.
 - When it is `null`, plugin surfaces fall back to the game cover or icon per the grid's fallback setting for categories without art.
+
+Capture path notes:
+
+- `CleanCapturePath`, `NotificationCapturePath`, `FramedCapturePath`, and `VideoCapturePath` are runtime-only and never persisted; they are resolved from the unlock-capture library and respect the user's capture filename suffix settings.
+- When repeated unlocks produced duplicate files, the original capture wins.
+- The selected-game theme surface refreshes these live when a new capture is saved; library-wide lists pick them up on their next rebuild.
 
 `CategoryType` notes:
 
