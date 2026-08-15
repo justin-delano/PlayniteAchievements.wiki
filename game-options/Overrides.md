@@ -9,6 +9,15 @@ The Overrides tab is where you fix cases that do not belong in a global setting.
 - **Always use separate locked icons for this game**: Forces this game to download and use separate locked icons when providers expose them. If you leave it off, the game follows the global Display setting.
 - **Provider Override**: Forces this game to use one supported achievement provider, or clears the override to use automatic matching.
 - **Provider value**: Stores the provider-specific ID or slug when the selected override needs one.
+- **Exophase Rarity Slug**: Pins the exact Exophase game page used for rarity enrichment when another provider services the game. Accepts a bare slug (for example, `guitar-hero-hits-xbox-360`) or a full exophase.com game URL, which is reduced to its slug before saving. See below.
+
+## Exophase rarity slug
+
+Some providers (Xbox, Xenia, EA, RPCS3, ShadPS4) can enrich their achievement data with rarity percentages from Exophase when that provider's "Use Exophase for rarity" setting is on. Exophase pages are normally found by name matching, which can pick the wrong page or find nothing for titles whose Exophase name differs from the library name.
+
+This section appears only when the game's servicing provider supports Exophase rarity enrichment and has it enabled in its settings. It is independent of the Provider Override above: the servicing provider keeps fetching the achievement data, and only the Exophase page used for rarity is forced. The value takes effect on the next refresh.
+
+If the provider's "Use Exophase for rarity" setting is later turned off, the stored slug is kept but has no effect (and the section hides) until the setting is enabled again.
 
 ## Provider override values
 
@@ -44,6 +53,7 @@ No value:
 - Summary exclusions persist.
 - Separate locked-icon overrides persist.
 - Provider overrides persist.
+- Exophase rarity slug overrides persist, and they are included in custom data export/import.
 
 ## How it interacts with settings
 
