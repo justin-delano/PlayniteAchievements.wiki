@@ -17,6 +17,8 @@ Some providers (Xbox, Xenia, EA, RPCS3, ShadPS4) can enrich their achievement da
 
 This section appears only when the game's servicing provider supports Exophase rarity enrichment and has it enabled in its settings. It is independent of the Provider Override above: the servicing provider keeps fetching the achievement data, and only the Exophase page used for rarity is forced. The value takes effect on the next refresh.
 
+While no override is set, the text box shows the name-derived slug the plugin would try for this game as placeholder text, which is a useful starting point to correct.
+
 If the provider's "Use Exophase for rarity" setting is later turned off, the stored slug is kept but has no effect (and the section hides) until the setting is enabled again.
 
 ## Provider override values
