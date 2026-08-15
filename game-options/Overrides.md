@@ -19,6 +19,8 @@ This section appears only when the game's servicing provider supports Exophase r
 
 While no override is set, the text box shows the name-derived slug the plugin would try for this game as placeholder text, which is a useful starting point to correct.
 
+RPCS3 multipack collections (one disc with several trophy sets) are handled automatically: each trophy set is looked up on Exophase by its own title, because Exophase has no pages for collections. For these games no placeholder is shown, and setting a slug here forces that single page for the whole collection instead of the per-set lookup, so leave it empty unless a specific set needs forcing.
+
 If the provider's "Use Exophase for rarity" setting is later turned off, the stored slug is kept but has no effect (and the section hides) until the setting is enabled again.
 
 ## Provider override values
