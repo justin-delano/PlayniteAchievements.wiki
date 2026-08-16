@@ -99,6 +99,13 @@
 - Clips recorded before the fix cannot be repaired — the chime was never written into them.
 - A clip still carries no chime when the notification itself was never sounded, which includes every clip captured with notifications disabled.
 
+## My clips have a buzzing or rumbling sound over the game audio
+
+- A DualSense (or DualShock 4) connected by USB plays its haptics as real audio through its own "Wireless Controller" playback device, and Windows records a game's audio across every device it plays to — so the haptic waveform ends up in the clip alongside the game's sound. The same limitation is why other capture tools pick it up.
+- Fixed. While such a controller is connected, the plugin records that device separately and removes it from the clip's audio at export. Nothing changes for anyone without one, and a controller connected over Bluetooth has no playback device at all, so it cannot cause this.
+- Removal is only applied when it can be verified, so a clip that could not be cleaned keeps its recorded audio unchanged rather than risking holes in the game's sound.
+- If the controller is also your listening device (headphones plugged into the pad), its audio is left alone — removing it would remove the sound you actually want.
+
 ## A clip in the capture gallery will not play
 
 - The capture viewer shows "This clip can't be played. Windows Media Player components may be missing."
