@@ -105,6 +105,7 @@
 - Fixed. While such a controller is connected, the plugin records that device separately and removes it from the clip's audio at export. Nothing changes for anyone without one, and a controller connected over Bluetooth has no playback device at all, so it cannot cause this.
 - Removal is only applied when it can be verified, so a clip that could not be cleaned keeps its recorded audio unchanged rather than risking holes in the game's sound.
 - If the controller is also your listening device (headphones plugged into the pad), its audio is left alone — removing it would remove the sound you actually want.
+- There is a second way the buzz gets in, and it is not removable: with "Include microphone" enabled, connecting a controller makes Windows switch the default recording device to the pad's own microphone, which sits beside the haptic motors and hears them. The plugin now prefers any other microphone that is present and only falls back to a controller's microphone when it is the only input on the machine. If that is your situation and the clips still buzz, either turn "Include microphone" off or plug in another microphone.
 
 ## A clip in the capture gallery will not play
 
