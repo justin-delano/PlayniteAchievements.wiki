@@ -21,6 +21,14 @@
 - Use the icon cache clear buttons from the same Maintenance page if the issue is icon-only.
 - For RetroAchievements matching problems, rebuild the file scan cache from [RetroAchievements settings](https://github.com/justin-delano/PlayniteAchievements/wiki/RetroAchievements).
 
+## My World of Warcraft achievements have no rarity percentages
+
+Data for Azeroth, the site that supplies WoW rarity, asks visitors to confirm they are human before serving anything, and that check lapses after about a week. When it is outstanding the plugin cannot read rarity, so WoW achievements sync with their percentages missing.
+
+Open [Battle.net settings](https://github.com/justin-delano/PlayniteAchievements/wiki/BattleNet) and use **Verify Site Check** to clear it, then sign in to Data for Azeroth in the same window so it stops being asked. Refresh afterwards; no restart is needed.
+
+Signing in to Data for Azeroth from your normal browser does not help the plugin, because the plugin uses Playnite's own browser session.
+
 ## The plugin's cached images take up a lot of disk space
 
 - Cached imagery is kept at whatever resolution the provider served, so a large library can run past a gigabyte. Achievement icons are normally by far the largest group.
