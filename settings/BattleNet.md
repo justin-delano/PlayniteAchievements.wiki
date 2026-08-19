@@ -9,7 +9,7 @@ The Battle.net tab enables Battle.net achievement tracking and stores the World 
 - **Region / Realm / Character**: Identifies which World of Warcraft character to track.
 - **Combine achievements from every character on the account**: Merges achievements across all characters on the account instead of just the one above.
 - **Use Data for Azeroth for WoW Rarity**: Fills global achievement rarity percentages from the Data for Azeroth website while keeping the achievement data read from Blizzard's API. On by default.
-- **Data for Azeroth status**: Shows whether the site is currently serving rarity data, with its own **Verify Site Check**, **Check**, and **Sign out** buttons. See below.
+- **Data for Azeroth sign-in**: A second auth card with its own **Sign in**, **Check**, and **Sign out** buttons. Data for Azeroth is a separate site with its own account, signed in to with Battle.net, and WoW rarity percentages are only readable while you are signed in. See below.
 - **Client ID / Client Secret / Redirect URI**: The Blizzard API client credentials the official achievement API requires.
 - **Sign in / Check / Sign out**: Signs in to Blizzard, re-checks the current sign-in status, or clears the stored session.
 
@@ -25,17 +25,18 @@ Reading WoW achievements uses Blizzard's official API, which needs a free API cl
 6. Click Sign in and approve access when your browser opens.
 7. Confirm both status cards are green, then refresh the affected games.
 
-## Clearing the Data for Azeroth site check
+## Signing in to Data for Azeroth
 
-Data for Azeroth asks visitors to confirm they are human before it serves anything, so the plugin cannot fetch WoW rarity percentages until you clear that check yourself.
+Global WoW rarity percentages come from [Data for Azeroth](https://dataforazeroth.com/), a community site with its own account. It asks visitors to confirm they are human before serving anything and stops asking once you are signed in, so the plugin needs a signed-in session to read rarity.
 
-1. Open the Battle.net tab. The Data for Azeroth status shows whether the site is currently serving data.
-2. If it is not, click **Verify Site Check**. The site opens in a window.
-3. Tick the checkbox the site shows. The window closes on its own once the site starts serving data again.
-4. While you are there, sign in to Data for Azeroth. The site says a signed-in visitor stops being asked, so this keeps the check from coming back.
-5. Refresh the affected games. No restart is needed.
+1. Open the Battle.net tab and find the Data for Azeroth card.
+2. Click **Sign in**. The site opens in a window.
+3. Sign in with Battle.net. The window closes on its own once the site has signed you in.
+4. Refresh the affected games. No restart is needed.
 
-The check lapses after roughly a week if you are not signed in to the site. When it does, WoW achievements keep syncing normally: only the rarity percentages pause, and rarity values already stored are kept rather than being overwritten. Use **Check** to re-test at any time, or **Sign out** to discard the stored check. Signing out here only forgets the check; it does not sign you out of Data for Azeroth.
+The card then shows the account you signed in as. The site's session lasts about a week, and **Check** re-tests it at any time; **Sign out** discards it.
+
+While you are not signed in, WoW achievements keep syncing normally — only the rarity percentages pause, and percentages already stored are kept rather than being overwritten. Signing in from your normal browser does not help the plugin, which uses Playnite's own browser session.
 
 ## Related docs
 

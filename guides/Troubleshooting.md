@@ -23,11 +23,11 @@
 
 ## My World of Warcraft achievements have no rarity percentages
 
-Data for Azeroth, the site that supplies WoW rarity, asks visitors to confirm they are human before serving anything, and that check lapses after about a week. When it is outstanding the plugin cannot read rarity, so WoW achievements sync with their percentages missing.
+Rarity comes from [Data for Azeroth](https://dataforazeroth.com/), a separate community site that only serves data to signed-in visitors, and its session lasts about a week.
 
-Open [Battle.net settings](https://github.com/justin-delano/PlayniteAchievements/wiki/BattleNet) and use **Verify Site Check** to clear it, then sign in to Data for Azeroth in the same window so it stops being asked. Refresh afterwards; no restart is needed.
+Open [Battle.net settings](https://github.com/justin-delano/PlayniteAchievements/wiki/BattleNet), sign in on the Data for Azeroth card, then refresh. No restart is needed.
 
-Signing in to Data for Azeroth from your normal browser does not help the plugin, because the plugin uses Playnite's own browser session.
+Achievements themselves are unaffected while this is outstanding, and rarity values already stored are kept rather than blanked. Signing in from your normal browser does not help the plugin, which uses Playnite's own browser session.
 
 ## The plugin's cached images take up a lot of disk space
 
