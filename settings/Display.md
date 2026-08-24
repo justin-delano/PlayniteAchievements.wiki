@@ -67,6 +67,13 @@ An **Advanced** expander holds the icon-cache and hidden-achievement options:
 - **Show (Hidden Achievement) Suffix**: Appends a hidden marker to the title when the title itself stays hidden.
 - **Reset Display Settings**: Restores every Display setting to its default.
 
+Below the reveal checkboxes, **Fallback Icons** replaces the built-in placeholder with your own images, one for each of the two masked states shown in the preview above.
+Drag an image file or an image link from your browser onto the **Locked** or **Hidden** row, or use **Browse** to pick a file.
+The image is copied or downloaded into the plugin's own storage, so the original can be moved or deleted afterwards, and **Clear** restores the built-in icon.
+Setting a **Locked** image also replaces the grayscaled unlocked icon that locked achievements otherwise fall back to, so a locked achievement then shows either a provider-supplied locked icon or your image.
+An achievement that is both hidden and locked uses the **Hidden** image.
+These images are stored outside the icon cache, so clearing the icon cache leaves them in place, and **Reset Display Settings** clears both.
+
 ## Appearance page
 
 - **Appearance presets**: Apply a preset badge color scheme or reset everything back to defaults.
