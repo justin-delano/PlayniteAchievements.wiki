@@ -19,6 +19,8 @@ The Achievement Order tab replaces provider order with your own custom per-game 
 - The order defined here affects views that preserve provider/custom order.
 - A custom order also sets the default category order everywhere: categories appear in the order they first appear in this list, unless categories were manually reordered in the [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories) tab.
 - Display settings can still apply a default sort. Choose a `None` or default/source-order sort where you want this custom order to show directly.
+- Sorting by unlock time also uses this order to break ties: achievements sharing the same unlock time, and the entire locked section (which has no unlock times), display in custom order when one exists, otherwise provider order.
+- Unlock notifications follow the same order: when several achievements unlock at the same moment, their notifications appear in custom/provider order.
 
 ## Related docs
 
