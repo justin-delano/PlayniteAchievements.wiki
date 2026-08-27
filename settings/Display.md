@@ -119,6 +119,8 @@ The pair view's achievement grid control bar ends with **Unlocked**, **Locked**,
 Ahead of those toggles sits the same **Compare** dropdown, listing the other friends with cached data for the selected game (the selected friend is excluded).
 Picking one adds their avatar and unlock date (or a dimmed Locked label) as a second row in each achievement's Unlocked cell, comparing the selected friend against them; clicking the currently selected friend again clears the comparison, and the selection is session-only and resets when the friend or game selection changes.
 Because the rows belong to the selected friend rather than to you, the cell's top row carries the selected friend's avatar, and the tooltip names both friends with their unlock times.
+The dropdown also offers you as its first entry, labeled with your platform username for the game's provider (or **Me** when no username is stored for that provider), whenever the selected friend's game is matched to a game in your Playnite library and you have cached achievement progress for it.
+Picking yourself overlays your own unlock date (or a dimmed Locked label) onto the friend's rows, rendered exactly like a friend comparison.
 
 Friends marked as favorites on the [Friends settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Friends) page are starred across the friends surfaces: the Friend Summaries grid shows a star column whose gutter collapses entirely when no listed friend is favorited, the achievement grid's Friend column stars favorited friends, and the Compare dropdown renders a star gutter with favorited friends ordered first.
 
@@ -144,6 +146,7 @@ When a friend is selected, the achievements grid offers a **Categories** toggle 
 The control bar also carries a **Compare** dropdown, just ahead of the Unlocked/Locked/Hidden toggles, listing the other friends with cached data for the game (the selected friend is excluded).
 Picking one adds their avatar and unlock date (or a dimmed Locked label) as a second row in each achievement's Unlocked cell, and the cell's top row carries the selected friend's avatar since the rows belong to them; the tooltip names both friends with their unlock times.
 Clicking the currently selected friend again clears the comparison, and the selection is session-only and resets when the friend selection changes.
+Like the Friends Overview pair view, the dropdown also offers you as its first entry when the friend's game is matched to a game in your Playnite library and you have cached achievement progress for it, labeled with your platform username for the game's provider (or **Me** when no username is stored); picking yourself overlays your unlock date (or a dimmed Locked label) exactly like a friend comparison.
 The friends list pane is titled with the game's name, and the achievements header shows the selected friend's name followed by a ✕ button that clears the friend selection.
 
 ## View Achievements Window page
