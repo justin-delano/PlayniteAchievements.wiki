@@ -33,7 +33,7 @@ ID or slug:
 - **RetroAchievements**: RetroAchievements Game ID.
 - **Epic**: Epic Game ID.
 - **GOG**: GOG Product ID.
-- **PSN**: PSN NP Communication ID (for example, NPWR12345_00).
+- **PSN**: PSN NP Communication ID (for example, NPWR12345_00). A collection that bundles several games has one ID per included game; join them with `+` (for example, NPWR12345_00+NPWR67890_00) to pull them all into the one Playnite entry. Collections are detected automatically, so an override is only needed when that lookup does not find them.
 - **Xbox**: Xbox Title ID (8-character hex or decimal).
 - **EA**: EA Offer ID.
 - **Game Jolt**: Game Jolt Game ID (numeric). A per-game override wins over the game id supplied by the Game Jolt Library plugin.
