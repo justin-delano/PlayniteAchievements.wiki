@@ -106,12 +106,12 @@ A few notes on the data bindings: `TrophyType` is the canonical trophy tier for 
 
 ## Completion notifications and styling
 
-When a game reaches completion (every achievement unlocked, or the capstone unlocked), the plugin fires a standalone "Congratulations! Game Complete!" notification in its own wave after the unlock toasts. The order within a poll tick is always: your unlock toasts, your completion toast, friends' unlock toasts, friends' completion toasts (several completions of the same kind can stack in one wave).
+When a game reaches 100% completion (every achievement unlocked), the plugin fires a standalone "Congratulations! Game Complete!" notification in its own wave after the unlock toasts. A capstone unlock alone does not fire it, for your own unlocks and friend unlocks alike; the capstone's enhanced unlock notification (shown in its own wave) and the game's library-wide completed state are unaffected. The order within a poll tick is always: your unlock toasts, your completion toast, friends' unlock toasts, friends' completion toasts (several completions of the same kind can stack in one wave).
 
 The view model carries no completion logic of its own. Three flags describe the moment:
 
 - `IsCapstone` — this unlock is the designated capstone achievement.
-- `IsCompletionAchievement` — this real unlock made the game complete (all achievements unlocked, or the capstone unlocked). Computed for your own unlocks and friend unlocks alike; trigger on it to restyle the unlock that finished the game.
+- `IsCompletionAchievement` — this real unlock brought the game to 100% (every achievement unlocked). Computed for your own unlocks and friend unlocks alike; trigger on it to restyle the unlock that finished the game. A capstone unlock below 100% does not carry it; trigger on `IsCapstone` for capstone styling.
 - `IsGameCompleted` — this is the standalone completion notification itself. Real unlocks always report false here.
 
 Everything else about how a completion notification looks — the completed-game badge replacing the icon, the "Congratulations!" header, the "Game Complete!" title, the completed accent and glow, the forced game name — is plain trigger logic inside the plugin's bundled templates in `Resources/DefaultTemplates/AchievementToast.xaml` and `Resources/DefaultTemplates/ScreenshotFrame.xaml` (and the shared line templates they merge from `NotificationResources.xaml`). Nothing is hidden in code: copy the bundled template into your override and every completion decision is visible and editable as a `DataTrigger` on `IsGameCompleted`.
