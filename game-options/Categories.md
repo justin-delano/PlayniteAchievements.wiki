@@ -40,6 +40,7 @@ The tab's achievement list live-sorts: category edits update the affected cells 
 
 Clicking a row's **Merge** button opens a small popup showing the source category as read-only text and a dropdown for picking a target category from every other category in the game.
 Confirming with **Merge** moves every achievement in the source category into the target category, re-labeling those achievements so the source category no longer exists.
+The dropdown draws the game's categories as a tree, with the source category shown in its place but not pickable as its own target.
 The popup remembers its window position between uses.
 
 Merging replaces the moved achievements' group-based type tag with the target category's group-based type.
@@ -58,6 +59,11 @@ Achievements without a category form the localized Default group at the position
 Drag-reordering categories in this tab overrides that default order on every surface.
 Category groups do not reorder when you re-sort the achievement grid columns.
 In category-grouped views, the category list's name column is headed **Category**, and clicking its column headers cycles ascending, descending, and back to the default category order.
+
+Category dropdowns show that same order as a tree.
+Every dropdown that lists categories shows one row per category with its own name only, placed under its parent by connector lines, and its full path on hover: the category filter in the achievement grid's control bar and on this tab, the Filters tab's category filter, the bulk-edit category picker, the **Set Label...** dialog, and the Merge target picker.
+A parent category that holds no achievements of its own is drawn so its children have something to sit under, but it cannot be checked or picked.
+For a game whose categories are not nested, the dropdowns look exactly as they always have, with no indent.
 
 ## Category art
 
