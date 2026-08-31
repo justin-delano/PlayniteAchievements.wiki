@@ -40,7 +40,10 @@ The **Manage Categories** sub-tab holds the category list: each row has a rename
 Two buttons sit in the sub-tab's header:
 
 - **Add**: Instantly creates an empty category named "New Category" (suffixed for uniqueness when that name is taken), scrolls the list to it, and focuses its rename box.
-- **Reset**: Opens a dropdown with three selective actions — **Order**, **Name**, and **Category Art** — each clearing only that aspect of your category customizations, and each enabled only when that aspect actually has custom data.
+- **Reset**: Opens a dropdown with three selective actions — **Order**, **Name**, and **Category Art** — each clearing only that aspect of your category customizations.
+**Order** restores the provider structure and clears the custom display order in one step: every category returns to the parent its provider gave it, keeping any rename (**Name** still owns names).
+User-created categories have no provider parent of their own and stay where you put them.
+**Order** is enabled when either a custom order or custom nesting exists; **Name** and **Category Art** are each enabled only when that aspect actually has custom data.
 
 Empty categories persist across window reopens and Playnite restarts because they live in the game's category order.
 That also means the **Reset** dropdown's **Order** action removes them, since an empty category exists only in that order list; an empty category that carries category art or the game-summary selection survives the reset.
@@ -52,8 +55,11 @@ Merging another category into Default remains available as a way to un-categoriz
 ## Subcategories and drag-and-drop
 
 Categories can be subcategories of other categories, up to 8 levels deep.
-Where you drop a dragged row decides what happens: dropping onto the middle of another row makes the dragged category a subcategory of that row, previewed as an outline around the target row, while dropping on the top or bottom quarter of a row keeps the usual insert-line reorder.
-Rows that cannot take the dragged categories as subcategories fall back to the plain reorder.
+Where you drop a dragged row decides what happens: dropping onto the middle of another row makes the dragged category a subcategory of that row, previewed as an outline around the target row, while dropping on the top or bottom quarter of a row is an insert-line drop into the gap between rows.
+An insert-line drop adopts the gap's level, not just its position: dropping between two nested siblings makes the dragged category their sibling right there, dropping in the gap directly under a parent row makes it that parent's first child, and dropping past the last row makes it top level at the end.
+The insert line indents to show the level the drop will land at.
+When the gap's level cannot be adopted — because it would create a cycle, exceed the 8-level depth limit, or collide with a same-named sibling — the drop falls back to a plain reorder at the dragged item's current level.
+Rows that cannot take the dragged categories as subcategories on a middle-of-row drop likewise fall back to the plain reorder.
 Both work with a multi-row selection.
 Dragging a parent visibly carries its whole subtree, a drop can never split a subtree, and the list snaps to tree order as soon as you drop.
 Each row also has two arrow buttons: one makes the category a subcategory of the category above it, and one moves it out one level.
