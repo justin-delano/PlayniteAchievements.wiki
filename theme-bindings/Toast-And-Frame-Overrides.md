@@ -70,8 +70,14 @@ The toast card's own geometry and chrome are bindable too: `ToastCardWidth` and 
 When `AnimateRarityGlows` is true the bundled templates pulse their glows through the `helpers:RarityGlowPulse` attached behavior — a template opts into the pulse by setting `helpers:RarityGlowPulse.IsActive` on the glowing element (with `helpers:RarityGlowPulse.Target="Effect"` when the pulse should fade the effect rather than the element's opacity); without the behavior the glow simply renders static.
 The bundled templates also honor the Appearance page's per-user customization through these bindings, which a theme template can adopt: `ToastLines` / `FrameLines` (the user's ordered, per-line-sized text lines as `ToastLineDescriptor` items), `ToastFontFamily` / `FrameFontFamily` (the chosen font, or the theme body family when unset), `ToastBadgeSource` / `FrameBadgeImage` (that surface's user badge image or the drawn badge — badge images are stored per surface), and, for the toast only, `ToastBackgroundRenderSource` with `HasToastBackground` for a user background image (frames never get one). `ToastBackgroundImagePath` remains available for older templates, but `ToastBackgroundRenderSource` is preferred because the Appearance preview can supply its already-running GIF bitmap instead of restarting the animation whenever the preview layout rebuilds.
 Header texts are per surface too, but the view model's `HeaderText`, `CompletionHeaderText`, and `FriendCompletionHeaderText` always resolve the notification (toast) surface's texts — including when bound as `Parent.HeaderText` from a line descriptor, and even inside a frame template.
-The bundled templates instead render header text through the header line descriptor in `ToastLines` / `FrameLines`, whose `HeaderText`, `CompletionHeaderText`, and `FriendCompletionHeaderText` are resolved for that line's surface; a template that should honor the frame's own header edits must bind those descriptor properties rather than the view model's.
-A template that renders the lines itself (the bundled templates use an `ItemsControl` over `ToastLines` / `FrameLines` with the shared implicit line templates) binds these `ToastLineDescriptor` members — every descriptor exposes `Parent` (the view model), `FontSize`, `FontFamily`, `LeftIndent` / `VerticalPadding` / `LeftIndentMargin` (the line's container margin), and `LineVisibility` (bind it on the item container so an empty line collapses without a gap):
+The bundled templates instead render header text through the header line descriptor (`HeaderLine.HeaderText` on the toast, `FrameHeaderLine.HeaderText` on the frame), whose `HeaderText`, `CompletionHeaderText`, and `FriendCompletionHeaderText` are resolved for that line's surface; a template that should honor the frame's own header edits must bind those descriptor properties rather than the view model's.
+
+The text lines are exposed two ways, and both carry the same descriptor objects:
+
+- Named lines, one property per line: `HeaderLine`, `TitleLine`, `DescriptionLine`, `GameCategoryLine`, `ProgressLine` for the toast, and `FrameHeaderLine`, `FrameTitleLine`, `FrameDescriptionLine`, `FrameGameCategoryLine` for the frame (the frame has no progress line). Each has a `RowIndex`, its position in the user's line order. The bundled templates use these: a `Grid` with one `Auto` row per line and one explicit block per line whose `Grid.Row="{Binding TitleLine.RowIndex}"`, so reordering is data while every line's markup and bindings are visible in the template. Export the default template to see the complete layout.
+- `ToastLines` / `FrameLines`, the same descriptors as an ordered list, for a template that prefers an `ItemsControl`; `NotificationResources.xaml` still ships implicit `DataTemplate`s keyed by descriptor type for that pattern.
+
+Whichever way a template gets a descriptor, it binds these `ToastLineDescriptor` members — every descriptor exposes `Parent` (the view model), `RowIndex`, `FontSize`, `FontFamily`, `LeftIndent` / `VerticalPadding` / `LeftIndentMargin` (the line's container margin), and `LineVisibility` (bind it on the line's block or item container so an empty line collapses without a gap):
 
 - Header line: `ShowHeader`, `ShowUnlockTime`, `ShowDateSeparator`, `ShowFriendAvatar`, plus the surface-resolved header texts above.
 - Title line: `ShowName`, `TitleBrush`, `CompletedTitleBrush`, `ShowInlineBadge`, `InlineBadgeSource`, `InlineBadgeSize`.
@@ -156,7 +162,7 @@ The kind is a flag on the same view model, like completion, so one template cove
 - `ToastLines` carries a `ToastProgressLine` descriptor (bindings listed above) that is visible only for this kind; `FrameLines` never has one because progress notifications are never screenshotted.
 
 A theme template that binds none of this still renders a progress notification sensibly: the header changes, the badge and percent gates go false, and no bar appears.
-To draw the bar, either render `ToastLines` with the shared line templates (the bundled toast does; `NotificationResources.xaml` includes the progress line template) or bind the values directly:
+To draw the bar, copy the progress block from the exported default template (it binds `ProgressLine.RowIndex`, `ProgressLine.BarHeight`, `ProgressLine.TrackBrush`, `AccentBrush`, `ProgressFraction`, and `ProgressText`), or compose the raw values yourself:
 
 ```xml
 <Border Height="6" CornerRadius="3" Background="#33FFFFFF" ClipToBounds="True"
@@ -167,8 +173,15 @@ To draw the bar, either render `ToastLines` with the shared line templates (the 
         </Border.RenderTransform>
     </Border>
 </Border>
-<TextBlock Text="{Binding ProgressText}"
-           Visibility="{Binding IsProgressUpdate, Converter={StaticResource BooleanToVisibilityConverter}}"/>
+<!-- "4 of 10", straight from the numbers. -->
+<TextBlock Visibility="{Binding IsProgressUpdate, Converter={StaticResource BooleanToVisibilityConverter}}">
+    <TextBlock.Text>
+        <MultiBinding StringFormat="{}{0} of {1}">
+            <Binding Path="ProgressNum"/>
+            <Binding Path="ProgressDenom"/>
+        </MultiBinding>
+    </TextBlock.Text>
+</TextBlock>
 ```
 
 Progress notifications can be turned off on the Notifications General page (**Show achievement progress notifications**) and per platform in the per-platform grid.
