@@ -138,7 +138,7 @@ Edits persist automatically on a short (about half a second) debounce and are fl
 
 ### Visual behavior notes
 
-- The timer bar is a pure bottom overlay that never enlarges the card: it spans the full card width, ignoring the side paddings, and draws over the bottom of the content if **Height** is set too small.
+- The timer bar is a two-pixel hairline flush with the card's bottom edge. It is a pure overlay that never enlarges the card: it spans the card width regardless of the side paddings (inset only enough to stay inside the rounded corners), and it draws over the bottom of the content if **Height** is set too small.
 - The left rarity accent is a full-height spine on the card's very left edge.
 - Rarity glows pulse only while **Animate Rarity Glows** on the Display settings page is on.
 - Enabling the border glow (**Rarity glow** set to **Notification** or **Both**) reserves a margin around the card for the glow to draw in, so the card body insets slightly; Common-rarity unlocks get no border glow.
