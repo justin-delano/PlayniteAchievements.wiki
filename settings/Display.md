@@ -17,6 +17,7 @@ Depending on the surface, the block offers:
 - **Color Names by Rarity**: Tints achievement names with their rarity color.
 - **Game metadata**: Shows the Platform, Playtime, and Region line under game names in Game Summaries grids.
 - **Show Name Above Progress Bar**: Renders the game name (or the category name in Category Summaries grids) inside the Progress column cell, above the progress bar. The name follows the Progress column's configured cell text alignment. Off by default.
+- **Show Rarity Badges Below Progress Bar**: Shows the footer row under the progress bar in Game Summaries and Category Summaries grids: the rarity/trophy count badges and the completion checkmark badge. Turning it off leaves just the bar (and the name row when **Show Name Above Progress Bar** is on). On by default.
 - **Show Completion Glow**: Adds a two-tone glow behind the game or category art for 100% completed entries in Game Summaries and Category Summaries grids. The glow colors come from the completed badge **Gradient start** and **Gradient end** pickers on the Appearance page (purple to blue by default). On by default.
 - **Show Column Headers**: Toggles the grid's column headers.
 - **Show Control Bar**: Toggles the grid's control bar.
