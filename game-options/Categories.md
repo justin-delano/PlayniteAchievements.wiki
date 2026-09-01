@@ -114,6 +114,15 @@ Sorting the category list by a column always sorts on the displayed values.
 The per-game category view, the friends' achievements category view, and the Modern theme achievement data grid's category mode all behave this way.
 The theme-facing published category summaries (the [Dynamic Lists](https://github.com/justin-delano/PlayniteAchievements/wiki/Dynamic-Lists) binding surface themes consume) always count own achievements only, regardless of this setting.
 
+## Collapsing subtrees in category mode
+
+Every category row that opens a subtree carries a small circled minus on its connector line, at the point where the tree drops toward its children.
+Clicking it hides the whole subtree — including the own-progress row of a mixed category — and the glyph becomes a circled plus that brings the subtree back; clicking anywhere else on the row still opens the category's achievements as before.
+A collapsed row keeps reporting whatever the **Category progress** setting has it count; the plus glyph is the only cue that rows are hidden beneath it.
+While the category list is showing, **Expand All** and **Collapse All** buttons appear beside the list's search box; they disappear when the list has nothing nested to collapse.
+Typing in the category search shows every matching row regardless of collapsed state, and sorting by a column flattens the tree, so both temporarily hide the collapse toggles; clearing the search or the sort restores the collapsed view exactly as it was.
+Collapsed state also survives drilling into a category and coming back, but resets when the view is closed.
+
 ## Category art
 
 Each category has a single **Category Art** slot in the category list, with a preview, a URL or file path box, a browse button, drag-and-drop support, and a clear button.
