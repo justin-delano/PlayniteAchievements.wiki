@@ -15,6 +15,13 @@ The GOG tab turns GOG scanning on or off and manages the stored GOG sign-in sess
 2. Click **Sign in** and finish the browser flow.
 3. Verify the auth card, then include GOG in your next refresh.
 
+## In-game detection
+
+While a GOG game runs, unlocks are read from GOG Galaxy's own local database rather than the web, so they are noticed within a second and without a network round trip.
+This requires GOG Galaxy at its standard install location and the game running through Galaxy, since Galaxy is what records the unlock locally.
+A remote read runs alongside it on the **Poll Interval** you set, covering the cases the database cannot: Galaxy not installed, or a game launched without it.
+The plugin log's `[GogAch] In-game tracking for '<game>'` line at game start says which path is in use.
+
 ## Related docs
 
 - [Custom Refresh guide](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom-Refresh)

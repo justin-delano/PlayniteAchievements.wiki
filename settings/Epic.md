@@ -17,6 +17,12 @@ The Epic tab manages Epic sign-in and offers both the normal embedded sign-in fl
 3. If the embedded browser flow fails, use **Alternative Sign-In** and paste the returned code.
 4. Verify the status card, then run a refresh.
 
+## In-game detection
+
+Epic keeps no unlock data on disk, so while an Epic game runs the plugin polls Epic's player-achievement endpoint roughly every five seconds — a single small request per poll — and raises unlock notifications from that feed.
+The normal refresh on the **Poll Interval** you set still runs alongside it as the backstop.
+Both require a valid Epic session.
+
 ## Related docs
 
 - [Custom Refresh guide](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom-Refresh)
