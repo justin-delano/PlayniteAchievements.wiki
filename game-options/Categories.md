@@ -104,23 +104,22 @@ For a game whose categories are not nested, the dropdowns look exactly as they a
 
 ## Category rows in category mode
 
-The **Category progress** setting on the [Display settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Display) General page governs what a category row counts while an achievement grid is in category mode.
-With **Own achievements only** (the default), each category row counts only the achievements directly in it, so a category that holds only subcategories shows no numbers, and drilling into a category opens only its direct achievements.
-With **Combined with subcategories**, each category row counts its whole subtree: the progress bar, percent, unlocked/total counts, points, and rarity badges include every achievement nested under the category, the completed badge appears when that whole subtree is unlocked, a parent that holds no achievements of its own shows its children's combined progress instead of blank cells, and drilling into a category opens every achievement in its subtree.
-With **Combined, with own-progress rows**, category rows count their subtrees the same way, and a category that holds both its own achievements and subcategories additionally gets a row of its own directly beneath it — unlabeled and without art, since it sits directly under its labeled category row, indented one level and attached to the tree by a dashed connector arm with no bead, where real category rows end in a bead — reporting only the achievements sitting directly on that category, with its own progress, rarity badges, and completed badge.
-Clicking that self row opens only the category's direct achievements.
-In every mode, the summary header above the drilled list restates the row you clicked, so the header always matches the list; for the self row it shows the category's art and name.
+What a category row counts while an achievement grid is in category mode follows its collapsed state.
+An expanded category row counts only the achievements directly in it, so the visible rows never count an achievement twice and a category that holds only subcategories shows no numbers of its own.
+A collapsed category row absorbs its hidden subtree: the progress bar, percent, unlocked/total counts, points, rarity badges, and trophy counts include every achievement nested under the category, and the completed badge appears when that whole subtree is unlocked.
+Drilling into a category opens exactly what its numbers described: a collapsed row opens every achievement in its subtree, an expanded row opens only its direct achievements, and an expanded category that holds no achievements of its own opens its subtree rather than an empty list.
+The summary header above the drilled list restates the row you clicked, so the header always matches the list.
 Sorting the category list by a column always sorts on the displayed values.
 The per-game category view, the friends' achievements category view, and the Modern theme achievement data grid's category mode all behave this way.
-The theme-facing published category summaries (the [Dynamic Lists](https://github.com/justin-delano/PlayniteAchievements/wiki/Dynamic-Lists) binding surface themes consume) always count own achievements only, regardless of this setting.
+The theme-facing published category summaries (the [Dynamic Lists](https://github.com/justin-delano/PlayniteAchievements/wiki/Dynamic-Lists) binding surface themes consume) always count own achievements only.
 
 ## Collapsing subtrees in category mode
 
 Every category row that opens a subtree carries a small circled minus on its connector line, at the point where the tree drops toward its children.
-Clicking it hides the whole subtree — including the own-progress row of a mixed category — and the glyph becomes a circled plus that brings the subtree back; clicking anywhere else on the row still opens the category's achievements as before.
-A collapsed row keeps reporting whatever the **Category progress** setting has it count; the plus glyph is the only cue that rows are hidden beneath it.
+Clicking it hides the whole subtree and the glyph becomes a circled plus that brings the subtree back; clicking anywhere else on the row still opens the category's achievements as before.
+While a subtree is hidden, its category row reports the combined progress of everything beneath it (see above); expanding it returns the row to its own achievements as the children reappear with theirs.
 While the category list is showing, **Expand All** and **Collapse All** buttons appear beside the list's search box; they disappear when the list has nothing nested to collapse.
-Typing in the category search shows every matching row regardless of collapsed state, and sorting by a column flattens the tree, so both temporarily hide the collapse toggles; clearing the search or the sort restores the collapsed view exactly as it was.
+Typing in the category search shows every matching row regardless of collapsed state, and sorting by a column flattens the tree, so both temporarily hide the collapse toggles and return every row to its own counts; clearing the search or the sort restores the collapsed view exactly as it was.
 Collapsed state also survives drilling into a category and coming back, but resets when the view is closed.
 
 ## Category art
