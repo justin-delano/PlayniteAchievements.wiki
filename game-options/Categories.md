@@ -102,6 +102,15 @@ Every dropdown that lists categories shows one row per category with its own nam
 In the filter dropdowns, a parent category that holds no achievements of its own is drawn so its children have something to sit under, but it cannot be checked; the bulk-edit picker and the **Set Label...** dialog instead offer every category the Manage Categories sub-tab shows, including empty ones.
 For a game whose categories are not nested, the dropdowns look exactly as they always have, with no indent.
 
+## Category rows in category mode
+
+When an achievement grid is in category mode, each category row counts its whole subtree: the progress bar, percent, unlocked/total counts, points, and rarity badges include every achievement nested under the category, and the completed badge appears when that whole subtree is unlocked.
+A parent category that holds no achievements of its own therefore shows its children's combined progress instead of blank cells.
+A category that holds both its own achievements and subcategories shows the subtree rollup on its row, and additionally gets a row of its own directly beneath it — same name as the category, no cover art, indented one level with the normal tree connectors — reporting only the achievements sitting directly on that category, with its own progress, rarity badges, and completed badge.
+Clicking a category row opens every achievement in its subtree, while clicking that extra self row opens only the category's direct achievements; the summary header above the drilled list restates the row you clicked, so the header always matches the list.
+Sorting the category list by a column sorts on these displayed rolled-up values.
+Both the per-game category view and the friends' achievements category view behave this way.
+
 ## Category art
 
 Each category has a single **Category Art** slot in the category list, with a preview, a URL or file path box, a browse button, drag-and-drop support, and a clear button.
