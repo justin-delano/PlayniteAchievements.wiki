@@ -56,6 +56,7 @@ The toast renders in a plugin-owned window that inherits `Application.Current.Re
 
 Supported bindings include `HeaderText`, `TitleText`, `Description`, `GameName`, `GameIconPath`, `GameCoverPath`, `Category`, `IconPath`, `FriendAvatar`, `FriendDisplayName`, `HasFriendAvatar`, `ShowFriendAvatar`, `BadgeImage`, `PercentText`, `TitleBrush`, `AccentBrush`, `Rarity`, `TrophyType`, `HasTrophy`, `IsHardcore`, `UnlockedCount`, `TotalCount`, `Points`, `ScaledPoints`, `IsCapstone`, `IsCompletionAchievement`, `IsGameCompleted`, `CompletedBrush`, `CompletedGlowEffect`, `FrameCompletedGlowEffect`, `CompletedBadgeImage`, `RarityBrush`, `ProviderKey`, `ProviderName`, `ProviderColorHex`, and the `Show*`/`FrameShow*` visibility flags.
 `IsPreview` is true only for the settings page's mockup previews (the bundled toast uses it for a preview-only outline around the icon), and `IsTestFire` is true for a manually fired test notification, so a template can render preview- or test-only affordances.
+`IsProgressUpdate` is true for an incremental-progress notification (a still-locked achievement whose provider-reported progress advanced, such as 3/10 to 4/10); see [Progress notifications](#progress-notifications) below for its bindings and what the view model hides for that kind.
 Unlock timestamps (local time, current-culture formatting) are exposed as `UnlockDateText` (date), `UnlockTimeText` (time, empty for date-only providers), `UnlockDateTimeText` (combined), and `HasUnlockTime`; toast templates that render the datetime should gate it on `ShowUnlockTime` (the *Unlock Time* appearance toggle), and the frame additionally exposes `FrameShowHeaderDateSeparator` for its header row.
 
 The provider icon (right side of the bundled toast and frame) is exposed as `ProviderIconKey` (a geometry key rendered through `ProviderIconConverter` with `ProviderColorHex`), gated on `ShowProviderIcon` / `FrameShowProviderIcon`.
@@ -76,6 +77,7 @@ A template that renders the lines itself (the bundled templates use an `ItemsCon
 - Title line: `ShowName`, `TitleBrush`, `CompletedTitleBrush`, `ShowInlineBadge`, `InlineBadgeSource`, `InlineBadgeSize`.
 - Description line: `ShowDescription`, `MaxLines`, `LineBoxHeight` (one rendered line's height, read from the font's own designed line spacing), `MaxTextHeight` (the clamp height for the wrapped-line budget).
 - Game/category line: `ShowGameName`, `ShowCategory`, `ShowSeparator`, `GameCategoryText` (the composed "game • category" string), `HasGameCategoryContent`.
+- Progress line (toast only, visible only on progress notifications): `ShowProgress`, `ProgressText` ("4/10"), `ProgressFraction` and `PreviousProgressFraction` (0..1), `BarBrush` (the achievement's rarity color), `TrackBrush` (a translucent copy of the theme text brush), `BarHeight` and `BarCornerRadius` (half an em, at least 4 DIPs). The bundled template draws the fill as a full-width `Border` scaled by `ProgressFraction` inside a clipped track, the same mechanism as the countdown bar, so no converter is needed.
 
 Every descriptor also exposes the whole-line emphasis the Appearance page's B/I/U/S toggles set — `FontWeight`, `FontStyle`, and `TextDecorations` — which a template binds on its `TextBlock` alongside `FontSize` and `FontFamily`.
 `IsBottomLine` marks the bottom-most line that actually renders, and `DescenderSlack` is the room (DIPs) reserved below it so descenders (p, q, g, y) are not clipped by the line host's bounds; `LeftIndentMargin` already carries that slack, so a template that binds the container margin gets this for free.
@@ -136,6 +138,40 @@ The pattern, exactly as the bundled template uses it — base values in `Style` 
 ```
 
 Set the base value with a `Style` `Setter` (not as an element attribute), otherwise the local attribute value outranks every trigger. A template with no `IsGameCompleted` triggers simply renders the completion notification like a plain toast (header "Achievement unlocked", empty icon fallback), so themes opt in to exactly as much completion styling as they want.
+
+## Progress notifications
+
+Some platforms report incremental progress toward a locked achievement (Steam's community page shows "3 / 10" under a stat-tracked achievement).
+While a game is monitored, an advance in that progress shows an incremental-progress notification: a silent, capture-free toast with a progress bar.
+It never plays a chime or vibration, never produces a screenshot or a clip, and never shares a wave with unlock toasts.
+Reaching the target is not an increment: the notification for that moment is the ordinary unlock toast, fired when the platform reports the unlock.
+
+The kind is a flag on the same view model, like completion, so one template covers it:
+
+- `IsProgressUpdate` is true for this kind. `ProgressNum`, `ProgressDenom`, and `PreviousProgressNum` carry the values (null on every other kind); `HasProgress` is true when they are usable.
+- `ProgressFraction` and `PreviousProgressFraction` are the filled shares (0..1, clamped) before and after the advance, ready to bind as a `ScaleTransform.ScaleX`. `ProgressText` is the culture-formatted "4/10" and `ProgressPercentText` the whole percent ("40%").
+- `HeaderText` resolves to the progress header ("Achievement progress" by default, editable on the Appearance page as the fifth header text; also exposed as `ProgressHeaderText`).
+- `IconPath` is the achievement's locked art when the platform ships one, since the achievement is still locked.
+- The rarity visuals report hidden for this kind: `ShowBadge`, `ShowInlineBadge`, `ShowRightBadge`, `ShowPercent`, `ShowRightPercent`, `HasIconFooter`, `ShowRayBurst`, `ShowCardRayBurst`, and `HasBorderGlow` are all false and `RarityGlowEffect` is null. `TitleBrush` and `AccentBrush` keep the rarity color, so the title and the left spine still tint.
+- `ToastLines` carries a `ToastProgressLine` descriptor (bindings listed above) that is visible only for this kind; `FrameLines` never has one because progress notifications are never screenshotted.
+
+A theme template that binds none of this still renders a progress notification sensibly: the header changes, the badge and percent gates go false, and no bar appears.
+To draw the bar, either render `ToastLines` with the shared line templates (the bundled toast does; `NotificationResources.xaml` includes the progress line template) or bind the values directly:
+
+```xml
+<Border Height="6" CornerRadius="3" Background="#33FFFFFF" ClipToBounds="True"
+        Visibility="{Binding IsProgressUpdate, Converter={StaticResource BooleanToVisibilityConverter}}">
+    <Border Background="{Binding AccentBrush}" CornerRadius="3" RenderTransformOrigin="0,0">
+        <Border.RenderTransform>
+            <ScaleTransform ScaleX="{Binding ProgressFraction}"/>
+        </Border.RenderTransform>
+    </Border>
+</Border>
+<TextBlock Text="{Binding ProgressText}"
+           Visibility="{Binding IsProgressUpdate, Converter={StaticResource BooleanToVisibilityConverter}}"/>
+```
+
+Progress notifications can be turned off on the Notifications General page (**Show achievement progress notifications**) and per platform in the per-platform grid.
 
 ## Per-provider styling
 
