@@ -111,7 +111,8 @@ With **Combined, with own-progress rows**, category rows count their subtrees th
 Clicking that self row opens only the category's direct achievements.
 In every mode, the summary header above the drilled list restates the row you clicked, so the header always matches the list; for the self row it shows the category's art and name.
 Sorting the category list by a column always sorts on the displayed values.
-Both the per-game category view and the friends' achievements category view behave this way.
+The per-game category view, the friends' achievements category view, and the Modern theme achievement data grid's category mode all behave this way.
+The theme-facing published category summaries (the [Dynamic Lists](https://github.com/justin-delano/PlayniteAchievements/wiki/Dynamic-Lists) binding surface themes consume) always count own achievements only, regardless of this setting.
 
 ## Category art
 
