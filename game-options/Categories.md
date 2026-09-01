@@ -104,11 +104,13 @@ For a game whose categories are not nested, the dropdowns look exactly as they a
 
 ## Category rows in category mode
 
-When an achievement grid is in category mode, each category row counts its whole subtree: the progress bar, percent, unlocked/total counts, points, and rarity badges include every achievement nested under the category, and the completed badge appears when that whole subtree is unlocked.
-A parent category that holds no achievements of its own therefore shows its children's combined progress instead of blank cells.
-A category that holds both its own achievements and subcategories shows the subtree rollup on its row, and additionally gets a row of its own directly beneath it — unlabeled and without art, since it sits directly under its labeled category row, indented one level and attached to the tree by a dashed connector arm with no bead, where real category rows end in a bead — reporting only the achievements sitting directly on that category, with its own progress, rarity badges, and completed badge.
-Clicking a category row opens every achievement in its subtree, while clicking that extra self row opens only the category's direct achievements; the summary header above the drilled list restates the row you clicked, so the header always matches the list, and for the self row it shows the category's art and name.
-Sorting the category list by a column sorts on these displayed rolled-up values.
+The **Category progress** setting on the [Display settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Display) General page governs what a category row counts while an achievement grid is in category mode.
+With **Own achievements only** (the default), each category row counts only the achievements directly in it, so a category that holds only subcategories shows no numbers, and drilling into a category opens only its direct achievements.
+With **Combined with subcategories**, each category row counts its whole subtree: the progress bar, percent, unlocked/total counts, points, and rarity badges include every achievement nested under the category, the completed badge appears when that whole subtree is unlocked, a parent that holds no achievements of its own shows its children's combined progress instead of blank cells, and drilling into a category opens every achievement in its subtree.
+With **Combined, with own-progress rows**, category rows count their subtrees the same way, and a category that holds both its own achievements and subcategories additionally gets a row of its own directly beneath it — unlabeled and without art, since it sits directly under its labeled category row, indented one level and attached to the tree by a dashed connector arm with no bead, where real category rows end in a bead — reporting only the achievements sitting directly on that category, with its own progress, rarity badges, and completed badge.
+Clicking that self row opens only the category's direct achievements.
+In every mode, the summary header above the drilled list restates the row you clicked, so the header always matches the list; for the self row it shows the category's art and name.
+Sorting the category list by a column always sorts on the displayed values.
 Both the per-game category view and the friends' achievements category view behave this way.
 
 ## Category art
