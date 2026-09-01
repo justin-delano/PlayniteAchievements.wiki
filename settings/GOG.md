@@ -17,7 +17,8 @@ The GOG tab turns GOG scanning on or off and manages the stored GOG sign-in sess
 
 ## In-game detection
 
-While a GOG game runs, unlocks are read from GOG Galaxy's own local database rather than the web, so they are noticed within a second and without a network round trip.
+While a GOG game runs, unlocks are read from GOG Galaxy's own local database rather than the web.
+Galaxy writes an unlock to that database roughly 20-30 seconds after its overlay notification, so the plugin's notification arrives on that delay; Galaxy records the exact unlock time, though, so unlock clips and screenshots still capture the actual gameplay moment.
 This requires GOG Galaxy at its standard install location and the game running through Galaxy, since Galaxy is what records the unlock locally.
 A remote read runs alongside it on the **Poll Interval** you set, covering the cases the database cannot: Galaxy not installed, or a game launched without it.
 The plugin log's `[GogAch] In-game tracking for '<game>'` line at game start says which path is in use.
