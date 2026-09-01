@@ -21,7 +21,7 @@ Depending on the surface, the block offers:
 - **Show Completion Glow**: Adds a two-tone glow behind the game or category art for 100% completed entries in Game Summaries and Category Summaries grids. The glow colors come from the completed badge **Gradient start** and **Gradient end** pickers on the Appearance page (purple to blue by default). On by default.
 - **Show Column Headers**: Toggles the grid's column headers.
 - **Show Control Bar**: Toggles the grid's control bar.
-- **Start in Category Mode**: Opens single-game achievement grids grouped by category. Category groups follow the game's category order (see [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories)) and do not reorder when grid columns are re-sorted.
+- **Start in Category Mode**: Opens single-game achievement grids grouped by category. Category groups follow the game's category order and do not reorder when grid columns are re-sorted. Category rows count their whole subtree; see [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories) for how category rows roll up and drill.
 - **Date display**: Sets how the grid's date column renders (see below).
 - **Row Height** and **Max Rows**: Set row height in pixels and cap how many rows the grid shows.
 - **Max height**: Caps the shared achievement data grid height. Leave it empty for unlimited/default sizing.
