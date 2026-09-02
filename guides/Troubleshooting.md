@@ -14,6 +14,13 @@
 - To check a platform's state directly, open its page in the Platforms settings tab, which shows live authentication status.
 - A bulk refresh that hit an expired session still says so in its completion status, and the plugin log records every suppressed failure with the platform name.
 
+## I unlocked achievements during play but got no notifications, and the refresh after closing the game found them
+
+- In-game tracking picks its platform when the game launches, and it only considers platforms that are signed in at that moment. If none qualifies the game is not tracked for that session, so nothing can pop until the refresh that runs when the game closes.
+- Platforms with short-lived sign-in tokens, such as Epic, used to read as signed out whenever the token had lapsed since the last refresh, even though the plugin would have renewed it silently. Those now count as signed in, and when a platform still reads as signed out at launch the plugin re-checks it without opening a login window before giving up.
+- The plugin log records the outcome: `[InGameMonitor] No authenticated provider for '<game>' at start; probing.` followed by either `[InGameMonitor] Started for <game>` or `[InGameMonitor] Skipped: no authenticated provider`, with a line naming each platform that was checked.
+- If the game is skipped every time, open the platform's page in the Platforms settings tab and sign in again; the Skipped line means no stored credential could be renewed.
+
 ## My data looks stale or obviously wrong
 
 - Clear the affected game's cache from [Manage Achievements -> Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview).
