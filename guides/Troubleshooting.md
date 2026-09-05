@@ -108,11 +108,18 @@ Achievements themselves are unaffected while this is outstanding, and rarity val
 - **Resolution** and **Frame rate** move the size much more sharply than Quality does, because bitrate is derived from both — capping a 4K60 capture at 1080p is a far bigger saving than any quality tier.
 - Clip *length* is the pre-roll plus the notification's display duration, so shortening either shortens every clip.
 
-## Clips have game sound but no unlock chime
+## I hear no unlock sound
 
-- Fixed. The chime is captured on a separate Playnite-only track and mixed in at export; the file holding it was being read before it finished writing, so the mix was skipped and the clip kept only its game audio.
-- Clips recorded before the fix cannot be repaired — the chime was never written into them.
-- A clip still carries no chime when the notification itself was never sounded, which includes every clip captured with notifications disabled.
+- Check **Play a sound on unlock notifications** and **Volume (%)** on the Notifications -> General page, then press a tier's **Test** button.
+- The plugin log's `[UnlockSound]` lines list, per tier, the source (Custom, Theme, Default) and the file that resolved; `[SoundHost]` lines show whether the helper process started and how many milliseconds after each request its sound began.
+- A theme `.ogg` file is not supported and is skipped; use `.wav`, `.mp3` or `.flac`.
+- Progress notifications and notifications that were never shown play nothing by design.
+
+## Clips have game sound but no unlock chime, or two chimes
+
+- The composited chime is added only when the live unlock sound was verifiably removed from the clip's audio. The recorder captures the sound host's own render as a reference track and subtracts it at export; if that subtraction cannot be verified, the clip keeps the live sound as recorded and no copy is added, so you hear exactly one chime either way.
+- The reference needs Windows 10 build 19041 or newer and a running sound host. On older builds, or when the host is down at the moment recording starts, the log says `clips keep the live unlock sound` and clips carry the live chime at the time it actually played.
+- A clip carries no chime when the notification itself was never sounded, which includes every clip captured with notifications disabled.
 
 ## My clips have a buzzing or rumbling sound over the game audio
 

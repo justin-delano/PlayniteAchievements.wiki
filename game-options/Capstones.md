@@ -2,7 +2,7 @@
 
 The Capstones tab lets you choose the achievement that should count as the game's completion marker. Unlocking a capstone achievement marks the game as completed.
 The completed state applies library-wide: summaries, tags, and theme bindings all treat the game as completed.
-A capstone unlock shows its own enhanced unlock notification in its own wave, with a distinct sound and completion-colored glow, and it always bypasses the capture rarity filters.
+A capstone unlock shows its own enhanced unlock notification in its own wave, with its own Capstone sound (shared with game completion, and replaceable under Settings > Notifications) and completion-colored glow, and it always bypasses the capture rarity filters.
 It does not fire the standalone 100% completion notification, which appears only when every achievement in the game is unlocked.
 
 ## What the controls do

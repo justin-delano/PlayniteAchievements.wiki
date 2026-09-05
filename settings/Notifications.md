@@ -22,11 +22,18 @@ If a controller does not vibrate, press **Test** and check `ExtensionsData\<plug
 
 ### Unlock sounds
 
-Unlock sounds come from the separate UniPlaySong extension, not from this plugin.
-This plugin only signals what kind of achievement was unlocked; UniPlaySong decides whether a sound plays and which audio file it is.
-If you hear nothing on an unlock, assign sounds in UniPlaySong rather than looking for a volume control here.
+Unlock sounds are built into the plugin and live at the bottom of the Behavior card.
+They are played by a small helper process (`PlayniteAchievements.SoundHost.exe`, shipped with the plugin) rather than by Playnite itself, which is what lets unlock recordings leave the live sound out of clips.
+UniPlaySong is no longer involved; if you still have it installed, turn its achievement sounds off or you will hear two.
 
-- **Use the hidden achievement sound instead of the rarity sound** (in the Behavior card, off by default): when a hidden (secret) achievement unlocks, ask UniPlaySong for its hidden-achievement sound rather than the sound for that achievement's rarity. Leave it off until you have actually assigned a hidden sound in UniPlaySong — with nothing assigned, hidden unlocks go silent instead of falling back to the rarity sound. A hidden achievement that is also the game's capstone plays the hidden sound.
+- **Play a sound on unlock notifications** (on by default): the master switch.
+- **Volume (%)**: linear playback volume from 0 to 100 (default 50). Clips mix their composited chime at the same level.
+- **Use the hidden achievement sound instead of the rarity sound** (off by default): when a hidden (secret) achievement unlocks, play the Hidden slot rather than the slot for that achievement's rarity. The Hidden slot falls back like every other tier, so enabling this never silences an unlock. A hidden achievement that is also the game's capstone plays the hidden sound.
+- A six-row table, one per tier (Common, Uncommon, Rare, Ultra Rare, Hidden, Capstone), each showing where its sound currently comes from (**Custom**, **Theme**, or **Default**), a path box, **Browse**, **Clear**, and **Test**. Game completion uses the Capstone sound.
+
+For each tier the plugin plays the first of: the file you picked, the active theme's sound (see [Theme-supplied sounds](https://github.com/justin-delano/PlayniteAchievements/wiki/Toast-And-Frame-Overrides#theme-supplied-sounds)), or the bundled default.
+Supported formats are `.wav`, `.mp3` and `.flac` (anything Windows Media Foundation decodes); an `.ogg` file is skipped with a line in the plugin log.
+The first launch after upgrading from a UniPlaySong setup copies its volume, its master switch and, when its pack setting was Custom, its per-tier files into these settings once.
 
 When several achievements unlock at once only one sound plays for the whole batch, picked from the highest-ranked achievement in it.
 A capstone or game completion outranks everything, a hidden achievement outranks all four rarity tiers, and otherwise the rarest tier present wins.
