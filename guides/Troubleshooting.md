@@ -117,16 +117,17 @@ Achievements themselves are unaffected while this is outstanding, and rarity val
 
 ## Clips have game sound but no unlock chime, or two chimes
 
-- The composited chime is added only when the live unlock sound was verifiably removed from the clip's audio. The recorder captures the sound host's own render as a reference track and subtracts it at export; if that subtraction cannot be verified, the clip keeps the live sound as recorded and no copy is added, so you hear exactly one chime either way.
-- The reference needs Windows 10 build 19041 or newer and a running sound host. On older builds, or when the host is down at the moment recording starts, the log says `clips keep the live unlock sound` and clips carry the live chime at the time it actually played.
+- Unlock sounds play from a separate helper process, and the recorder leaves that process out of the capture: Full System records every program except the helper, Game Only records only the game's own processes, which the helper is never part of. The live chime therefore never enters a clip, and the one chime you hear is the copy placed on the notification card.
+- The exclusion needs Windows 10 build 19041 or newer and a running sound host. On older builds, or when the host is down at the moment recording starts, the log says `clips keep the live unlock sound`: clips then carry the live chime at the time it actually played and no copy is added, so it is still exactly one chime. A sound host restarted during a recording session also blocks the copy for that session's clips, for the same reason.
+- In Game Only, a game that plays its sound from a process outside its own tree (some launchers and emulators) leaves the game track silent. The recorder keeps an "everything except the sound host" track beside it and exports the clip from that instead, so the clip has sound rather than nothing; the log says `exporting the exclude-sound-host fallback track`.
 - A clip carries no chime when the notification itself was never sounded, which includes every clip captured with notifications disabled.
 
 ## My clips have a buzzing or rumbling sound over the game audio
 
 - A DualSense (or DualShock 4) connected by USB plays its haptics as real audio through its own "Wireless Controller" playback device, and Windows records a game's audio across every device it plays to — so the haptic waveform ends up in the clip alongside the game's sound. The same limitation is why other capture tools pick it up.
-- Fixed. While such a controller is connected, the plugin records that device separately and removes it from the clip's audio at export. Nothing changes for anyone without one, and a controller connected over Bluetooth has no playback device at all, so it cannot cause this.
-- Removal is only applied when it can be verified, so a clip that could not be cleaned keeps its recorded audio unchanged rather than risking holes in the game's sound.
-- If the controller is also your listening device (headphones plugged into the pad), its audio is left alone — removing it would remove the sound you actually want.
+- Fixed. The controller's playback device is four channels wide, with the game's sound on the first two and the haptics on the other two. The recorder captures at four channels, which keeps each channel where the game put it, and drops the two haptic channels whenever such a controller is connected. Nothing is estimated or subtracted, nothing changes for anyone without a controller, and a controller connected over Bluetooth has no playback device at all, so it cannot cause this.
+- If the controller is also your default output (headphones plugged into the pad), the recorder records the pad's own front left/right channels and again leaves the haptic channels out.
+- On a surround speaker setup without a controller, channels 3 and 4 are the rear speakers and are folded into the clip's stereo instead of dropped.
 - There is a second way the buzz gets in, and it is not removable: with "Include microphone" enabled, connecting a controller makes Windows switch the default recording device to the pad's own microphone, which sits beside the haptic motors and hears them. The plugin now prefers any other microphone that is present and only falls back to a controller's microphone when it is the only input on the machine. If that is your situation and the clips still buzz, either turn "Include microphone" off or plug in another microphone.
 
 ## A clip in the capture gallery will not play
