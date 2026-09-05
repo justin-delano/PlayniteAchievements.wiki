@@ -247,6 +247,26 @@ Use one `Image` whose `Source` is chosen by triggers (a later matching trigger w
 
 The trigger comparison converts the `Value` string to the `RarityTier` enum, so the `Value=` text must match an enum member name exactly (`Common`/`Uncommon`/`Rare`/`UltraRare`).
 
+## Theme-supplied sounds
+
+A theme can ship the unlock sounds too, with no XAML involved: drop audio files into `PlayniteAchievements/Sounds/` under the theme root, named by tier.
+
+| File | Plays for |
+|---|---|
+| `common.*` | Common unlocks |
+| `uncommon.*` | Uncommon unlocks |
+| `rare.*` | Rare unlocks |
+| `ultrarare.*` | Ultra Rare unlocks |
+| `hidden.*` | Hidden achievements, when the user enabled the hidden sound |
+| `capstone.*` | Capstone achievements and game completion |
+
+The basename is the bare lowercase word above: `ultrarare.wav`, never `UltraRare.wav` or `Ultra-Rare.wav` (unlike the `RarityTier` enum names used in triggers).
+Extensions are probed in the order `.wav`, `.mp3`, `.flac`, so `rare.wav` beats `rare.mp3` when both exist; `.ogg` is not decoded and is skipped with a line in the plugin log.
+The UniPlaySong-era layout `audio/Achievements/<tier>.<ext>` is still read when the new folder has no file for that tier, so an existing theme keeps working unchanged.
+Partial sets are fine: a tier the theme does not ship falls back to the plugin's bundled default.
+The lookup covers the theme active for the current mode (Desktop or Fullscreen), and a file the user picked for a tier under Settings > Notifications always wins over the theme's.
+Files are checked on every unlock, so a sound dropped into the theme folder mid-session plays without a restart.
+
 ## Animations
 
 The toast's slide-in, slide-out, and countdown-bar animations are also theme-overridable.
