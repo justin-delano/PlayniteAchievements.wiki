@@ -23,7 +23,7 @@ If a controller does not vibrate, press **Test** and check `ExtensionsData\<plug
 ### Unlock sounds
 
 Unlock sounds are built into the plugin and live at the bottom of the Behavior card.
-They are played by a small helper process (`PlayniteAchievements.SoundHost.exe`, shipped with the plugin) rather than by Playnite itself, which is what lets unlock recordings leave the live sound out of clips.
+They are played by a small helper process (`PlayniteAchievementsHelper.exe`, shipped with the plugin) rather than by Playnite itself, which is what lets unlock recordings leave the live sound out of clips.
 UniPlaySong is no longer involved: this plugin no longer sends it the unlock signal it used to play on, so its achievement sounds stay silent even if it is still installed, and you never hear two chimes.
 
 - **Play a sound on unlock notifications** (on by default): the master switch.
