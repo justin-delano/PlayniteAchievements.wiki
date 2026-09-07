@@ -265,7 +265,12 @@ Extensions are probed in the order `.wav`, `.mp3`, `.flac`, so `rare.wav` beats 
 The UniPlaySong-era layout `audio/Achievements/<tier>.<ext>` is still read when the new folder has no file for that tier, so an existing theme keeps working unchanged.
 Partial sets are fine: a tier the theme does not ship falls back to the plugin's bundled default.
 The lookup covers the theme active for the current mode (Desktop or Fullscreen), and a file the user picked for a tier under Settings > Notifications always wins over the theme's.
+The same page's **Use unlock sounds provided by the active theme** checkbox, on by default, takes the theme step out of the chain when the user turns it off, leaving their own file and the plugin's bundled default.
 Files are checked on every unlock, so a sound dropped into the theme folder mid-session plays without a restart.
+
+Each row of that page's tier table also has a **Theme** button that plays what a theme ships for the tier, whether or not the checkbox is on, so a set can be checked without waiting for an unlock.
+It looks in both the desktop and the fullscreen theme, resolving the mode Playnite is not running from `Themes/<mode>/<themeId>` on disk, so both halves of a theme that ships sounds for each mode can be auditioned from one session with no restart.
+The button plays a single file outright and opens a **Desktop** / **Fullscreen** menu when the two modes ship different files for the tier; it is disabled when neither theme provides the tier, which is the quickest check that a file is named or placed wrongly.
 
 ## Animations
 
