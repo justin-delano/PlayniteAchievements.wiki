@@ -28,10 +28,20 @@ UniPlaySong is no longer involved: this plugin no longer sends it the unlock sig
 
 - **Play a sound on unlock notifications** (on by default): the master switch.
 - **Volume (%)**: linear playback volume from 0 to 100 (default 50). Clips mix their composited chime at the same level.
+- **Use unlock sounds provided by the active theme** (on by default): lets a tier with no file of your own take the active theme's sound. Turning it off drops the theme step out of the chain, leaving your own file and the bundled default, which is how you keep the built-in pack while running a theme whose sounds you do not want.
 - **Use the hidden achievement sound instead of the rarity sound** (off by default): when a hidden (secret) achievement unlocks, play the Hidden slot rather than the slot for that achievement's rarity. The Hidden slot falls back like every other tier, so enabling this never silences an unlock. A hidden achievement that is also the game's capstone plays the hidden sound.
-- A six-row table, one per tier (Common, Uncommon, Rare, Ultra Rare, Hidden, Capstone), each showing where its sound currently comes from (**Custom**, **Theme**, or **Default**), a path box, **Browse**, **Clear**, and **Test**. Game completion uses the Capstone sound.
+- A six-row table, one per tier (Common, Uncommon, Rare, Ultra Rare, Hidden, Capstone). Each row shows the tier's badge, its name, where its sound currently comes from (**Custom**, **Theme**, or **Default**), a path box, and **Browse**, **Clear**, **Test** and **Theme** buttons. Game completion uses the Capstone sound.
 
-For each tier the plugin plays the first of: the file you picked, the active theme's sound (see [Theme-supplied sounds](https://github.com/justin-delano/PlayniteAchievements/wiki/Toast-And-Frame-Overrides#theme-supplied-sounds)), or the bundled default.
+For each tier the plugin plays the first of: the file you picked, the active theme's sound (see [Theme-supplied sounds](https://github.com/justin-delano/PlayniteAchievements/wiki/Toast-And-Frame-Overrides#theme-supplied-sounds)) while theme sounds are on, or the bundled default.
+A row with no file of your own is therefore never silent, and it names the file it will actually play in place of the empty path box.
+Each row's badge is drawn from your own rarity appearance settings, so the table reads as the notifications it configures; the Hidden row uses the plugin's hidden-achievement art and the Capstone row the completion badge.
+Editing a rarity's appearance while this page is open redraws the badges.
+
+**Test** plays what the row currently resolves to, at the configured volume.
+**Theme** plays what a theme ships for that tier whether or not theme sounds are on, because it auditions the theme's file rather than previewing what will fire, and it is disabled when neither theme provides the tier.
+It reports both the desktop and the fullscreen theme, so the fullscreen theme's sound can be played while Playnite is running in desktop mode and the other way round, with no restart and no mode switch.
+With one file the button plays it outright; when the two modes ship different files for the tier it opens a menu labelled "Desktop: <file>" and "Fullscreen: <file>".
+
 Supported formats are `.wav`, `.mp3` and `.flac` (anything Windows Media Foundation decodes); an `.ogg` file is skipped with a line in the plugin log.
 The first launch after upgrading from a UniPlaySong setup copies its volume, its master switch and, when its pack setting was Custom, its per-tier files into these settings once.
 
