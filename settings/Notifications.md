@@ -34,7 +34,7 @@ UniPlaySong is no longer involved: this plugin no longer sends it the unlock sig
 
 For each tier the plugin plays the first of: the file you picked, the active theme's sound (see [Theme-supplied sounds](https://github.com/justin-delano/PlayniteAchievements/wiki/Toast-And-Frame-Overrides#theme-supplied-sounds)) while theme sounds are on, or the bundled default.
 A row with no file of your own is therefore never silent, and it names the file it will actually play in place of the empty path box.
-Each row's badge is drawn from your own rarity appearance settings, so the table reads as the notifications it configures; the Hidden row uses the plugin's hidden-achievement art and the Capstone row the completion badge.
+Each row's badge is drawn from your own rarity appearance settings, so the table reads as the notifications it configures; the Hidden row uses the hidden-achievement cover, which is your own hidden fallback icon when you set one, and the Capstone row the completion badge.
 Editing a rarity's appearance while this page is open redraws the badges.
 
 **Test** plays what the row currently resolves to, at the configured volume.
