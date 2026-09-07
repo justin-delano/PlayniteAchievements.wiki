@@ -111,7 +111,9 @@ Achievements themselves are unaffected while this is outstanding, and rarity val
 ## I hear no unlock sound
 
 - Check **Play a sound on unlock notifications** and **Volume (%)** on the Notifications -> General page, then press a tier's **Test** button.
-- The plugin log's `[UnlockSound]` lines list, per tier, the source (Custom, Theme, Default) and the file that resolved; `[SoundHost]` lines show whether the helper process started and how many milliseconds after each request its sound began.
+- The plugin log's `[UnlockSound]` lines list, per tier, the source (Custom, Theme, Default) and the file that resolved, under a header line reporting `allowThemeSounds` and how many theme directories were found; `[SoundHost]` lines show whether the helper process started and how many milliseconds after each request its sound began.
+- **Use unlock sounds provided by the active theme** has to be on for a theme's sounds to play at all; with it off, a tier with no file of your own falls straight to the bundled default, and the row's source column reads **Default** rather than **Theme**.
+- Press a row's **Theme** button to hear what a theme ships for that tier regardless of that checkbox. It is disabled when neither the desktop nor the fullscreen theme provides the tier, which means the file is missing, named wrongly, or in the wrong folder.
 - A theme `.ogg` file is not supported and is skipped; use `.wav`, `.mp3` or `.flac`.
 - Progress notifications and notifications that were never shown play nothing by design.
 
