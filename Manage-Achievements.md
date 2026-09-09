@@ -7,7 +7,7 @@ The navigation rail groups the tabs under four headers.
 ### General
 
 - [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview)
-- [Manual Tracking](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual-Tracking): only shown when manual tracking is available for the game.
+- [Manual Tracking](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual-Tracking): always shown for a game that already has a manual link, and otherwise only when manual tracking is available for the game.
 
 ### Achievements
 
