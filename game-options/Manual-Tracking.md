@@ -2,6 +2,12 @@
 
 The Manual Tracking tab links a Playnite game to an external achievement source and lets you store your own unlock state and unlock times. You can search Steam and Exophase for a source game to link.
 
+## When the tab is shown
+
+The tab stays in the navigation rail for any game that already has a manual link, whatever the game's active provider is and whether or not **Enable Manual Tracking Override** is on.
+Without a link, the tab is shown when **Enable Manual Tracking Override** is on, or when the game is not excluded and has either no cached achievements or no cached data from a non-manual provider.
+So a linked game keeps the tab that inspects, edits, or unlinks the link even after another provider becomes the game's active provider.
+
 ## What the controls do
 
 - **Manual Source**: Chooses which manual source you want to search.
