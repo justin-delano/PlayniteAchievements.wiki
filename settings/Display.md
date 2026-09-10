@@ -63,7 +63,7 @@ Outside the card, **Show Friend Spoilers** reveals friend achievement details yo
 An **Advanced** expander holds the icon-cache and hidden-achievement options:
 
 - **Use Separate Locked Icons When Available**: Downloads and stores provider-supplied locked icons when they differ from the unlocked icon.
-- **Reveal Locked Icon**: Shows the real locked icon instead of the locked fallback presentation.
+- **Reveal Locked Icon**: Shows the real locked icon instead of the locked fallback presentation. This covers achievement progress notifications too, whose achievement is still locked: with it off, a progress notification shows the locked fallback in place of the artwork.
 - **Reveal Hidden Icon / Title / Description**: Shows hidden achievement details before reveal, with a live grid preview above the checkboxes.
 - **Show (Hidden Achievement) Suffix**: Appends a hidden marker to the title when the title itself stays hidden.
 - **Reset Display Settings**: Restores every Display setting to its default.
