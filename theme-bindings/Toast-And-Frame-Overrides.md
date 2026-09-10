@@ -159,6 +159,7 @@ The kind is a flag on the same view model, like completion, so one template cove
 - `HeaderText` resolves to the progress header ("Achievement progress" by default, editable on the Appearance page as the fifth header text; also exposed as `ProgressHeaderText`).
 - `IconImage` is the achievement's locked art when the platform ships one (grayscaled unlocked art otherwise), since the achievement is still locked, and the locked fallback image when **Reveal Locked Icon** is off. `IconPath` is the same artwork as a plain path, without the grayscale.
 - The description is held to one line on this kind, so the bar has a row to sit in.
+- A hidden achievement can produce this kind, so `TitleText` and `Description` arrive already masked when the user's hidden reveals are off (the masked title is "Hidden Achievement" and the description is empty, which collapses the line). Bind them as usual; a template cannot leak the secret by accident.
 - The rarity visuals report hidden for this kind: `ShowBadge`, `ShowInlineBadge`, `ShowRightBadge`, `ShowPercent`, `ShowRightPercent`, `HasIconFooter`, `ShowRayBurst`, `ShowCardRayBurst`, and `HasBorderGlow` are all false and `RarityGlowEffect` is null. `TitleBrush` and `AccentBrush` keep the rarity color, so the title and the left spine still tint.
 - `ToastLines` carries a `ToastProgressLine` descriptor (bindings listed above) that is visible only for this kind; `FrameLines` never has one because progress notifications are never screenshotted.
 
