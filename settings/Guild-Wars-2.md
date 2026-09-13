@@ -14,7 +14,9 @@ There is no browser sign-in and no OAuth flow. You create a personal API key on 
 
 ## Key permissions
 
-The key must grant at least the **account** and **progression** permissions.
+The key needs the **progression** permission, and that is the only one this plugin uses. **account** is granted to every key automatically and is not a tickbox.
+
+Grant nothing else. The permissions are independent, so a key limited to progression cannot read your wallet, inventory, characters or trading post history even though the same account exposes them to a key that asks.
 
 A key without **progression** is still a valid key, and it authenticates, but it can read no achievement data at all. The check treats that as its own state rather than as a rejected key and reports that the key lacks the progression permission. There is no way to add a permission to an existing key, so create a new one with progression ticked.
 
@@ -33,7 +35,7 @@ The status card reflects the last check:
 
 1. Enable the platform.
 2. Open [account.arena.net/applications](https://account.arena.net/applications) and sign in with your Guild Wars 2 account.
-3. Create a new key and tick at least the **account** and **progression** permissions.
+3. Create a new key and tick **progression**. Leave the rest unticked.
 4. Copy the key into the API Key box.
 5. Select **Check** to confirm the key resolves to your account.
 6. Refresh your Guild Wars 2 game.
