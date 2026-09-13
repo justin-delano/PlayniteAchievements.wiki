@@ -54,6 +54,7 @@ Manual & Aggregators:
 Other:
 
 - [Final Fantasy XIV](https://github.com/justin-delano/PlayniteAchievements/wiki/Ffxiv)
+- [Guild Wars 2](https://github.com/justin-delano/PlayniteAchievements/wiki/Guild-Wars-2)
 
 Apple, Google Play, and Ubisoft appear under Console & Mobile and Stores & Launchers but have no standalone settings pages. Configure them through [Exophase](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase), which supplies their data.
 

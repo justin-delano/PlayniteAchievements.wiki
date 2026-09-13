@@ -231,6 +231,24 @@ Achievements themselves are unaffected while this is outstanding, and rarity val
 - Game Jolt only matches games from the Game Jolt Library extension (whose game id is the numeric Game Jolt id) or games given a manual numeric Game Jolt game ID in [Manage Achievements -> Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Overrides).
 - For any other game, set its numeric Game Jolt game ID in Manage Achievements -> Overrides, then refresh.
 
+## My Guild Wars 2 achievements have no unlock dates or rarity
+
+- Guild Wars 2 records no unlock time for any achievement and publishes no global completion rates, so neither can be shown. Nothing is misconfigured, and no refresh will fill them in.
+- Because there are no unlock dates, anything that orders or groups by unlock date leaves Guild Wars 2 achievements in no meaningful order. Sort by category or name instead.
+- The plugin stores nothing in place of a missing rarity, so these achievements have no rarity percentage and no meaningful rarity tier.
+
+## Guild Wars 2 authenticated but found no achievements
+
+- The API key must grant the **progression** permission as well as **account**. Without progression the key is genuinely valid and authenticates, but it can read no achievement data.
+- Permissions cannot be added to an existing key. Create a new one at [account.arena.net/applications](https://account.arena.net/applications) with progression ticked, paste it into [Guild Wars 2 settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Guild-Wars-2), and select **Check**.
+- The status card names this case directly, reporting that the key is valid but lacks the progression permission.
+
+## My first Guild Wars 2 refresh took a long time
+
+- Guild Wars 2 produces about 13,067 achievement entries for the one game, because each tier of a multi-tier achievement is its own entry. That is by far the largest single-game set the plugin handles.
+- The first refresh also pages in the whole achievement catalog. It is cached on disk afterward and re-paged only when ArenaNet ships a new game build, so later refreshes are fast until the next patch.
+- Switching the plugin's language pages the catalog in again, since it is cached per language.
+
 ## What makes a good bug report?
 
 - Say which provider or workflow is failing.
