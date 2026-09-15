@@ -13,7 +13,6 @@ The RetroAchievements tab handles your account credentials, rarity and points di
 - **Enable disc hashing**: Lets the plugin hash disc-based games for consoles that need them.
 - **Enable fuzzy name matching**: Makes name-based matching more forgiving when the plugin falls back to matching by game name instead of a file hash.
 - **Fetch RetroAchievements subsets**: Pulls subset achievement sets alongside the base set and merges them into the same game with distinct categories. Subset achievements are flagged with the canonical `Subset` category type, while base-set achievements are left unchanged. Each subset category receives the subset's official RetroAchievements game icon as its default category art. The base game category receives the base set's official RetroAchievements icon the same way for every scanned game, regardless of this setting. Per-game Category Art set in Manage Achievements wins over these defaults.
-- **Automatically assign capstone from win condition**: When enabled, RetroAchievements achievements marked as win conditions are flagged as capstones during refresh. Manual capstones set in Manage Achievements still take precedence.
 - **File Scan Cache Max Age (days)**: How long the file scan cache can live before the plugin rebuilds it.
 - **Rebuild File Scan Cache**: The **Rebuild Now** button deletes the current file scan cache so the next refresh rebuilds it.
 
@@ -61,7 +60,7 @@ There is one override row per supported emulator, and each row is optional; leav
 ## Gotchas
 
 - Changing rarity mode or points mode changes how RetroAchievements data is shown, but cached games still need a refresh to reflect the new choice everywhere.
-- Changing automatic capstone assignment also requires a refresh before existing cached RetroAchievements games reflect the new behavior.
+- RetroAchievements no longer assigns capstones from win-condition achievements. A win condition means the game was beaten, which is not the same as finishing the set; mastering a set is plain 100% and needs no capstone. Capstone flags stamped on RetroAchievements games by the old behavior are cleared once when the database upgrades, and a capstone you nominated by hand in [Manage Achievements](https://github.com/justin-delano/PlayniteAchievements/wiki/Capstones) is untouched.
 - Fuzzy name matching only helps when the plugin falls back to name-based matching. It is not a replacement for a good ROM or disc match.
 - Rebuilding the file scan cache is a good first step when matching looks stale or wrong.
 - If one game still will not match correctly, use the per-game RetroAchievements Game ID override from [Manage Achievements -> Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Overrides).
