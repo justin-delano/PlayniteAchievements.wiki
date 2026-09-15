@@ -23,7 +23,7 @@ Use these bindings for legacy layouts, Aniki ReMake compatibility, older `Plugin
 | `OpenFullscreenAchievementWindow` | `ICommand` | Opens the selected game's fullscreen View Achievements window. |
 | `OpenViewAchievementsWindow` | `ICommand` | Opens the View Achievements window. Accepts a game context or game id; falls back to the selected game. |
 | `OpenManageAchievementsWindow` | `ICommand` | Opens the Manage Achievements window. Accepts a game context or game id; falls back to the selected game. |
-| `ToggleAchievementCapstoneCommand` | `ICommand` | Sets the given achievement as its game's capstone, or clears the capstone when it is already the effective one. Requires an achievement context. See [Modern bindings](https://github.com/justin-delano/PlayniteAchievements/wiki/Modern-Bindings) for usage notes. |
+| `ToggleAchievementCapstoneCommand` | `ICommand` | Adds the given achievement to its game's capstones, or drops it when it is already one. A capstone belongs to its own achievement's category, so adding one displaces whatever stood for that category before and leaves the other categories' capstones alone. Requires an achievement context. See [Modern bindings](https://github.com/justin-delano/PlayniteAchievements/wiki/Modern-Bindings) for usage notes. |
 | `ToggleAchievementGoalCommand` | `ICommand` | Adds the given achievement to its game's goal list, or removes it when it is already a goal. Requires an achievement context. |
 | `SingleGameRefreshCommand` | `ICommand` | Refreshes achievement data for the selected game. |
 | `OpenAchievementWindow` | `ICommand` | Opens the Overview achievement window. |
