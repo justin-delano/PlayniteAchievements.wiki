@@ -266,7 +266,7 @@ Use this when you want a per-category rollup of the selected game's achievements
 
 Each item has the same game-summary shape as `DynamicGameSummaries`, so existing game card templates render category cards unchanged. `Name` is the localized category label, and `CoverImagePath` is the category's art when it has any, falling back to the shared game cover or icon. `Progress`, `GoldCount`/`SilverCount`/`BronzeCount`, the rarity stats objects, `IsCompleted`, `UnlockedCount`, and `AchievementCount` describe only that category's achievements. `OpenAchievementWindow` opens the game's achievement window.
 
-A category counts as completed when every achievement in it is unlocked, or when it contains the game's unlocked capstone achievement.
+A category counts as completed when every capstone filed in it is unlocked, or when every achievement in it is unlocked. A capstone belongs to its own achievement's category, so a category is judged only by the capstones labelled with it — a capstone in a sibling or parent category neither completes it nor holds it back. Each row counts only the achievements labelled exactly that category, so a parent row does not absorb its subcategories.
 
 `HasCategorySummaries` gates the section. It is `false`, and `DynamicCategorySummaries` is empty, when the selected game has fewer than two distinct category labels.
 
