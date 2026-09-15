@@ -33,7 +33,7 @@ All existing static lists remain supported.
 | `OpenFullscreenAchievementWindow` | `ICommand` | Opens the selected game's fullscreen View Achievements window. |
 | `OpenViewAchievementsWindow` | `ICommand` | Opens the View Achievements window. Accepts a game context or game id; falls back to the selected game. |
 | `OpenManageAchievementsWindow` | `ICommand` | Opens the Manage Achievements window. Accepts a game context or game id; falls back to the selected game. |
-| `ToggleAchievementCapstoneCommand` | `ICommand` | Sets the given achievement as its game's capstone, or clears the capstone when it is already the effective one. Requires an achievement context. |
+| `ToggleAchievementCapstoneCommand` | `ICommand` | Adds the given achievement to its game's capstones, or drops it when it is already one. A capstone belongs to its own achievement's category, so adding one displaces whatever stood for that category before and leaves the other categories' capstones alone. Requires an achievement context. |
 | `ToggleAchievementGoalCommand` | `ICommand` | Adds the given achievement to its game's goal list, or removes it when it is already a goal. Requires an achievement context. |
 | `SingleGameRefreshCommand` | `ICommand` | Refreshes achievement data for the selected game. |
 | `OpenAchievementWindow` | `ICommand` | Opens the Overview achievement window. |
@@ -95,6 +95,7 @@ Notes:
 
 - Only the two dynamic lists carry per-item commands. In any other achievement list, bind the command from the settings root and pass the achievement explicitly with `CommandParameter="{Binding}"`, or the binding silently resolves to nothing.
 - Bind `IsCapstone` and `IsGoal` for check state. `IsCapstone` is the effective value, so it already accounts for both a manual capstone and a provider-assigned one.
+- A game holds one capstone per category rather than a single capstone. The toggle adds this achievement to that set or drops it, and adding displaces only the capstone that stood for this achievement's own category, so a checked row elsewhere in the list can stay checked. The first capstone edit on a game copies the provider's capstones into the game's stored data, and the stored set is what the toggle reads and writes from then on.
 - The goal toggle is ignored on unlocked achievements, because unlocking retires a goal. Gate the control on `Unlocked` so it does not present a dead action.
 - Both toggles are ignored on friend achievement rows, which describe someone else's progress.
 - The toggle writes to disk and the theme lists are rebuilt afterwards, so a row repaints shortly after the click rather than instantly. Changes are coalesced, so a burst of toggles repaints once.
@@ -497,7 +498,7 @@ These are the fields most themes use:
 | `IsCapstone` | `bool` | Marks a completion achievement. Effective value: covers both a manually set capstone and a provider-assigned one. |
 | `IsGoal` | `bool` | `true` when the user has pinned this achievement as a goal. Always `false` once unlocked, since unlocking retires a goal. |
 | `GoalOrderIndex` | `int` | Position in the game's goal list, or `int.MaxValue` when not a goal. Orders the pinned block. |
-| `ToggleAchievementCapstoneCommand` | `ICommand` | Toggles this achievement as its game's capstone. Present on `DynamicAchievements` and `DynamicLibraryAchievements` items only. |
+| `ToggleAchievementCapstoneCommand` | `ICommand` | Adds this achievement to its game's capstones, or drops it when it is already one. Present on `DynamicAchievements` and `DynamicLibraryAchievements` items only. |
 | `ToggleAchievementGoalCommand` | `ICommand` | Toggles this achievement's goal membership. Present on `DynamicAchievements` and `DynamicLibraryAchievements` items only. |
 | `ProviderKey` | `string` | Effective provider key used on theme-facing lists. Exophase-managed platform data and manual links with a resolvable platform resolve to the platform key. |
 | `Game` | `Game` | Parent Playnite game. Mainly useful on all-game lists. |
