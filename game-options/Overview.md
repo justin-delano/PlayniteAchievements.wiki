@@ -11,7 +11,7 @@ The Overview tab is the status page for one game. It shows the active provider, 
 - **Refresh**: Refreshes just this game.
 - **View Achievements**: Opens the View Achievements window for the game.
 - **Completion**: Shows completion summary and completion percent.
-- **Current Capstone**: Shows the current capstone marker for the game.
+- **Current Capstone**: Names one capstone — the first the game's achievement list holds — or reads `None` when the game has none. A game can hold one capstone per category, so this row shows only one of them; the full set is in the achievement list's details pane.
 - **Manual Tracking**: Shows whether the game has a manual link.
 - **Playnite Game ID**: Shows the current Playnite game ID.
 - **Exclusion status**: Shows whether the game is excluded from bulk refreshes or summaries.
@@ -44,6 +44,7 @@ The Overview tab is the status page for one game. It shows the active provider, 
 
 ## Gotchas
 
+- **Current Capstone** follows an edit made elsewhere in the window by naming the achievement just nominated, or `None` when one was removed. On a game with several capstones, removing one leaves the row reading `None` until the Overview tab reloads and picks up a remaining capstone.
 - **Clear cached game data** targets cached achievement data for this game, not your whole plugin state.
 - **Clear Custom Data** removes stored per-game custom data, but it does not wipe cached achievement data.
 - If a game has never been refreshed, some status rows will stay sparse until cache exists.
