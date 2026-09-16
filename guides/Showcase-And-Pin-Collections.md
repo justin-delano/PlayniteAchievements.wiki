@@ -74,6 +74,9 @@ Fields your platform does not provide are left out rather than shown empty, so a
 Hidden achievements stay masked in the panel exactly as they do elsewhere.
 While the panel is showing the achievement's name, the caption under the image drops it so the two do not repeat each other.
 
+Left and Right read as one tall column beside the image.
+Bottom instead puts the icon and name in their own column and spreads the remaining fields across two columns next to it, so the strip reads across rather than down and stays shallow.
+
 The panel takes a share of the widget and hides itself on a tile too small to leave the image usable, so a small screenshot widget keeps behaving as it always did.
 
 Screenshots are matched to achievements by the game and achievement name they were filed under.
