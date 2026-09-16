@@ -31,8 +31,8 @@ Favorite Games and Game Mosaic ignore pin collections while their source is Play
 ## Mosaic sources and sort
 
 The Mosaic widget has a **Mode** option that switches it between Achievements and Games, and each mode has its own **Source** list.
-Achievement mode offers Recent achievements, Rarest achievements, Capstone achievements, and Pinned achievements; the Capstone achievements source shows your unlocked capstone achievements, newest unlock first.
-Game mode offers Completed games, All games, Pinned games, and Playnite favorites.
+Achievement mode offers Recent achievements, Rarest achievements, Capstone achievements, Pinned achievements, and Unlock next; the Capstone achievements source shows your unlocked capstone achievements, newest unlock first.
+Game mode offers Completed games, All games, Pinned games, Playnite favorites, and Finish next.
 
 Each mode also has **Sort By** and **Sort Direction**.
 Achievement mode sorts by Default, Unlock Time, or Rarity, and game mode sorts by Default, Last Unlock, Last Played, Total, Progress, or Name.
@@ -40,6 +40,29 @@ Default keeps whatever order the chosen Source produced, so a mosaic left on Def
 Sort Direction chooses Descending or Ascending and applies to every mode except Default.
 
 The two modes share one stored sort option, so switching a mosaic between Achievements and Games leaves it on Default until you pick a sort belonging to the new mode.
+
+## Unlock next and Finish next
+
+Every other mosaic source shows achievements you have already earned.
+Unlock next is the exception: it fills the mosaic with *locked* achievements worth going after, and Finish next does the same for games, showing the unfinished games closest to being done.
+
+Unlock next replaces Sort By and Sort Direction with **Hunt for**, because the choice decides which achievements are offered rather than only the order they appear in:
+
+- *Next in line* takes the next achievement in each game's own list, following your custom achievement order where you have set one.
+- *Easiest to get* takes the achievements the largest share of players have already unlocked. Achievements with no known global percentage are never treated as easy.
+- *Closest to completion* leads with the games nearest to being finished.
+
+Three more options apply to Unlock next:
+
+- **Played within** restricts it to games you have played in the last week, month, three months, year, or to your whole library. It defaults to the last month, so a newly added widget is about what you are playing now. A game Playnite has never recorded a play session for is excluded by any window other than All.
+- **Most per game** caps how many tiles a single game contributes, so one long grind cannot fill the mosaic. It defaults to one per game.
+- **Include hidden achievements** brings secret achievements in. They still respect your global hidden-achievement settings, so they stay masked unless you have chosen to reveal hidden achievements everywhere.
+
+Finish next offers the same Played within filter.
+
+Two things worth knowing.
+Unlock next draws from a bounded pool the plugin builds from your most recently played and closest-to-completion games, so "easiest to get" means easiest among those games rather than across your entire library.
+And if you have turned locked achievement icons off in the display settings, these tiles render as hidden icons like locked achievements do everywhere else.
 
 ## Independent widget instances
 
