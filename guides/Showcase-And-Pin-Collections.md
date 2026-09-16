@@ -64,6 +64,24 @@ Two things worth knowing.
 Unlock next draws from a bounded pool the plugin builds from your most recently played and closest-to-completion games, so "easiest to get" means easiest among those games rather than across your entire library.
 And if you have turned locked achievement icons off in the display settings, these tiles render as hidden icons like locked achievements do everywhere else.
 
+## Screenshot viewer info panel
+
+The Screenshot Slideshow widget can show the details of the achievement a screenshot was taken for, next to the image.
+**Info panel** is off by default and otherwise docks the panel to the **Left**, **Right**, or **Bottom** of the image.
+
+The panel shows the achievement's icon, name, description, and game, along with its unlock time, rarity, category path, type, points, and trophy type.
+Fields your platform does not provide are left out rather than shown empty, so a Steam screenshot shows no points or trophy row while a PlayStation one shows both.
+Hidden achievements stay masked in the panel exactly as they do elsewhere.
+While the panel is showing the achievement's name, the caption under the image drops it so the two do not repeat each other.
+
+The panel takes a share of the widget and hides itself on a tile too small to leave the image usable, so a small screenshot widget keeps behaving as it always did.
+
+Screenshots are matched to achievements by the game and achievement name they were filed under.
+An achievement renamed since its screenshot was taken, or one whose game has left your library, still shows its name and game but none of the remaining details.
+
+The widget's **Fit** option also defaults to Fit rather than Fill, so a screenshot is shown whole instead of being cropped to the frame.
+Existing widgets keep whichever fit they were already set to.
+
 ## Independent widget instances
 
 Pinned Achievements and Favorite Games allow multiple placements in Showcase and multiple StartPage instances. Each placement stores its own display mode, visible columns, column widths/order, and selected collection. Changing one instance does not change another instance's grid presentation.
