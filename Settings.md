@@ -68,7 +68,7 @@ Its **Include unowned games in refresh** checkbox (off by default) controls whet
 
 The [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display) tab has a searchable page list covering every plugin surface:
 
-- **General**, **Appearance**, **Overview**, **Friends Overview**, **Friends Achievements** (shown when friends features are enabled), **View Achievements Window**, and **Start Page** pages.
+- **General**, **Appearance**, **Overview**, **Spoilers**, **Friends Overview**, **Friends Achievements** (shown when friends features are enabled), **View Achievements Window**, and **Start Page** pages.
 - A **Desktop Theme Integration** group with one page per shared theme control.
 - A **Theme Migration** group with the [Theme Migration](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Migration) and revert pages.
 
