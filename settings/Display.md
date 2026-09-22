@@ -2,7 +2,7 @@
 
 The Display tab controls how every plugin surface renders: the Overview, the Friends Overview, the Friends' Achievements window, the View Achievements window, Start Page widgets, and the shared desktop theme controls.
 It uses a searchable page list on the left.
-The ungrouped pages are General, Appearance, Overview, Friends Overview, Friends Achievements, View Achievements Window, and Start Page.
+The ungrouped pages are General, Appearance, Overview, Spoilers, Friends Overview, Friends Achievements, View Achievements Window, and Start Page.
 The Friends Achievements page only appears when friends features are enabled.
 Below them, a **Desktop Theme Integration** group has one page per shared theme control, and a **Theme Migration** group holds the migration and revert pages.
 
@@ -59,22 +59,13 @@ The **Grid Defaults** card sets the defaults that supported grids start from:
 - **Minimum Glow \ Maximum Glow \ Speed**: Bound the pulse's opacity range and its rate. With Rotating rays selected, **Speed** also sets how fast the sunburst turns, from roughly a minute per revolution at the slowest to a few seconds at the fastest.
 - **Show Top Menu Bar Button**: Adds the desktop top-panel entry that opens the achievements Overview.
 
-Outside the card, **Show Friend Spoilers** reveals friend achievement details you have not earned yourself; while it is off, those details stay masked.
-
-An **Advanced** expander holds the icon-cache and hidden-achievement options:
+An **Advanced** expander holds two options:
 
 - **Use Separate Locked Icons When Available**: Downloads and stores provider-supplied locked icons when they differ from the unlocked icon.
-- **Reveal Locked Icon**: Shows the real locked icon instead of the locked fallback presentation. This covers achievement progress notifications too, whose achievement is still locked: with it off, a progress notification shows the locked fallback in place of the artwork.
-- **Reveal Hidden Icon / Title / Description**: Shows hidden achievement details before reveal, with a live grid preview above the checkboxes.
-- **Show (Hidden Achievement) Suffix**: Appends a hidden marker to the title when the title itself stays hidden.
-- **Reset Display Settings**: Restores every Display setting to its default.
+- **Reset Display Settings**: Restores every Display setting to its default, including all ten reveal settings on the Spoilers page.
 
-Below the reveal checkboxes, **Fallback Icons** replaces the built-in placeholder with your own images, one for each of the two masked states shown in the preview above.
-Drag an image file or an image link from your browser onto the **Locked** or **Hidden** row, or use **Browse** to pick a file.
-The image is copied or downloaded into the plugin's own storage, so the original can be moved or deleted afterwards, and **Clear** restores the built-in icon.
-Setting a **Locked** image also replaces the grayscaled unlocked icon that locked achievements otherwise fall back to, so a locked achievement then shows either a provider-supplied locked icon or your image.
-An achievement that is both hidden and locked uses the **Hidden** image.
-These images are stored outside the icon cache, so clearing the icon cache leaves them in place, and **Reset Display Settings** clears both.
+The reveal checkboxes, the hidden-achievement suffix, **Show Friend Spoilers**, and the **Fallback Icons** block all moved to the Spoilers page.
+**Show Friend Spoilers** previously sat outside the Grid Defaults card on this page.
 
 ### The finish badge and the platinum
 
@@ -108,6 +99,38 @@ When no avatar is available for that provider, because it has no friends support
 Hovering anywhere in the cell shows a tooltip that names both sides, each with its own exact unlock time or a Locked label.
 Picking a different friend switches the comparison to them, and clicking the currently selected friend again clears the comparison.
 The selection is session-only and resets when the selected game changes.
+
+## Spoilers page
+
+This page, headed **Achievement Visibility**, chooses which details a locked or hidden achievement gives away.
+A live grid preview sits at the top of the page and shows the effect of the settings below it.
+
+Reveal is controlled by a matrix of checkboxes with a **Hidden** and a **Locked** column and one row per detail: **Icon**, **Name**, **Description**, **Trophy**, and **Points**.
+A ticked box reveals that detail; unticking it covers the detail until you click the achievement's row to reveal it.
+Because a hidden achievement is also locked, a hidden achievement reads the Hidden column and a merely locked one reads the Locked column.
+Every box is ticked by default, so nothing is masked until you ask for it.
+Only the locked icon could be masked before: a locked non-hidden achievement always showed its real name and description.
+The locked Name, locked Description, hidden Trophy, hidden Points, locked Trophy, and locked Points settings are new.
+
+Masking a cell substitutes a placeholder rather than blanking it.
+A masked Trophy cell draws the trophy silhouette in grey with a `?` over it instead of the grade badge, and its tooltip reads Click to reveal rather than naming the grade.
+A masked Points cell renders `?` in italics.
+Trophy and Points only mask when the achievement actually carries one, so an achievement with no trophy grade, or with zero points, has nothing to hide and gets no placeholder.
+Only the Points column masks; the Collection Score and Prestige Score columns still render raw.
+
+Reveal stays row-level, as it already was for the icon: clicking anywhere on a row reveals every masked field on that row at once.
+The locked Icon box also covers achievement progress notifications, whose achievement is still locked, so with it unticked a progress notification shows the locked fallback in place of the artwork.
+
+Below the matrix, **Show (Hidden Achievement) Suffix** appends a hidden marker to the title while the title itself stays hidden.
+**Show Friend Spoilers** reveals friend achievement details you have not earned yourself; while it is off, those details stay masked.
+It appears only when friends features are enabled.
+
+**Fallback Icons** replaces the built-in placeholder with your own images, one for each of the two masked states shown in the preview above.
+Drag an image file or an image link from your browser onto the **Locked** or **Hidden** row, or use **Browse** to pick a file.
+The image is copied or downloaded into the plugin's own storage, so the original can be moved or deleted afterwards, and **Clear** restores the built-in icon.
+Setting a **Locked** image also replaces the grayscaled unlocked icon that locked achievements otherwise fall back to, so a locked achievement then shows either a provider-supplied locked icon or your image.
+An achievement that is both hidden and locked uses the **Hidden** image.
+These images are stored outside the icon cache, so clearing the icon cache leaves them in place, and **Reset Display Settings** on the General page clears both.
 
 ## Friends Overview page
 
