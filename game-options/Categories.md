@@ -36,7 +36,7 @@ The tab's achievement list live-sorts: category edits update the affected cells 
 
 ## The Manage Categories sub-tab
 
-The **Manage Categories** sub-tab holds the category list: each row has a rename box, the Category Art slot, the category's unlock progress, and the "use for game summaries" radio, and dragging rows sets a custom display order (see Category ordering below).
+The **Manage Categories** sub-tab holds the category list: each row has a rename box, the Category Art slot, the category's unlock progress, the "use for game summaries" radio, and the **Filters** dropdown (see Filtering a whole category below), and dragging rows sets a custom display order (see Category ordering below).
 Two buttons sit in the sub-tab's header:
 
 - **Add**: Instantly creates an empty category named "New Category" (suffixed for uniqueness when that name is taken), scrolls the list to it, and focuses its rename box.
@@ -51,6 +51,20 @@ That also means the **Reset** dropdown's **Order** action removes them, since an
 The Default category has no row actions: it cannot be renamed, made a subcategory, merged away, duplicated, or deleted, because it is the fallback bucket for achievements without an explicit category.
 The Default row is always listed in the category list, even when every achievement has an explicit provider category and the bucket is empty (shown with 0/0 progress), so you can set its Category Art and select its "use for game summaries" radio ahead of time.
 Merging another category into Default remains available as a way to un-categorize its achievements.
+
+## Filtering a whole category
+
+The right-most column of the category list, **Filters**, applies one of the [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor) tab's three filter scopes to a category's achievements in one step.
+The choices are the same ones the Editor's Filters column offers per achievement: **None** shows the achievement everywhere, **Summaries** still lists it in achievement views but leaves it out of summary surfaces and their counts, and **All** hides it from achievement views as well, and from all counts.
+This is how a subset you never want counted — a RetroAchievements romhack subset, for example — is excluded from the game's totals wholesale.
+
+Picking a scope writes it onto every achievement in that category and in all of its subcategories.
+The category itself stores nothing: the scope lives on the achievements, exactly as if you had set it on each row of the Editor tab.
+That also means the push is one-way. Changing a single achievement's scope on the Editor tab afterwards does not change the category, and re-picking a scope here overwrites what you did there for the whole subtree.
+
+The cell shows what the category's achievements currently agree on.
+When they disagree — after editing one of them on the Editor tab, for instance — the cell is blank to say the subtree is mixed.
+The dropdown is disabled for a category whose subtree holds no achievements, including the Default row while that bucket is empty.
 
 ## Subcategories and drag-and-drop
 
@@ -139,8 +153,8 @@ The fallback order everywhere is: your override, then the provider default, then
 
 ## How it interacts with filters
 
-- Categories organize achievements. They do not hide achievements by themselves.
-- Use the Filters column on the [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor) tab when you want to remove achievements from achievement views or only exclude them from summaries.
+- Categories organize achievements. A category label by itself hides nothing; what hides an achievement is the filter scope stored on it.
+- The Manage Categories sub-tab's **Filters** column is a bulk way to write that scope onto a whole category subtree (see Filtering a whole category above); the Filters column on the [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor) tab sets it per achievement.
 - Overview and View Achievements filters use the category data you define here.
 
 ## Related docs

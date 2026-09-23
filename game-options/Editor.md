@@ -180,6 +180,7 @@ Both are one step in the undo history, so either can be taken back with **Undo**
 - Unlock notifications follow the same order: when several achievements unlock at the same moment, their notifications appear in custom or provider order.
 - Global icon options in [Display settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Display) set defaults such as separate locked icons and cache strategy; a per-achievement override here wins for the achievements you override.
 - Filtering changes what later views and summaries use. It does not delete provider data from the cache. Game-level summary exclusion lives on [Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Overrides).
+- The same three scopes can be applied to a whole category and its subcategories at once, from the Filters column of the Manage Categories sub-tab on [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories). That writes the scope onto the achievements themselves, so an edit here afterwards overrides it for the rows you edit.
 - Export and import of the whole game's custom data — including the local icon override images — is the `.pa` workflow on [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview). The `.pacustom` packages here carry authored achievements only.
 
 ## Related docs
