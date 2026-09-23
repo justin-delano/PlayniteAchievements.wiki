@@ -63,15 +63,14 @@ No value:
 
 - The [General settings](https://github.com/justin-delano/PlayniteAchievements/wiki/General) tab can globally include or skip hidden Playnite games during bulk refreshes, but it does not change this game's exclusion state.
 - The [Display settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Display) tab controls the global default for separate locked icons before a per-game override steps in.
-- The [Icons](https://github.com/justin-delano/PlayniteAchievements/wiki/Icons) tab controls per-achievement image overrides for this game.
+- The [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor) tab controls per-achievement image overrides for this game.
 - The [Exophase settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase) tab decides which platform groups Exophase auto-claims before a per-game override steps in.
 - Provider settings still control account-level behavior even when a game-specific override exists.
 
 ## Related docs
 
 - [Display settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Display)
-- [Icons](https://github.com/justin-delano/PlayniteAchievements/wiki/Icons)
-- [Filters](https://github.com/justin-delano/PlayniteAchievements/wiki/Filters)
+- [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor)
 - [Exophase settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase)
 - [RetroAchievements settings](https://github.com/justin-delano/PlayniteAchievements/wiki/RetroAchievements)
 - [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview)
@@ -79,7 +78,7 @@ No value:
 ## Gotchas
 
 - Summary exclusion is not the same as full exclusion. The game can still keep data and show up in direct per-game contexts.
-- Per-achievement filtering lives in [Filters](https://github.com/justin-delano/PlayniteAchievements/wiki/Filters), not here.
-- Provider override decides which provider fetches the data. Changing only the platform a manually tracked game is displayed as lives on [Manual Tracking](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual-Tracking), not here.
+- Per-achievement filtering lives in the Filters column on the [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor) tab, not here.
+- Provider override decides which provider fetches the data. Changing only the platform a manually tracked game is displayed as lives in the Provider dropdown on the [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor) tab's header, not here.
 - Custom data import and export live on [Manage Achievements -> Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview).
 - Use game-specific overrides sparingly. They are best for edge cases, not normal provider setup.
