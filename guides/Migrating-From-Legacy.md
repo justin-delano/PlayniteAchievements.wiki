@@ -20,7 +20,7 @@ Move your data and theme setup to the new version with the least manual work.
 
 - Legacy manual-link import is add-only.
 - Theme migration makes backups before it writes.
-- Per-game tools such as capstones, categories, filters, notes, custom order, icons, and overrides are managed in this plugin after you move.
+- Per-game tools are managed in this plugin after you move: capstones, filters, notes, custom order and icons all live on the Manage Achievements [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor) tab, with categories and overrides on their own tabs.
 
 ## Related docs
 
