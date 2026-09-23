@@ -2,32 +2,26 @@ Use this page for per-game fixes, tracking choices, and achievement customizatio
 
 ## Tabs
 
-The navigation rail groups the tabs under four headers.
+The navigation rail holds five tabs under three headers.
 
 ### General
 
 - [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview)
-- [Manual Tracking](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual-Tracking): always shown for a game that already has a manual link, and otherwise only when manual tracking is available for the game.
-
-### Achievements
-
-The whole group is hidden when the game has no cached achievements.
-
-- [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories)
-- [Filters](https://github.com/justin-delano/PlayniteAchievements/wiki/Filters)
-- [Order](https://github.com/justin-delano/PlayniteAchievements/wiki/Achievement-Order)
-- [Capstones](https://github.com/justin-delano/PlayniteAchievements/wiki/Capstones)
-- [Goals](https://github.com/justin-delano/PlayniteAchievements/wiki/Goals)
-- [Notes](https://github.com/justin-delano/PlayniteAchievements/wiki/Notes)
+- [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor): the whole achievement list, where names, descriptions, icons, order, categories, filters, goals, capstones and notes are edited. It stays available for a game with no cached achievements, because that is where custom achievements are authored.
+- [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories): hidden when the game has no cached achievements.
 
 ### Appearance
 
-- [Icons](https://github.com/justin-delano/PlayniteAchievements/wiki/Icons): also hidden when the game has no cached achievements.
 - **Notifications**: per-game notification appearance. A **Customize notifications for this game** checkbox creates an independent appearance snapshot, so later platform style changes do not affect it; discarding the customization deletes the game's custom notification images (the confirmation says so). See [Notifications settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications) for the full appearance editor.
 
 ### Maintenance
 
 - [Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Overrides)
+
+## Concepts that span the tabs
+
+- [Capstones](https://github.com/justin-delano/PlayniteAchievements/wiki/Capstones): what a capstone is and what it means for completion. Capstones are set on the Editor tab and named on the Overview tab.
+- [Manual Tracking](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual-Tracking): linking a game to an external achievement source. The wizard opens as a window from the Editor tab's header.
 
 ## Related
 
