@@ -520,7 +520,7 @@ Capture path notes:
 - Canonical values currently include `Default`, `Base`, `DLC`, `Update`, `Subset`, `Singleplayer`, `Multiplayer`, `Collectable`, `Missable`, `Difficulty`, `Stackable`, `Softcore`, and `Hardcore`.
 - `Update` is assigned automatically to Steam achievements that SteamHunters reports in a post-launch update group, carried as the multi-value `Base|Update`. `Subset` is assigned automatically to RetroAchievements achievements belonging to a subset rather than the base set, and can carry a multi-value such as `Subset|Hardcore`. Both are also manually assignable like `Base` and `DLC`.
 - `Softcore` and `Hardcore` are assigned automatically to unlocked RetroAchievements achievements based on the mode they were earned in. They are not manually assignable.
-- Per-achievement hiding and summary exclusion are managed through [Manage Achievements -> Filters](https://github.com/justin-delano/PlayniteAchievements/wiki/Filters), not category types.
+- Per-achievement hiding and summary exclusion are managed through the Filters column on the [Manage Achievements Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor) tab, not category types.
 - Theme-facing modern lists are built from visible achievements, so fully filtered achievements are removed before they reach `Achievements`, `DynamicAchievements`, and the all-game achievement lists.
 - Summary-only filtered achievements remain visible in per-game lists but are excluded from summary and pie chart aggregates.
 
