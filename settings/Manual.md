@@ -22,7 +22,7 @@ The Manual tab controls the manual provider itself, the override that lets manua
 
 ## Related docs
 
-- [Manual Tracking tab](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual-Tracking)
+- [Manual Tracking](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual-Tracking)
 - [Migrating From Legacy](https://github.com/justin-delano/PlayniteAchievements/wiki/Migrating-From-Legacy)
 - [Exophase settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase)
 - [Troubleshooting and FAQ](https://github.com/justin-delano/PlayniteAchievements/wiki/Troubleshooting)
