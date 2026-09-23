@@ -91,14 +91,14 @@ If the target category was the summary-art source, it is left unchanged.
 ## Category ordering
 
 Every surface that groups or filters by category (the Overview category view, the View Achievements window, modern theme grids, and the category filter dropdowns) uses the same order.
-By default, categories appear in the order they first appear in the game's achievement list: the provider's definition order, or your custom order from the [Achievement Order](https://github.com/justin-delano/PlayniteAchievements/wiki/Achievement-Order) tab when one exists.
+By default, categories appear in the order they first appear in the game's achievement list: the provider's definition order, or the custom order you dragged the rows into on the [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor) tab when one exists.
 Achievements without a category form the localized Default group at the position of the first uncategorized achievement.
 Drag-reordering categories in this tab overrides that default order on every surface.
 Category groups do not reorder when you re-sort the achievement grid columns.
 In category-grouped views, the category list's name column is headed **Category**, and clicking its column headers cycles ascending, descending, and back to the default category order.
 
 Category dropdowns show that same order as a tree.
-Every dropdown that lists categories shows one row per category with its own name only, placed under its parent by connector lines, and its full path on hover: the category filter in the achievement grid's control bar and on this tab, the Filters tab's category filter, the bulk-edit category picker, the **Set Label...** dialog, and the **Make subcategory of** and **Merge into** submenus in the category row's right-click menu.
+Every dropdown that lists categories shows one row per category with its own name only, placed under its parent by connector lines, and its full path on hover: the category filter in the achievement grid's control bar, on this tab and on the [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor) tab, the bulk-edit category picker, the **Set Label...** dialog, and the **Make subcategory of** and **Merge into** submenus in the category row's right-click menu.
 In the filter dropdowns, a parent category that holds no achievements of its own is drawn so its children have something to sit under, but it cannot be checked; the bulk-edit picker and the **Set Label...** dialog instead offer every category the Manage Categories sub-tab shows, including empty ones.
 For a game whose categories are not nested, the dropdowns look exactly as they always have, with no indent.
 
@@ -140,13 +140,12 @@ The fallback order everywhere is: your override, then the provider default, then
 ## How it interacts with filters
 
 - Categories organize achievements. They do not hide achievements by themselves.
-- Use [Filters](https://github.com/justin-delano/PlayniteAchievements/wiki/Filters) when you want to remove achievements from achievement views or only exclude them from summaries.
+- Use the Filters column on the [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor) tab when you want to remove achievements from achievement views or only exclude them from summaries.
 - Overview and View Achievements filters use the category data you define here.
 
 ## Related docs
 
-- [Filters](https://github.com/justin-delano/PlayniteAchievements/wiki/Filters)
-- [Achievement Order](https://github.com/justin-delano/PlayniteAchievements/wiki/Achievement-Order)
+- [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor)
 - [Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Overrides)
 - [Display settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Display)
 
