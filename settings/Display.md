@@ -222,7 +222,7 @@ See [Theme Migration](https://github.com/justin-delano/PlayniteAchievements/wiki
 
 - [General settings](https://github.com/justin-delano/PlayniteAchievements/wiki/General)
 - [Manage Achievements](https://github.com/justin-delano/PlayniteAchievements/wiki/Manage-Achievements)
-- [Manage Achievements: Icons](https://github.com/justin-delano/PlayniteAchievements/wiki/Icons)
+- [Manage Achievements: Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor)
 - [Theme Bindings](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Bindings)
 - [Custom Refresh guide](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom-Refresh)
 
@@ -231,7 +231,7 @@ See [Theme Migration](https://github.com/justin-delano/PlayniteAchievements/wiki
 - Display toggles change what the UI renders. They do not remove cached data.
 - The pie center percentage always uses exact counts, so it can differ from the visible slices when small slices are hidden or rounded.
 - The fullscreen build has a separate main menu entry called **Achievements Overview** because fullscreen does not have the normal desktop top-panel entry. It also has an **Open Plugin Settings** main menu entry that hosts the settings UI in a managed popout window, because fullscreen cannot open Playnite's native plugin-settings dialog; closing that window saves.
-- Global icon options here set defaults. Use [Manage Achievements -> Icons](https://github.com/justin-delano/PlayniteAchievements/wiki/Icons) when you need per-achievement overrides for one game.
+- Global icon options here set defaults. Use the icon fields on the [Manage Achievements Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor) tab when you need per-achievement overrides for one game.
 - Cover image usage is a presentation choice, not a provider-matching choice.
 - The completion glow only appears in friends grids scoped to a single friend (the selected friend's game list and drilled friend category grids); grids that aggregate multiple friends never show it.
 - The completion glow replaced the earlier **Show Completion Border** option; the old border setting's value is not carried over, and the glow starts enabled by default.
