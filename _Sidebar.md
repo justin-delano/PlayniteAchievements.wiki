@@ -39,14 +39,10 @@
 
 - [Manage Achievements Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Manage-Achievements)
 - [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview)
-- [Manual Tracking](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual-Tracking)
+- [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor)
 - [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories)
-- [Filters](https://github.com/justin-delano/PlayniteAchievements/wiki/Filters)
-- [Order](https://github.com/justin-delano/PlayniteAchievements/wiki/Achievement-Order)
 - [Capstones](https://github.com/justin-delano/PlayniteAchievements/wiki/Capstones)
-- [Goals](https://github.com/justin-delano/PlayniteAchievements/wiki/Goals)
-- [Notes](https://github.com/justin-delano/PlayniteAchievements/wiki/Notes)
-- [Icons](https://github.com/justin-delano/PlayniteAchievements/wiki/Icons)
+- [Manual Tracking](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual-Tracking)
 - [Notifications](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications)
 - [Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Overrides)
 
