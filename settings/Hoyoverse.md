@@ -32,7 +32,7 @@ The HoYoverse tab imports achievement definitions and optional unlock state for 
 ## Related docs
 
 - [Custom Refresh guide](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom-Refresh)
-- [Manage Achievements: Notes](https://github.com/justin-delano/PlayniteAchievements/wiki/Notes)
+- [Manage Achievements: Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor)
 - [Troubleshooting and FAQ](https://github.com/justin-delano/PlayniteAchievements/wiki/Troubleshooting)
 
 ## Gotchas
