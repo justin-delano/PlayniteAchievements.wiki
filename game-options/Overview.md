@@ -11,7 +11,7 @@ The Overview tab is the status page for one game. It shows the active provider, 
 - **Refresh**: Refreshes just this game.
 - **View Achievements**: Opens the View Achievements window for the game.
 - **Completion**: Shows completion summary and completion percent.
-- **Current Capstone**: Names one capstone — the first the game's achievement list holds — or reads `None` when the game has none. A game can hold one capstone per category, so this row shows only one of them; the full set is in the achievement list's details pane.
+- **Current Capstone**: Names one capstone — the first the game's achievement list holds — or reads `None` when the game has none. A game can hold one capstone per category, so this row shows only one of them, and it is the only place that names the active capstone outright; the full set is visible in the [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor) tab's Capstone column.
 - **Manual Tracking**: Shows whether the game has a manual link.
 - **Playnite Game ID**: Shows the current Playnite game ID.
 - **Exclusion status**: Shows whether the game is excluded from bulk refreshes or summaries.
@@ -21,7 +21,7 @@ The Overview tab is the status page for one game. It shows the active provider, 
 ## What persists across cache clears
 
 - The tab itself is mostly a status page.
-- Per-game custom data persists across cache clears. That includes manual links, capstones, category changes, filters, notes, custom order, icon overrides, provider overrides, and locked-icon overrides.
+- Per-game custom data persists across cache clears. That includes manual links, the achievement edits made on the [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor) tab (names, descriptions, icon overrides, custom order, categories, filters, goals, capstones, notes, and authored achievements), category changes, provider overrides, and locked-icon overrides.
 
 ## Custom Data files
 
@@ -33,12 +33,10 @@ The Overview tab is the status page for one game. It shows the active provider, 
 
 ## Related docs
 
+- [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor)
 - [Manual Tracking](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual-Tracking)
 - [Capstones](https://github.com/justin-delano/PlayniteAchievements/wiki/Capstones)
 - [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories)
-- [Filters](https://github.com/justin-delano/PlayniteAchievements/wiki/Filters)
-- [Notes](https://github.com/justin-delano/PlayniteAchievements/wiki/Notes)
-- [Icons](https://github.com/justin-delano/PlayniteAchievements/wiki/Icons)
 - [Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Overrides)
 - [General settings](https://github.com/justin-delano/PlayniteAchievements/wiki/General)
 
