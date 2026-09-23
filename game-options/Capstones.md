@@ -31,9 +31,13 @@ A stored capstone whose achievement the provider has stopped sending stays in th
 
 ## Setting a capstone
 
-Capstones are set from the achievement list's details pane and from any achievement row's context menu.
+Capstones are set on the [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor) tab, and from any achievement row's context menu in the achievement views.
 
-In the details pane, the capstone row shows the completion badge, a muted checkbox, and a button:
+The Editor's **Capstone** column pairs a muted tick with a small button.
+The tick reports state: it is ticked when that achievement is one of the game's capstones.
+The button is what acts, and its glyph and tooltip say what the click will do — plus adds, a double arrow replaces, and minus removes.
+
+The Editor's details pane carries the same pair with the action spelled out in words, beside the completion badge:
 
 - **The checkbox** is a state indicator rather than a control. It is ticked when the selected achievement is one of the game's capstones.
 - **The button** is what acts, and its label says what the click will do: **Add** when the achievement's category has no capstone of its own, **Replace** when it already has one (the tooltip names the capstone that would be displaced), and **Remove** when this achievement is already a capstone.
@@ -41,12 +45,16 @@ In the details pane, the capstone row shows the completion badge, a muted checkb
 - **Current game capstone** appears only while the game holds exactly one capstone, which is the only case where a single capstone stands for the whole game.
 
 With several achievements selected, the checkbox and the button are both disabled unless every selected achievement sits in a different category; two in the same category would only displace each other, leaving one capstone and no sign of which.
+The Editor grid's own row menu offers **Capstone** for a single-row selection, for the same reason.
 
-An achievement row's context menu carries the same decision as a **Capstone** entry labeled with Add, Replace, or Remove, naming the displaced capstone when it replaces one.
+An achievement row's context menu in the achievement views carries the same decision as a **Capstone** entry labeled with Add, Replace, or Remove, naming the displaced capstone when it replaces one.
+
+The [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview) tab's **Current Capstone** row is the only place that names the game's active capstone outright.
+It names one capstone, so on a game holding several it reports only the first.
 
 ## The automatic capstone
 
-The automatic capstone action points a capstone at the game's platinum trophy, authoring one when the game has no platinum of its own.
+The **Auto-capstone** button in the Editor tab's header points a capstone at the game's platinum trophy, authoring one when the game has no platinum of its own.
 
 - When the game's achievements sit in more than one category, it first asks which category the capstone should stand for. A game whose achievements all sit in one category is not asked, and its capstone stands for the game as a whole.
 - Adopting a real platinum happens only for the game as a whole. A platinum is never awarded for finishing one DLC, so a capstone for a chosen category is always an authored achievement.
@@ -66,6 +74,7 @@ The automatic capstone action points a capstone at the game's platinum trophy, a
 
 ## Related docs
 
+- [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor)
 - [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview)
 - [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories)
 - [Display settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Display)
