@@ -30,6 +30,7 @@ Turning it back on recreates it.
 - Turning **Enable Tag Sync** on runs a full tag sync.
 - Turning it off removes the plugin's managed tags.
 - Game refreshes keep tags up to date after that.
+- Newly added games are refreshed and tagged once Playnite's library update finishes, after its metadata download, so tags from your metadata sources are kept. Games added outside a library update (for example with **Add Game**) are picked up on the next library update or when you refresh them.
 - Per-game changes like exclusions and capstones can update tags too.
 - Changing the completion-status option re-syncs completed games, including ones that were already complete before you turned it on.
 - Changing Playnite's display language updates default tag names on the next launch. Any tag name that still matches a shipped default (in any language the plugin ships) becomes the current language's default, and the matching tags in your library are renamed in place; games keep their tags, only the visible name changes.
