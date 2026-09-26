@@ -418,7 +418,7 @@ Achievement filter option collections expose these keys:
 | Progress | `All`, `InProgress`, `NoProgress` |
 | Rarity | `All`, `Common`, `Uncommon`, `Rare`, `UltraRare` |
 | Trophy | `All`, `Platinum`, `Gold`, `Silver`, `Bronze` |
-| Category type | `All`, `Base`, `DLC`, `Update`, `Subset`, `Singleplayer`, `Multiplayer`, `Collectable`, `Missable`, `Difficulty`, `Stackable`, `Softcore`, `Hardcore` |
+| Category type | `All`, `Base`, `DLC`, `Update`, `Subset`, `Singleplayer`, `Multiplayer`, `Progression`, `Collectable`, `Missable`, `Difficulty`, `Stackable`, `Softcore`, `Hardcore` |
 | Customization | `All`, `HasNotes`, `Capstone` |
 
 The category type facet is available on the selected-game list (`DynamicAchievementsCategoryTypeFilterKey`), the library list (`DynamicLibraryAchievementsCategoryTypeFilterKey`), and the friend achievement list (`DynamicFriendAchievementsCategoryTypeFilterKey`, with options in `DynamicFriendAchievementCategoryTypeFilterOptions`).
