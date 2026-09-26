@@ -8,7 +8,7 @@ The tab is split into two sub-tabs: **Assign Achievements**, which lists the gam
 These controls sit on the **Assign Achievements** sub-tab; the **Manage Categories** sub-tab is described in its own sections below.
 
 - **Search box**: Filters the current game's achievements.
-- **Filter by Category Type**: Filters rows by type. The current UI supports Default, Base, DLC, Update, Subset, Singleplayer, Multiplayer, Collectable, Missable, Difficulty, Stackable, Softcore, and Hardcore. Update is assigned automatically to Steam achievements that SteamHunters reports in a post-launch game update group; because an update is free content added to the base game, those achievements carry both Base and Update. Subset is assigned automatically to RetroAchievements achievements that belong to a subset rather than the base set. Both Update and Subset can also be assigned manually like Base or DLC. Softcore and Hardcore are assigned automatically to unlocked RetroAchievements achievements based on how they were earned, so they appear in filters but not in the manual type-assignment menus.
+- **Filter by Category Type**: Filters rows by type. The current UI supports Default, Base, DLC, Update, Subset, Singleplayer, Multiplayer, Progression, Collectable, Missable, Difficulty, Stackable, Softcore, and Hardcore. Update is assigned automatically to Steam achievements that SteamHunters reports in a post-launch game update group; because an update is free content added to the base game, those achievements carry both Base and Update. Subset is assigned automatically to RetroAchievements achievements that belong to a subset rather than the base set. Both Update and Subset can also be assigned manually like Base or DLC. Progression and Missable are assigned automatically to RetroAchievements achievements that RetroAchievements types as progression or win condition (Progression) or as missable (Missable), and both can also be assigned manually. Softcore and Hardcore are assigned automatically to unlocked RetroAchievements achievements based on how they were earned, so they appear in filters but not in the manual type-assignment menus.
 Default also appears only in filters; it marks achievements with no assigned type and is applied automatically when an achievement's last type is removed.
 - **Filter by Category Label**: Filters rows by the custom labels already used in the game.
 - **Select All / Deselect All**: Bulk-selects rows.
@@ -97,7 +97,7 @@ Merging into the Default category un-categorizes those achievements.
 Merging replaces the moved achievements' group-based type tag with the target category's group-based type.
 The group-based types are Base, DLC, Update, and Subset, and an achievement never keeps two conflicting group tags after a merge (for example, it is never left with both Base and DLC).
 If the target category has no group-based type, the moved achievements' group tag is cleared.
-All other type tags — Missable, Stackable, Difficulty, Collectable, Singleplayer, Multiplayer, Softcore, and Hardcore — are preserved on each moved achievement.
+All other type tags — Progression, Missable, Stackable, Difficulty, Collectable, Singleplayer, Multiplayer, Softcore, and Hardcore — are preserved on each moved achievement.
 
 If the merged-away source category was the game's "use for game summaries" art source, that selection is reset to none.
 If the target category was the summary-art source, it is left unchanged.
