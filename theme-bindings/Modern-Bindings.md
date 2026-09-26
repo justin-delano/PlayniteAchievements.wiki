@@ -410,6 +410,27 @@ Heavy-list note:
 
 | Path | Type | Meaning |
 | --- | --- | --- |
+| `CollectorScore` | `int` | Library-wide Collection score. |
+| `CollectorLevel` | `int` | Collection level. Keeps counting past 250. |
+| `CollectorLevelProgress` | `double` | Progress percent inside the current Collection level. |
+| `CollectorRank` | `string` | Collection rank string such as `Bronze5`. Restarts at `Bronze5` each mastery pass. |
+| `CollectorMastery` | `int` | Completed passes through the Collection rank ladder. `0` before level 250. |
+| `PrestigeScore` | `int` | Library-wide Prestige score. |
+| `PrestigeLevel` | `int` | Prestige level. Keeps counting past 250. |
+| `PrestigeLevelProgress` | `double` | Progress percent inside the current Prestige level. |
+| `PrestigeRank` | `string` | Prestige rank string such as `Bronze5`. Restarts at `Bronze5` each mastery pass. |
+| `PrestigeMastery` | `int` | Completed passes through the Prestige rank ladder. `0` before level 250. |
+
+Mastery notes:
+
+- One pass through the rank ladder is 250 levels, and each pass costs the same number of points.
+- Reaching level 250 grants mastery 1 and restarts the rank at `Bronze5`, so `CollectorRank` and `PrestigeRank` repeat each pass while `CollectorLevel` and `PrestigeLevel` keep counting (250, 251, and so on).
+- The legacy level curve behind the [Legacy bindings](https://github.com/justin-delano/PlayniteAchievements/wiki/Legacy-Bindings) `Level` and `Rank` is unchanged.
+
+## Library scores
+
+| Path | Type | Meaning |
+| --- | --- | --- |
 | `CollectorScore` | `int` | Library-wide Collection Score. |
 | `CollectorLevel` | `int` | Collection level, counting on past 250 across mastery passes. |
 | `CollectorLevelProgress` | `double` | Progress through the current Collection level, 0 to 100. |
