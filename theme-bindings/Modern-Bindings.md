@@ -406,6 +406,26 @@ Heavy-list note:
 | `TotalRareAndUltraRare` | `AchievementRarityStats` | Library-wide combined rare + ultra-rare stats. |
 | `TotalOverall` | `AchievementRarityStats` | Library-wide aggregate across all rarity-classified achievements. |
 
+## Library scores
+
+| Path | Type | Meaning |
+| --- | --- | --- |
+| `CollectorScore` | `int` | Library-wide Collection Score. |
+| `CollectorLevel` | `int` | Collection level, counting on past 250 across mastery passes. |
+| `CollectorLevelProgress` | `double` | Progress through the current Collection level, 0 to 100. |
+| `CollectorRank` | `string` | Collection rank within the current pass, from `Bronze5` to `Master1`. |
+| `CollectorMastery` | `int` | Completed Collection mastery passes, 0 before level 250. |
+| `PrestigeScore` | `int` | Library-wide Prestige Score. |
+| `PrestigeLevel` | `int` | Prestige level, counting on past 250 across mastery passes. |
+| `PrestigeLevelProgress` | `double` | Progress through the current Prestige level, 0 to 100. |
+| `PrestigeRank` | `string` | Prestige rank within the current pass, from `Bronze5` to `Master1`. |
+| `PrestigeMastery` | `int` | Completed Prestige mastery passes, 0 before level 250. |
+
+Each score climbs a 250-level ladder of ranks from Bronze V to Master I.
+Reaching level 250 grants a mastery and starts the ladder again at `Bronze5`, so the rank restarts while the level and score keep counting.
+Every pass costs the same 1,040,480 points.
+The legacy `Level` and `Rank` bindings use a separate curve and have no mastery.
+
 ## `AchievementRarityStats`
 
 | Path | Type | Meaning |
