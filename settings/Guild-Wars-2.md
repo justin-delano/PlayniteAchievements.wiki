@@ -48,7 +48,7 @@ Multi-tier achievements become one entry per tier, named with the threshold that
 
 A full refresh therefore produces about 13,067 entries for the single game, by far the largest set the plugin handles for one game. The first refresh is noticeably slower than later ones because the achievement catalog has to be paged in.
 
-Categories render as a two-level tree, group then category, such as "Raids > Spirit Vale", using the game's own 19 groups and 355 categories. The Historical group is classified as Missable, Collections as Collectable, and the PvP and WvW groups as Multiplayer. Daily and other rotating achievements are included.
+Categories render as a two-level tree, group then category, such as "Raids > Spirit Vale", using the game's own 19 groups and 355 categories. The Historical group is classified as Unobtainable, Collections as Collectable, and the PvP and WvW groups as Multiplayer. Daily and other rotating achievements are included.
 
 Achievement names and descriptions follow the plugin's global language for English, Spanish, German, French, and Chinese, which are the five languages the API serves. Any other language falls back to English.
 
