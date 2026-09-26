@@ -9,12 +9,19 @@ The RetroAchievements tab handles your account credentials, rarity and points di
 - **Web API Key**: The API key from your RetroAchievements control panel.
 - **Rarity stats**: Each *unlocked* achievement always reports the rarity that matches how you earned it: an achievement earned in hardcore uses the hardcore rarity, and one earned in softcore uses the casual rarity. This setting only controls which rarity is shown for *locked* achievements. Both rarities use the total number of distinct players as the denominator (Casual = all unlockers / total players, Hardcore = hardcore unlockers / total players). Changing it takes effect after a refresh.
 - **Points Display**: Chooses between Standard Points and TrueRatio (Scaled), which weights points by achievement rarity so harder achievements count for more.
-- **Enable archive scanning**: Lets the plugin look inside supported archive formats (.zip/.7z/.rar/.rvz/.cso/.ciso) when matching a game.
-- **Enable disc hashing**: Lets the plugin hash disc-based games for consoles that need them.
+- **Enable archive scanning**: Lets the plugin look inside supported archive formats (.zip/.7z/.rar/.rvz/.cso/.ciso) when matching a game. CSO and Dolphin RVZ images are read in place, so only the parts of the disc that RetroAchievements hashes are decompressed. A zipped disc image is hashed through its cue sheet when the archive contains one.
+- **Enable disc hashing**: Lets the plugin hash disc-based games for consoles that need them. Disc images can be .cue/.bin, .gdi (Dreamcast), .iso, a bare .bin, or an .m3u playlist, which is hashed by its first disc. Hashes follow the same rules as RetroAchievements' own rcheevos library.
 - **Enable fuzzy name matching**: Makes name-based matching more forgiving when the plugin falls back to matching by game name instead of a file hash.
 - **Fetch RetroAchievements subsets**: Pulls subset achievement sets alongside the base set and merges them into the same game with distinct categories. Subset achievements are flagged with the canonical `Subset` category type, and base-set achievements with `Base`. Each subset category receives the subset's official RetroAchievements game icon as its default category art. The base game category receives the base set's official RetroAchievements icon the same way for every scanned game, regardless of this setting. Per-game Category Art set in Manage Achievements wins over these defaults.
 - **File Scan Cache Max Age (days)**: How long the file scan cache can live before the plugin rebuilds it.
 - **Rebuild File Scan Cache**: The **Rebuild Now** button deletes the current file scan cache so the next refresh rebuilds it.
+
+## How repeat refreshes avoid re-hashing
+
+The plugin remembers the hashes it computed for each game file, together with the file's size and modification time.
+While a file is unchanged, later refreshes reuse those hashes instead of reading the file again, including for files that did not match any RetroAchievements game.
+When RetroAchievements adds a hash for your dump, the next refresh after the file scan cache updates picks up the match without re-reading the file.
+Editing, replacing, or moving the file makes the plugin hash it again.
 
 ## Instant in-game unlock notifications via emulator logs
 
