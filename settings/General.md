@@ -9,6 +9,7 @@ Notification, screenshot, and recording settings moved to their own [Notificatio
 - **Quick links**: Buttons that jump straight to the Display tab, the Platforms tab, and the Theme Migration page.
 - **Enable Friends Features**: Turns friends support on or off. When off, it hides all friends-related settings, the Friends Overview, and the friend achievement menus.
 - **Language**: Sets the language requested from providers that support localized achievement text. Providers fall back when that language is not available. This language also controls how the plugin formats numbers and percentages, such as thousands separators in count, points, and score columns and percent values in score cards (German shows `1.234` and `12,3 %`, English shows `1,234` and `12.3%`). If the language value is unset or unknown, formatting falls back to the OS regional format. Changing the language applies to newly opened plugin windows and views immediately; already-open long-lived views update when they rebuild.
+- **Links**: The bottom of the page has buttons for the plugin's GitHub repository, the Playnite Discord (the plugin's channels are `#extensions-forum` > PlayniteAchievements and `#extensions-devel` > PlayniteAchievements Dev), and Ko-fi.
 
 ## Sync & Updates page
 
