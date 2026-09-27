@@ -36,7 +36,7 @@ The tab's achievement list live-sorts: category edits update the affected cells 
 
 ## The Manage Categories sub-tab
 
-The **Manage Categories** sub-tab holds the category list: each row has a rename box, the Category Art slot, the category's unlock progress, the "use for game summaries" radio, and the **Filters** dropdown (see Filtering a whole category below), and dragging rows sets a custom display order (see Category ordering below).
+The **Manage Categories** sub-tab holds the category list: each row has a rename box, the Category Art slot, the category's unlock progress, the "use for game summaries" radio, and the **Filters** button (see Filtering a whole category below), and dragging rows sets a custom display order (see Category ordering below).
 Two buttons sit in the sub-tab's header:
 
 - **Add**: Instantly creates an empty category named "New Category" (suffixed for uniqueness when that name is taken), scrolls the list to it, and focuses its rename box.
@@ -58,13 +58,14 @@ The right-most column of the category list, **Filters**, applies one of the [Edi
 The choices are the same ones the Editor's Filters column offers per achievement: **None** shows the achievement everywhere, **Summaries** still lists it in achievement views but leaves it out of summary surfaces and their counts, and **All** hides it from achievement views as well, and from all counts.
 This is how a subset you never want counted — a RetroAchievements romhack subset, for example — is excluded from the game's totals wholesale.
 
-Picking a scope writes it onto every achievement in that category and in all of its subcategories.
+Click the cell's button and pick a scope from its menu to write it onto every achievement in that category.
+Subcategories are not included: each keeps its own scope, so filter them from their own rows.
 The category itself stores nothing: the scope lives on the achievements, exactly as if you had set it on each row of the Editor tab.
-That also means the push is one-way. Changing a single achievement's scope on the Editor tab afterwards does not change the category, and re-picking a scope here overwrites what you did there for the whole subtree.
+That also means the push is one-way. Changing a single achievement's scope on the Editor tab afterwards does not change the category, and re-picking a scope here overwrites what you did there for the whole category.
 
-The cell shows what the category's achievements currently agree on.
-When they disagree — after editing one of them on the Editor tab, for instance — the cell is blank to say the subtree is mixed.
-The dropdown is disabled for a category whose subtree holds no achievements, including the Default row while that bucket is empty.
+The button shows what the category's achievements currently agree on.
+When they disagree — after editing one of them on the Editor tab, for instance — the button is blank to say the category is mixed.
+The button is disabled for a category that holds no achievements of its own, such as a parent whose achievements all sit in subcategories, or the Default row while that bucket is empty.
 
 ## Subcategories and drag-and-drop
 
