@@ -17,6 +17,7 @@ These are the theme-facing element names registered for the modern (`Achievement
 - `AchievementProgressBar`
 - `AchievementCompactList`
 - `AchievementCompactUnlockedList`
+- `AchievementCompactLatest` (the selected game's newest unlock as a single icon; see [Latest unlocked achievement](https://github.com/justin-delano/PlayniteAchievements/wiki/Modern-Bindings#latest-unlocked-achievement))
 - `AchievementCompactLockedList`
 - `AchievementBarChart`
 - `AchievementPieChart`
@@ -31,7 +32,7 @@ These are the theme-facing element names registered for the modern (`Achievement
 
 The SuccessStory-compatible `Plugin*` element names are listed on [Legacy Bindings](https://github.com/justin-delano/PlayniteAchievements/wiki/Legacy-Bindings).
 
-You can enable or disable most of these controls from their Desktop Theme Integration page in [Display settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Display). A disabled control collapses and reserves no space in the theme layout. Each setting also applies to the SuccessStory-compatible `Plugin*` counterpart of the control. The friend grid controls and `AchievementToast` have no enable setting; the `AchievementToast` override is covered in the section below.
+You can enable or disable most of these controls from their Desktop Theme Integration page in [Display settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Display). A disabled control collapses and reserves no space in the theme layout. Each setting also applies to the SuccessStory-compatible `Plugin*` counterpart of the control. The friend grid controls, `AchievementCompactLatest`, and `AchievementToast` have no enable setting; the `AchievementToast` override is covered in the section below.
 
 ## Toast and frame overrides
 
