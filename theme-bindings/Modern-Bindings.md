@@ -114,6 +114,8 @@ Notes:
 | `Achievements` | `List<AchievementDetail>` | Canonical selected-game list used by default modern and legacy views. Uses custom order when configured; otherwise uses the plugin's default selected-game sort. |
 | `AchievementDefaultOrder` | `List<AchievementDetail>` | Preserved source order for the selected game. This is provider order unless game custom data defines a custom order. |
 | `AchievementsNewestFirst` | `List<AchievementDetail>` | Sorted by newest unlock first. |
+| `LatestAchievementData` | `AchievementDetail` | The selected game's most recently unlocked achievement. Unlike the head of `AchievementsNewestFirst`, pinned goals do not take precedence. `null` when nothing is unlocked. |
+| `HasLatestAchievementData` | `bool` | `true` when `LatestAchievementData` is set. |
 | `AchievementsOldestFirst` | `List<AchievementDetail>` | Sorted by oldest unlock first. |
 | `AchievementsRarityAsc` | `List<AchievementDetail>` | Sorted by rarest first. |
 | `AchievementsRarityDesc` | `List<AchievementDetail>` | Sorted by most common first. |
@@ -122,6 +124,44 @@ Notes:
 | `Rare` | `AchievementRarityStats` | Stats for the rare rarity tier. |
 | `UltraRare` | `AchievementRarityStats` | Stats for the ultra-rare rarity tier. |
 | `RareAndUltraRare` | `AchievementRarityStats` | Combined stats for the rare and ultra-rare tiers. |
+
+## Latest unlocked achievement
+
+The `AchievementCompactLatest` element shows `LatestAchievementData` as a single compact icon.
+It carries the same rarity glow, hardcore border, tooltip, and click-to-open behavior as the compact lists, and its glow follows the Compact Unlocked List's rarity glow setting.
+It has no enable setting of its own, and it collapses to nothing when the selected game has no unlocked achievement.
+The icon sizes itself to the height the theme gives the `ContentControl`, minus a 4px margin on each side, with a minimum of 16px.
+When the height is unconstrained, the icon is 48px.
+
+The element renders only the icon, so the theme lays out the name, description, or date beside it from the `LatestAchievementData` members listed under [`AchievementDetail`](#achievementdetail), such as `DisplayName` (aliased as `Name`), `Description`, `DateUnlocked`, and `RarityText`.
+This example builds a Steam-style latest-unlock panel and hides it when nothing is unlocked:
+
+```xml
+<Grid>
+    <Grid.Style>
+        <Style TargetType="Grid">
+            <Style.Triggers>
+                <DataTrigger Binding="{Binding HasLatestAchievementData}" Value="False">
+                    <Setter Property="Visibility" Value="Collapsed" />
+                </DataTrigger>
+            </Style.Triggers>
+        </Style>
+    </Grid.Style>
+    <Grid.ColumnDefinitions>
+        <ColumnDefinition Width="Auto" />
+        <ColumnDefinition Width="*" />
+    </Grid.ColumnDefinitions>
+
+    <ContentControl x:Name="PlayniteAchievements_AchievementCompactLatest"
+                    Grid.Column="0"
+                    Height="64" />
+
+    <StackPanel Grid.Column="1" VerticalAlignment="Center" Margin="8,0,0,0">
+        <TextBlock Text="{Binding LatestAchievementData.DisplayName}" />
+        <TextBlock Text="{Binding LatestAchievementData.Description}" TextWrapping="Wrap" />
+    </StackPanel>
+</Grid>
+```
 
 ## ModernTheme-only fields
 
