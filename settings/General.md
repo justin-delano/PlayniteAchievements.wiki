@@ -20,6 +20,7 @@ Notification, screenshot, and recording settings moved to their own [Notificatio
 - **Also Refresh Friends Who Own the Running Game**: Lets in-game polling refresh friend data too. This is off by default.
 - **Friend Refresh Every N Polls**: Runs the friend portion only on every Nth poll.
 - **Friends per Refresh (0 = all)**: Caps how many friends each friend-refresh pass touches.
+- **Automatically Generate Auto Capstones**: Gives each game a capstone once, after it refreshes, if it has none yet. This is off by default. A game with an unmarked platinum trophy gets that platinum nominated, and any other game gets an authored auto capstone standing for its base-game achievements. A game is handled only once, so a generated capstone you delete stays gone. Turning the setting on asks whether to also add auto capstones to games already in your library; Yes runs a cancelable pass over the library, and its results are kept even if you then cancel the settings window. Turning it off stops new ones and keeps existing capstones. See [Capstones](https://github.com/justin-delano/PlayniteAchievements/wiki/Capstones) for the full rules.
 - **Default Overview Refresh Mode**: Sets which refresh mode the Overview's refresh button uses (Recent Refresh, Full Refresh, Installed Refresh, Favorites Refresh, or Missing Refresh).
 - **Recent Games to Refresh**: Controls how many games the Recent Refresh mode targets.
 
