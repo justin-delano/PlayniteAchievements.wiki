@@ -46,8 +46,9 @@ The two modes share one stored sort option, so switching a mosaic between Achiev
 **Show Control Bar** adds a search and filter bar above a mosaic, the same bar the grid widgets offer.
 In achievement mode it has a search box and a **Platform** dropdown; in game mode it also has the Progress and Activity dropdowns of the game grids.
 The bar filters the whole source before the mosaic's count applies, so a search can find tiles beyond the ones shown before searching, and the sort then arranges what matched.
-Each widget keeps its own search and filter choices for the rest of the Playnite session, including while its bar is hidden, when its mode or source changes, and after leaving the Showcase and coming back; the filters stay in effect while the bar is hidden.
+Each widget saves its own search and filter choices, so they come back after restarting Playnite, and they also carry through the bar being hidden, a change of mode or source, and leaving the Showcase and coming back; the filters stay in effect while the bar is hidden.
 Grid widgets keep their control bar choices the same way.
+The **Platform** dropdown lists every provider and platform in your library, not only the ones the widget currently shows, so a platform can be picked before any of its games or achievements appear there.
 
 The Pinned Achievements and Recent Achievements grids also have a **Platform** dropdown in their control bar, which filters achievements by the provider and platform of the game they belong to.
 In any control bar, pressing Enter in the search box applies the search immediately and leaves the box.
