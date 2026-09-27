@@ -20,7 +20,7 @@ The buttons on the right of the header act on the tab as a whole or on the curre
 - **Add** appends a new authored achievement, and **Duplicate** copies the selected ones as authored achievements, so a provider achievement can be the starting point for one of your own. A second **Add** sits under the grid.
 - **Revert** clears your customization for the selected achievements so they show the provider's values again. It asks first, naming the achievement or the count.
 - **Delete** removes the selected achievements, and is offered only when every selected row is one you authored: a provider achievement would come back on the next refresh.
-- **Auto-capstone** points a capstone at the game's platinum trophy, authoring one when the game has no platinum (see [Capstones](https://github.com/justin-delano/PlayniteAchievements/wiki/Capstones)).
+- **Auto Capstone** points a capstone at the game's platinum trophy, authoring one when the game has no platinum (see [Capstones](https://github.com/justin-delano/PlayniteAchievements/wiki/Capstones)).
 - **Reset Order** drops the custom achievement order and returns the game to provider order. It is enabled only while a custom order exists.
 - **Import** reads a `.pacustom` package of custom achievements, and **Export** offers either this game's custom achievements or an empty template to author against.
 - **Reset All** drops every customization the game carries, authored achievements included, and reloads the grid so it shows what the providers supply. It asks first.
@@ -98,7 +98,7 @@ The **Capstone** column pairs a muted tick that reports state with a small butto
 The details pane carries the same pair with the action spelled out in words, along with the category's current capstone and — while the game holds exactly one — the game's.
 The row menu offers Capstone for a single-row selection.
 
-**Auto-capstone** in the header points a capstone at the game's platinum trophy, authoring one when the game has none.
+**Auto Capstone** in the header points a capstone at the game's platinum trophy, authoring one when the game has none.
 
 [Capstones](https://github.com/justin-delano/PlayniteAchievements/wiki/Capstones) covers what a capstone means, the one-per-category rule, inheritance, and what counts as completed.
 
