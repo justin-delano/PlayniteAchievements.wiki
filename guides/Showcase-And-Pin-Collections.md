@@ -106,3 +106,13 @@ Pin, unpin, reorder, collection rename, clear, and delete actions are saved imme
 ## Showcase layout basics
 
 Use **Edit layout** to select blocks, assign widgets, split or merge regions, and drag widgets to move or swap targets. Dashboard pages can be created from blank, analytics, or collection templates and may be duplicated, renamed, reordered, reset, or deleted. Controller bumpers switch between pages.
+
+A duplicated page is fully independent of its source: every widget on the copy, including a profile card's name, subtitle, avatar, background, and links, is edited on its own. Pinned grids and mosaics on the copy keep pointing at the same pin collection as the original, since collections are shared across the whole showcase.
+
+## Profile card images
+
+The avatar and background you pick for a profile card are copied into the extension's data folder (`showcase\images`), so moving or deleting the original file does not break the card. Files are named by their content; two cards that use the same image share one copy, and a copy is removed once no card refers to it.
+
+## Exporting and importing pages
+
+**Export page** writes the current page to a `.pashowcase` file holding the layout, each widget's appearance settings, and the background image of any profile card on the page. Pin collections, search and filter state, and a profile card's name, subtitle, avatar, and links are left out so the file carries no account details. **Import page** adds the file's page after the current one under fresh ids, points pinned widgets at your default collections, and stores the bundled background images in your own `showcase\images` folder. A file exported by a newer version of the extension is refused with a message asking you to update.
