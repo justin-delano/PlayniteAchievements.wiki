@@ -28,6 +28,7 @@ The Overview tab is the status page for one game. It shows the active provider, 
 - A `.pa` file is a zip package bundling the game's custom data with its local image files — icon overrides, category art, and per-game notification images — so images always travel with the export.
 - The per-game notification images cover all eleven image slots: the background, the five notification badge images, and the five screenshot-frame badge images. Packages exported before per-surface notification styling do not contain the frame badge images, so those slots stay empty after import.
 - Import applies the file to the current game; legacy exports named `.pa.zip` still import.
+- A custom-achievements `.pa` exported from the [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor) can be imported here too; it merges its achievements by ID instead of replacing the game's custom data.
 - Category art from packages exported before the single Category Art slot existed is not imported; re-set it in [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories).
 - Bulk-refresh exclusions and summary exclusions are never exported and are never changed by import.
 
