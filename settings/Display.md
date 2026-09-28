@@ -215,7 +215,8 @@ Column visibility, width, order, and alignment for the header row are adjusted t
 
 On every grid, the column right-click menu names the clicked column and, directly beneath the name, shows its current width in pixels in an editable box with a lock button beside it.
 Type a number and press Enter to set the width; the neighbouring column absorbs the difference, as a drag does, and the box then reads the width the column actually landed on.
-Locking a column fixes its width: the resize grippers on both of its edges disappear, dragging other boundaries never changes it, and it keeps its pixel width when the window is resized while the unlocked columns adjust.
+Locking a column protects it from drags: the resize grippers on both of its edges disappear and dragging or typing a width on another column never takes space from it.
+It still scales with the grid, so resizing the window shrinks or grows a locked column in proportion with the rest.
 A locked column can still be resized by typing a new width, and unlocking restores its grippers.
 At least one visible column must stay unlocked, so the last unlocked column's lock button is disabled.
 While a boundary is being dragged, a small pixel label appears above each of the two columns sharing it and disappears when the mouse is released.
