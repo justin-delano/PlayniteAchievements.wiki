@@ -53,7 +53,7 @@ The columns can be resized, reordered, and hidden through the menu on any column
 - **Name** and **Description**: editable text. Enter commits and Shift+Enter starts a new line; leaving the box commits as well.
 - **Unlock time**: a tick that says whether a time is stored, with a date picker and a time box beside it. Only an unlocked achievement can carry one, because the timestamp is a correction to an unlock that already happened.
 - **Hidden**, **Goal**, **Capstone**: per-achievement flags, described below.
-- **Rarity**: an unlock percentage, or a tier picked from the cell's menu. Rarity is user input only on an achievement you authored; a provider achievement derives it from the unlock percentages the provider supplies.
+- **Rarity**: an unlock percentage, or a tier picked from the cell's menu. Rarity is user input only on an achievement you authored; a provider achievement derives it from the unlock percentages the provider supplies. An authored achievement always has a rarity: a new one starts at Common, and clearing the box sets it back to Common. When several achievements are selected, a blank box means their rarities differ; clearing it sets all of them to Common.
 - **Trophy**, **Points**, **Progress**: the trophy grade badge, the point value, and the progress numerator and denominator.
 - **Category** and **Type**: the achievement's category assignment and its category types, each picked from the cell's menu.
 - **Filters**: the achievement's filter scope — **None**, **Summaries** (still listed, but left out of summary surfaces and their counts), or **All** (hidden from achievement views as well, and from all counts).
