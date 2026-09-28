@@ -22,7 +22,7 @@ The buttons on the right of the header act on the tab as a whole or on the curre
 - **Delete** removes the selected achievements, and is offered only when every selected row is one you authored: a provider achievement would come back on the next refresh.
 - **Auto Capstone** points a capstone at the game's platinum trophy, authoring one when the game has no platinum (see [Capstones](https://github.com/justin-delano/PlayniteAchievements/wiki/Capstones)).
 - **Reset Order** drops the custom achievement order and returns the game to provider order. It is enabled only while a custom order exists.
-- **Import** reads a `.pacustom` package of custom achievements, and **Export** offers either this game's custom achievements or an empty template to author against.
+- **Import** reads a `.pa` file: a custom-achievements package is merged into the list, and a whole-game package replaces the game's custom data. **Export** offers this game's whole custom data, its custom achievements, or an empty template to author against.
 - **Reset All** drops every customization the game carries, authored achievements included, and reloads the grid so it shows what the providers supply. It asks first.
 
 ## Narrowing the list
@@ -151,7 +151,9 @@ The details pane's category picker can create a category and file the selected a
 A category created here is a root category; moving one under another is done on the [Category](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories) tab.
 The category is written into the game's category order first, so it exists even when nothing was selected to put in it.
 
-**Import** and **Export** move authored achievements between games as `.pacustom` packages, and the template export writes an empty package to author against.
+**Import** and **Export** move authored achievements between games as `.pa` packages, and the template export writes an empty package to author against.
+A custom-achievements package holds a `custom-achievements.csv` that can be edited in a spreadsheet, plus any bundled icons.
+Importing one merges by ID: a row with a matching ID is updated, and any other row is added.
 
 ## Revert and reset
 
@@ -181,7 +183,7 @@ Both are one step in the undo history, so either can be taken back with **Undo**
 - Global icon options in [Display settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Display) set defaults such as separate locked icons and cache strategy; a per-achievement override here wins for the achievements you override.
 - Filtering changes what later views and summaries use. It does not delete provider data from the cache. Game-level summary exclusion lives on [Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Overrides).
 - The same three scopes can be applied to a whole category and its subcategories at once, from the Filters column of the Manage Categories sub-tab on [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories). That writes the scope onto the achievements themselves, so an edit here afterwards overrides it for the rows you edit.
-- Export and import of the whole game's custom data — including the local icon override images — is the `.pa` workflow on [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview). The `.pacustom` packages here carry authored achievements only.
+- **Export → Custom Data** writes the same whole-game `.pa` file as [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview), including the local icon override images. Importing a whole-game file replaces the game's custom data and can be undone as one step.
 
 ## Related docs
 
