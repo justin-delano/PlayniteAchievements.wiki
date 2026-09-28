@@ -45,6 +45,7 @@ The rows behind it stay whole, so every write still sees the game's complete, or
 
 Each row is one achievement.
 The columns can be resized, reordered, and hidden through the menu on any column header; the drag handle, status and unlocked columns are pinned to the left edge and cannot be hidden.
+The header menu also names the clicked column and offers the same pixel width box and lock button as the other grids (see [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display)).
 
 - **Drag handle**: the whole cell is the handle, and dragging it moves the row. A thin bar down the left of this cell marks a row you have customized, and its tooltip names which facets, or names the row as one you authored.
 - **Status**: the same unlocked, capstone and goal glyphs the other achievement grids draw.
