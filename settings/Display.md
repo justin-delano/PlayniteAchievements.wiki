@@ -212,6 +212,13 @@ The row appears whenever the selected game has achievement data and hides when t
 Right-clicking the header row opens the same game context menu as the View Achievements window's summary row: **Refresh Game**, the **Open** submenu, **Manage Achievements**, **View Captures** (disabled when the game has no saved captures), and a **Maintenance** submenu with **Clear Data** and the stateful exclusion toggles.
 The page's **Game Summaries** subsection, between the achievement grid options and the Category Grid subsection, holds the header row's own grid options editor (cover images, game metadata, completion glow, column headers, row height, and date display), with defaults matching the View Achievements summary row (icons rather than covers).
 Column visibility, width, order, and alignment for the header row are adjusted through the column right-click menu on the grid itself, like other summary grids.
+
+On every grid, the column right-click menu names the clicked column and, directly beneath the name, shows its current width in pixels in an editable box with a lock button beside it.
+Type a number and press Enter to set the width; the neighbouring column absorbs the difference, as a drag does, and the box then reads the width the column actually landed on.
+Locking a column fixes its width: the resize grippers on both of its edges disappear, dragging other boundaries never changes it, and it keeps its pixel width when the window is resized while the unlocked columns adjust.
+A locked column can still be resized by typing a new width, and unlocking restores its grippers.
+At least one visible column must stay unlocked, so the last unlocked column's lock button is disabled.
+While a boundary is being dragged, a small pixel label appears above each of the two columns sharing it and disappears when the mouse is released.
 The page's preview renders a mock summary row above the preview grid.
 
 ## Theme Migration pages
