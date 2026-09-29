@@ -1,65 +1,34 @@
-## What this tab does
+Exophase is an aggregator that can supply achievement data for games on the platforms you let it manage, and it is the only data source for Apple, Google Play and Ubisoft games; read this page to sign in, choose the managed platforms, and set up those three platforms.
+The Enable this platform switch at the top of the page turns Exophase on or off.
 
-The Exophase tab controls how Exophase claims games and how Exophase-backed data is presented in the plugin.
+## Which games it covers
 
-In practice:
+- Exophase must be enabled, and the game must either carry a per-game Exophase override or belong to a platform checked under Managed Platforms.
+- The game's platform is recognised from its library Source name first (Steam, GOG, Epic, Battle.net or Blizzard, EA or Origin, Google Play or Android, Apple, App Store or iOS, Ubisoft or Uplay), then from its Playnite platform (PlayStation, Xbox, RetroAchievements, Android, Apple).
+- A game on an unchecked platform can still be included one at a time from Manage Achievements.
 
-- Exophase is the data source when it claims a game.
-- The game is still grouped under the effective platform provider, such as Steam, Battle.net, Google Play, Apple, EA, Xbox, Ubisoft, or RetroAchievements.
-- Signing in is required for Exophase tracking and Exophase manual linking.
+## Sign in
 
-## Options
+- **Sign in** opens a browser window where you sign in to Exophase; the session is cookie based.
+- **Check** re-tests the stored session and updates the status card.
+- **Sign out** clears the stored session.
 
-- **Enable this platform**: Turns the Exophase provider on or off.
-- **Exophase auth card**: Shows whether the current Exophase session is ready.
-- **Sign in**: Starts the Exophase sign-in flow.
-- **Check**: Verifies the current Exophase session.
-- **Sign out**: Clears the stored Exophase session.
-- **Managed Platforms**: Chooses which platform groups Exophase should auto-claim. The current UI exposes Steam, PlayStation, Xbox, GOG, Epic Games, Battle.net, EA, Google Play, Apple, Ubisoft, and RetroAchievements.
+Refreshes of Exophase-managed games and Exophase manual links both need a valid sign-in.
 
-## How claiming works
+## Settings
 
-Exophase can take over a game when all of the following are true:
+- **Managed Platforms**: check the platforms whose games Exophase should track instead of their native platform; the choices are Steam, PlayStation, Xbox, GOG, Epic Games, Battle.net, EA, Google Play, Apple, Ubisoft and RetroAchievements (Google Play, Apple and Ubisoft checked).
 
-1. Exophase is enabled.
-2. The game is either explicitly included in Manage Achievements or matches one of your managed platform groups.
-3. The Exophase session is valid.
+## Apple, Google Play and Ubisoft
 
-When Exophase claims a game, the data still lands under its platform group. That keeps provider-based views grouped under Steam, GOG, Epic, Battle.net, EA, Google Play, Apple, PlayStation, Xbox, Ubisoft, or RetroAchievements instead of creating a separate Exophase summary bucket.
+Apple, Google Play and Ubisoft appear in the Platforms list as entries marked Uses Exophase, and clicking one opens this page.
+They have no settings of their own.
+To track them, enable Exophase, sign in, and keep the platform checked under Managed Platforms.
+Their games are recognised from a library Source or platform named after the store, as listed above, and are otherwise included per game from Manage Achievements.
 
-## Per-game Exophase override
+## Notes
 
-Manage Achievements includes a provider override for edge cases.
-
-- Choose **Exophase** in [Manage Achievements -> Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Overrides) to force a single game through Exophase.
-- The override value accepts an Exophase game ID or slug.
-- Unchecked managed platforms can still be included one game at a time through Manage Achievements.
-
-## How friend refreshes work
-
-Exophase friend data comes from Exophase's public JSON API rather than page scraping:
-
-- Each refresh renders the friend's profile page once to resolve their numeric profile ID (and refresh their display name and avatar), then fetches their full game library through the paginated games-list API. Every game row carries earned/total counts, so unlock hints are available for all games, not just the ones the profile page happened to render a progress badge for.
-- Per-game unlocks come from the earned-awards endpoint with exact unlock timestamps, matched to achievement definitions by stable award IDs. Matching no longer depends on display names, so friends using a different Exophase language work correctly.
-- Achievement schemas (names, descriptions, icons, rarity) are fetched from the game page once per game and shared across all friends. Full and selected-game refreshes re-fetch schemas for every discovered game, which also refreshes rarity percentages; lighter scopes reuse the cached schema. The refresh commands in the Friends overview force a schema re-fetch on demand.
-- If a friend owns several trophy lists for the same game (for example PS4 and PS5 versions), the list with the most unlocks is merged onto your library entry and the other list is shown as a separate friend-only game.
-
-## Common setup flow
-
-1. Enable the provider.
-2. Sign in before you expect Exophase refreshes or Exophase manual linking to work.
-3. Check only the platform groups you actually want Exophase to manage automatically.
-4. Use Manage Achievements for one-off include choices or per-game Exophase overrides when a single game needs different behavior.
-
-## Related docs
-
-- [Manage Achievements: Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Overrides)
-- [Manual Tracking](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual-Tracking)
-- [Troubleshooting and FAQ](https://github.com/justin-delano/PlayniteAchievements/wiki/Troubleshooting)
-
-## Gotchas
-
-- Enabling Exophase is not enough by itself. Refreshes and Exophase manual linking still need a valid sign-in.
-- Metadata toggles in EA, RPCS3, ShadPS4, Xenia, and Xbox settings require a valid Exophase sign-in.
-- Apple, Google Play, and Ubisoft are configured here, not in standalone settings pages.
-- Provider-based lists stay grouped under the effective platform bucket, not under a separate Exophase bucket.
+- A per-game Exophase override on the Manage Achievements [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview) tab assigns that game to Exophase exclusively and accepts an Exophase game id or slug.
+- Exophase is a friends source; friends are added by Exophase username on the [Friends](https://github.com/justin-delano/PlayniteAchievements/wiki/Friends) page.
+- The Use Exophase for Metadata switches on the EA, Xbox, RPCS3, ShadPS4 and Xenia pages also need this sign-in.
+- Games tracked by Exophase stay grouped under their own platform in platform-based views rather than under a separate Exophase group.
