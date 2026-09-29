@@ -1,28 +1,21 @@
-Use this page to find the setting you need quickly.
+This page maps the plugin's settings window so you can find a setting quickly; each section links to the page that documents it in full.
 
-The settings window has five top tabs: **General**, **Platforms**, **Friends**, **Display**, and **Notifications**.
-The General, Platforms, Display, and Notifications tabs use a page list on the left; select a page to see its settings on the right.
+The settings window has six tabs, in this order: **General**, **Platforms**, **Friends**, **Display**, **Themes**, and **Notifications**.
+Every tab shows a page list on the left; select a page to see its settings on the right.
+The Friends tab is shown only while **Enable Friends Features** on the General tab is on.
+In fullscreen mode the same window opens from the plugin's main menu item **Open Plugin Settings**, and closing it saves.
+Per-grid display options such as columns, row height, sort order, and cover images are not in the settings window; open them from a grid's right-click **Display Settings...** menu (see [Overview Window](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window)).
 
 ## General
 
-The [General](https://github.com/justin-delano/PlayniteAchievements/wiki/General) tab has five pages:
-
-- **General**: plugin description, quick links, and language.
-- **Sync & Updates**: background updates, in-game polling, and refresh defaults.
-- **Hotkeys**: keyboard shortcuts for the plugin windows.
-- **Tag Sync**: Playnite tag sync.
-- **Maintenance**: cache clearing and troubleshooting utilities.
-
-## Notifications
-
-The [Notifications](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications) tab has two pages:
-
-- **General**: the three unlock-event features as siblings — on-screen notifications (plus refresh notifications and notification behavior), unlock screenshots, and unlock recordings — followed by the per-platform behavior-overrides grid. Each feature has its own master switch and works independently of the others.
-- **Appearance**: per-surface notification and screenshot-frame customization (shown fields, rarity badge and glow placement, sizes, text line order, fonts, header texts, background image, and badge images), with a Default or per-platform style, per-surface presets, and share buttons that exchange styles as `.panotif`, `.paframe`, or `.pastyle` packages.
+The [General](https://github.com/justin-delano/PlayniteAchievements/wiki/General) tab has five pages: General, Sync & Updates, Hotkeys, Tag Sync, and Maintenance.
+It covers language, the friends features switch, background and in-game refreshes, keyboard shortcuts, Playnite tag sync, and cache maintenance.
 
 ## Platforms
 
-The Platforms tab has one searchable page per provider, grouped as it is in the settings window:
+The Platforms tab has one searchable page per provider, each with an **Enable this platform** switch and, where the provider signs in, Sign in, Check, and Sign out buttons with a status card.
+Opening a provider page checks its sign-in once per session.
+The pages are grouped as follows.
 
 Stores & Launchers:
 
@@ -31,19 +24,23 @@ Stores & Launchers:
 - [GOG](https://github.com/justin-delano/PlayniteAchievements/wiki/GOG)
 - [Battle.net](https://github.com/justin-delano/PlayniteAchievements/wiki/BattleNet)
 - [EA](https://github.com/justin-delano/PlayniteAchievements/wiki/EA)
+- Ubisoft (Uses Exophase)
 - [Game Jolt](https://github.com/justin-delano/PlayniteAchievements/wiki/GameJolt)
+- [Riot](https://github.com/justin-delano/PlayniteAchievements/wiki/Riot)
 
 Console & Mobile:
 
 - [PSN](https://github.com/justin-delano/PlayniteAchievements/wiki/PSN)
 - [Xbox](https://github.com/justin-delano/PlayniteAchievements/wiki/Xbox)
+- Google Play (Uses Exophase)
+- Apple (Uses Exophase)
 
 Emulators & Retro:
 
 - [RetroAchievements](https://github.com/justin-delano/PlayniteAchievements/wiki/RetroAchievements)
+- [RPCS3](https://github.com/justin-delano/PlayniteAchievements/wiki/RPCS3)
 - [ShadPS4](https://github.com/justin-delano/PlayniteAchievements/wiki/ShadPS4)
 - [Xenia](https://github.com/justin-delano/PlayniteAchievements/wiki/Xenia)
-- [RPCS3](https://github.com/justin-delano/PlayniteAchievements/wiki/RPCS3)
 
 Manual & Aggregators:
 
@@ -56,23 +53,22 @@ Other:
 - [Final Fantasy XIV](https://github.com/justin-delano/PlayniteAchievements/wiki/Ffxiv)
 - [Guild Wars 2](https://github.com/justin-delano/PlayniteAchievements/wiki/Guild-Wars-2)
 
-Apple, Google Play, and Ubisoft appear under Console & Mobile and Stores & Launchers but have no standalone settings pages. Configure them through [Exophase](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase), which supplies their data.
+Ubisoft, Google Play, and Apple are listed with the subtitle "Uses Exophase" and have no settings of their own; selecting one opens the [Exophase](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase) page, which supplies their data.
 
 ## Friends
 
-The [Friends](https://github.com/justin-delano/PlayniteAchievements/wiki/Friends) tab manages friend achievement tracking across providers.
-It discovers friends, adds and merges accounts, and per friend lets you set a nickname, pick an avatar, choose which platforms an Exophase account contributes, and ignore or remove accounts.
-Its **Include unowned games in refresh** checkbox (off by default) controls whether friend refreshes may scan games you do not own: when off, the Full friend refresh scope is hidden everywhere and every friend refresh only covers games in your library; when on, Recent refreshes also pick up unowned games friends have played recently.
+The [Friends](https://github.com/justin-delano/PlayniteAchievements/wiki/Friends) tab builds the list of friends whose achievements the plugin tracks: auto-discovery, manually added Exophase friends, nicknames, merging, ignoring, and per-friend scan options.
 
 ## Display
 
-The [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display) tab has a searchable page list covering every plugin surface:
+The [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display) tab has four pages: General, Colors, Spoilers, and Theme Migration.
+It covers alignment, date and playtime formatting, rarity badges and glows, Overview chart visibility, colors and fonts, and what locked or hidden achievements reveal.
 
-- **General**, **Appearance**, **Overview**, **Spoilers**, **Friends Overview**, **Friends Achievements** (shown when friends features are enabled), **View Achievements Window**, and **Start Page** pages.
-- A **Desktop Theme Integration** group with one page per shared theme control.
-- A **Theme Migration** group with the [Theme Migration](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Migration) and revert pages.
+## Themes
 
-## Migration
+The [Themes](https://github.com/justin-delano/PlayniteAchievements/wiki/Themes) tab has a Theme Migration group with the migration page and a Desktop Theme Integration group with one page per theme control, each with an enable switch and a preview.
 
-- [Theme Migration](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Migration)
-- [Migrating From Legacy](https://github.com/justin-delano/PlayniteAchievements/wiki/Migrating-From-Legacy)
+## Notifications
+
+The [Notifications](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications) tab has four pages: Behavior, Captures, Appearance, and Platforms.
+It covers unlock, friend, and progress notifications, sounds and controller vibration, unlock screenshots and clips, the look of the notification and screenshot frame, and per-platform on and off overrides.
