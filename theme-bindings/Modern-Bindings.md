@@ -577,7 +577,7 @@ Capture path notes:
 
 `CategoryType` notes:
 
-- Canonical values currently include `Default`, `Base`, `DLC`, `Update`, `Subset`, `Singleplayer`, `Multiplayer`, `Progression`, `WinCondition`, `Collectable`, `Missable`, `Unobtainable`, `Difficulty`, `Stackable`, `Softcore`, and `Hardcore`.
+- Canonical values currently include `Default`, `Base`, `DLC`, `Update`, `Subset`, `Singleplayer`, `Multiplayer`, `Progression`, `SideProgression`, `WinCondition`, `Collectable`, `Difficulty`, `Miscellaneous`, `Missable`, `Unobtainable`, `Stackable`, `Softcore`, and `Hardcore`, in that order within a multi-value.
 - `Update` is assigned automatically to Steam achievements that SteamHunters reports in a post-launch update group, carried as the multi-value `Base|Update`. `Subset` is assigned automatically to RetroAchievements achievements belonging to a subset rather than the base set, and can carry a multi-value such as `Subset|Hardcore`. Both are also manually assignable like `Base` and `DLC`.
 - `Progression`, `WinCondition`, and `Missable` are assigned automatically to RetroAchievements achievements typed as progression, win condition, and missable, combined with the set and unlock-mode types as a multi-value such as `Base|WinCondition|Hardcore`. All three are also manually assignable.
 - `Softcore` and `Hardcore` are assigned automatically to unlocked RetroAchievements achievements based on the mode they were earned in. They are not manually assignable.
