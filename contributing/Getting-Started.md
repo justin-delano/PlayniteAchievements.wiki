@@ -1,29 +1,28 @@
-# Getting started
-
-This guide covers setting up a local environment to build, run, and contribute to the plugin.
+This page is for external contributors: it covers building the plugin, loading it in Playnite, running the tests, and the branch and pull request workflow.
 
 ## Prerequisites
 
-To build and test the plugin locally, you will need:
-- Windows
-- Visual Studio 2022 (or the MSBuild tools) with .NET Framework 4.6.2 support
-- Playnite installed locally
+You need Windows, Visual Studio 2022 (or the MSBuild tools) with the .NET Framework 4.6.2 targeting pack, and a local Playnite installation.
+The project is an old-style `.csproj` with `packages.config`, targets .NET Framework 4.6.2, uses `LangVersion` `preview`, and references PlayniteSDK 6.14.0.
 
-## Building the plugin
+## Building
 
-The project targets .NET Framework 4.6.2 and uses MSBuild. The solution and project files are in the `source/` directory.
-
-Build from Visual Studio by opening `source/PlayniteAchievements.sln`, or from the command line in the Developer Command Prompt for Visual Studio:
+Clone the repository, then restore packages with either command from the repository root:
 
 ```cmd
-# 1. Restore NuGet packages
-msbuild "source/PlayniteAchievements.csproj" -t:Restore
-
-# 2. Clean and Build (Debug)
-msbuild "source/PlayniteAchievements.csproj" -t:Clean,Build -p:Configuration=Debug
+nuget restore source/PlayniteAchievements.sln
+msbuild source/PlayniteAchievements.csproj -t:Restore -p:RestorePackagesConfig=true
 ```
 
-## Testing locally (Developer mode)
+Build a Debug configuration for local testing:
+
+```cmd
+msbuild source/PlayniteAchievements.csproj -t:Clean,Build -p:Configuration=Debug
+```
+
+You can also open `source/PlayniteAchievements.sln` in Visual Studio and build from there.
+
+## Loading in Playnite (Developer mode)
 
 You do not need to pack a `.pext` for every change. Playnite can load an extension directly from its build directory in Developer mode.
 
@@ -36,20 +35,32 @@ The plugin writes its own log (`playniteachievements.log`) in its folder under P
 
 ## Packing a release
 
-To share the extension or generate a `.pext` file, use Playnite's `Toolbox.exe` utility (in your Playnite installation directory):
+Build the Release configuration and pack from `bin\Release` only, using Playnite's `Toolbox.exe` from your Playnite installation directory:
 
 ```cmd
-# Usage: Toolbox.exe pack <build directory> <output directory>
-Toolbox.exe pack "source\bin\Debug" "out"
+msbuild source/PlayniteAchievements.csproj -t:Clean,Build -p:Configuration=Release
+Toolbox.exe pack "source\bin\Release" "out"
 ```
 
-This produces a `.pext` file in your `out` folder, which can be dragged and dropped into Playnite to install.
+Release emits no `.pdb` or reference `.xml` files, so the `.pext` contains only what runs.
+Never pack `bin\Debug`.
 
-## First contribution workflow
+## Tests
 
-1. Fork the repository to your own GitHub account.
-2. Clone your fork: `git clone https://github.com/YOUR-USERNAME/PlayniteAchievements.git`
-3. Create a branch off `dev` named `<issue-number>-<short-description>` (no forward slashes), for example `git checkout dev && git checkout -b 42-add-xbox-provider`.
-4. Make your changes. If you are building a new provider or data source, see the [Adding Providers](https://github.com/justin-delano/PlayniteAchievements/wiki/Adding-Providers) guide.
-5. Commit with clear, conventional messages that reference the issue (for example `feat: add Xbox provider (#42)`).
-6. Open a pull request against the `dev` branch.
+The test project is `tests/PlayniteAchievements.Tests`, an SDK-style project targeting net462 with MSTest 3.6.4.
+Run it with `dotnet test tests/PlayniteAchievements.Tests`.
+It links source files directly through `<Compile Include="..\..\source\..." Link="..." />` entries rather than referencing the plugin project, so a new source file that a test needs must get its own `Compile Include ... Link` entry in the test `.csproj`.
+Its `HintPath` references point into `source/packages`, so restore the plugin's packages before running the tests.
+
+## Localization
+
+Edit only `source/Localization/en_US.xaml`; Crowdin syncs every other locale file.
+Reuse an existing `LOCPlayAch_*` key before adding a new one, and never edit translated locale files by hand.
+
+## Contribution workflow
+
+1. Fork the repository and clone your fork.
+2. Branch off `dev` with a name of the form `<issue-number>-<short-description>`, for example `git checkout dev && git checkout -b 42-add-xbox-provider`.
+3. Make your changes; for a new provider or manual source, see [Adding Providers](https://github.com/justin-delano/PlayniteAchievements/wiki/Adding-Providers).
+4. Commit with conventional messages that reference the issue, for example `feat: add Xbox provider (#42)`.
+5. Open a pull request against `dev` whose body includes `closes #42` so the issue closes on merge.
