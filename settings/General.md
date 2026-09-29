@@ -5,7 +5,7 @@ It has five pages: General, Sync & Updates, Hotkeys, Tag Sync, and Maintenance.
 
 - **Display**, **Platforms**, **Theme Migration**: quick-link buttons; the third opens the Display tab's Theme Migration page.
 - **Enable Friends Features**: turns friends support on or off; when off, the Friends tab, every friends-related setting, the Friends Overview, and the friend achievement menus are hidden (on).
-- **Language**: the language requested for achievement text from platforms that support it, falling back to English where it is not available, and the culture used to format numbers and percentages in plugin views (English; 28 languages).
+- **Language**: the language requested for achievement text from platforms that support it, falling back to English where it is not available, and the culture used to format numbers, percentages and dates in plugin views, following the Windows regional format when it is a variant of the same language (English; 28 languages).
 - **Links**: buttons for the GitHub repository, this wiki, the Playnite Discord, and Ko-fi.
 
 ## Sync & Updates page
