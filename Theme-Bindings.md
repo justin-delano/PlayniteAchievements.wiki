@@ -1,44 +1,60 @@
-Use this index only if you are editing a theme.
+This page is the starting point for theme authors: it shows how to host a plugin element, how to bind plugin data, which elements exist, and where the detailed references live.
 
-## Current bindings
+## Hosting an element
 
-- [Dynamic Lists](https://github.com/justin-delano/PlayniteAchievements/wiki/Dynamic-Lists) - recommended for new sortable and filterable theme lists.
-- [Modern Bindings](https://github.com/justin-delano/PlayniteAchievements/wiki/Modern-Bindings)
+The plugin registers its theme elements under the source name `PlayniteAchievements`.
+Host one by naming a `ContentControl` `PlayniteAchievements_<Element>`:
 
-## Legacy names
+```xml
+<ContentControl x:Name="PlayniteAchievements_AchievementProgressBar" />
+```
 
-- [Legacy Bindings](https://github.com/justin-delano/PlayniteAchievements/wiki/Legacy-Bindings)
+The plugin fills the control when the theme view loads.
+A control whose enable setting is off collapses and reserves no space in the layout.
 
-## Shared desktop theme controls
+## Binding data
 
-These are the theme-facing element names registered for the modern (`Achievement*`) family. Use the element name (without the `Control` suffix) in theme XAML.
+The binding root is the plugin settings object, reached through Playnite's `PluginSettings` markup extension:
 
-- `AchievementButton`
-- `AchievementProgressBar`
-- `AchievementCompactList`
-- `AchievementCompactUnlockedList`
-- `AchievementCompactLatest` (the selected game's newest unlock as a single icon; see [Latest unlocked achievement](https://github.com/justin-delano/PlayniteAchievements/wiki/Modern-Bindings#latest-unlocked-achievement))
-- `AchievementCompactLockedList`
-- `AchievementBarChart`
-- `AchievementPieChart`
-- `AchievementChart` (legacy alias that resolves to `AchievementBarChart`)
-- `AchievementStats`
-- `AchievementDataGrid`
-- `AchievementViewItem`
-- `AchievementFriendSummariesGrid`
-- `AchievementFriendGameSummariesGrid`
-- `AchievementFriendAchievementsGrid`
-- `AchievementToast`
+```xml
+<TextBlock Text="{PluginSettings Plugin=PlayniteAchievements, Path=ProgressPercentage}" />
+```
 
-The SuccessStory-compatible `Plugin*` element names are listed on [Legacy Bindings](https://github.com/justin-delano/PlayniteAchievements/wiki/Legacy-Bindings).
+Every property on the reference pages is a `Path` on that root, and nested objects are reached with dotted paths such as `SelectedGame.Name` or `ModernTheme.SelectedGameId`.
+The user's saved settings are also readable through `Persisted.*`, for example `Persisted.EnableAchievementButtonControl`.
 
-You can enable or disable most of these controls from their Desktop Theme Integration page in [Display settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Display). A disabled control collapses and reserves no space in the theme layout. Each setting also applies to the SuccessStory-compatible `Plugin*` counterpart of the control. The friend grid controls, `AchievementCompactLatest`, and `AchievementToast` have no enable setting; the `AchievementToast` override is covered in the section below.
+## Controls
 
-## Toast and frame overrides
+The table lists every registered element, its SuccessStory-compatible name, and the page under Settings > Themes > Desktop Theme Integration whose Enabled checkbox controls it.
+Both names of a pair read the same setting.
 
-The unlock toast, the separate game-completion notification, and the framed unlock/completion screenshot are overridable. A theme replaces the toast body template (`PlayAch.Template.AchievementToast`), the screenshot frame template (`PlayAch.Template.ScreenshotFrame`), and, optionally, the slide-in, slide-out, and countdown-bar animations (the `PlayAch.Storyboard.Toast*` keys) by defining those keys in a `ResourceDictionary` — merged into the theme's own resources (recommended, so the template resolves with the theme's full resource context), or as a standalone `PlayniteAchievements/AchievementToast.xaml` / `PlayniteAchievements/ScreenshotFrame.xaml` in the theme folder, which the plugin parses directly even when the theme never merges it. The override file may merge the plugin's `NotificationResources.xaml` for the PlayAch brushes, converters, badges, and shared text-line templates the bundled notifications use. A theme can also override the toast corner and display time with the `PlayAch.Toast.Position` and `PlayAch.Toast.DurationSeconds` resources. When the theme does not define a key, the user's installed custom template (if any) or the bundled default is used. A theme-provided template controls its surface's layout, so the plugin's per-user appearance customization on the Notifications -> Appearance settings page applies only to the extent the template binds the surface style properties; users can turn off *Use my theme's design when available* per surface to force the plugin template (the bundled default honors every appearance setting). The user-selectable toast background image and the provider-icon column render in the bundled templates by default; an override can adopt the documented bindings and single-source GIF host. See [Toast and Frame Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Toast-And-Frame-Overrides) for the keys, the appearance-customization bindings, the `IsGameCompleted`/`IsCompletionAchievement` completion contract and palette, and which animation values the plugin supplies at runtime.
+| Element | SuccessStory-compatible name | Enable setting (Themes tab) | What it shows |
+| --- | --- | --- | --- |
+| `AchievementButton` | `PluginButton` | Button | A button that opens the selected game's achievement window. |
+| `AchievementProgressBar` | `PluginProgressBar` | Progress Bar | The selected game's completion progress bar. |
+| `AchievementCompactList` | `PluginCompactList` | Compact List | The selected game's achievements as a compact icon row. |
+| `AchievementCompactUnlockedList` | `PluginCompactUnlocked` | Compact Unlocked List | The selected game's unlocked achievements as a compact icon row. |
+| `AchievementCompactLockedList` | `PluginCompactLocked` | Compact Locked List | The selected game's locked achievements as a compact icon row. |
+| `AchievementCompactLatest` | - | none | The selected game's newest unlock as a single icon. |
+| `AchievementBarChart` | `PluginChart` | Bar Chart | The selected game's unlock bar chart. |
+| `AchievementChart` | `PluginChart` | Bar Chart | Alias of `AchievementBarChart`. |
+| `AchievementPieChart` | - | Pie Chart | The selected game's pie chart. |
+| `AchievementStats` | `PluginUserStats` | Stats | Summary statistics for the selected game. |
+| `AchievementDataGrid` | `PluginList` | Achievement Grid | The selected game's full achievement grid with a game summary header row. |
+| `AchievementViewItem` | `PluginViewItem` | View Item | A compact progress item for list views. |
+| `AchievementFriendSummariesGrid` | - | none | The friends grid. |
+| `AchievementFriendGameSummariesGrid` | - | none | The scoped friend's games grid. |
+| `AchievementFriendAchievementsGrid` | - | none | The scoped friend's achievements grid. |
+| `AchievementToast` | - | none | Renders the resolved unlock notification template. |
 
-## Related
+The three friend grids, `AchievementCompactLatest`, and `AchievementToast` have no enable setting and always render.
+The legacy `EnableIntegration*` flags that mirror these settings are listed on [Legacy Bindings](https://github.com/justin-delano/PlayniteAchievements/wiki/Legacy-Bindings).
 
-- [Theme Migration](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Migration)
-- [Migrating From Legacy](https://github.com/justin-delano/PlayniteAchievements/wiki/Migrating-From-Legacy)
+## Where to go next
+
+[Bindings Reference](https://github.com/justin-delano/PlayniteAchievements/wiki/Bindings-Reference) lists every property, collection, command, and item type on the binding root.
+[Dynamic Lists](https://github.com/justin-delano/PlayniteAchievements/wiki/Dynamic-Lists) covers the sortable and filterable lists and the option collections that drive ComboBoxes.
+[Legacy Bindings](https://github.com/justin-delano/PlayniteAchievements/wiki/Legacy-Bindings) lists the SuccessStory-compatible and Aniki-compatible names that exist only for older themes.
+[Notification Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Notification-Overrides) covers the toast and screenshot frame templates, storyboards, position, duration, and theme-supplied sounds.
+[Theme Migration](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Migration) describes the SuccessStory-to-PlayniteAchievements rewrite the plugin can apply to an installed theme.
+[Themes](https://github.com/justin-delano/PlayniteAchievements/wiki/Themes) documents the settings tab where users enable controls and configure their appearance.
