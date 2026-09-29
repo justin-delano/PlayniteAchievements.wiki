@@ -1,0 +1,58 @@
+This page lists every place the plugin can be opened from: Playnite's game and main menus, the sidebar, the top panel, keyboard hotkeys and theme buttons.
+
+## Game menu
+
+Right-click a game in the Playnite library to find a **Playnite Achievements** section.
+With one game selected it holds:
+
+- **View Achievements** opens the [View Achievements window](https://github.com/justin-delano/PlayniteAchievements/wiki/View-Achievements-Window).
+- **View Friends' Achievements** opens the friends variant of that window; it is shown only while friends features are on (see [Friends Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Friends-Overview)).
+- **Refresh Game** refreshes that one game and is hidden while a refresh is running.
+- **Manage Achievements** opens the [Manage Achievements](https://github.com/justin-delano/PlayniteAchievements/wiki/Manage-Achievements) window.
+- **View Captures** opens the [captures gallery](https://github.com/justin-delano/PlayniteAchievements/wiki/Captures) and is shown only when the game has captures.
+- A **Maintenance** submenu with **Clear Data**, **Exclude from Summaries**, **Exclude from Refreshes** and **Exclude from Refreshes and Clear Data**.
+
+The exclusion items are toggles whose labels follow the game's state, so an excluded game shows **Include in Summaries**, **Include in Refreshes** and **Include in Refreshes and Refresh Selected Games** instead.
+Clear Data and the exclusion that clears data ask for confirmation first.
+The same exclusions are set from the Game Exclusion dropdown on the Manage Achievements [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview) tab.
+
+With several games selected the section holds **Refresh Selected Games** and the same **Maintenance** submenu acting on all of them.
+
+While a refresh is running, both versions of the menu instead begin with **[Refresh in Progress]**, a **View** item that opens the progress window, and a **Cancel** item.
+View is not offered while the fullscreen progress display is on screen.
+
+## Main menu
+
+Playnite's main menu has a **Playnite Achievements** section with **Recent Refresh**, **Full Refresh**, **Installed Refresh**, **Favorites Refresh**, **Selected Refresh**, **Missing Refresh** and **Custom Refresh...**; each is described on [Refreshing](https://github.com/justin-delano/PlayniteAchievements/wiki/Refreshing).
+In fullscreen mode the section also starts with **Achievements Overview**, which opens the [Overview window](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window), and **Open Plugin Settings**, which opens the settings in a popout window that saves when closed.
+Fullscreen mode has no sidebar or top panel, so these two items are the way in.
+
+## Sidebar and top panel
+
+The **Playnite Achievements** sidebar item shows the Overview, or the first-time landing page until setup is finished (see [First Setup](https://github.com/justin-delano/PlayniteAchievements/wiki/First-Setup)).
+A top-panel button opens the Overview as a separate window.
+The button is on by default and controlled by **Show Top Menu Bar Button** on the [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display) tab's General page.
+
+## Hotkeys
+
+Hotkeys are configured on the General tab's Hotkeys page (see [General](https://github.com/justin-delano/PlayniteAchievements/wiki/General)).
+Every row is on by default under the **Enable achievement hotkeys** master switch, and each shortcut can be rebound.
+
+| Default | Action |
+|---|---|
+| Ctrl+Alt+V | Open View Achievements for the target game |
+| Ctrl+Alt+M | Open Manage Achievements for the target game |
+| Ctrl+Alt+O | Open the Overview |
+| Ctrl+Alt+P | Open the plugin settings |
+| C | Toggle category mode in the active achievement grid |
+| Ctrl+Alt+T | Retrigger the notification for the running game's most recent unlock |
+| F5 | Refresh the active plugin view (not rebindable) |
+
+Game hotkeys act on the running game first, then on the game selected in the library.
+The category shortcut works while the active window shows an achievement grid with a category toggle, and applies to that whole window.
+Retrigger re-fires the full notification flow, including the screenshot and clip, and saves the captures to the game's capture folder; with **Write retriggers to a test folder** on, it also works with no game running, using the most recent unlock in your library.
+**Enable global hotkeys** is off by default; with it on, function keys and shortcuts with modifiers work outside Playnite, while plain letters and digits only work while Playnite is focused.
+
+## Theme buttons
+
+Themes can place buttons that open the same windows through the plugin's theme commands; see [Theme Bindings](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Bindings).
