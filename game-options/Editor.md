@@ -31,7 +31,7 @@ The search box above the grid matches achievement name, description and API name
 Four drop-downs narrow the list further, each the same summary-button-over-checkable-menu the achievement grids use: tick nothing and that facet restricts nothing.
 
 - **Category** lists the game's categories as the tree they describe, with the same connector lines the category list draws.
-- **Type** matches a row when any of the category types it carries is ticked.
+- **Type** matches a row when any of the category types it carries is ticked. It offers the same list as the Categories tab's type filter: Default, which matches achievements with no type, every assignable type, and the Softcore and Hardcore unlock modes RetroAchievements derives.
 - **State** offers Unlocked, Locked and Hidden as alternatives rather than as three independent switches. A hidden achievement is also either locked or unlocked, so ticking Hidden *adds* the hidden rows to whatever else is ticked instead of excluding the rest; ticking Hidden on its own shows only the hidden achievements.
 - **Customization** narrows to the rows you have touched, or to the rows you have not. It is the counterpart to the marker each customized row carries.
 
