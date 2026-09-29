@@ -53,6 +53,22 @@ The **Platform** dropdown lists every provider and platform in your library, not
 The Pinned Achievements and Recent Achievements grids also have a **Platform** dropdown in their control bar, which filters achievements by the provider and platform of the game they belong to.
 In any control bar, pressing Enter in the search box applies the search immediately and leaves the box.
 
+## Time windows
+
+The Timeline, Scores, and Activity Calendar widgets, and the **Played within** filter described below, share one time window picker.
+It offers preset chips for the last seven days (**7D**), month (**1M**), three months (**3M**), six months (**6M**), year (**1Y**), and **All**, and, in the widget settings dialogs, a **From** and a **To** date picker on the line below the chips (the labels are tooltips).
+A blank picker shows a dash. Leaving **To** blank means up to today (the range then reads "… – Today"), so the window rolls forward at midnight; leaving **From** blank starts the window at your earliest recorded unlock; **Clear** returns to All, and picking any preset chip clears the dates.
+**From** must be on or before **To**, otherwise an inline error appears, and dates after today cannot be picked.
+The earlier **14D** preset is gone; a widget already set to 14 days keeps that window until you change it.
+
+The Timeline widget, the Scores widget's score-over-time line, and the Activity Calendar all take their window from the **Range** option in their settings dialogs; the widgets themselves carry no controls.
+The Timeline settings dialog also has a **Granularity** option (Automatic, Day, Week, or Month) for the width of its bars; an entry that cannot fit the chosen window is greyed out, and the widget falls back to the next wider unit on its own.
+Under Automatic the bars group unlocks by day, week, month, quarter, or year depending on the window length, aiming for about 24 bars, with weeks starting on Monday.
+Axis labels sit on calendar boundaries such as Mondays, month starts, quarter starts, and January; hovering a bar shows its full date or date range; the Y axis uses whole-number gridlines; and a window with no unlocks reads *No unlocks in this period* rather than showing a blank chart.
+The Timeline and the Activity Calendar count unlocks by your local calendar day rather than the UTC date, so an unlock late in the evening no longer appears on the next day.
+Clicking a day in the Activity Calendar opens a list of the achievements unlocked that day, in unlock order, each with its game and time; clicking a row opens that achievement in the View Achievements window, right-clicking a row opens the achievement menu, and clicking anywhere else or pressing Escape closes the list.
+The Overview window's **Achievements Over Time** chart uses the same picker and grouping; see [Display settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Display).
+
 ## Unlock next and Finish next
 
 Every other mosaic source shows achievements you have already earned.
@@ -66,11 +82,11 @@ Unlock next replaces Sort By and Sort Direction with **Hunt for**, because the c
 
 Three more options apply to Unlock next:
 
-- **Played within** restricts it to games you have played in the last week, month, three months, year, or to your whole library. It defaults to the last month, so a newly added widget is about what you are playing now. A game Playnite has never recorded a play session for is excluded by any window other than All.
+- **Played within** restricts it to games whose last play session falls inside a time window: the last week, month, three months, or year, your whole library (All), or a custom **From**/**To** range chosen with the time window picker described above, in which case the game's last-played day must fall inside that range. It defaults to the last month, so a newly added widget is about what you are playing now. A game Playnite has never recorded a play session for is excluded by any window other than All.
 - **Most per game** caps how many tiles a single game contributes, so one long grind cannot fill the mosaic. It defaults to one per game.
 - **Include hidden achievements** brings secret achievements in. They still respect your global hidden-achievement settings, so they stay masked unless you have chosen to reveal hidden achievements everywhere.
 
-Finish next offers the same Played within filter.
+Finish next offers the same Played within filter, including the custom range, and it applies to the Icon Mosaic in both modes as well as to the Achievements Grid's Unlock next source and the Game Summaries Grid's Finish next source.
 
 Two things worth knowing.
 Unlock next draws from a bounded pool the plugin builds from your most recently played and closest-to-completion games, so "easiest to get" means easiest among those games rather than across your entire library.
