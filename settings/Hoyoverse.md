@@ -1,42 +1,30 @@
-## What this tab does
+HoYoverse imports achievement definitions for Genshin Impact, Honkai: Star Rail and Zenless Zone Zero and marks them unlocked from a tracker export file; it has no sign-in, so read this page for the per-game toggles and export files.
+The Enable this platform switch at the top of the page turns HoYoverse tracking on or off.
 
-The HoYoverse tab imports achievement definitions and optional unlock state for supported HoYoverse games.
+## Which games it covers
 
-## Options
+- A game named Genshin Impact, Honkai: Star Rail (or Honkai Star Rail), or Zenless Zone Zero (or ZZZ).
+- Any other game given a HoYoverse Game platform override on the Manage Achievements [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview) tab.
+- In both cases the matching title's toggle below must be on.
 
-- **Enable this platform**: Turns HoYoverse tracking on or off.
-- **Enable Genshin Impact**: Enables the Genshin Impact export path.
-- **Enable Honkai: Star Rail**: Enables the Honkai: Star Rail export path.
-- **Enable Zenless Zone Zero**: Enables the Zenless Zone Zero export path.
-- **Tracker Export Files**: Stores optional public tracker export files used to mark achievements unlocked.
-- **Browse**: Picks the export file for the matching game.
-- **How to Get the JSON**: Shows the StarDB importer and `stardb-exporter` instructions.
+## Settings
 
-## Supported export files
+- **Enable Genshin Impact**: tracks Genshin Impact (on).
+- **Enable Honkai: Star Rail**: tracks Honkai: Star Rail (on).
+- **Enable Zenless Zone Zero**: tracks Zenless Zone Zero (on).
+- **Tracker Export Files**: one optional export file per game, picked with **Browse**, that marks achievements unlocked (empty). Supported formats are stardb-exporter, StarDB, Paimon.moe, SEELIE.me and rng.moe JSON, plus Star Rail Station `.dat`.
 
-- raw `stardb-exporter` JSON
-- StarDB JSON
-- Paimon.moe JSON
-- SEELIE.me JSON
-- Star Rail Station `.dat`
-- rng.moe JSON
+## Getting an export file
 
-## Common setup flow
+The How to Get the JSON panel on the page walks through the StarDB route.
 
-1. Enable the platform.
-2. Enable each HoYoverse game you want to track.
-3. Export your tracker data from the matching tracker.
-4. Save the export as a file and select it in the matching row.
-5. Refresh the affected games.
+1. Open the StarDB achievement importer and log in.
+2. Download and run stardb-exporter and follow its prompts until the export JSON is copied to your clipboard.
+3. Save the copied text as a `.json` file and select it in the matching game's row.
+4. Optionally paste the same JSON into StarDB so your StarDB tracker stays in sync.
 
-## Related docs
+## Notes
 
-- [Custom Refresh guide](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom-Refresh)
-- [Manage Achievements: Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor)
-- [Troubleshooting and FAQ](https://github.com/justin-delano/PlayniteAchievements/wiki/Troubleshooting)
-
-## Gotchas
-
-- Export files are optional. Without an export file, refresh still imports locked achievement definitions.
-- If a configured export file no longer exists, fix the path before refreshing.
-- Use the export file for the matching game. One game's tracker export does not unlock achievements for the others.
+- Without an export file a refresh still downloads the achievement definitions and leaves them all locked.
+- If a configured export file is missing, fix the path before refreshing.
+- Use the export for the matching game; one game's export does not unlock achievements for the others.
