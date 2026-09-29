@@ -1,21 +1,40 @@
-Use this once after install.
+This page walks through installing the plugin, signing in and running the first refresh, for anyone setting it up for the first time.
 
-## Quick path
+## Install
 
-1. Install the latest `.pext` from [Releases](https://github.com/justin-delano/PlayniteAchievements/releases/latest).
-2. Open `Settings -> Extensions -> Playnite Achievements`.
-3. In [General settings](https://github.com/justin-delano/PlayniteAchievements/wiki/General), pick your language on the General page and refresh defaults on the Sync & Updates page.
-4. Turn on the providers you actually use in the [Platforms settings tab](https://github.com/justin-delano/PlayniteAchievements/wiki/Settings). Apple, Google Play, and Ubisoft are configured through [Exophase settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase). [Game Jolt](https://github.com/justin-delano/PlayniteAchievements/wiki/GameJolt) needs a browser sign-in and only tracks games from the Game Jolt Library extension or games given a manual Game Jolt game ID. [Guild Wars 2](https://github.com/justin-delano/PlayniteAchievements/wiki/Guild-Wars-2) has no sign-in at all: you create a personal API key at account.arena.net with the account and progression permissions and paste it into its page.
-5. Open the achievements Overview and run your first refresh. On desktop, use the Overview or top-panel entry. In fullscreen mode, use the main menu item called **Achievements Overview**; fullscreen also has a main menu item called **Open Plugin Settings** for reaching the settings without switching to desktop mode.
-6. Come back to [Display settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Display) or [Tag Sync](https://github.com/justin-delano/PlayniteAchievements/wiki/Tag-Sync) after data exists.
+Download the latest `.pext` from [Releases](https://github.com/justin-delano/PlayniteAchievements/releases/latest) and open it with Playnite, then restart Playnite when it asks.
 
-## If you are moving from legacy
+## The first-time landing page
 
-- Import manual links first from [Manual settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual) if you already used manual tracking.
-- Run [Theme Migration](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Migration) before editing old theme files by hand.
+Open the **Playnite Achievements** item in Playnite's sidebar.
+Until setup is finished, or while no achievement data exists, the sidebar shows a landing page instead of the Overview.
+The page contains:
 
-## Good next pages
+- An **Achievement Language** picker and an **Open Plugin Settings** button.
+- A **Platform Status** list with one row per platform and an **Enable** toggle on each row, so platforms you do not use can be switched off here.
+- One of three panels depending on your state: **Configure Your Accounts** while no platform is signed in, **Ready to Refresh** once at least one is, and **Welcome Back** with a **Continue** button when cached data already exists.
+- On the Ready to Refresh panel, a refresh mode dropdown that defaults to Installed and a **Begin Refresh** button.
+- A theme migration panel with Limited, Full and Custom migration and a Revert button; see [Theme Migration](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Migration).
 
-- [Custom Refresh](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom-Refresh)
-- [Manage Achievements](https://github.com/justin-delano/PlayniteAchievements/wiki/Manage-Achievements)
-- [Troubleshooting and FAQ](https://github.com/justin-delano/PlayniteAchievements/wiki/Troubleshooting)
+## Sign in to your platforms
+
+Click **Open Plugin Settings** and go to the **Platforms** tab.
+Each platform has its own page with an **Enable this platform** switch and, where the platform needs one, sign-in buttons and a status card.
+The provider pages listed under [Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Settings) explain what each platform needs and which games it covers.
+Apple, Google Play and Ubisoft appear on the Platforms tab but are served through [Exophase](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase).
+
+## Run the first refresh
+
+Return to the landing page, pick a mode and click **Begin Refresh**.
+Installed refreshes the games currently installed; every mode is described on [Refreshing](https://github.com/justin-delano/PlayniteAchievements/wiki/Refreshing).
+The first refresh of a game records what you have already unlocked and shows no notifications.
+Once setup is finished and data exists, the sidebar item shows the [Overview window](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window) instead of the landing page.
+
+## After the first refresh
+
+- Right-click a game in Playnite for **View Achievements**, **Manage Achievements** and **Refresh Game**; [Menus and Hotkeys](https://github.com/justin-delano/PlayniteAchievements/wiki/Menus-And-Hotkeys) lists every entry point.
+- [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display) settings change how grids and badges look.
+- [Tag Sync](https://github.com/justin-delano/PlayniteAchievements/wiki/Tag-Sync) adds Playnite tags that follow achievement state.
+- Per-game changes, custom achievements and manual tracking live in [Manage Achievements](https://github.com/justin-delano/PlayniteAchievements/wiki/Manage-Achievements).
+
+**Reset Landing Page** on the General tab's Maintenance page brings the landing page back the next time the Overview opens.
