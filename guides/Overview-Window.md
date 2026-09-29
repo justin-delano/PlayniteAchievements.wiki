@@ -12,6 +12,7 @@ The separate window never shows the first-time landing page; the sidebar shows i
 
 The window has an **Overview** view, a **Friends** view and a **Showcase** view, chosen at the top of the window.
 Friends appears only while friends features are on, so the Showcase is the second view otherwise.
+In fullscreen mode, the controller's left and right triggers move between the views, and on the Showcase the left and right bumpers change pages.
 The Friends view is described on [Friends Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Friends-Overview) and the Showcase on [Showcase and Pin Collections](https://github.com/justin-delano/PlayniteAchievements/wiki/Showcase-And-Pin-Collections).
 
 ## Header refresh controls
