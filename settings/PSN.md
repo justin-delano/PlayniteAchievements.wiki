@@ -1,34 +1,28 @@
-## What this tab does
+PlayStation tracks trophies for your PSN account and signs in with the NPSSO cookie from Sony's website; read this page to get the cookie and enter it.
 
-The PSN tab handles the NPSSO-based PlayStation sign-in and lets you check or clear the current sign-in.
+## Which games it covers
 
-## Options
+- Games whose Playnite game id starts with or contains CUSA, PPSA or NPWR, which is how PlayStation library plugins identify titles.
+- Games whose library source name contains PlayStation or is PSN.
+- Any other game given a PSN NP Communication ID through the platform override on the Manage Achievements [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview) tab.
 
-- **Enable this platform**: Turns PSN scanning on or off.
-- Sign-in steps: The tab walks you through signing in at PlayStation.com and opening Sony's SSO cookie page. That page shows `{"npsso":"xxx"}`; copy only the `xxx` part.
-- **NPSSO Cookie**: The field where you paste the copied value.
-- **Check**: Verifies the current PSN sign-in.
-- **Sign in**: Re-runs the PSN sign-in from the tab.
-- **Sign out**: Clears the stored PSN sign-in.
+## Sign in
 
-The status area next to these buttons shows whether the current sign-in is valid.
+The page walks you through three steps.
 
-## Common setup flow
+1. Sign in at PlayStation.com and check Trust this browser.
+2. Open the Sony SSO cookie page and copy the npsso value; the page shows `{"npsso":"xxx"}` and only the `xxx` part is needed.
+3. Paste the value into the NPSSO Cookie field and press Enter.
 
-1. Enable the platform.
-2. Follow the steps in the tab to get a fresh NPSSO value.
-3. Paste it into the NPSSO Cookie field and press Enter.
-4. Use **Check** to verify the value, then refresh your PSN library.
+- **Sign in** applies the pasted cookie.
+- **Check** re-tests the stored sign-in and updates the status card.
+- **Sign out** clears the stored sign-in.
 
-## Related docs
+## Settings
 
-- [Manage Achievements: Capstones](https://github.com/justin-delano/PlayniteAchievements/wiki/Capstones)
-- [Troubleshooting and FAQ](https://github.com/justin-delano/PlayniteAchievements/wiki/Troubleshooting)
+- **NPSSO Cookie**: the field that holds the copied value (empty).
 
-## Gotchas
+## Notes
 
-- NPSSO is a browser cookie. When it expires or stops validating, fetch a new one.
-- PSN trophy views and capstones populate only after a full refresh has built the game's trophy data.
-- PSN games with additional trophy groups now show each trophy group as its own named category card, using the group's title as the category label. This includes the base game's trophy group (whose title is typically the game name); if a group has no title, its trophies fall back to the localized Default category.
-
-
+- NPSSO is a browser cookie; when it expires or stops validating, fetch a new one the same way.
+- Trophy groups become categories; how they are named and typed is described on [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories).
