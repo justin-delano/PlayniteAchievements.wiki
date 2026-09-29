@@ -1,31 +1,25 @@
-## What this tab does
+EA tracks achievements for games from the EA app and needs an EA sign-in; read this page to sign in and to decide whether Exophase fills in missing metadata.
+The Enable this platform switch at the top of the page turns EA tracking on or off.
 
-The EA tab turns EA tracking on or off, manages the EA sign-in session, and can use Exophase to fill missing metadata.
+## Which games it covers
 
-## Options
+- Games imported by the EA library plugin.
+- Games whose library source is named EA, EA app, Origin or Electronic Arts.
+- Any other game given an EA Offer ID through the platform override on the Manage Achievements [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview) tab.
 
-- **Enable this platform**: Turns EA scanning on or off.
-- **EA auth card**: Shows whether the current EA session is valid.
-- **Sign in**: Starts the EA sign-in flow.
-- **Check**: Verifies the current EA session.
-- **Sign out**: Clears the stored EA session.
-- **Use Exophase for Metadata**: Keeps native achievement data but uses Exophase to fill missing metadata. This requires Exophase authentication.
+## Sign in
 
-## Common setup flow
+- **Sign in** opens a browser window for the EA account sign-in; finish signing in there.
+- **Check** re-tests the stored session and updates the status card.
+- **Sign out** clears the stored session.
 
-1. Enable the platform.
-2. Click **Sign in** and finish the EA account flow.
-3. Use **Check** to confirm the session.
-4. Enable **Use Exophase for Metadata** only if you want Exophase-backed metadata enrichment.
-5. Run a refresh after the auth card verifies.
+## Settings
 
-## Related docs
+- **Use Exophase for Metadata**: fills missing achievement metadata from Exophase while the achievement data itself still comes from EA; needs an Exophase sign-in (off).
 
-- [Exophase settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase)
-- [Custom Refresh guide](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom-Refresh)
-- [Troubleshooting and FAQ](https://github.com/justin-delano/PlayniteAchievements/wiki/Troubleshooting)
+## Notes
 
-## Gotchas
+- Refreshes need a valid EA session; Exophase metadata does not replace the EA sign-in.
+- Exophase can take over EA games entirely when EA is checked under Managed Platforms on the [Exophase](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase) page.
 
-- Metadata enrichment is not a replacement for EA authentication.
-- Exophase can also manage EA data when the platform is checked in [Exophase settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase).
+See also: [Troubleshooting](https://github.com/justin-delano/PlayniteAchievements/wiki/Troubleshooting) for sign-in problems.
