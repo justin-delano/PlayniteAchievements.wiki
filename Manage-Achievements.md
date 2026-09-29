@@ -1,31 +1,38 @@
-Use this page for per-game fixes, tracking choices, and achievement customization.
+This page covers the Manage Achievements window, where one game's tracking, achievements, categories and notification appearance are edited; read it when you want to change anything about a single game.
+
+## Opening the window
+
+Manage Achievements opens for one game from any of these places:
+
+- the Playnite game menu, under Playnite Achievements
+- the Ctrl+Alt+M hotkey (see [Menus and hotkeys](https://github.com/justin-delano/PlayniteAchievements/wiki/Menus-And-Hotkeys))
+- the game row menu in the [Overview window](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window) and the summary row menu in the [View Achievements window](https://github.com/justin-delano/PlayniteAchievements/wiki/View-Achievements-Window)
+- Manage Categories on a category row in category mode, which opens the Categories tab directly
 
 ## Tabs
 
-The navigation rail holds five tabs under three headers.
+The window has four tabs.
 
-### General
+- [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview): status, platform override, exclusions, and custom data import and export.
+- [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor): every achievement the game has, where names, icons, order, categories, filters, goals, capstones and notes are edited and custom achievements are authored.
+- [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories): the game's category list, with its order, nesting, names and art.
+- Notifications: the game's notification appearance.
 
-- [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview)
-- [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor): the whole achievement list, where names, descriptions, icons, order, categories, filters, goals, capstones and notes are edited. It stays available for a game with no cached achievements, because that is where custom achievements are authored.
-- [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories): hidden when the game has no cached achievements.
+Categories is hidden when the game has no cached achievements.
+Editor stays available even then, because custom achievements are authored there.
 
-### Appearance
+## Left panel
 
-- **Notifications**: per-game notification appearance. A **Customize notifications for this game** checkbox creates an independent appearance snapshot, so later platform style changes do not affect it; discarding the customization deletes the game's custom notification images (the confirmation says so). See [Notifications settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications) for the full appearance editor.
+A panel on the left shows on every tab: the game cover, a Completion bar, and stat chips for capstones, rarity tiers, trophy grades, points, goals, categorized, filters and notes.
+Right-click the chips to show or hide groups of them; the choice applies to every game.
 
-### Maintenance
+## Notifications tab
 
-- [Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Overrides)
+The Notifications tab holds the same appearance editor as [Notifications settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications), scoped to this game.
+Ticking Customize notifications for this game creates an independent copy of the appearance, so later changes to the platform style do not affect it.
+Discarding the customization returns the game to the platform style and deletes the game's custom notification images.
 
-## Concepts that span the tabs
+## Concepts
 
-- [Capstones](https://github.com/justin-delano/PlayniteAchievements/wiki/Capstones): what a capstone is and what it means for completion. Capstones are set on the Editor tab and named on the Overview tab.
-- [Manual Tracking](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual-Tracking): linking a game to an external achievement source. The wizard opens as a window from the Editor tab's header.
-
-## Related
-
-- [Manual Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual)
-- [Exophase Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase)
-- [RetroAchievements Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/RetroAchievements)
-- [Troubleshooting](https://github.com/justin-delano/PlayniteAchievements/wiki/Troubleshooting)
+- [Capstones](https://github.com/justin-delano/PlayniteAchievements/wiki/Capstones): the achievement that marks a category or the game as finished.
+- [Manual Tracking](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual-Tracking): linking a game to Steam or Exophase achievements and recording unlocks yourself.
