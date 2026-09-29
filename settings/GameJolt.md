@@ -1,49 +1,25 @@
-## What this tab does
+Game Jolt tracks trophies for games the plugin can match to a Game Jolt game ID and needs a Game Jolt sign-in; read this page to sign in and to see which games qualify.
 
-The Game Jolt tab handles your Game Jolt sign-in and tracks Game Jolt trophies (achievements) for the games the plugin can match to a Game Jolt game ID.
+## Which games it covers
 
-Signing in is required.
-Game Jolt exposes nothing without a session, so only your own unlocked trophies are ever read.
+- Games imported by the Game Jolt Library plugin, whose Playnite game id is already the numeric Game Jolt game id.
+- Any other game given a numeric Game Jolt Game ID through the platform override on the Manage Achievements [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview) tab; the override wins when both are present.
 
-## Options
+## Sign in
 
-- **Enable this platform**: Turns Game Jolt tracking on or off.
-- **Game Jolt auth card**: Shows whether the current Game Jolt session is ready.
-- **Log in**: Opens an in-plugin browser window where you sign in to Game Jolt. Authentication is cookie-based, so there is no API key to enter.
-- **Check**: Verifies the current Game Jolt session.
-- **Sign out**: Clears the stored Game Jolt session.
+- **Sign in** opens a browser window where you sign in to Game Jolt; the session is cookie based, so there is no key to enter.
+- **Check** re-tests the stored session and updates the status card.
+- **Sign out** clears the stored session.
 
-## Which games are tracked
+## Settings
 
-Game Jolt trophies are read for two kinds of games:
+- **Enable this platform**: turns Game Jolt tracking on or off (on). The page has no other settings.
 
-- Games imported by the separate **Game Jolt Library** Playnite plugin, whose Playnite `GameId` is already the numeric Game Jolt game id.
-- Any other game you give a manual Game Jolt game ID through [Manage Achievements -> Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Overrides). The override value accepts a numeric Game Jolt game ID and wins over the library plugin's id when both are present.
+## Notes
 
-## What the data looks like
+- Refreshes need a valid sign-in; enabling the platform alone is not enough.
+- Only your own unlocked trophies are read, because Game Jolt exposes nothing without a session.
+- The override expects the numeric Game Jolt game id, not a slug or URL.
+- There is no friends support for Game Jolt.
 
-Each refresh reads the full trophy list for the game plus your complete set of unlocked trophies.
-Rarity comes from Game Jolt's real global unlock percentage for each trophy, the same percent-based rarity tiers used by Steam and Exophase.
-The trophy tier (Bronze, Silver, Gold, or Platinum) is shown as the trophy type.
-
-There is no friends support for Game Jolt.
-
-## Common setup flow
-
-1. Enable the platform.
-2. Use **Log in** and sign in to Game Jolt in the browser window.
-3. Confirm the auth card, then refresh the games you want to import.
-4. For a game that is not from the Game Jolt Library plugin, set its numeric Game Jolt game ID in Manage Achievements -> Overrides before refreshing.
-
-## Related docs
-
-- [Manage Achievements: Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Overrides)
-- [Custom Refresh guide](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom-Refresh)
-- [Troubleshooting and FAQ](https://github.com/justin-delano/PlayniteAchievements/wiki/Troubleshooting)
-
-## Gotchas
-
-- Enabling Game Jolt is not enough by itself. Refreshes need a valid sign-in.
-- Only your own unlocked trophies are read. Game Jolt does not expose achievements for anyone without a session.
-- A game that is neither from the Game Jolt Library plugin nor given a manual Game Jolt game ID cannot be matched, so it will not import trophies.
-- The manual override expects the numeric Game Jolt game ID, not a slug or URL.
+See also: [Troubleshooting](https://github.com/justin-delano/PlayniteAchievements/wiki/Troubleshooting) for sign-in problems.
