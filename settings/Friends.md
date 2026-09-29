@@ -63,6 +63,11 @@ When an Exophase account is merged with a Steam or RetroAchievements account, th
 The Ignore column has a checkbox per account.
 Ignoring an account skips it during refreshes and clears its cached data; the row stays in the table so you can clear the checkbox later to bring it back.
 
+The Skip Full Scans column has a checkbox per person and is only visible while Include unowned games in refresh is enabled.
+Ticking it stops scans from discovering new unowned games for that friend: Full scans skip their unowned games entirely, and Recent scans stop adding new unowned games, while unowned games already tracked still update in Recent scans.
+Games in your own library always refresh normally, and explicitly refreshing that friend from the right-click menu still runs a real Full scan.
+For a merged person the checkbox applies to all of their accounts as a unit.
+
 The Remove column removes an account, and is only available for friends you added manually.
 Auto-discovered friends cannot be removed here; ignore them instead.
 
@@ -87,6 +92,7 @@ Neither action asks for confirmation.
 
 - Refresh Friends List only updates the roster; it does not scan games or achievements.
 - With Include unowned games in refresh off, the Full scope is hidden and friend refreshes stay limited to games you own; with it on, Recent refreshes also cover unowned games friends have played recently.
+- Skip Full Scans only stops the discovery of new unowned games; library games always refresh, unowned games already tracked still update in Recent scans, and refreshing that friend directly still runs a real Full scan.
 - Use Exophase for Steam friend ownership needs the Exophase provider enabled before it does anything.
 - Remove is limited to manually added friends; ignore auto-discovered friends you no longer want scanned.
 - The search box and the header select-all act only on the visible list; select-all ticks or clears just the rows matching the current search.
