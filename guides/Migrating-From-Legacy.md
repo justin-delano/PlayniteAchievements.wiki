@@ -1,34 +1,26 @@
-## Goal
+This page is for users coming from the SuccessStory plugin and explains what carries over and what does not.
 
-Move your data and theme setup to the new version with the least manual work.
+## Achievement data
 
-## Recommended order
+SuccessStory's cached achievement data is not imported.
+Run a normal refresh after installing and the plugin rebuilds your data from the platforms; see [Refreshing](https://github.com/justin-delano/PlayniteAchievements/wiki/Refreshing).
+The first refresh of each game records its state without notifications.
 
-1. Install the current release of Playnite Achievements.
-2. Open [Manual settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual) and import legacy manual links first if you used manual tracking before.
-3. Open [Theme Migration](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Migration) from the Display settings tab and run the least invasive migration mode that gets you moving.
-4. Restart Playnite.
-5. Run refreshes and spot-check a few games in [Manage Achievements](https://github.com/justin-delano/PlayniteAchievements/wiki/Manage-Achievements).
+## Manual links
 
-## Picking a migration mode
+The one import is of manual links for Steam and Exophase.
+Open [Manual settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual) and use the **Legacy Manual Import** card: the **Legacy folder** defaults to SuccessStory's folder under Playnite's `ExtensionsData`, and **Import Legacy Manual Links** reads its manual entries.
+The import is add-only and never overwrites an existing manual link or cached platform data.
+The summary reports scanned, imported, skipped and parse-failed counts.
+An entry is skipped when it is not a manual entry, the game is ignored or missing from your library, the file name is invalid, a link already exists, the game already has cached platform data, the source is unsupported, or the source ID cannot be resolved.
+Fix the blocking condition and run the import again if the skipped entries matter.
 
-- **Limited Migration** is the safest first step. It updates simple references while keeping your theme mostly as-is.
-- **Full Migration** is the faster all-in option. It moves your theme to the newer PlayniteAchievements setup in one pass.
-- **Custom Migration** is best when you want to choose exactly what gets updated.
+## Themes
 
-## Data notes
+Themes written for SuccessStory keep working through the plugin's Legacy theme controls and can be migrated to the Modern controls.
+Theme migration is offered on the first-time landing page and on both the Display tab and the Themes tab of the settings; see [Theme Migration](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Migration) for the modes and the revert.
+Restart Playnite after migrating before judging the result.
 
-- Legacy manual-link import is add-only.
-- Theme migration makes backups before it writes.
-- Per-game tools are managed in this plugin after you move: capstones, filters, notes, custom order and icons all live on the Manage Achievements [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor) tab, with categories and overrides on their own tabs.
+## Per-game customization
 
-## Related docs
-
-- [Theme Migration settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Migration)
-- [Theme controls reference](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Bindings)
-- [Manual settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual)
-
-## Gotchas
-
-- Import manual links before a large rebuild so old data matches more reliably.
-- Restart after migration before deciding whether results look correct.
+Capstones, custom order, icons, notes, categories and platform overrides are all set in [Manage Achievements](https://github.com/justin-delano/PlayniteAchievements/wiki/Manage-Achievements); nothing of that kind is imported.
