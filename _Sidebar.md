@@ -6,6 +6,7 @@
 - [Guides](https://github.com/justin-delano/PlayniteAchievements/wiki/Guides)
 - [Custom Refresh](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom-Refresh)
 - [Tag Sync](https://github.com/justin-delano/PlayniteAchievements/wiki/Tag-Sync)
+- [Showcase and Pin Collections](https://github.com/justin-delano/PlayniteAchievements/wiki/Showcase-And-Pin-Collections)
 - [Troubleshooting](https://github.com/justin-delano/PlayniteAchievements/wiki/Troubleshooting)
 - [Migrating From Legacy](https://github.com/justin-delano/PlayniteAchievements/wiki/Migrating-From-Legacy)
 
