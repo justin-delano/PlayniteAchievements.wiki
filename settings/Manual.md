@@ -1,40 +1,23 @@
-## What this tab does
+Manual is the platform behind the per-game manual links you create in Manage Achievements; it has no sign-in of its own, and this page holds its two switches and the legacy import.
+The Enable this platform switch at the top of the page turns the Manual platform on or off.
 
-The Manual tab controls the manual provider itself, the override that lets manual tracking replace official provider data, the Exophase-auth rule for manual links, and the import path used to bring manual links over from a legacy setup.
+## Which games it covers
 
-## Options
+- Games you link on the Manage Achievements Manual Tracking tab, described on [Manual-Tracking](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual-Tracking).
+- By default only games with no official achievement platform can be linked; the override below opens manual tracking to every game.
 
-- **Enable this platform**: Turns the manual provider on or off.
-- **Enable Manual Tracking Override**: Lets manual tracking take over even when a game already has an official provider.
-- **Require Exophase Authentication**: Controls whether Exophase manual linking uses your Exophase sign-in. When enabled, localized achievement text is possible. When disabled, no sign-in is needed, but text may be English only.
-- **Legacy folder**: Stores the folder used for legacy manual-link import.
-- **Browse**: Picks the legacy import folder.
-- **Import Legacy Manual Links**: Runs the add-only importer and shows a summary of what was imported or skipped.
-- **Import status panel**: Shows running state, completion summary, skip counts, and failure reasons.
+## Settings
 
-## Common setup flow
+- **Enable Manual Tracking Override**: allows manual tracking for games that already have official achievement support (off).
+- **Require Exophase Authentication**: manual linking uses your Exophase sign-in and can fetch localized achievement text; when off, no sign-in is needed but text may be English only (on).
 
-1. Enable the provider.
-2. Decide whether you want Exophase manual links to require authentication.
-3. If you are migrating old manual links, import them before you start refreshing everything else.
-4. Turn on **Enable Manual Tracking Override** only if you deliberately want manual data to replace provider data on some games.
-5. Do the actual game-by-game linking from Manage Achievements.
+## Legacy manual import
 
-## Related docs
+- **Legacy folder** with **Browse**: the SuccessStory data folder to import manual links from; the default is the SuccessStory folder under Playnite's ExtensionsData directory.
+- **Import Legacy Manual Links**: runs the import and shows a summary of how many entries were scanned, imported, skipped and failed to parse. The import is add-only and never overwrites existing manual links or cached platform data.
+- The full migration path is described on [Migrating-From-Legacy](https://github.com/justin-delano/PlayniteAchievements/wiki/Migrating-From-Legacy).
 
-- [Manual Tracking](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual-Tracking)
-- [Migrating From Legacy](https://github.com/justin-delano/PlayniteAchievements/wiki/Migrating-From-Legacy)
-- [Exophase settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase)
-- [Troubleshooting and FAQ](https://github.com/justin-delano/PlayniteAchievements/wiki/Troubleshooting)
+## Notes
 
-## Gotchas
-
-- The importer is add-only. It does not overwrite existing manual links or cached provider data.
-- The tab configures the provider and import path. Actual manual linking and editing happens per game in Manage Achievements.
-- Existing Exophase manual links can keep the auth mode they were created with. If you change this setting later, new or re-linked Exophase entries are the ones that clearly follow the new rule.
-
-
-
-
-
-
+- This page configures the platform and the import; linking and editing happen per game in Manage Achievements.
+- An Exophase manual link created without a sign-in keeps working without one; every other link follows the current Require Exophase Authentication setting.
