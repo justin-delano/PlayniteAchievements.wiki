@@ -1,38 +1,32 @@
-## What this does
+Theme migration updates an installed theme that was built for SuccessStory so it reads from this plugin instead, with a backup you can revert; read it if you use such a theme.
 
-Theme migration finds your installed themes, updates them to work better with the current plugin, makes a backup first, and lets you roll back later if needed.
-It lives in the **Display** tab of the plugin settings, in the **Theme Migration** group of the page list.
-Migration and revert are separate pages in that group.
+## Where it lives
 
-## Migration page options
+The migration page appears in three places: the first-time landing page, the Display tab's **Theme Migration** page, and the Themes tab's **Theme Migration** page.
+All of them act on the same state.
 
-- **Theme picker**: Chooses the theme you want to migrate. Only themes that still reference SuccessStory appear here.
-- **Limited Migration**: Renames SuccessStory references to PlayniteAchievements while leaving the theme's existing control structures and bindings in place.
-- **Full Migration**: Renames those references and also swaps the legacy control elements for their modern equivalents.
-- **Custom**: An expander for per-control choices. Each control (Button, Bar Chart, Compact List, Compact Locked List, Compact Unlocked List, Achievement Grid, Progress Bar, Stats, and View Item) has its own Legacy/Modern switch, with **All Legacy** and **All Modern** buttons to set them all at once. The **Custom Migration** button then applies the renaming plus only the control swaps you selected.
+## Which themes are listed
 
-## Revert page
+The theme picker lists installed desktop and fullscreen themes whose files still reference SuccessStory or bind to `LegacyData.<Name>`, and that have no backup folder yet.
+When none qualify the page reads "No themes found that need migrating."
 
-- **Revert Theme**: Picks a theme that has a backup. The **Revert** button restores it from that backup and then deletes the backup folder.
+## Modes
 
-## Common setup flow
+- **Limited Migration**: renames the SuccessStory references, including the plugin id, helper, and image bindings, so the theme reads its data and images from this plugin, and leaves the theme's controls as they are.
+- **Full Migration**: does everything Limited does and also renames the nine legacy controls to their modern counterparts: PluginButton to AchievementButton, PluginChart to AchievementBarChart, PluginCompactList to AchievementCompactList, PluginCompactLocked to AchievementCompactLockedList, PluginCompactUnlocked to AchievementCompactUnlockedList, PluginList to AchievementDataGrid, PluginProgressBar to AchievementProgressBar, PluginUserStats to AchievementStats, and PluginViewItem to AchievementViewItem. It also rewrites `LegacyData.<Name>` binding paths to `ModernTheme.<Name>`: HasData to HasAchievements, Total to AchievementCount, Unlocked to UnlockedCount, Locked to LockedCount, Percent to ProgressPercentage, Is100Percent to IsCompleted, ListAchievements to AllAchievements, ListAchUnlockDateAsc to AchievementsOldestFirst, and ListAchUnlockDateDesc to AchievementsNewestFirst.
+- **Custom**: an expander with a Legacy or Modern switch per control and **All Legacy** and **All Modern** buttons; while it is expanded the Limited and Full buttons are disabled, and **Custom Migration** applies the renames plus only the control swaps you selected. The `LegacyData` binding rewrite always runs in a Custom migration, whichever controls you pick.
 
-1. Open the Display tab and select the migration page under Theme Migration.
-2. Pick the theme you want to migrate.
-3. Start with **Limited Migration** if you want to keep the first pass small.
-4. Use **Full Migration** if you want to switch the theme over right away.
-5. Use **Custom Migration** if you want to update only selected parts first.
-6. Restart Playnite after migration or revert.
+Fullscreen themes support Limited only; Full is refused, and the Custom expander closes when a fullscreen theme is selected.
 
-## Related docs
+## Backup and revert
 
-- [Display settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Display)
-- [Theme controls reference](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Bindings)
-- [Migrating From Legacy](https://github.com/justin-delano/PlayniteAchievements/wiki/Migrating-From-Legacy)
-- [Troubleshooting and FAQ](https://github.com/justin-delano/PlayniteAchievements/wiki/Troubleshooting)
+Migration copies every file it changes into a `PlayniteAchievements_backup` folder inside the theme folder before writing.
+A theme with that folder is not offered for migration again until it is reverted.
+The **Revert Theme** section lists themes with a backup; **Revert** restores the backed-up files and deletes the backup folder.
+When a migration or revert changed files, a dialog asks you to restart Playnite to apply the changes.
 
-## Gotchas
+## Automatic re-migration
 
-- Migration backs up the files it changes before writing to them, but you still want to restart Playnite before judging the result.
-- Migration will not run on a theme that already has a backup folder from a previous migration. Revert that theme first (which removes the backup folder), then migrate again.
-- Limited and Full are not the same. Limited changes less and is safer for first-time migration. Full changes more and is better when you want to fully move forward.
+When a theme you migrated earlier is updated to a new version, the plugin runs a Limited migration on it again at the next Playnite start and shows a "Theme Auto-Migrated" notification naming the theme and asking you to restart Playnite.
+
+See also [Legacy Bindings](https://github.com/justin-delano/PlayniteAchievements/wiki/Legacy-Bindings) and [Troubleshooting](https://github.com/justin-delano/PlayniteAchievements/wiki/Troubleshooting).
