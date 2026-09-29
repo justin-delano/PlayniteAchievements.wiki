@@ -1,39 +1,24 @@
-## What this tab does
+GOG tracks achievements for games from GOG and needs a GOG sign-in; read this page to sign in.
 
-The GOG tab turns GOG scanning on or off and manages the stored GOG sign-in session.
+## Which games it covers
 
-## Options
+- Games imported by the GOG library plugin.
+- Games imported by the GOG OSS library plugin.
+- Any other game given a GOG Product ID through the platform override on the Manage Achievements [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview) tab.
 
-- **Enable this platform**: Turns GOG scanning on or off.
-- **GOG auth card**: Shows whether the current GOG session is valid.
-- **Sign in**: Starts the GOG sign-in flow.
-- **Sign out**: Clears the stored GOG session.
+## Sign in
 
-## Common setup flow
+- **Sign in** opens a browser window for the GOG sign-in; finish signing in there.
+- **Check** re-tests the stored session and updates the status card.
+- **Sign out** clears the stored session.
 
-1. Enable this platform.
-2. Click **Sign in** and finish the browser flow.
-3. Verify the auth card, then include GOG in your next refresh.
+## Settings
 
-## In-game detection
+- **Enable this platform**: turns GOG tracking on or off (on). The page has no other settings.
 
-While a GOG game runs, unlocks are read from GOG Galaxy's own local database rather than the web.
-Galaxy writes an unlock to that database roughly 20-30 seconds after its overlay notification, so the plugin's notification arrives on that delay; Galaxy records the exact unlock time, though, so unlock clips and screenshots still capture the actual gameplay moment.
-This requires GOG Galaxy at its standard install location and the game running through Galaxy, since Galaxy is what records the unlock locally.
-A remote read runs alongside it on the **Poll Interval** you set, covering the cases the database cannot: Galaxy not installed, or a game launched without it.
-The plugin log's `[GogAch] In-game tracking for '<game>'` line at game start says which path is in use.
+## Notes
 
-## Related docs
+- Refreshes need a valid GOG session; if GOG stops working, sign in again.
+- While a GOG game runs through GOG Galaxy, unlocks are read from Galaxy's local database, which needs Galaxy installed at its standard location and the game launched through it; a game launched without Galaxy is covered by the regular poll instead.
 
-- [Custom Refresh guide](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom-Refresh)
-- [Troubleshooting and FAQ](https://github.com/justin-delano/PlayniteAchievements/wiki/Troubleshooting)
-
-## Gotchas
-
-- This tab has no options beyond sign-in. If GOG stops working, sign in again, or sign out and start over.
-
-
-
-
-
-
+See also: [Troubleshooting](https://github.com/justin-delano/PlayniteAchievements/wiki/Troubleshooting) for sign-in problems.
