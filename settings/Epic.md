@@ -1,40 +1,26 @@
-## What this tab does
+Epic Games tracks achievements for games from the Epic Games Store and needs an Epic sign-in; read this page to sign in, including the fallback flow for when the embedded window fails.
 
-The Epic tab manages Epic sign-in and offers both the normal embedded sign-in flow and an alternative code-based flow for when the embedded one fails.
+## Which games it covers
 
-## Options
+- Games imported by the Epic library plugin.
+- Games imported by the Legendary library plugin.
+- Any other game given an Epic Game ID through the platform override on the Manage Achievements [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview) tab.
 
-- **Enable this platform**: Turns Epic scanning on or off.
-- **Epic auth card**: Shows whether the current Epic session is valid.
-- **Sign in**: Starts the normal embedded Epic sign-in flow.
-- **Alternative Sign-In**: Opens the browser-based fallback flow, has you sign in to Epic in your default browser, and asks you to paste the `authorizationCode` value from the page.
-- **Sign out**: Clears the stored Epic session and tokens.
+## Sign in
 
-## Common setup flow
+- **Sign in** opens an embedded Epic sign-in window; finish signing in there.
+- **Check** re-tests the stored session and updates the status card.
+- **Alternative Sign-In** opens Epic in your default browser; after signing in, copy the `authorizationCode` value shown on the page and paste it into the dialog the plugin opens.
+- **Sign out** clears the stored session and tokens.
 
-1. Enable this platform.
-2. Try the normal **Sign in** flow first.
-3. If the embedded browser flow fails, use **Alternative Sign-In** and paste the returned code.
-4. Verify the status card, then run a refresh.
+## Settings
 
-## In-game detection
+- **Enable this platform**: turns Epic tracking on or off (on). The page has no other settings.
 
-Epic keeps no unlock data on disk, so while an Epic game runs the plugin polls Epic's player-achievement endpoint roughly every five seconds — a single small request per poll — and raises unlock notifications from that feed.
-The normal refresh on the **Poll Interval** you set still runs alongside it as the backstop.
-Both require a valid Epic session.
+## Notes
 
-## Related docs
+- Refreshes and in-game unlock detection both need a valid Epic session.
+- If the embedded sign-in window does not work, use Alternative Sign-In rather than retrying it.
+- Signing out and back in resets a bad token state.
 
-- [Custom Refresh guide](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom-Refresh)
-- [Troubleshooting and FAQ](https://github.com/justin-delano/PlayniteAchievements/wiki/Troubleshooting)
-
-## Gotchas
-
-- If the embedded sign-in window does not behave, use the alternative flow instead of trying to force the normal one.
-- Clearing the Epic session is the fastest way to reset a bad token state.
-
-
-
-
-
-
+See also: [Troubleshooting](https://github.com/justin-delano/PlayniteAchievements/wiki/Troubleshooting) for sign-in problems.
