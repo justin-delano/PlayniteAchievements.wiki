@@ -20,7 +20,7 @@ Depending on the surface, the block offers:
 - **Show Rarity Badges Below Progress Bar**: Shows the footer row under the progress bar in Game Summaries and Category Summaries grids: the rarity/trophy count badges and the completion checkmark badge. Turning it off leaves just the bar (and the name row when **Show Name Above Progress Bar** is on). On by default.
 - **Show Completion Glow**: Adds a two-tone glow behind the game or category art for 100% completed entries in Game Summaries and Category Summaries grids. The glow colors come from the completed badge **Gradient start** and **Gradient end** pickers on the Appearance page (purple to blue by default). On by default.
 - **Show Column Headers**: Toggles the grid's column headers.
-- **Show Control Bar**: Toggles the grid's control bar.
+- **Show Control Bar**: Toggles the grid's control bar. On the Overview and Friends Overview windows, the chevron at the right edge of each section header flips the same setting for the grid beneath it.
 - **Start in Category Mode**: Opens single-game achievement grids grouped by category. Category groups follow the game's category order and do not reorder when grid columns are re-sorted. What each category row counts follows its collapsed state; see [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories) for how category rows count and drill.
 - **Date display**: Sets how the grid's date column renders (see below).
 - **Row Height** and **Max Rows**: Set row height in pixels and cap how many rows the grid shows.
@@ -88,9 +88,24 @@ An **Advanced** expander holds the advanced theme resources, where each entry ca
 - **Collection Score Card / Prestige Score Card**: Toggle the score card widgets on the Overview.
 - **Completed Games / Platform / Rarity / Trophy Pie Chart**: Toggle each Overview pie chart.
 - **Show Pie Percentages**: Toggles center percentages for pie charts.
-- **Show Bar Charts**: Toggles the timeline chart panel.
+- **Show Bar Charts**: Toggles the **Achievements Over Time** chart panel (see below).
 - **Small Slice Handling**: Controls whether very small pie slices stay exact, are hidden, or are rounded up for readability.
 - Grid options editors for the **Game Summaries** grid, the **Recent Achievements** grid, and the **Selected Game** grid.
+
+### The Achievements Over Time chart
+
+The chart's time window is chosen on the chart itself rather than on this page, with a row of preset chips (**7D**, **1M**, **3M**, **6M**, **1Y**, **All**) and a **Custom** chip; the window and the granularity are both remembered across sessions.
+The earlier fixed range buttons, including **14D**, are gone; a window already saved as 14 days keeps working until you pick something else.
+**Custom** opens a small popup under the chip with a **From** and a **To** date picker (the labels are tooltips); it closes when you click elsewhere or press Escape, and while a custom range is active the chip shows the range itself.
+A blank picker shows a dash. Leaving **To** blank means up to today (the range then reads "… – Today"), so the window rolls forward at midnight; leaving **From** blank starts the window at your earliest recorded unlock; **Clear** returns to All, and picking any preset chip closes the popup.
+**From** must be on or before **To**, otherwise an inline error appears, and dates after today cannot be picked.
+
+A **Granularity** dropdown next to the chips chooses the bar width: **Automatic** (the default), **Day**, **Week**, or **Month**; an entry that would need more bars than the chart can draw for the current window (Day across several years, say) is greyed out, and the chart falls back to the next wider unit on its own.
+Automatic groups unlocks by day, week, month, quarter, or year depending on the window length, aiming for about 24 bars; weeks start on Monday.
+Axis labels sit on calendar boundaries (Mondays, month starts, quarter starts, and January) rather than on every Nth bar, hovering a bar shows its full date or date range, and the Y axis uses whole-number gridlines.
+A window with no unlocks shows *No unlocks in this period* instead of a blank chart.
+Unlocks are counted by your local calendar day rather than the UTC date, so an unlock late in the evening no longer lands on the next day's bar.
+The Showcase and Start Page Timeline widget uses the same picker and grouping (see [Showcase and Pin Collections](https://github.com/justin-delano/PlayniteAchievements/wiki/Showcase-And-Pin-Collections)), and the Modern theme bar chart uses the same grouping with preset buttons only (see the Bar Chart note under Desktop Theme Integration below).
 
 When a game is selected, the selected-game achievement grid's control bar (the row with the search box, the Type and Category dropdowns, and the Unlocked/Locked/Hidden toggle buttons) gains a **Compare** dropdown, placed between the Category dropdown and the toggle buttons, whenever friends features are enabled and at least one friend has cached achievement data for that game.
 The dropdown lists only the friends with cached data for that game.
@@ -204,6 +219,7 @@ It works the same way as the Overview's compare dropdown: the chosen friend's av
 Each shared theme control gets its own page with an enable switch, its options, and a live preview: Achievement Grid, Compact List, Compact Unlocked List, Compact Locked List, Progress Bar, Stats, Button, View Item, Pie Chart, and Bar Chart.
 The enable switch controls whether themes can use that control; a disabled control collapses and reserves no space.
 Each switch also applies to the control's SuccessStory-compatible `Plugin*` counterpart in legacy themes, and the matching legacy feature flag binding tracks it (see [Legacy Bindings](https://github.com/justin-delano/PlayniteAchievements/wiki/Legacy-Bindings)).
+The Bar Chart control renders the same Achievements Over Time chart as the Overview, with preset range buttons only (**7D**, **1M**, **3M**, **1Y**, **All**); it has no custom From/To range and no Granularity dropdown, and its bars are grouped automatically by window length exactly as the Overview chart's are (see the Overview page above).
 The Achievement Grid page also hosts the grid options for the shared theme grid, including its max height, default sort, and the **Show Control Bar** toggle for the control bar inside the theme grid.
 When the control bar is shown, it carries the same **Compare** dropdown as the Overview's selected-game grid, in the same position ahead of the Unlocked/Locked/Hidden toggles, scoped to the theme's selected game and gated the same way (friends features enabled and at least one friend with cached achievement data for that game).
 Its Unlocked cells render the comparison the same way too, with your own avatar for the achievement's provider on the top row, the compare friend's avatar on the second row, and a tooltip naming both sides.
