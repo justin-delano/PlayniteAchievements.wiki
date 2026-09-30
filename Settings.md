@@ -8,8 +8,8 @@ Per-grid display options such as columns, row height, sort order, and cover imag
 
 ## General
 
-The [General](https://github.com/justin-delano/PlayniteAchievements/wiki/General) tab has five pages: General, Sync & Updates, Hotkeys, Tag Sync, and Maintenance.
-It covers language, the friends features switch, background and in-game refreshes, keyboard shortcuts, Playnite tag sync, and cache maintenance.
+The [General](https://github.com/justin-delano/PlayniteAchievements/wiki/General) tab has six pages: General, Sync & Updates, Hotkeys, Editor, Tag Sync, and Maintenance.
+It covers language, the friends features switch, background and in-game refreshes, keyboard shortcuts, auto capstones, Playnite tag sync, and cache maintenance.
 
 ## Platforms
 
