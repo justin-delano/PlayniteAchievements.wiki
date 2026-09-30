@@ -52,6 +52,7 @@ Other:
 
 - [Final Fantasy XIV](https://github.com/justin-delano/PlayniteAchievements/wiki/Ffxiv)
 - [Guild Wars 2](https://github.com/justin-delano/PlayniteAchievements/wiki/Guild-Wars-2)
+- [Hypixel](https://github.com/justin-delano/PlayniteAchievements/wiki/Hypixel)
 
 Ubisoft, Google Play, and Apple are listed with the subtitle "Uses Exophase" and have no settings of their own; selecting one opens the [Exophase](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase) page, which supplies their data.
 
