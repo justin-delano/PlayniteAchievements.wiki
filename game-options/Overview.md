@@ -50,7 +50,8 @@ Playnite Game ID shows the game's identifier in the Playnite database.
 ## Custom data
 
 Everything you customize about a game is its custom data: achievement edits, authored achievements, order, categories, filters, goals, capstones, notes, icon overrides, the manual link, the platform override and the notification appearance.
-Custom data survives Clear and cache clears, and is removed only by Clear Custom Data.
+Custom data survives Clear and cache clears, and is removed by Clear Custom Data or by removing the game from the Playnite library.
+A game removed while the plugin was not running can leave a row behind with no game; Maintenance > Clear Data on that row's right-click menu deletes both its achievements and its custom data.
 
 The Custom Data card offers:
 
