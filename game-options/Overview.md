@@ -59,4 +59,6 @@ The Custom Data card offers:
 - Clear Custom Data deletes every customization the game carries, after a confirmation.
 
 Refresh and summary exclusions are not part of the package and are not changed by import.
+Your own progress is not part of the package either: unlock states, unlock times, progress counts and goals stay out of an export, and progress totals travel.
+Import never changes unlock state, unlock times, progress or goals, so updated achievements keep their unlocks, a whole-game import keeps the game's goals, and manual-tracking unlocks survive when the package links the same source game.
 Chips under the card list what the game has customized, with counts, or read Not Customized when there is nothing.
