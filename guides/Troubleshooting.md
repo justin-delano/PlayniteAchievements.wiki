@@ -91,6 +91,15 @@ Open [Battle.net settings](https://github.com/justin-delano/PlayniteAchievements
 - The API key must grant the **progression** permission as well as **account**; without it the key authenticates but reads no achievement data, and the status card says so.
 - Permissions cannot be added to an existing key, so create a new one at [account.arena.net/applications](https://account.arena.net/applications) with progression ticked, paste it into [Guild Wars 2 settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Guild-Wars-2) and select **Check**.
 
+### Hypixel says no player was found, or that hypixel.net could not be reached
+
+- No Hypixel player found with that username means hypixel.net has no profile under that name; check the spelling, and after a Minecraft name change enter the current name in [Hypixel settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Hypixel) and select **Check**.
+- hypixel.net could not be reached means the site did not answer; try again later, and achievements already imported stay in place meanwhile.
+
+### Hypixel unlocks show up long after I earned them
+
+- hypixel.net updates its profile pages on its own schedule, which can lag hours behind play, so an unlock appears on a refresh after the site has caught up rather than during the session.
+
 ## Notifications and captures
 
 ### I enabled unlock recordings but get no clips
