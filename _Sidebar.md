@@ -44,6 +44,7 @@
 - [HoYoverse](https://github.com/justin-delano/PlayniteAchievements/wiki/Hoyoverse)
 - [Final Fantasy XIV](https://github.com/justin-delano/PlayniteAchievements/wiki/Ffxiv)
 - [Guild Wars 2](https://github.com/justin-delano/PlayniteAchievements/wiki/Guild-Wars-2)
+- [Hypixel](https://github.com/justin-delano/PlayniteAchievements/wiki/Hypixel)
 
 ## Manage Achievements
 
