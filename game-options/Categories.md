@@ -27,6 +27,17 @@ On each row:
 - Use for Game Summaries makes the category's art the game's image in game summary grids.
 - Filters applies None, Summaries or All to every achievement directly in the category; subcategories keep their own scope, and the button is blank when the achievements differ.
 
+These platforms supply category art, and art you set on a row always takes precedence:
+
+- Steam: DLC art from the Steam store when Use SteamHunters for Categories is on.
+- PSN: each game's own icon in a collection that bundles several trophy sets.
+- RPCS3: each sub-game's icon in a collection, and each DLC trophy group's icon.
+- ShadPS4: each trophy group's icon, with the trophy set icon for the base game.
+- RetroAchievements: the set icon for the base set and each subset.
+- Guild Wars 2: each achievement category's icon.
+- Riot: each challenge group's top-tier capstone token; the five top-level groups (Imagination, Expertise, Veterancy, Teamwork & Strategy, Collection) have no art of their own.
+- Hypixel: each minigame's icon where hypixel.net shows one.
+
 Right-clicking a row offers Make subcategory of, Make top level, Merge into, Duplicate and Delete; deleting a category moves its achievements back to Default.
 Dragging categories here sets the category order on every surface; otherwise categories follow the order in which they first appear in the achievement list.
 
@@ -48,7 +59,7 @@ Some platforms assign types automatically, and any of them except Softcore and H
 - PSN, RPCS3 and ShadPS4 assign Base or DLC from trophy groups.
 - RetroAchievements assigns Base or Subset from the set, Progression, Win Condition or Missable from the achievement's own type, and Softcore or Hardcore from how it was unlocked (see [RetroAchievements](https://github.com/justin-delano/PlayniteAchievements/wiki/RetroAchievements)).
 - Riot marks archived challenges and past seasons' challenges Unobtainable, and challenges whose end date is still ahead Missable (see [Riot](https://github.com/justin-delano/PlayniteAchievements/wiki/Riot)).
-- Battle.net marks officially unobtainable World of Warcraft achievements Unobtainable, Guild Wars 2 marks historical achievements Unobtainable, and FFXIV marks limited-time achievements Missable.
+- Battle.net marks officially unobtainable World of Warcraft achievements Unobtainable, Guild Wars 2 marks historical achievements Unobtainable, Hypixel marks legacy achievements Unobtainable, and FFXIV marks limited-time achievements Missable.
 
 ## Category rows in grids
 
