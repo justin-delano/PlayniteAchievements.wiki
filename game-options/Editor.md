@@ -103,6 +103,7 @@ An authored achievement owns every field, including its unlock state and unlock 
 The details pane's category picker ends with New Category..., which creates a category and files the selected achievements in it in one step.
 Import and Export move authored achievements between games as `.pa` packages, and Template exports an empty package to author against.
 A custom-achievements package holds a `custom-achievements.csv` that can be edited in a spreadsheet, plus bundled icons; importing one updates rows with a matching ID and adds the rest.
+The CSV has no unlocked, unlock time or progress columns, so updated rows keep their unlock state and added rows start locked.
 
 ## Revert and reset
 
