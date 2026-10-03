@@ -36,6 +36,8 @@ The **Unlock sounds** card chooses what plays with an unlock notification.
 
 For each tier the plugin plays the first available of your file, the theme's sound (while theme sounds are on), and the bundled default, so a blank row is never silent.
 Supported formats are `.wav`, `.mp3`, and `.flac`.
+**Export** above the table saves every tier that is not on the bundled default, your own files and theme sounds alike, as a `.pasounds` sound pack; **Import** copies a pack's files into the plugin's storage and sets the tiers it carries while other tiers keep their current sound.
+To publish a sound pack for other players, use the Share tab of the [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop).
 When several achievements unlock at once, one sound plays for the batch, taken from its highest-ranked achievement: a capstone or completion first, then a hidden achievement, then the rarest tier present.
 
 ## Captures page
