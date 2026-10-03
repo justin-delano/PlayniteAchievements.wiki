@@ -108,7 +108,8 @@ The dropdown lists presets saved for the surface shown above; **Apply** loads on
 Imported style files and Workshop installs land in this list, so applying one is how they reach a platform or game.
 Two sharing buttons sit in the same card: **Export Style** offers **To file...**, which saves the sub-tab's surface as `.panotif` (Notification) or `.paframe` (Screenshot frame), and **Share to Workshop**; **Import Style** offers **From file...**, which accepts either file from either tab and saves it as a preset of the surface it carries, named after the file, without changing the current look, and **From Workshop...**, which opens the Workshop's notification styles or screenshot frames (see [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop)).
 Packages bundle their images and any custom template, both of which come along when the preset is applied, and a file that carries both surfaces becomes one preset per surface.
-In a game's own Notifications tab in Manage Achievements, Export Style and Import Style work with files only.
+In a game's own Notifications tab in Manage Achievements, the presets dropdown, Apply, Save preset, Delete, Export Style and Import Style are disabled until **Customize notifications for this game** is ticked.
+There Import Style opens a file and applies it straight onto the game after a confirmation, merging the surfaces the file carries into the game's style, and asks once more per bundled template, which installs for that game; Export Style saves the game's look to a file.
 To carry both surfaces together with colors and sounds, export a theme bundle from the Display tab's Colors page (see [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display)).
 
 The editor cards below are stored per surface and save automatically.
