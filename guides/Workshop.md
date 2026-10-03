@@ -5,13 +5,14 @@ The repository itself is at [github.com/justin-delano/PlayniteAchievements-Works
 ## Opening the Workshop
 
 **Workshop** in Playnite's main menu, under the Playnite Achievements section, opens the window on the Browse tab.
-**Workshop** in a game's right-click menu opens the same window filtered to game data for that game.
-The **Import** button of every surface that owns a Workshop kind is a menu whose **From Workshop...** entry opens the window filtered to that kind; the surfaces are listed under Importing and exporting from each surface below.
+**Workshop** in a game's right-click menu opens the same window scoped to game data for that game.
+The **Import** button of every surface that owns a Workshop kind is a menu whose **From Workshop...** entry opens the window scoped to that kind; the surfaces are listed under Importing and exporting from each surface below.
+A scoped window hides the kind filter, lists only items of that kind on the Browse tab (themes that carry the part appear under it too), and filters the Installed tab's list the same way; opened from the main menu, the window browses everything.
 The window has two tabs: **Browse** and **Installed**.
 
 ## Browse tab
 
-The toolbar has a search box, a kind filter (**All**, **Color sets**, **Notification styles**, **Screenshot frames**, **Showcase pages**, **Sound packs**, **Themes**, **Game data**), a sort (**Most downloaded**, **Newest**, **Name**), and **Refresh**, which reloads the index.
+The toolbar has a search box, a kind filter (**All**, **Color sets**, **Notification styles**, **Screenshot frames**, **Showcase pages**, **Sound packs**, **Themes**, **Game data**) when the window is not scoped, a sort (**Most downloaded**, **Newest**, **Name**), and **Refresh**, which reloads the index.
 The **Color sets**, **Notification styles**, **Screenshot frames**, and **Sound packs** filters also list the themes that carry that part, after the standalone items.
 **Only games in my library** appears while the kind filter is **All** or **Game data** and hides items for games you do not own.
 Each row shows the item's preview, name, kind, author, and download count, plus an **Update available** or **Installed** marker when it applies.
@@ -54,7 +55,7 @@ Export offers **To file...**, which writes a package to disk, and **Share to Wor
 
 - Color sets: the **Color sets** row's Export and Import on the Display tab's Colors page.
 - Themes: the **Theme (colors, sounds, notification style, frame)** row's Export and Import on the same page; Share bundles all four parts and leaves the sounds part out while every tier is on the bundled default sound.
-- Notification styles and screenshot frames: **Export Style** and **Import Style** in the Presets card of the Notifications tab's Appearance page, acting on the sub-tab shown; in a game's own Notifications tab in Manage Achievements these two buttons work with files only.
+- Notification styles and screenshot frames: **Export Style** and **Import Style** in the Presets card of the Notifications tab's Appearance page, acting on the sub-tab shown; in a game's own Notifications tab in Manage Achievements the two buttons work with files only, and Import Style there applies the file straight onto the game (see [Notifications](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications)).
 - Sound packs: Export and Import above the tier table on the Notifications tab's Behavior page; Share is disabled while every tier is on the bundled default sound.
 - Showcase pages: the **Export page** and **Import page** submenus of the page actions menu.
 - Game data: Export and Import on the Custom Data card of the Manage Achievements Overview tab, and the Import and Export icons on the [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor) tab's toolbar; From Workshop... there opens the window filtered to that game.
