@@ -35,6 +35,7 @@ Game Exclusion is one dropdown with three states: None, Excluded from Bulk Refre
 A game holds one state at a time, so picking one clears the other.
 Excluded from Bulk Refreshes keeps the game out of library-wide refreshes and leaves its cached data in place.
 Excluded from Summaries keeps the game out of the Overview window and all-games summary data while its own views keep working.
+Games hidden in Playnite are left out of summaries the same way, without changing this dropdown.
 The Maintenance submenu of the Playnite game menu toggles the same two states, and [Tag Sync](https://github.com/justin-delano/PlayniteAchievements/wiki/Tag-Sync) can mirror them as tags.
 
 ## Separate locked icons
