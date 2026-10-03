@@ -1,12 +1,13 @@
 The Workshop is a community repository of user-made customizations: color sets, notification styles, screenshot frames, sound packs, themes, showcase pages, and per-game achievement data.
-This page covers browsing and installing items, reverting an install, and sharing your own work.
+This page covers browsing and installing items, applying what you installed, reverting a showcase page install, and sharing your own work.
 The repository itself is at [github.com/justin-delano/PlayniteAchievements-Workshop](https://github.com/justin-delano/PlayniteAchievements-Workshop), where every item can also be browsed and its package downloaded from the item's release.
 
 ## Opening the Workshop
 
 **Workshop** in Playnite's main menu, under the Playnite Achievements section, opens the window on the Browse tab.
 **Workshop** in a game's right-click menu opens the same window filtered to game data for that game.
-The window has three tabs: **Browse**, **Installed**, and **Share**.
+The **Import** button of every surface that owns a Workshop kind is a menu whose **From Workshop...** entry opens the window filtered to that kind; the surfaces are listed under Importing and exporting from each surface below.
+The window has two tabs: **Browse** and **Installed**.
 
 ## Browse tab
 
@@ -18,7 +19,7 @@ Each row shows the item's preview, name, kind, author, and download count, plus 
 Selecting a row fills the detail pane with the preview, author, version, downloads, license, update date, tags, a **Contains** summary of what the package carries, the description, and the author's notes.
 Game data items also name the game the package was made for and the library game it matched.
 
-- **Install** downloads the package and applies it; the button reads **Update** when the Workshop has a newer version than the one you installed, and **Installed** (disabled) when you are up to date.
+- **Install** downloads the package and saves or applies it as described below; the button reads **Update** when the Workshop has a newer version than the one you installed, and **Installed** (disabled) when you are up to date.
 - **Open on GitHub** opens the item's folder in the repository.
 - **Report this item** opens a GitHub issue for the item.
 
@@ -26,10 +27,13 @@ An item built for a newer plugin shows *Requires extension version X or newer* a
 
 ## What installing does
 
-- Color sets replace the badge colors, platform colors, and advanced theme resources on the Display tab's Colors page (see [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display)).
-- Notification styles and screenshot frames replace the global style for that surface on the Notifications tab's Appearance page, including any custom template the package carries.
-- Sound packs copy their files into the plugin's storage and set the tiers they carry; tiers the pack does not carry keep their current sound.
-- Themes open a part picker for **Colors**, **Unlock sounds**, **Notification**, and **Screenshot frame** and apply only the parts you tick; parts the theme does not carry are disabled, every carried part starts ticked from the **All** or **Themes** filter, and only the matching part starts ticked from a part's own filter.
+Color sets, notification styles, screenshot frames, sound packs, and themes are saved as presets and change nothing until you apply them from the preset list on their own settings card.
+The preset takes the item's name, installing an update replaces the preset of that name, and the status line under the list names the presets an install created.
+
+- Color sets join the **Color sets** list on the Display tab's Colors page, where **Apply** replaces the badge colors, platform colors, and advanced theme resources (see [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display)).
+- Notification styles and screenshot frames join the **Presets** card of the Notifications tab's Appearance page, under the matching sub-tab, with any custom template the package carries; **Apply** loads one onto the selected platform scope (see [Notifications](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications)).
+- Sound packs join the **Sound packs** list on the Notifications tab's Behavior page, where **Apply** sets the tiers the pack carries and leaves the other tiers on their current sound.
+- Themes open a part picker for **Colors**, **Unlock sounds**, **Notification**, and **Screenshot frame** and save one preset per ticked part under the theme's name in each of those lists; parts the theme does not carry are disabled, every carried part starts ticked from the **All** or **Themes** filter, and only the matching part starts ticked from a part's own filter.
 - Showcase pages are added as a new page alongside your existing ones (see [Showcase and Pin Collections](https://github.com/justin-delano/PlayniteAchievements/wiki/Showcase-And-Pin-Collections)).
 - Game data installs onto the matching library game and replaces that game's custom data: icons, categories, capstones, notes, and order (see [Manage Achievements](https://github.com/justin-delano/PlayniteAchievements/wiki/Manage-Achievements)). Your unlock progress is kept. The game is matched by the platform identity stored in the package, then by a unique name match; when neither finds exactly one game you pick it from a list. A confirmation names the target game before anything is replaced, and a refresh of that game runs afterwards if the package changed how its achievements are matched.
 
@@ -37,20 +41,28 @@ An item built for a newer plugin shows *Requires extension version X or newer* a
 
 The left list shows every item installed from the Workshop, with an **Update available** marker when the index has a newer version; select one to see its details and update it.
 
-**Recent installs** on the right lists the last ten installs that changed settings, each with a **Revert** button.
-Revert restores the colors, unlock sounds, notification and frame styles, and showcase pages exactly as they were before that install.
-Game data installs are not listed here; export the game's `.pa` file from the Manage Achievements [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview) tab first if you may want it back.
+**Recent installs** on the right lists the last ten showcase page installs, each with a **Revert** button that restores your Showcase pages exactly as they were before that install.
+Presets are removed with **Delete** on their own list, and game data installs are not listed here; export the game's `.pa` file from the Manage Achievements [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview) tab first if you may want it back.
 
-## Share tab
+**My submissions** below lists what you have submitted with its state (**Checking**, **Needs changes**, **In review**, **Published**, or **Closed**) and an **Open on GitHub** button for the submission's issue; **Refresh** reloads the list.
 
-**What to share** lists everything on this install that can be submitted, each with a **Share to Workshop** button.
+## Importing and exporting from each surface
 
-- **Colors**: the Colors page's badge colors, platform colors, and advanced theme resources as a color set.
-- **Notification style** and **Screenshot frame**: the global style of each surface.
-- **Unlock sounds**: shown while at least one tier uses your own file or a theme sound.
-- **Theme (colors, sounds, notification style, frame)**: all four parts as one bundle; the sounds part is left out while every tier is on the bundled default sound.
-- **Showcase page: ...**: one entry per showcase page.
-- **Game data: ...**: one entry per game with custom data.
+Every surface that owns a shareable kind has an **Import** and an **Export** button or menu with two entries each.
+Import offers **From file...**, which reads a package from disk, and **From Workshop...**, which opens the Workshop filtered to that kind.
+Export offers **To file...**, which writes a package to disk, and **Share to Workshop**, which opens the share dialog for that one item.
+
+- Color sets: the **Color sets** row's Export and Import on the Display tab's Colors page.
+- Themes: the **Theme (colors, sounds, notification style, frame)** row's Export and Import on the same page; Share bundles all four parts and leaves the sounds part out while every tier is on the bundled default sound.
+- Notification styles and screenshot frames: **Export Style** and **Import Style** in the Presets card of the Notifications tab's Appearance page, acting on the sub-tab shown; in a game's own Notifications tab in Manage Achievements these two buttons work with files only.
+- Sound packs: Export and Import above the tier table on the Notifications tab's Behavior page; Share is disabled while every tier is on the bundled default sound.
+- Showcase pages: the **Export page** and **Import page** submenus of the page actions menu.
+- Game data: Export and Import on the Custom Data card of the Manage Achievements Overview tab, and the Import and Export icons on the [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor) tab's toolbar; From Workshop... there opens the window filtered to that game.
+
+Importing a color set, style, frame, sound pack, or theme file saves it as a preset named after the file, with " (2)" appended when the name is taken, and applies nothing; a theme file shows the part picker and saves one preset per ticked part.
+Importing a showcase page file adds the page, and importing a game data file replaces the game's custom data.
+
+## Sharing
 
 Share to Workshop opens a dialog with these fields.
 
@@ -67,12 +79,10 @@ Share to Workshop opens a dialog with these fields.
 Game data is stripped of personal progress (unlock times, manual-link unlocks, and goals) before it is uploaded.
 Submissions upload directly from Playnite without an account, and a maintainer reviews every submission before it appears in the index.
 Your install is identified by a random key kept in the plugin's data folder, so later updates to an item have to come from the same install.
-
-**My submissions** lists what you have submitted with its state (**Checking**, **Needs changes**, **In review**, **Published**, or **Closed**) and an **Open on GitHub** button for the submission's issue; **Refresh** reloads the list.
 The repository also has a submission issue form for sharing by hand.
 
 ## Pointing at a fork
 
 **Workshop index URL** and **Workshop submission service URL** under the General tab's Sync & Updates Advanced expander switch the window to a fork or a local test service; leave both blank for the official Workshop (see [General](https://github.com/justin-delano/PlayniteAchievements/wiki/General)).
 
-See also [Notifications](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications) and [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display) for exporting and importing sound packs, color sets, and theme bundles as files without the Workshop.
+See also [Notifications](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications) and [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display) for the preset lists that installs and file imports land in.
