@@ -10,5 +10,6 @@ Settings are documented separately under [Settings](https://github.com/justin-de
 - [Tag Sync](https://github.com/justin-delano/PlayniteAchievements/wiki/Tag-Sync): Playnite tags and completion status.
 - [Showcase and Pin Collections](https://github.com/justin-delano/PlayniteAchievements/wiki/Showcase-And-Pin-Collections): showcase pages, widgets, and pins.
 - [Captures](https://github.com/justin-delano/PlayniteAchievements/wiki/Captures): the Captures column and the gallery viewer.
+- [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop): browse, install, revert, and share community styles, sounds, themes, showcase pages, and game data.
 - [Migrating From Legacy](https://github.com/justin-delano/PlayniteAchievements/wiki/Migrating-From-Legacy): moving from SuccessStory.
 - [Troubleshooting](https://github.com/justin-delano/PlayniteAchievements/wiki/Troubleshooting): fixes grouped by area.
