@@ -56,8 +56,8 @@ A game removed while the plugin was not running can leave a row behind with no g
 
 The Custom Data card offers:
 
-- Export writes the whole game's custom data as a `.pa` package, including icon and category images.
-- Import reads a `.pa` package; a whole-game package replaces the game's custom data, and a custom-achievements package exported from the [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor) merges its achievements into the game.
+- Export is a menu: **To file...** writes the whole game's custom data as a `.pa` package, including icon and category images, and **Share to Workshop** opens the share dialog for this game's data (see [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop)).
+- Import is a menu: **From file...** reads a `.pa` package, where a whole-game package replaces the game's custom data and a custom-achievements package exported from the [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor) merges its achievements into the game; **From Workshop...** opens the Workshop filtered to this game's shared data.
 - Clear Custom Data deletes every customization the game carries, after a confirmation.
 
 Refresh and summary exclusions are not part of the package and are not changed by import.
