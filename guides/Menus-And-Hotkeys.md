@@ -9,6 +9,7 @@ With one game selected it holds:
 - **View Friends' Achievements** opens the friends variant of that window; it is shown only while friends features are on (see [Friends Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Friends-Overview)).
 - **Refresh Game** refreshes that one game and is hidden while a refresh is running.
 - **Manage Achievements** opens the [Manage Achievements](https://github.com/justin-delano/PlayniteAchievements/wiki/Manage-Achievements) window.
+- **Workshop** opens the [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop) filtered to that game's shared game data.
 - **View Captures** opens the [captures gallery](https://github.com/justin-delano/PlayniteAchievements/wiki/Captures) and is shown only when the game has captures.
 - A **Maintenance** submenu with **Clear Data**, **Exclude from Summaries**, **Exclude from Refreshes** and **Exclude from Refreshes and Clear Data**.
 
@@ -23,8 +24,8 @@ View is not offered while the fullscreen progress display is on screen.
 
 ## Main menu
 
-Playnite's main menu has a **Playnite Achievements** section with **Recent Refresh**, **Full Refresh**, **Installed Refresh**, **Favorites Refresh**, **Selected Refresh**, **Missing Refresh** and **Custom Refresh...**; each is described on [Refreshing](https://github.com/justin-delano/PlayniteAchievements/wiki/Refreshing).
-In fullscreen mode the section also starts with **Achievements Overview**, which opens the [Overview window](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window), and **Open Plugin Settings**, which opens the settings in a popout window that saves when closed.
+Playnite's main menu has a **Playnite Achievements** section that begins with **Workshop**, which opens the [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop) window, followed by **Recent Refresh**, **Full Refresh**, **Installed Refresh**, **Favorites Refresh**, **Selected Refresh**, **Missing Refresh** and **Custom Refresh...**; each refresh is described on [Refreshing](https://github.com/justin-delano/PlayniteAchievements/wiki/Refreshing).
+In fullscreen mode the section instead starts with **Achievements Overview**, which opens the [Overview window](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window), and **Open Plugin Settings**, which opens the settings in a popout window that saves when closed.
 Fullscreen mode has no sidebar or top panel, so these two items are the way in.
 
 ## Sidebar and top panel
