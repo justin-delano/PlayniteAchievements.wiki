@@ -7,12 +7,12 @@ For a game that can be manually tracked, a Manual Tracking button opens the link
 A linked game also carries Unlink Manual Tracking and a Platform dropdown that chooses which platform the game displays as.
 A game whose achievements are all your own carries a custom platform picker with Add and Edit; a custom platform has a name, a color and an SVG icon, and editing it changes every game that uses it.
 
-The buttons on the right act on the tab or on the current selection:
+The buttons on the right act on the tab or on the current selection; Undo, Redo, Add, Duplicate, Revert, Delete, Import and Export are icons that name themselves on hover:
 
 - Undo and Redo step through this tab's edit history; Ctrl+Z, Ctrl+Y and Ctrl+Shift+Z do the same, except while a text box has focus.
 - Add appends a new authored achievement; a second Add sits under the grid.
 - Duplicate copies the selected achievements as authored ones.
-- Revert clears your customization for the selected achievements, after a confirmation.
+- Revert clears your customization for the selected provider achievements, after a confirmation; it is enabled only when at least one of them is customized.
 - Delete removes the selected achievements and is offered only when every selected row is one you authored.
 - Auto Capstone points a capstone at the game's platinum trophy, or authors one when the game has no platinum (see [Capstones](https://github.com/justin-delano/PlayniteAchievements/wiki/Capstones)).
 - Reset Custom Order drops the custom order and returns the game to provider order; it is enabled only while a custom order exists.
@@ -107,7 +107,7 @@ The CSV has no unlocked, unlock time or progress columns, so updated rows keep t
 
 ## Revert and reset
 
-Revert clears your customization for the selected achievements so they show the provider's values again; an authored achievement is deleted instead, since nothing stands behind it.
+Revert clears your customization for the selected provider achievements so they show the provider's values again; authored achievements in the selection are left as they are, since nothing stands behind them, and Delete removes them.
 Reset All clears the whole game, authored achievements included, and reloads the provider's achievements.
 Both ask first, and both are one step in the undo history, so Undo takes either back.
 Every edit on this tab saves immediately and survives cache clears; Clear Custom Data on the [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview) tab removes all of it.
