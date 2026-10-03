@@ -11,6 +11,7 @@
 - [Tag Sync](https://github.com/justin-delano/PlayniteAchievements/wiki/Tag-Sync)
 - [Showcase and Pin Collections](https://github.com/justin-delano/PlayniteAchievements/wiki/Showcase-And-Pin-Collections)
 - [Captures](https://github.com/justin-delano/PlayniteAchievements/wiki/Captures)
+- [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop)
 - [Troubleshooting](https://github.com/justin-delano/PlayniteAchievements/wiki/Troubleshooting)
 - [Migrating From Legacy](https://github.com/justin-delano/PlayniteAchievements/wiki/Migrating-From-Legacy)
 
