@@ -104,8 +104,9 @@ The **General** card has three controls.
 
 The **Presets** card keeps named looks per surface.
 The dropdown lists presets saved for the surface shown above; **Apply** loads one onto the current scope, **Save preset** prompts for a name of up to 64 characters (up to 50 presets per surface), and **Delete** removes the selection.
-Three sharing buttons sit in the same card: **Export Style** saves the current sub-tab's surface as `.panotif` (Notification) or `.paframe` (Screenshot frame), **Export Both** saves both surfaces as `.pastyle`, and **Import Style** accepts any of the three from either tab.
-Packages bundle their images and may carry custom templates; import replaces only the surfaces the file carries and asks which parts to apply.
+Two sharing buttons sit in the same card: **Export Style** saves the current sub-tab's surface as `.panotif` (Notification) or `.paframe` (Screenshot frame), and **Import Style** accepts either file from either tab, as well as `.pastyle` files that carry both surfaces.
+Packages bundle their images and may carry custom templates; import replaces only the surfaces the file carries, asks for confirmation when the file's surface differs from the selected tab, and asks which parts to apply.
+To carry both surfaces together with colors and sounds, export a theme bundle from the Display tab's Colors page (see [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display)).
 
 The editor cards below are stored per surface and save automatically.
 
