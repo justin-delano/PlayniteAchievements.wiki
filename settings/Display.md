@@ -50,7 +50,7 @@ The **Advanced** expander holds two items.
 
 ## Colors page
 
-- **Appearance presets**: a **Preset** picker with **Apply** to load a color scheme and **Reset All** to return every color to its default.
+- **Appearance presets**: a **Preset** picker with **Apply** to load a color scheme and **Reset All** to return every color to its default. **Export** on the same row saves your global look as a `.patheme` theme bundle after you tick which parts travel (**Colors**, **Unlock sounds**, **Notification**, **Screenshot frame**), and **Import** applies the ticked parts of a bundle; see [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop) to publish or install bundles from the community repository.
 - **Badge colors**: a **Select** and **Reset** per rarity tier, per trophy grade, and for the **Completed game badge**, whose gradient start `#9C27B0` and gradient end `#2196F3` also color the completion glow and completed progress bars.
 - **Platform colors**: a **Select** and **Reset** per platform, used for icons, charts, and other platform visuals, plus **Reset All**.
 - **Advanced theme resources** (in the **Advanced** expander): each entry can **Follow Playnite**, be **Custom**, or be **Transparent**; the list includes the text font picker, which lists weight variants and previews each entry in its own face, and three editable text size entries.
