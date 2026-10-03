@@ -39,6 +39,7 @@ The **Overview Charts** section toggles the Overview's charts; see [Overview Win
 - **Show Completions Pie Chart**, **Show Platform Pie Chart**, **Show Rarity Pie Chart**, and **Show Trophy Pie Chart** (all on).
 - **Show Bar Charts**: the Achievements Over Time chart (on).
 - **Show Pie Percentages**: the center percentage on each pie (on).
+- **Show Pie Icons**: the icons around each pie slice (on).
 - **Show locked slice**: includes locked achievements as a slice (on).
 - **Small Slice Handling**: **Exact**, **Hide** (drops slices under 5%), or **Round** (rounds them up to 5%); the center percentage always uses exact counts (Round).
 
