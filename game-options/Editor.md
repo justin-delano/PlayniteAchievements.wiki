@@ -17,6 +17,7 @@ The buttons on the right act on the tab or on the current selection; Undo, Redo,
 - Auto Capstone points a capstone at the game's platinum trophy, or authors one when the game has no platinum (see [Capstones](https://github.com/justin-delano/PlayniteAchievements/wiki/Capstones)).
 - Reset Custom Order drops the custom order and returns the game to provider order; it is enabled only while a custom order exists.
 - Import is a menu: **From file...** reads a `.pa` package, where a custom-achievements package merges into the list and a whole-game package replaces the game's custom data; **From Workshop...** opens the [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop) filtered to this game's shared data.
+  A whole-game package names the game it was exported from; when that is not the game you are on, a confirmation names both games before anything is replaced.
 - Export is a menu with four entries: Custom Data (the whole game), Share to Workshop (the whole game's data, to the share dialog), Export Custom Achievements (the authored rows) and Export Template (an empty package to author against).
 - Reset All drops every customization the game carries, authored achievements included, after a confirmation.
 
