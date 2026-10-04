@@ -110,7 +110,7 @@ Two sharing buttons sit in the same card: **Export Style** offers **To file...**
 Packages bundle their images and any custom template, both of which come along when the preset is applied, and a file that carries both surfaces becomes one preset per surface.
 In a game's own Notifications tab in Manage Achievements, the presets dropdown, Apply, Save preset, Delete, Export Style and Import Style are disabled until **Customize notifications for this game** is ticked.
 There Import Style opens a file and applies it straight onto the game after a confirmation, merging the surfaces the file carries into the game's style, and asks once more per bundled template, which installs for that game; Export Style saves the game's look to a file.
-To carry both surfaces together with colors and sounds, export a theme bundle from the Workshop tab's Themes page (see [Workshop Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop-Settings)).
+To carry both surfaces together with colors and sounds, export a bundle from the Workshop tab's Bundles page (see [Workshop Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop-Settings)).
 
 The editor cards below are stored per surface and save automatically.
 
