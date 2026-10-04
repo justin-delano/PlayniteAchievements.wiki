@@ -1,5 +1,5 @@
-The Workshop tab gathers everything that touches the community [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop): browsing and installing items, what you have installed, theme bundles, every saved preset, and the identity your submissions carry.
-It has five pages: Browse, Installed, Themes, Presets, and Account.
+The Workshop tab gathers everything that touches the community [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop): browsing and installing items, what you have installed, bundles, every saved preset, and the identity your submissions carry.
+It has five pages: Browse, Installed, Bundles, Presets, and Account.
 **Workshop** in Playnite's main menu opens the settings window on this tab; in fullscreen mode it opens the plugin's settings popout on it.
 
 ## Browse and Installed pages
@@ -7,15 +7,15 @@ It has five pages: Browse, Installed, Themes, Presets, and Account.
 These two pages are the Browse and Installed views of the Workshop window, one per page, and behave as described on [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop).
 Browse here lists every kind; a window scoped to one kind opens from the **From Workshop...** entry of a surface's Import menu, and one scoped to a game's data from the game's right-click menu.
 
-## Themes page
+## Bundles page
 
-A theme is one `.patheme` file bundling your colors, unlock sounds, notification style, and screenshot frame; showcase pages are never part of a theme.
+A bundle is one `.pabundle` file packing your colors, unlock sounds, notification style, and screenshot frame; showcase pages are never part of a bundle.
 The page has two buttons.
 
-- **Export theme...**: a menu whose **To file...** entry opens the theme composer described below and then asks where to save the composed `.patheme` file, and whose **Share to Workshop** entry opens the same composer and then the share dialog with the composed theme (see [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop)).
-- **Import theme...**: opens a `.patheme` file, shows a checklist of the four parts with only the parts the file carries enabled, and saves each ticked part as a preset named after the file in its own list (color sets on the Display tab's Colors page, sound packs on the Notifications tab's Behavior page, notification and frame presets on its Appearance page) without applying anything; " (2)" is appended when the name is taken, and a message names the presets created.
+- **Export bundle...**: a menu whose **To file...** entry opens the bundle composer described below and then asks where to save the composed `.pabundle` file, and whose **Share to Workshop** entry opens the same composer and then the share dialog with the composed bundle (see [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop)).
+- **Import bundle...**: opens a `.pabundle` file, shows a checklist of the four parts with only the parts the file carries enabled, and saves each ticked part as a preset named after the file in its own list (color sets on the Display tab's Colors page, sound packs on the Notifications tab's Behavior page, notification and frame presets on its Appearance page) without applying anything; " (2)" is appended when the name is taken, and a message names the presets created.
 
-The theme composer has one row per part, **Colors**, **Unlock sounds**, **Notification**, and **Screenshot frame**, each with an include checkbox and a dropdown of sources.
+The bundle composer has one row per part, **Colors**, **Unlock sounds**, **Notification**, and **Screenshot frame**, each with an include checkbox and a dropdown of sources.
 The dropdown lists **Current settings** first and then every saved preset of that kind by name; a preset is embedded exactly as it was saved, while **Current settings** is exported from your settings when you click **OK**, with the notification and frame parts carrying your global custom templates.
 **Current settings** is offered for the sounds part only while some tier plays a file of your own or a theme sound, so with every tier on the bundled default sound the sounds row lists only your saved sound packs and is disabled when there are none.
 Every row that has a source starts included, the dropdown is enabled only while its row is included and has more than one source, and **OK** with nothing included closes the composer without exporting or sharing anything.
