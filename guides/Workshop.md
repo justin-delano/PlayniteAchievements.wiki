@@ -26,7 +26,6 @@ Game data items also name the game the package was made for and the library game
 - **Preview** downloads the package and shows it in a preview window before anything is installed, as described under Previewing an item below.
 - **Open on GitHub** opens the item's folder in the repository.
 - **Report this item** opens a GitHub issue for the item.
-- **Update preview** replaces the item's listing image, as described under Sharing below; it appears only on items you published from this install.
 
 An item built for a newer plugin shows *Requires extension version X or newer* and cannot be installed until you update.
 
@@ -70,7 +69,7 @@ Two cards sit under the detail pane.
 **Recent installs** lists the last ten showcase page installs, each with a **Revert** button that restores your Showcase pages exactly as they were before that install.
 Presets are removed with **Delete** on their own card or on the Workshop tab's Presets page, and game data installs are not listed here; export the game's `.pa` file from the Manage Achievements [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview) tab first if you may want it back.
 
-**My submissions** lists what you have submitted with its state (**Checking**, **Needs changes**, **In review**, **Published**, or **Closed**) and an **Open on GitHub** button for the submission's issue; published items you submitted from this install also have **Update preview** (see Sharing below), and **Refresh** reloads the list.
+**My submissions** lists what you have submitted with its state (**Checking**, **Needs changes**, **In review**, **Published**, or **Closed**) and an **Open on GitHub** button for the submission's issue, and **Refresh** reloads the list.
 
 ## Importing and exporting from each surface
 
@@ -99,6 +98,7 @@ Share to Workshop opens a dialog with these fields.
 - **License**: **CC-BY-4.0** or **CC0-1.0** (CC-BY-4.0).
 - **Notes shown on the item's page**: longer text shown under the description.
 - **Preview image**: filled shortly after the dialog opens with an image rendered from the package being shared, in a fixed dark look that is the same for every sharer so Workshop listings look consistent; **Browse** replaces it with your own PNG, JPG, GIF, or WebP image of up to 5 MB.
+  A published item's preview changes when you share an update of it with **Update my earlier submission**.
 - **Update my earlier submission**: pick one of your published items of this kind (the list is filled from the Workshop index, so it also covers items shared from this install before they had an id), or type an item's id, to submit a new version of it instead of a new item.
 - A rights checkbox confirming the package is your own work or licensed for redistribution and holds no personal progress you want to keep private.
 - **Submit** uploads the package.
@@ -107,9 +107,6 @@ Game data is stripped of personal progress (unlock times, manual-link unlocks, a
 Submissions upload directly from Playnite without an account; a workflow validates the package, creates its release and merges it, and the item appears in the Workshop once the index rebuilds, usually within a couple of minutes.
 Your submissions are tied to the **Submitter key** shown on the Workshop tab's Account page, so later updates to an item have to come from an install that holds the same key; copy it there to carry the identity to another Playnite install (see [Workshop Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop-Settings)).
 The repository also has a submission issue form for sharing by hand.
-
-**Update preview**, on items you published from this install and on their My submissions rows, renders a fresh image from the published package and shows it; **Browse** swaps in your own image instead, and **Submit** sends only the image.
-The item's version stays the same and people who installed it are not told of an update.
 
 ## Pointing at a fork
 
