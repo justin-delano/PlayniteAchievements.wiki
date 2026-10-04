@@ -81,6 +81,16 @@ Open [Battle.net settings](https://github.com/justin-delano/PlayniteAchievements
 - Confirm Game Jolt is enabled and signed in on its page in the Platforms settings tab; only your own unlocked trophies are read, and nothing is available without a session.
 - Game Jolt matches games from the Game Jolt Library extension, whose game id is the numeric Game Jolt id, or games given a numeric Game Jolt game ID through the Platform Override on the Manage Achievements Overview tab; for any other game, set that override and refresh.
 
+### Ubisoft refreshes say a Ubisoft sign-in is required
+
+Ubisoft forgets a remembered account after about a month without use or after a sign-out.
+Open [Ubisoft settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Ubisoft), click **Sign in**, finish signing in to Ubisoft Connect, then refresh.
+
+### A game shows no Ubisoft achievements
+
+- Confirm the game is owned on the Ubisoft account you signed in with; products owned on another account show nothing.
+- Games outside the Ubisoft Connect library extension need a Ubisoft Product ID through the Platform Override on the Manage Achievements Overview tab; the ID is the number in the game's Ubisoft Connect desktop shortcut, such as 7021 in `uplay://launch/7021/0`.
+
 ### My Guild Wars 2 achievements have no unlock dates or rarity, and the first refresh was slow
 
 - Guild Wars 2 records no unlock time and publishes no global completion rates, so neither can be shown; sort by category or name instead of unlock date.
