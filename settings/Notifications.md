@@ -32,13 +32,13 @@ The **Unlock sounds** card chooses what plays with an unlock notification.
 - **Volume (%)** (50).
 - **Use unlock sounds provided by the active theme**: lets a tier without a file of your own use the theme's sound (on).
 - **Use the hidden achievement sound instead of the rarity sound**: a hidden achievement plays the Hidden row rather than its rarity's row (off).
-- **Sound packs**: your saved packs. **Apply** copies the selection's files onto the tiers it carries while other tiers keep their current sound, **Save preset** asks for a name of up to 64 characters and saves every tier that is not on the bundled default, confirming before overwriting a pack of that name (up to 50 packs), and **Delete** removes the selection after confirmation.
+- **Presets**: your saved sound packs; the dropdown reloads each time it opens, so a Workshop install or a file imported elsewhere appears without reopening settings. **Apply** copies the selection's files onto the tiers it carries while other tiers keep their current sound, **Save preset** asks for a name of up to 64 characters and saves every tier that is not on the bundled default, confirming before overwriting a pack of that name (up to 50 packs), and **Delete** removes the selection after confirmation.
 - A table with one row per tier: Common, Uncommon, Rare, Ultra Rare, Hidden, and Capstone. Each row shows where its sound comes from (**Custom**, **Theme**, or **Default**), a path box, **Browse**, **Clear**, **Test**, and **Theme**, which plays the sound the active desktop or fullscreen theme ships for that tier. Game completion uses the Capstone sound.
 
 For each tier the plugin plays the first available of your file, the theme's sound (while theme sounds are on), and the bundled default, so a blank row is never silent.
 Supported formats are `.wav`, `.mp3`, and `.flac`.
 **Export** above the table offers **To file...**, which saves every tier that is not on the bundled default, your own files and theme sounds alike, as a `.pasounds` sound pack, and **Share to Workshop**, which is disabled while every tier is on the bundled default.
-**Import** offers **From file...**, which adds a pack to the **Sound packs** list under its file name without changing any tier, and **From Workshop...**, which opens the Workshop's sound packs (see [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop)).
+**Import** offers **From file...**, which adds a pack to the **Presets** list under its file name without changing any tier, and **From Workshop...**, which opens the Workshop's sound packs (see [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop)).
 When several achievements unlock at once, one sound plays for the batch, taken from its highest-ranked achievement: a capstone or completion first, then a hidden achievement, then the rarest tier present.
 
 ## Captures page
@@ -104,13 +104,13 @@ The **General** card has three controls.
 - **Export default template (.xaml)**: saves the surface's bundled template as a starting point for a custom one.
 
 The **Presets** card keeps named looks per surface.
-The dropdown lists presets saved for the surface shown above; **Apply** loads one onto the current scope, **Save preset** prompts for a name of up to 64 characters (up to 50 presets per surface), and **Delete** removes the selection.
+The dropdown lists presets saved for the surface shown above and reloads each time it opens, so a Workshop install appears without reopening settings; **Apply** loads one onto the current scope, **Save preset** prompts for a name of up to 64 characters (up to 50 presets per surface), and **Delete** removes the selection.
 Imported style files and Workshop installs land in this list, so applying one is how they reach a platform or game.
 Two sharing buttons sit in the same card: **Export Style** offers **To file...**, which saves the sub-tab's surface as `.panotif` (Notification) or `.paframe` (Screenshot frame), and **Share to Workshop**; **Import Style** offers **From file...**, which accepts either file from either tab and saves it as a preset of the surface it carries, named after the file, without changing the current look, and **From Workshop...**, which opens the Workshop's notification styles or screenshot frames (see [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop)).
 Packages bundle their images and any custom template, both of which come along when the preset is applied, and a file that carries both surfaces becomes one preset per surface.
 In a game's own Notifications tab in Manage Achievements, the presets dropdown, Apply, Save preset, Delete, Export Style and Import Style are disabled until **Customize notifications for this game** is ticked.
 There Import Style opens a file and applies it straight onto the game after a confirmation, merging the surfaces the file carries into the game's style, and asks once more per bundled template, which installs for that game; Export Style saves the game's look to a file.
-To carry both surfaces together with colors and sounds, export a theme bundle from the Display tab's Colors page (see [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display)).
+To carry both surfaces together with colors and sounds, export a theme bundle from the Workshop tab's Themes page (see [Workshop Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop-Settings)).
 
 The editor cards below are stored per surface and save automatically.
 
