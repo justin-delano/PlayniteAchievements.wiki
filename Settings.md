@@ -1,6 +1,6 @@
 This page maps the plugin's settings window so you can find a setting quickly; each section links to the page that documents it in full.
 
-The settings window has six tabs, in this order: **General**, **Platforms**, **Friends**, **Display**, **Themes**, and **Notifications**.
+The settings window has seven tabs, in this order: **General**, **Platforms**, **Friends**, **Display**, **Themes**, **Notifications**, and **Workshop**.
 Every tab shows a page list on the left; select a page to see its settings on the right.
 The Friends tab is shown only while **Enable Friends Features** on the General tab is on.
 In fullscreen mode the same window opens from the plugin's main menu item **Open Plugin Settings**, and closing it saves.
@@ -73,3 +73,8 @@ The [Themes](https://github.com/justin-delano/PlayniteAchievements/wiki/Themes) 
 
 The [Notifications](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications) tab has four pages: Behavior, Captures, Appearance, and Platforms.
 It covers unlock, friend, and progress notifications, sounds and controller vibration, unlock screenshots and clips, the look of the notification and screenshot frame, and per-platform on and off overrides.
+
+## Workshop
+
+The [Workshop Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop-Settings) tab has five pages: Browse, Installed, Themes, Presets, and Account.
+It covers browsing and installing community items, theme bundles, every saved preset, and the name and submitter key your submissions carry; **Workshop** in Playnite's main menu opens the settings window on this tab.
