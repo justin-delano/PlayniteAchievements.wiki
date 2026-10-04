@@ -36,7 +36,7 @@ Bulk modes follow two settings in the Sync & Updates Advanced expander, **Includ
 **Custom Refresh...** builds a one-off refresh from these sections:
 
 - **Presets**: **Load**, **Save**, **Save As** and **Delete** named presets. Selecting a preset applies it, and Load re-applies it after you have changed options.
-- **Platforms**: choose which platforms take part; each shows Ready, disabled or not authenticated. Apple, Google Play and Ubisoft are served by Exophase and are not separate choices.
+- **Platforms**: choose which platforms take part; each shows Ready, disabled or not authenticated. Apple and Google Play are served by Exophase and are not separate choices.
 - **Game Scope**: **All games**, **Installed**, **Favorites**, **Recent**, **Library selected**, **Missing** or **Explicit only**.
 - **Override recent limit** replaces the Recent Games to Refresh count for this run, and **Override include unplayed** replaces the unplayed-games rule for the playtime-filtered scopes.
 - **Include / Exclude Games**: search your library and add games to the include or exclude list. Explicit only refreshes the include list alone.
