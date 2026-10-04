@@ -62,6 +62,7 @@ Export offers **To file...**, which writes a package to disk, and **Share to Wor
 - Sound packs: Export and Import above the tier table on the Notifications tab's Behavior page; Share is disabled while every tier is on the bundled default sound.
 - Showcase pages: the **Export page** and **Import page** submenus of the page actions menu.
 - Game data: Export and Import on the Custom Data card of the Manage Achievements Overview tab, and the Import and Export icons on the [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor) tab's toolbar; From Workshop... there opens the window filtered to that game.
+- Saved presets of any kind: **Export** on the Workshop tab's Presets page, whose Share to Workshop entry shares the selected preset's file as it was saved, without applying it (see [Workshop Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop-Settings)).
 
 Importing a color set, style, frame, sound pack, or theme file saves it as a preset named after the file, with " (2)" appended when the name is taken, and applies nothing; a theme file shows the part picker and saves one preset per ticked part.
 Importing a showcase page file adds the page, and importing a game data file replaces the game's custom data.
@@ -75,7 +76,7 @@ Share to Workshop opens a dialog with these fields.
 - **Tags**: comma-separated, up to 10.
 - **License**: **CC-BY-4.0** or **CC0-1.0** (CC-BY-4.0).
 - **Notes shown on the item's page**: longer text shown under the description.
-- **Preview image**: prefilled with a rendered preview for notification styles, frames, and themes (for a theme, of its notification part); use **Browse** to pick an image for other kinds.
+- **Preview image**: prefilled with a rendered preview for notification styles, frames, and themes (for a theme, of its notification part; for a saved preset shared from the Presets page, rendered from that preset rather than your current settings); use **Browse** to pick an image for other kinds.
 - **Update my earlier submission**: pick one of your published items, or type its id, to submit a new version of it instead of a new item.
 - A rights checkbox confirming the package is your own work or licensed for redistribution and holds no personal progress you want to keep private.
 - **Submit** uploads the package.
