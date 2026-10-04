@@ -26,8 +26,6 @@ An **Advanced** expander holds the less common refresh options.
 - **Include Hidden Games in Bulk Refreshes**: includes games hidden in Playnite in bulk refreshes; single-game and other targeted refreshes always include them (on).
 - **Include unplayed games**: includes games with no playtime in refreshes (on).
 - **Enable parallel platform refresh**: refreshes platforms in parallel; when off they run one after another in a fixed order (on).
-- **Workshop index URL**: the item index the [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop) window browses (blank, which uses the official Workshop).
-- **Workshop submission service URL**: the service that receives Share to Workshop uploads (blank, which uses the official Workshop). Set both to point the window at a fork or a local test service.
 
 ## Hotkeys page
 
