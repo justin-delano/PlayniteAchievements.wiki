@@ -58,6 +58,7 @@ The Custom Data card offers:
 
 - Export is a menu: **To file...** writes the whole game's custom data as a `.pa` package, including icon and category images, and **Share to Workshop** opens the share dialog for this game's data (see [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop)).
 - Import is a menu: **From file...** reads a `.pa` package, where a whole-game package replaces the game's custom data and a custom-achievements package exported from the [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor) merges its achievements into the game; **From Workshop...** opens the Workshop filtered to this game's shared data.
+  A whole-game package names the game it was exported from; when that is not the game you are on, a confirmation names both games before anything is replaced, because overrides keyed by another game's achievement ids would otherwise land unseen.
 - Clear Custom Data deletes every customization the game carries, after a confirmation.
 
 Refresh and summary exclusions are not part of the package and are not changed by import.
