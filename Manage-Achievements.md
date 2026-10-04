@@ -30,7 +30,7 @@ Right-click the chips to show or hide groups of them; the choice applies to ever
 
 The Notifications tab holds the same appearance editor as [Notifications settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications), scoped to this game.
 Ticking Customize notifications for this game creates an independent copy of the appearance, so later changes to the platform style do not affect it.
-Until it is ticked the presets, Import Style and Export Style are disabled; Import Style on this tab applies a style file straight onto the game, and Export Style saves the game's look to a file.
+Until it is ticked the presets, Import Style and Export Style are disabled; Import Style's From file... entry applies a style file straight onto the game and its From Workshop... entry opens the Workshop, while Export Style's To file... entry saves the game's look to a file and its Share to Workshop entry shares the surface shown.
 Discarding the customization returns the game to the platform style and deletes the game's custom notification images.
 
 ## Concepts
