@@ -24,6 +24,7 @@ It has six pages: General, Sync & Updates, Hotkeys, Editor, Tag Sync, and Mainte
 An **Advanced** expander holds the less common refresh options.
 
 - **Include Hidden Games in Bulk Refreshes**: includes games hidden in Playnite in bulk refreshes; single-game and other targeted refreshes always include them (on).
+- **Include Hidden Games in Summaries**: includes games hidden in Playnite in the Overview window, showcase widgets and theme totals; their own achievement views work either way (on).
 - **Include unplayed games**: includes games with no playtime in refreshes (on).
 - **Enable parallel platform refresh**: refreshes platforms in parallel; when off they run one after another in a fixed order (on).
 
