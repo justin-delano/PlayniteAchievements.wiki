@@ -24,8 +24,8 @@ View is not offered while the fullscreen progress display is on screen.
 
 ## Main menu
 
-Playnite's main menu has a **Playnite Achievements** section that begins with **Workshop**, which opens the [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop) window, followed by **Recent Refresh**, **Full Refresh**, **Installed Refresh**, **Favorites Refresh**, **Selected Refresh**, **Missing Refresh** and **Custom Refresh...**; each refresh is described on [Refreshing](https://github.com/justin-delano/PlayniteAchievements/wiki/Refreshing).
-In fullscreen mode the section instead starts with **Achievements Overview**, which opens the [Overview window](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window), and **Open Plugin Settings**, which opens the settings in a popout window that saves when closed.
+Playnite's main menu has a **Playnite Achievements** section that begins with **Workshop**, which opens the settings window on its [Workshop tab](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop-Settings), followed by **Recent Refresh**, **Full Refresh**, **Installed Refresh**, **Favorites Refresh**, **Selected Refresh**, **Missing Refresh** and **Custom Refresh...**; each refresh is described on [Refreshing](https://github.com/justin-delano/PlayniteAchievements/wiki/Refreshing).
+In fullscreen mode the section instead starts with **Achievements Overview**, which opens the [Overview window](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window), and **Open Plugin Settings**, which opens the settings in a popout window that saves when closed; **Workshop** there opens that popout on the Workshop tab.
 Fullscreen mode has no sidebar or top panel, so these two items are the way in.
 
 ## Sidebar and top panel
