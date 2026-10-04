@@ -75,7 +75,7 @@ Share to Workshop opens a dialog with these fields.
 - **Tags**: comma-separated, up to 10.
 - **License**: **CC-BY-4.0** or **CC0-1.0** (CC-BY-4.0).
 - **Notes shown on the item's page**: longer text shown under the description.
-- **Preview image**: prefilled with a rendering of your current notification for notification styles and themes, even when the theme's notification part comes from a saved preset, and of your current frame for screenshot frames; use **Browse** to pick an image for other kinds.
+- **Preview image**: prefilled with a rendered preview for notification styles, frames, and themes (for a theme, of its notification part); use **Browse** to pick an image for other kinds.
 - **Update my earlier submission**: pick one of your published items, or type its id, to submit a new version of it instead of a new item.
 - A rights checkbox confirming the package is your own work or licensed for redistribution and holds no personal progress you want to keep private.
 - **Submit** uploads the package.
