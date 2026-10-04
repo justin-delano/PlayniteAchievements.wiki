@@ -16,6 +16,7 @@ The toolbar has a search box, a kind filter (**All**, **Color sets**, **Notifica
 The **Color sets**, **Notification styles**, **Screenshot frames**, and **Sound packs** filters also list the bundles that carry that part, after the standalone items.
 **Only games in my library** appears while the kind filter is **All** or **Game data** and hides items for games you do not own.
 Each row shows the item's preview, name, kind, author, and download count, plus an **Update available** or **Installed** marker when it applies.
+**Installed** means the thing the install created still exists: the preset named after the item for a look, a page by that name for a showcase page, or custom data on the matched game; deleting the preset or clearing the data clears the marker the next time the list loads.
 The download count in the list comes from the index, which is rebuilt daily and whenever an item is merged; selecting an item fetches the live count from the item's release, and the row and the detail pane show that count from then on.
 
 Selecting a row fills the detail pane with the preview, author, version, downloads, license, update date, tags, a **Contains** summary of what the package carries, the description, and the author's notes.
