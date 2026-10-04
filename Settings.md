@@ -76,5 +76,5 @@ It covers unlock, friend, and progress notifications, sounds and controller vibr
 
 ## Workshop
 
-The [Workshop Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop-Settings) tab has five pages: Browse, Installed, Themes, Presets, and Account.
-It covers browsing and installing community items, theme bundles, every saved preset, and the name and submitter key your submissions carry; **Workshop** in Playnite's main menu opens the settings window on this tab.
+The [Workshop Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop-Settings) tab has five pages: Browse, Installed, Bundles, Presets, and Account.
+It covers browsing and installing community items, bundles, every saved preset, and the name and submitter key your submissions carry; **Workshop** in Playnite's main menu opens the settings window on this tab.
