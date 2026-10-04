@@ -25,7 +25,7 @@ Every mode is explained on [Refreshing](https://github.com/justin-delano/Playnit
 ## Score cards, pie charts and the chart
 
 The top of the Overview view shows the Collection and Prestige score cards and the Completed Games, Platform, Rarity and Trophy pie charts.
-Each card and pie can be hidden from the [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display) tab's General page, which also sets pie percentages, the locked slice and small-slice handling.
+Each card and pie can be hidden from the [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display) tab's General page, which also sets the pie center, pie icons, the locked slice and small-slice handling.
 
 The **Achievements Over Time** chart counts your unlocks per bar over a time window.
 Preset chips choose the window: **7D**, **1M**, **3M**, **6M**, **1Y**, **All** and **Custom**.
