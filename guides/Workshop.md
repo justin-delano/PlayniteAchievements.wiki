@@ -82,7 +82,7 @@ Share to Workshop opens a dialog with these fields.
 - **Submit** uploads the package.
 
 Game data is stripped of personal progress (unlock times, manual-link unlocks, and goals) before it is uploaded.
-Submissions upload directly from Playnite without an account, and a maintainer reviews every submission before it appears in the index.
+Submissions upload directly from Playnite without an account; a workflow validates the package, creates its release and merges it, and the item appears in the Workshop once the index rebuilds, usually within a couple of minutes.
 Your submissions are tied to the **Submitter key** shown on the Workshop tab's Account page, so later updates to an item have to come from an install that holds the same key; copy it there to carry the identity to another Playnite install (see [Workshop Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop-Settings)).
 The repository also has a submission issue form for sharing by hand.
 
