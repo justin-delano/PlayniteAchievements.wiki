@@ -1,19 +1,19 @@
-The Workshop is a community repository of user-made customizations: color sets, notification styles, screenshot frames, sound packs, themes, showcase pages, and per-game achievement data.
+The Workshop is a community repository of user-made customizations: color sets, notification styles, screenshot frames, sound packs, bundles, showcase pages, and per-game achievement data.
 This page covers browsing and installing items, applying what you installed, reverting a showcase page install, and sharing your own work.
 The repository itself is at [github.com/justin-delano/PlayniteAchievements-Workshop](https://github.com/justin-delano/PlayniteAchievements-Workshop), where every item can also be browsed and its package downloaded from the item's release.
 
 ## Opening the Workshop
 
-**Workshop** in Playnite's main menu, under the Playnite Achievements section, opens the settings window on its Workshop tab, whose Browse and Installed pages are the two views described below and whose Themes, Presets, and Account pages are covered on [Workshop Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop-Settings).
+**Workshop** in Playnite's main menu, under the Playnite Achievements section, opens the settings window on its Workshop tab, whose Browse and Installed pages are the two views described below and whose Bundles, Presets, and Account pages are covered on [Workshop Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop-Settings).
 **Workshop** in a game's right-click menu opens a separate Workshop window scoped to game data for that game.
 The **Import** button of every surface that owns a Workshop kind is a menu whose **From Workshop...** entry opens that window scoped to that kind; the surfaces are listed under Importing and exporting from each surface below.
-A scoped window hides the kind filter, lists only items of that kind on the Browse tab (themes that carry the part appear under it too), and filters the Installed tab's list the same way.
+A scoped window hides the kind filter, lists only items of that kind on the Browse tab (bundles that carry the part appear under it too), and filters the Installed tab's list the same way.
 The window has two tabs, **Browse** and **Installed**, and the settings tab shows the same two views one per page.
 
 ## Browse tab
 
-The toolbar has a search box, a kind filter (**All**, **Color sets**, **Notification styles**, **Screenshot frames**, **Showcase pages**, **Sound packs**, **Themes**, **Game data**) when the window is not scoped, a sort (**Most downloaded**, **Newest**, **Name**), and **Refresh**, which reloads the index.
-The **Color sets**, **Notification styles**, **Screenshot frames**, and **Sound packs** filters also list the themes that carry that part, after the standalone items.
+The toolbar has a search box, a kind filter (**All**, **Color sets**, **Notification styles**, **Screenshot frames**, **Showcase pages**, **Sound packs**, **Bundles**, **Game data**) when the window is not scoped, a sort (**Most downloaded**, **Newest**, **Name**), and **Refresh**, which reloads the index.
+The **Color sets**, **Notification styles**, **Screenshot frames**, and **Sound packs** filters also list the bundles that carry that part, after the standalone items.
 **Only games in my library** appears while the kind filter is **All** or **Game data** and hides items for games you do not own.
 Each row shows the item's preview, name, kind, author, and download count, plus an **Update available** or **Installed** marker when it applies.
 The download count in the list comes from the index, which is rebuilt daily and whenever an item is merged; selecting an item fetches the live count from the item's release, and the row and the detail pane show that count from then on.
@@ -29,14 +29,14 @@ An item built for a newer plugin shows *Requires extension version X or newer* a
 
 ## What installing does
 
-Color sets, notification styles, screenshot frames, sound packs, and themes are saved as presets and change nothing until you apply them from the preset list on their own settings card.
+Color sets, notification styles, screenshot frames, sound packs, and bundles are saved as presets and change nothing until you apply them from the preset list on their own settings card.
 The preset takes the item's name, installing an update replaces the preset of that name, and the status line under the list names the presets an install created.
 Each preset dropdown reloads when it opens, so an install shows up on its card without reopening settings, and every saved preset is also listed on the Workshop tab's Presets page, where **Export** and **Delete** act on any of them (see [Workshop Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop-Settings)).
 
 - Color sets join the **Presets** row on the Display tab's Colors page, where **Apply** replaces the badge colors, platform colors, and advanced theme resources (see [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display)).
 - Notification styles and screenshot frames join the **Presets** card of the Notifications tab's Appearance page, under the matching sub-tab, with any custom template the package carries; **Apply** loads one onto the selected platform scope (see [Notifications](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications)).
 - Sound packs join the **Presets** row of the Unlock sounds card on the Notifications tab's Behavior page, where **Apply** sets the tiers the pack carries and leaves the other tiers on their current sound.
-- Themes open a part picker for **Colors**, **Unlock sounds**, **Notification**, and **Screenshot frame** and save one preset per ticked part under the theme's name in each of those lists; parts the theme does not carry are disabled, every carried part starts ticked from the **All** or **Themes** filter, and only the matching part starts ticked from a part's own filter.
+- Bundles open a part picker for **Colors**, **Unlock sounds**, **Notification**, and **Screenshot frame** and save one preset per ticked part under the bundle's name in each of those lists; parts the bundle does not carry are disabled, every carried part starts ticked from the **All** or **Bundles** filter, and only the matching part starts ticked from a part's own filter.
 - Showcase pages are added as a new page alongside your existing ones (see [Showcase and Pin Collections](https://github.com/justin-delano/PlayniteAchievements/wiki/Showcase-And-Pin-Collections)).
 - Game data installs onto the matching library game and replaces that game's custom data: icons, categories, capstones, notes, and order (see [Manage Achievements](https://github.com/justin-delano/PlayniteAchievements/wiki/Manage-Achievements)). Your unlock progress is kept. The game is matched by the platform identity stored in the package, then by a unique name match; when neither finds exactly one game you pick it from a list. A confirmation names the target game before anything is replaced, and a refresh of that game runs afterwards if the package changed how its achievements are matched.
 
@@ -57,14 +57,14 @@ Import offers **From file...**, which reads a package from disk, and **From Work
 Export offers **To file...**, which writes a package to disk, and **Share to Workshop**, which opens the share dialog for that one item.
 
 - Color sets: the **Presets** row's Export and Import on the Display tab's Colors page.
-- Themes: **Export theme...** and **Import theme...** on the Workshop tab's Themes page, which is the only place themes are bundled and unbundled (see [Workshop Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop-Settings)); both entries of the Export menu open the theme composer first, where each part is built from your current settings or from a saved preset of that kind.
+- Bundles: **Export bundle...** and **Import bundle...** on the Workshop tab's Bundles page, which is the only place bundles are packed and unpacked (see [Workshop Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop-Settings)); both entries of the Export menu open the bundle composer first, where each part is built from your current settings or from a saved preset of that kind.
 - Notification styles and screenshot frames: **Export Style** and **Import Style** in the Presets card of the Notifications tab's Appearance page, acting on the sub-tab shown; in a game's own Notifications tab in Manage Achievements the two buttons work with files only, and Import Style there applies the file straight onto the game (see [Notifications](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications)).
 - Sound packs: Export and Import above the tier table on the Notifications tab's Behavior page; Share is disabled while every tier is on the bundled default sound.
 - Showcase pages: the **Export page** and **Import page** submenus of the page actions menu.
 - Game data: Export and Import on the Custom Data card of the Manage Achievements Overview tab, and the Import and Export icons on the [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor) tab's toolbar; From Workshop... there opens the window filtered to that game.
 - Saved presets of any kind: **Export** on the Workshop tab's Presets page, whose Share to Workshop entry shares the selected preset's file as it was saved, without applying it (see [Workshop Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop-Settings)).
 
-Importing a color set, style, frame, sound pack, or theme file saves it as a preset named after the file, with " (2)" appended when the name is taken, and applies nothing; a theme file shows the part picker and saves one preset per ticked part.
+Importing a color set, style, frame, sound pack, or bundle file saves it as a preset named after the file, with " (2)" appended when the name is taken, and applies nothing; a bundle file shows the part picker and saves one preset per ticked part.
 Importing a showcase page file adds the page, and importing a game data file replaces the game's custom data.
 
 ## Sharing
@@ -76,7 +76,7 @@ Share to Workshop opens a dialog with these fields.
 - **Tags**: comma-separated, up to 10.
 - **License**: **CC-BY-4.0** or **CC0-1.0** (CC-BY-4.0).
 - **Notes shown on the item's page**: longer text shown under the description.
-- **Preview image**: prefilled with a rendered preview for notification styles, frames, and themes (for a theme, of its notification part; for a saved preset shared from the Presets page, rendered from that preset rather than your current settings); use **Browse** to pick an image for other kinds.
+- **Preview image**: prefilled with a rendered preview for notification styles, frames, and bundles (for a bundle, of its notification part; for a saved preset shared from the Presets page, rendered from that preset rather than your current settings); use **Browse** to pick an image for other kinds.
 - **Update my earlier submission**: pick one of your published items, or type its id, to submit a new version of it instead of a new item.
 - A rights checkbox confirming the package is your own work or licensed for redistribution and holds no personal progress you want to keep private.
 - **Submit** uploads the package.
