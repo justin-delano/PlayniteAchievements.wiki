@@ -23,6 +23,7 @@
 - [Themes](https://github.com/justin-delano/PlayniteAchievements/wiki/Themes)
 - [Notifications](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications)
 - [Friends](https://github.com/justin-delano/PlayniteAchievements/wiki/Friends)
+- [Workshop Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop-Settings)
 - [Theme Migration](https://github.com/justin-delano/PlayniteAchievements/wiki/Theme-Migration)
 
 ## Platforms
