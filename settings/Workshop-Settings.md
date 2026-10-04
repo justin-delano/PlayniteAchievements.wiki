@@ -10,11 +10,10 @@ Browse here lists every kind; a window scoped to one kind opens from the **From 
 ## Themes page
 
 A theme is one `.patheme` file bundling your colors, unlock sounds, notification style, and screenshot frame; showcase pages are never part of a theme.
-The page has three buttons.
+The page has two buttons.
 
-- **Export theme...**: opens the theme composer described below, then asks where to save the composed `.patheme` file.
+- **Export theme...**: a menu whose **To file...** entry opens the theme composer described below and then asks where to save the composed `.patheme` file, and whose **Share to Workshop** entry opens the same composer and then the share dialog with the composed theme (see [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop)).
 - **Import theme...**: opens a `.patheme` file, shows a checklist of the four parts with only the parts the file carries enabled, and saves each ticked part as a preset named after the file in its own list (color sets on the Display tab's Colors page, sound packs on the Notifications tab's Behavior page, notification and frame presets on its Appearance page) without applying anything; " (2)" is appended when the name is taken, and a message names the presets created.
-- **Share to Workshop**: opens the theme composer, then the share dialog with the composed theme (see [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop)).
 
 The theme composer has one row per part, **Colors**, **Unlock sounds**, **Notification**, and **Screenshot frame**, each with an include checkbox and a dropdown of sources.
 The dropdown lists **Current settings** first and then every saved preset of that kind by name; a preset is embedded exactly as it was saved, while **Current settings** is exported from your settings when you click **OK**, with the notification and frame parts carrying your global custom templates.
