@@ -40,6 +40,8 @@ The **Overview Charts** section toggles the Overview's charts; see [Overview Win
 - **Show Bar Charts**: the Achievements Over Time chart (on).
 - **Pie Center**: **Percentage** shows the unlocked percentage inside the ring, **Empty** leaves the ring open, and **Filled** draws a full pie (Percentage).
 - **Show Pie Icons**: the icons around each pie slice (on).
+- **Show Pie Legend**: a legend of up to eight entries beside each pie (off).
+- **Legend Position**: puts the legend on the **Left** or **Right** of the pie (Right).
 - **Show locked slice**: includes locked achievements as a slice (on).
 - **Small Slice Handling**: **Exact**, **Hide** (drops slices under 5%), or **Round** (rounds them up to 5%); the center percentage always uses exact counts (Round).
 
