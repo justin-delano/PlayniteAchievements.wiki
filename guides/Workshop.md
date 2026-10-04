@@ -57,7 +57,7 @@ Import offers **From file...**, which reads a package from disk, and **From Work
 Export offers **To file...**, which writes a package to disk, and **Share to Workshop**, which opens the share dialog for that one item.
 
 - Color sets: the **Presets** row's Export and Import on the Display tab's Colors page.
-- Themes: **Export theme...**, **Import theme...**, and **Share to Workshop** on the Workshop tab's Themes page, which is the only place themes are bundled and unbundled (see [Workshop Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop-Settings)); Share bundles all four parts and leaves the sounds part out while every tier is on the bundled default sound.
+- Themes: **Export theme...**, **Import theme...**, and **Share to Workshop** on the Workshop tab's Themes page, which is the only place themes are bundled and unbundled (see [Workshop Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop-Settings)); Export and Share both open the theme composer, where each part is built from your current settings or from a saved preset of that kind.
 - Notification styles and screenshot frames: **Export Style** and **Import Style** in the Presets card of the Notifications tab's Appearance page, acting on the sub-tab shown; in a game's own Notifications tab in Manage Achievements the two buttons work with files only, and Import Style there applies the file straight onto the game (see [Notifications](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications)).
 - Sound packs: Export and Import above the tier table on the Notifications tab's Behavior page; Share is disabled while every tier is on the bundled default sound.
 - Showcase pages: the **Export page** and **Import page** submenus of the page actions menu.
@@ -75,7 +75,7 @@ Share to Workshop opens a dialog with these fields.
 - **Tags**: comma-separated, up to 10.
 - **License**: **CC-BY-4.0** or **CC0-1.0** (CC-BY-4.0).
 - **Notes shown on the item's page**: longer text shown under the description.
-- **Preview image**: prefilled with a rendered preview for notification styles, frames, and themes; use **Browse** to pick an image for other kinds.
+- **Preview image**: prefilled with a rendering of your current notification for notification styles and themes, even when the theme's notification part comes from a saved preset, and of your current frame for screenshot frames; use **Browse** to pick an image for other kinds.
 - **Update my earlier submission**: pick one of your published items, or type its id, to submit a new version of it instead of a new item.
 - A rights checkbox confirming the package is your own work or licensed for redistribution and holds no personal progress you want to keep private.
 - **Submit** uploads the package.
