@@ -31,7 +31,8 @@ An item built for a newer plugin shows *Requires extension version X or newer* a
 ## What installing does
 
 Color sets, notification styles, screenshot frames, sound packs, and bundles are saved as presets and change nothing until you apply them from the preset list on their own settings card.
-The preset takes the item's name, installing an update replaces the preset of that name, and the status line under the list names the presets an install created.
+The preset takes the item's name, and the status line under the list names the presets an install created.
+Installing an update replaces the preset of that name unless you changed that preset after installing it; then your preset stays as it is and the new version is saved beside it under a numbered name, which the status line reports.
 Each preset dropdown reloads when it opens, so an install shows up on its card without reopening settings, and every saved preset is also listed on the Workshop tab's Presets page, where **Export** and **Delete** act on any of them (see [Workshop Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop-Settings)).
 
 - Color sets join the **Presets** row on the Display tab's Colors page, where **Apply** replaces the badge colors, platform colors, and advanced theme resources (see [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display)).
@@ -39,11 +40,13 @@ Each preset dropdown reloads when it opens, so an install shows up on its card w
 - Sound packs join the **Presets** row of the Unlock sounds card on the Notifications tab's Behavior page, where **Apply** sets the tiers the pack carries and leaves the other tiers on their current sound.
 - Bundles open a part picker for **Colors**, **Unlock sounds**, **Notification**, and **Screenshot frame** and save one preset per ticked part under the bundle's name in each of those lists; parts the bundle does not carry are disabled, every carried part starts ticked from the **All** or **Bundles** filter, and only the matching part starts ticked from a part's own filter.
 - Showcase pages are added as a new page alongside your existing ones (see [Showcase and Pin Collections](https://github.com/justin-delano/PlayniteAchievements/wiki/Showcase-And-Pin-Collections)).
-- Game data installs onto the matching library game and replaces that game's custom data: icons, categories, capstones, notes, and order (see [Manage Achievements](https://github.com/justin-delano/PlayniteAchievements/wiki/Manage-Achievements)). Your unlock progress is kept. The game is matched by the platform identity stored in the package, then by a unique name match; when neither finds exactly one game you pick it from a list. A confirmation names the target game before anything is replaced, and a refresh of that game runs afterwards if the package changed how its achievements are matched.
+- Game data installs onto the matching library game and replaces that game's custom data: icons, categories, capstones, notes, and order (see [Manage Achievements](https://github.com/justin-delano/PlayniteAchievements/wiki/Manage-Achievements)). Your unlock progress is kept.
+Installing an update keeps the achievement, category, note, order, and icon edits you made to that game since the previous install and updates everything you left alone; the status line reports how many of your edits were kept. The game is matched by the platform identity stored in the package, then by a unique name match; when neither finds exactly one game you pick it from a list. A confirmation names the target game before anything is replaced, and a refresh of that game runs afterwards if the package changed how its achievements are matched.
 
 ## Installed tab
 
 The list on the left shows every item installed from the Workshop, with an **Update available** marker when the index has a newer version; select one to fill the detail pane on the right, which is the same pane as on Browse, and update it from there.
+While Playnite runs, the extension checks the Workshop for newer versions of your installed items about once an hour and posts a Playnite notification naming how many have updates; clicking it opens this tab.
 Two cards sit under the detail pane.
 
 **Recent installs** lists the last ten showcase page installs, each with a **Revert** button that restores your Showcase pages exactly as they were before that install.
@@ -78,7 +81,7 @@ Share to Workshop opens a dialog with these fields.
 - **License**: **CC-BY-4.0** or **CC0-1.0** (CC-BY-4.0).
 - **Notes shown on the item's page**: longer text shown under the description.
 - **Preview image**: prefilled with a rendered preview for notification styles, frames, and bundles (for a bundle, of its notification part; for a saved preset shared from the Presets page, rendered from that preset rather than your current settings); use **Browse** to pick an image for other kinds.
-- **Update my earlier submission**: pick one of your published items, or type its id, to submit a new version of it instead of a new item.
+- **Update my earlier submission**: pick one of your published items of this kind (the list is filled from the Workshop index, so it also covers items shared from this install before they had an id), or type an item's id, to submit a new version of it instead of a new item.
 - A rights checkbox confirming the package is your own work or licensed for redistribution and holds no personal progress you want to keep private.
 - **Submit** uploads the package.
 
