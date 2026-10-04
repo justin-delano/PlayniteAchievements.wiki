@@ -24,7 +24,7 @@ Stores & Launchers:
 - [GOG](https://github.com/justin-delano/PlayniteAchievements/wiki/GOG)
 - [Battle.net](https://github.com/justin-delano/PlayniteAchievements/wiki/BattleNet)
 - [EA](https://github.com/justin-delano/PlayniteAchievements/wiki/EA)
-- Ubisoft (Uses Exophase)
+- [Ubisoft](https://github.com/justin-delano/PlayniteAchievements/wiki/Ubisoft)
 - [Game Jolt](https://github.com/justin-delano/PlayniteAchievements/wiki/GameJolt)
 - [Riot](https://github.com/justin-delano/PlayniteAchievements/wiki/Riot)
 
@@ -54,7 +54,7 @@ Other:
 - [Guild Wars 2](https://github.com/justin-delano/PlayniteAchievements/wiki/Guild-Wars-2)
 - [Hypixel](https://github.com/justin-delano/PlayniteAchievements/wiki/Hypixel)
 
-Ubisoft, Google Play, and Apple are listed with the subtitle "Uses Exophase" and have no settings of their own; selecting one opens the [Exophase](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase) page, which supplies their data.
+Google Play and Apple are listed with the subtitle "Uses Exophase" and have no settings of their own; selecting one opens the [Exophase](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase) page, which supplies their data.
 
 ## Friends
 
