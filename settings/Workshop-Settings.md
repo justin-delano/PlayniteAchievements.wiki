@@ -25,7 +25,7 @@ Every row that has a source starts included, the dropdown is enabled only while 
 One list with **Kind** and **Name** columns shows every saved preset across notification styles, screenshot frames, color sets, and sound packs, whether you saved it, imported it from a file, or installed it from the Workshop.
 Select a row to enable the first two buttons.
 
-- **Export**: saves a copy of the preset's package file wherever you choose.
+- **Export**: a menu whose **To file...** entry saves a copy of the preset's package file wherever you choose, and whose **Share to Workshop** entry opens the share dialog with that file as the package, the item name prefilled with the preset name and, for notification styles and screenshot frames, a preview rendered from the preset rather than from your current settings, so a preset of any kind can be shared without applying it (see [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop)).
 - **Delete**: removes the preset after confirmation.
 - **Refresh**: reloads the list.
 
