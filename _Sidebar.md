@@ -33,6 +33,7 @@
 - [GOG](https://github.com/justin-delano/PlayniteAchievements/wiki/GOG)
 - [Battle.net](https://github.com/justin-delano/PlayniteAchievements/wiki/BattleNet)
 - [EA](https://github.com/justin-delano/PlayniteAchievements/wiki/EA)
+- [Ubisoft](https://github.com/justin-delano/PlayniteAchievements/wiki/Ubisoft)
 - [Game Jolt](https://github.com/justin-delano/PlayniteAchievements/wiki/GameJolt)
 - [Riot](https://github.com/justin-delano/PlayniteAchievements/wiki/Riot)
 - [PSN](https://github.com/justin-delano/PlayniteAchievements/wiki/PSN)
