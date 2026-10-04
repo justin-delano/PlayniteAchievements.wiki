@@ -21,7 +21,7 @@ The page contains:
 Click **Open Plugin Settings** and go to the **Platforms** tab.
 Each platform has its own page with an **Enable this platform** switch and, where the platform needs one, sign-in buttons and a status card.
 The provider pages listed under [Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Settings) explain what each platform needs and which games it covers.
-Apple, Google Play and Ubisoft appear on the Platforms tab but are served through [Exophase](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase).
+Apple and Google Play appear on the Platforms tab but are served through [Exophase](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase).
 
 ## Run the first refresh
 
