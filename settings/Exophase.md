@@ -1,4 +1,4 @@
-Exophase is an aggregator that can supply achievement data for games on the platforms you let it manage, and it is the only data source for Apple, Google Play and Ubisoft games; read this page to sign in, choose the managed platforms, and set up those three platforms.
+Exophase is an aggregator that can supply achievement data for games on the platforms you let it manage, and it is the only data source for Apple and Google Play games; read this page to sign in, choose the managed platforms, and set up those two platforms.
 The Enable this platform switch at the top of the page turns Exophase on or off.
 
 ## Which games it covers
@@ -17,11 +17,11 @@ Refreshes of Exophase-managed games and Exophase manual links both need a valid 
 
 ## Settings
 
-- **Managed Platforms**: check the platforms whose games Exophase should track instead of their native platform; the choices are Steam, PlayStation, Xbox, GOG, Epic Games, Battle.net, EA, Google Play, Apple, Ubisoft and RetroAchievements (Google Play, Apple and Ubisoft checked).
+- **Managed Platforms**: check the platforms whose games Exophase should track instead of their native platform; the choices are Steam, PlayStation, Xbox, GOG, Epic Games, Battle.net, EA, Google Play, Apple, Ubisoft and RetroAchievements (Google Play and Apple checked).
 
-## Apple, Google Play and Ubisoft
+## Apple and Google Play
 
-Apple, Google Play and Ubisoft appear in the Platforms list as entries marked Uses Exophase, and clicking one opens this page.
+Apple and Google Play appear in the Platforms list as entries marked Uses Exophase, and clicking one opens this page.
 They have no settings of their own.
 To track them, enable Exophase, sign in, and keep the platform checked under Managed Platforms.
 Their games are recognised from a library Source or platform named after the store, as listed above, and are otherwise included per game from Manage Achievements.
@@ -30,5 +30,5 @@ Their games are recognised from a library Source or platform named after the sto
 
 - A per-game Exophase override on the Manage Achievements [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview) tab assigns that game to Exophase exclusively and accepts an Exophase game id or slug.
 - Exophase is a friends source; friends are added by Exophase username on the [Friends](https://github.com/justin-delano/PlayniteAchievements/wiki/Friends) page.
-- The Use Exophase for Metadata switches on the EA, Xbox, RPCS3, ShadPS4 and Xenia pages also need this sign-in.
+- The Use Exophase for Metadata switches on the EA, Ubisoft, Xbox, RPCS3, ShadPS4 and Xenia pages also need this sign-in.
 - Games tracked by Exophase stay grouped under their own platform in platform-based views rather than under a separate Exophase group.
