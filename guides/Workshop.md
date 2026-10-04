@@ -23,6 +23,7 @@ Selecting a row fills the detail pane with the preview, author, version, downloa
 Game data items also name the game the package was made for and the library game it matched.
 
 - **Install** downloads the package and saves or applies it as described below; the button reads **Update** when the Workshop has a newer version than the one you installed, and **Installed** (disabled) when you are up to date.
+  Installed game data reads **Reinstall** instead: it applies the package again from scratch, replacing any changes you made to that game's data since installing it, while **Update** keeps your changes.
 - **Preview** downloads the package and shows it in a preview window before anything is installed, as described under Previewing an item below.
 - **Open on GitHub** opens the item's folder in the repository.
 - **Report this item** opens a GitHub issue for the item.
