@@ -25,7 +25,7 @@ Each widget's options are edited in its settings dialog, opened from the widget'
 
 - **Profile**: a card with a display name, subtitle, avatar, background image and profile links; a blank name uses your provider profile. Options include **Medals** (Rarity tiers or Trophy grades), **Full-size background** and **Layout**.
 - **Scores**: the Collection and Prestige score cards and a **Score over time** line, with a **Mode** of Both, Collection or Prestige and a time window.
-- **Pie Chart**: one of Completions, Provider distribution, Rarity distribution or Trophy distribution, with **Pie Center**, **Show legend** and **Show Pie Icons** options.
+- **Pie Chart**: one of Completions, Provider distribution, Rarity distribution or Trophy distribution, with **Pie Center**, **Show Pie Legend**, **Legend Position** and **Show Pie Icons** options.
 - **Timeline**: unlocks per bar over a time window, with **Granularity** Automatic, Day, Week or Month; a window with no unlocks reads *No unlocks in this period*.
 - **Overall Statistics**: completion, tracked games, played games, completions, unlocks per active day, 30-day rate, average global unlock, current streak and longest streak.
 - **Mosaic**: a tile grid of achievement icons or game art. **Mode** switches between Achievements and Games; in Achievements mode the **Source** is Recent achievements, Rarest achievements, Capstone achievements, Pinned achievements or Unlock next, and in Games mode it is Completed games, All games, Pinned games, Playnite favorites or Finish next. Each mode has **Sort By** and **Sort Direction**, and the widget has **Item count** and **Tile spacing**.
