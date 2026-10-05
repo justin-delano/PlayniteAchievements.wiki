@@ -99,11 +99,12 @@ Share to Workshop opens a dialog with these fields.
 - **Tags**: comma-separated, up to 10.
 - **License**: **CC-BY-4.0** or **CC0-1.0** (CC-BY-4.0).
 - **Notes shown on the item's page**: longer text shown under the description.
-- **Preview image**: filled shortly after the dialog opens with an image rendered from the package being shared, in a fixed dark look that is the same for every sharer so Workshop listings look consistent; **Browse** replaces it with your own PNG, JPG, GIF, or WebP image of up to 5 MB.
-  A published item's preview changes when you share an update of it with **Update my earlier submission**.
 - **Update my earlier submission**: pick one of your published items of this kind (the list is filled from the Workshop index, so it also covers items shared from this install before they had an id), or type an item's id, to submit a new version of it instead of a new item.
 - A rights checkbox confirming the package is your own work or licensed for redistribution and holds no personal progress you want to keep private.
 - **Submit** uploads the package.
+
+Every submission carries a preview image the plugin draws from the package itself, in a fixed dark look that is the same for every sharer, so Workshop listings look consistent.
+A published item's preview changes when you share an update of it with **Update my earlier submission**.
 
 Game data is stripped of personal progress (unlock times, manual-link unlocks, and goals) before it is uploaded.
 Submissions upload directly from Playnite without an account; a workflow validates the package, creates its release and merges it, and the item appears in the Workshop once the index rebuilds, usually within a couple of minutes.
