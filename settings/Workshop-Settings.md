@@ -1,10 +1,10 @@
-The Workshop tab gathers everything that touches the community [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop): browsing and installing items, what you have installed, bundles, every saved preset, and the identity your submissions carry.
-It has five pages: Browse, Installed, Bundles, Presets, and Account.
+The Workshop tab gathers everything that touches the community [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop): browsing and installing items, what you have installed, what you have shared, bundles, every saved preset, and the identity your submissions carry.
+It has six pages: Browse, Installed, My submissions, Bundles, Presets, and Account.
 **Workshop** in Playnite's main menu opens the settings window on this tab; in fullscreen mode it opens the plugin's settings popout on it.
 
-## Browse and Installed pages
+## Browse, Installed, and My submissions pages
 
-These two pages are the Browse and Installed views of the Workshop window, one per page, and behave as described on [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop).
+These three pages are the Browse, Installed, and My submissions views of the Workshop window, one per page, and behave as described on [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop).
 Browse here lists every kind; a window scoped to one kind opens from the **From Workshop...** entry of a surface's Import menu, and one scoped to a game's data from the game's right-click menu.
 
 ## Bundles page
