@@ -83,9 +83,9 @@ The notification is composited into the clip, the clip runs from the lead-in thr
 The Appearance page customizes how the unlock notification and the framed unlock screenshot look.
 A pinned preview band stays on top while the editor cards scroll below it.
 
-The preview band has **Notification** and **Screenshot frame** sub-tabs; everything else on the page switches with the sub-tab.
+The preview band has **Notification** and **Frame** sub-tabs; everything else on the page switches with the sub-tab.
 Beside the sub-tabs sit the sample dropdown, the platform dropdown, the **Plugin** and **Theme** test buttons, and the circular-arrow **Reset to default** button.
-The sample dropdown picks the example the preview and test buttons use: one per rarity tier, **Capstone Completion**, **100% Completion**, and, on the Notification tab only, **Friend unlock** and **Achievement progress**.
+The sample dropdown picks the example the preview and test buttons use: one per rarity tier, **Capstone Completion**, **100% Completion**, and, on the Notification tab only, **Friend Unlock** and **Achievement Progress**.
 The platform dropdown chooses the scope: leave it on **Default** to edit the appearance every platform inherits, or pick a platform.
 **Plugin** and **Theme** fire the example on screen with the plugin's template or the active theme's; **Theme** is disabled when the theme ships no template for that surface.
 
@@ -93,9 +93,9 @@ A column beside the live preview holds the scope toggles.
 
 - **Style "..." notifications separately** under **Platform**: shown for a picked platform and named after it; gives it a full independent copy of the appearance. Unchecking deletes that copy and its images after confirmation (off).
 - **Style "..." notifications separately**: shown when the sample is a special kind (Capstone, Completion, Friend, or Progress); gives that kind its own copy of the shared style, images included. Later changes to the shared style do not reach that copy, while custom templates still come from the shared style. **Reset to Shared Style** discards the copy after confirmation (off).
-- **Use my theme's design when available**: one checkbox per surface; when on, a theme that ships its own notification or frame template styles that surface. At platform scope it applies to all platforms; only in a game's own tab is it per game (on).
+- **Use my theme's template when available**: one checkbox per surface; when on, a theme that ships its own notification or frame template styles that surface. At platform scope it applies to all platforms; only in a game's own tab is it per game (on).
 
-A game's own Notifications tab in Manage Achievements shows **Customize notifications for this game** in place of the platform controls; see [Notification Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Notification-Overrides).
+A game's own Notifications tab in Manage Achievements shows **Style this game's notifications separately** in place of the platform controls; see [Notification Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Notification-Overrides).
 
 **Reset to default** clears the style edits, badge images, background image, header texts, and any custom template of the sub-tab's surface for the current scope, after confirmation.
 
@@ -104,7 +104,7 @@ The dropdown lists presets saved for the surface shown above and reloads each ti
 Imported style files and Workshop installs land in this list, so applying one is how they reach a platform or game.
 Two sharing buttons sit in the same card: **Export** offers **To file...**, which saves the sub-tab's surface as `.panotif` (Notification) or `.paframe` (Screenshot frame), **Share to Workshop**, and **Default template (.xaml)**, which saves the surface's bundled template as a starting point for a custom one; **Import** offers **From file...**, which accepts either file from either tab and saves it as a preset of the surface it carries, named after the file, without changing the current look, and **From Workshop...**, which opens the Workshop's notification styles or screenshot frames (see [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop)).
 Packages bundle their images and any custom template, both of which come along when the preset is applied, and a file that carries both surfaces becomes one preset per surface.
-In a game's own Notifications tab in Manage Achievements, the presets dropdown, Apply, Save preset, Delete, Export and Import are disabled until **Customize notifications for this game** is ticked.
+In a game's own Notifications tab in Manage Achievements, the presets dropdown, Apply, Save preset, Delete, Export and Import are disabled until **Style this game's notifications separately** is ticked.
 There **Import**'s **From file...** entry applies the file straight onto the game after a confirmation, merging the surfaces the file carries into the game's style, and asks once more per bundled template, which installs for that game, while its **From Workshop...** entry opens the Workshop's notification styles or screenshot frames, and an install there lands in the presets list for the game tab to apply.
 There **Export**'s **To file...** entry saves the game's look to a file, and its **Share to Workshop** entry packages the sub-tab's surface as the game shows it and opens the share dialog previewing that package.
 To carry both surfaces together with colors and sounds, export a bundle from the Workshop tab's Bundles page (see [Workshop Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop-Settings)).
@@ -117,7 +117,7 @@ The editor cards below are stored per surface and save automatically.
 - **Text lines**: drag to reorder the lines, each with its own size and font, and a shared **Font family**; the Notification tab has an extra **Progress** line for progress notifications. **Text shadow** and **Image shadow** below each have **Opacity** and **Offset**.
 - **Badge images**: **Common**, **Uncommon**, **Rare**, **Ultra Rare**, and **Completed** slots that replace the built-in badge art; each accepts **Browse** or a dropped image file or link in PNG, JPG, GIF, BMP, TIFF, or WebP. WebP needs the Windows WebP Image Extension.
 - **Background image** (Notification tab only): an image behind the notification; animated GIF and WebP play, and **Fit card to image** sets the card size to match.
-- **Header text**: the wording for **Achievement unlocked**, **Friend unlocked**, **100% Completion**, **Friend completed the game**, and **Achievement progress**; a blank field uses the localized default, `{0}` in the friend rows is the friend's name, and edits commit with **Apply**.
+- **Header text**: the wording for **Achievement unlocked**, **Friend unlocked**, **100% Completion**, **Friend completed the game**, and **Achievement Progress**; a blank field uses the localized default, `{0}` in the friend rows is the friend's name, and edits commit with **Apply**.
 
 ## Platforms page
 
