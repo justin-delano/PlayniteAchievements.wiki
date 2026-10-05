@@ -168,7 +168,7 @@ Captures from an HDR display are tone-mapped to SDR using the monitor's SDR whit
 ### My custom notification or frame appearance changes do not show up
 
 The active theme is probably supplying its own notification or frame template, which ignores the plugin's appearance customization.
-Turn off **Use my theme's design when available** for that surface on the Notifications tab's Appearance page, or the theme must adopt the plugin's bindings; see [Notification Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Notification-Overrides).
+Turn off **Use my theme's template when available** for that surface on the Notifications tab's Appearance page, or the theme must adopt the plugin's bindings; see [Notification Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Notification-Overrides).
 
 ### My badge images and custom text disappeared after Reset to default
 
