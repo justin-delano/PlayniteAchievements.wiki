@@ -1,14 +1,14 @@
 The Workshop is a community repository of user-made customizations: color sets, notifications, frames, sounds, bundles, showcase pages, and per-game achievement data.
-This page covers browsing and installing items, applying what you installed, reverting a showcase page install, and sharing your own work.
+This page covers browsing and installing items, applying what you installed, and sharing your own work.
 The repository itself is at [github.com/justin-delano/PlayniteAchievements-Workshop](https://github.com/justin-delano/PlayniteAchievements-Workshop), where every item can also be browsed and its package downloaded from the item's release.
 
 ## Opening the Workshop
 
-**Workshop** in Playnite's main menu, under the Playnite Achievements section, opens the settings window on its Workshop tab, whose Browse and Installed pages are the two views described below and whose Bundles, Presets, and Account pages are covered on [Workshop Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop-Settings).
+**Workshop** in Playnite's main menu, under the Playnite Achievements section, opens the settings window on its Workshop tab, whose Browse, Installed, and My submissions pages are the three views described below and whose Bundles, Presets, and Account pages are covered on [Workshop Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop-Settings).
 **Workshop** in a game's right-click menu opens a separate Workshop window scoped to game data for that game.
 The **Import** button of every surface that owns a Workshop kind is a menu whose **From Workshop...** entry opens that window scoped to that kind; the surfaces are listed under Importing and exporting from each surface below.
 A scoped window hides the kind filter, lists only items of that kind on the Browse tab (bundles that carry the part appear under it too), and filters the Installed tab's list the same way.
-The window has two tabs, **Browse** and **Installed**, and the settings tab shows the same two views one per page.
+The window has three tabs, **Browse**, **Installed**, and **My submissions**, and the settings tab shows the same three views one per page.
 
 ## Browse tab
 
@@ -66,12 +66,14 @@ Installing an update keeps the achievement, category, note, order, and icon edit
 
 The list on the left shows every item installed from the Workshop, with an **Update available** marker when the index has a newer version; select one to fill the detail pane on the right, which is the same pane as on Browse, and update it from there.
 While Playnite runs, the extension checks the Workshop for newer versions of your installed items about once an hour and posts a Playnite notification naming how many have updates; clicking it opens this tab.
-Two cards sit under the detail pane.
+Presets are removed with **Delete** on their own card or on the Workshop tab's Presets page.
+Installing game data replaces that game's custom data, so export the game's `.pa` file from the Manage Achievements [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview) tab first if you may want it back.
 
-**Recent installs** lists the last ten showcase page installs, each with a **Revert** button that restores your Showcase pages exactly as they were before that install.
-Presets are removed with **Delete** on their own card or on the Workshop tab's Presets page, and game data installs are not listed here; export the game's `.pa` file from the Manage Achievements [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview) tab first if you may want it back.
+## My submissions tab
 
-**My submissions** lists what you have submitted with its state (**Checking**, **Needs changes**, **In review**, **Published**, or **Closed**) and an **Open on GitHub** button for the submission's issue, and **Refresh** reloads the list.
+The list shows every item you have shared from this install, each with its name, kind, submission date, and state (**Checking**, **Needs changes**, **In review**, **Published**, or **Closed**), and an **Open on GitHub** button for the submission's issue.
+**Refresh** reads each submission's current state from GitHub.
+The list reads *You have not shared anything yet.* until you share an item.
 
 ## Importing and exporting from each surface
 
