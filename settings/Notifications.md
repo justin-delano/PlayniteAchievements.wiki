@@ -91,7 +91,7 @@ The platform dropdown chooses the scope: leave it on **Default** to edit the app
 
 A column beside the live preview holds the scope toggles.
 
-- **Style "..." notifications separately** under **Platform**: shown for a picked platform and named after it; gives it a full independent copy of the appearance. Unchecking deletes that copy and its images after confirmation (off).
+- **Style "..." notifications separately** for a platform: shown for a picked platform and named after it; gives it its own copy of the style. Unchecking deletes that copy and its images after confirmation (off).
 - **Style "..." notifications separately**: shown when the sample is a special kind (Capstone, Completion, Friend, or Progress); gives that kind its own copy of the shared style, images included. Later changes to the shared style do not reach that copy, while custom templates still come from the shared style. **Reset to Shared Style** discards the copy after confirmation (off).
 - **Use my theme's template when available**: one checkbox per surface; when on, a theme that ships its own notification or frame template styles that surface. At platform scope it applies to all platforms; only in a game's own tab is it per game (on).
 
