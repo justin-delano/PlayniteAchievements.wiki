@@ -9,20 +9,20 @@ Browse here lists every kind; a window scoped to one kind opens from the **From 
 
 ## Bundles page
 
-A bundle is one `.pabundle` file packing your colors, unlock sounds, notification style, and screenshot frame; showcase pages are never part of a bundle.
+A bundle is one `.pabundle` file packing your colors, sounds, notification, and frame; showcase pages are never part of a bundle.
 The page has two buttons.
 
 - **Export bundle...**: a menu whose **To file...** entry opens the bundle composer described below and then asks where to save the composed `.pabundle` file, and whose **Share to Workshop** entry opens the same composer and then the share dialog with the composed bundle (see [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop)).
-- **Import bundle...**: a menu whose **From file...** entry opens a `.pabundle` file, shows a checklist of the four parts with only the parts the file carries enabled, and saves each ticked part as a preset named after the file in its own list (color sets on the Display tab's Colors page, sound packs on the Notifications tab's Behavior page, notification and frame presets on its Appearance page) without applying anything, appending " (2)" when the name is taken and ending with a message that names the presets created; its **From Workshop...** entry opens the Workshop window scoped to bundles (see [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop)).
+- **Import bundle...**: a menu whose **From file...** entry opens a `.pabundle` file, shows a checklist of the four parts with only the parts the file carries enabled, and saves each ticked part as a preset named after the file in its own list (color sets on the Display tab's Colors page, sound presets on the Notifications tab's Behavior page, notification and frame presets on its Appearance page) without applying anything, appending " (2)" when the name is taken and ending with a message that names the presets created; its **From Workshop...** entry opens the Workshop window scoped to bundles (see [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop)).
 
-The bundle composer has one row per part, **Colors**, **Unlock sounds**, **Notification**, and **Frame**, each with an include checkbox and a dropdown of sources.
+The bundle composer has one row per part, **Colors**, **Sounds**, **Notification**, and **Frame**, each with an include checkbox and a dropdown of sources.
 The dropdown lists **Current settings** first and then every saved preset of that kind by name; a preset is embedded exactly as it was saved, while **Current settings** is exported from your settings when you click **OK**, with the notification and frame parts carrying your global custom templates.
-**Current settings** is offered for the sounds part only while some tier plays a file of your own or a theme sound, so with every tier on the bundled default sound the sounds row lists only your saved sound packs and is disabled when there are none.
+**Current settings** is offered for the sounds part only while some tier plays a file of your own or a theme sound, so with every tier on the bundled default sound the sounds row lists only your saved sound presets and is disabled when there are none.
 Every row that has a source starts included, the dropdown is enabled only while its row is included and has more than one source, and **OK** with nothing included closes the composer without exporting or sharing anything.
 
 ## Presets page
 
-One list with **Kind** and **Name** columns shows every saved preset across notification styles, screenshot frames, color sets, and sound packs, whether you saved it, imported it from a file, or installed it from the Workshop.
+One list with **Kind** and **Name** columns shows every saved preset across notifications, frames, color sets, and sounds, whether you saved it, imported it from a file, or installed it from the Workshop.
 Select a row to enable the first two buttons.
 
 - **Export**: a menu whose **To file...** entry saves a copy of the preset's package file wherever you choose, and whose **Share to Workshop** entry opens the share dialog with that file as the package, the item name prefilled with the preset name and the preview image rendered from that file, so a preset of any kind can be shared without applying it (see [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop)).
