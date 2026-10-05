@@ -15,11 +15,11 @@ The window has two tabs, **Browse** and **Installed**, and the settings tab show
 The toolbar has a search box, a kind filter (**All**, **Color sets**, **Notification styles**, **Screenshot frames**, **Showcase pages**, **Sound packs**, **Bundles**, **Game data**) when the window is not scoped, a sort (**Most downloaded**, **Newest**, **Name**), and **Refresh**, which reloads the index.
 The **Color sets**, **Notification styles**, **Screenshot frames**, and **Sound packs** filters also list the bundles that carry that part, after the standalone items.
 **Only games in my library** appears while the kind filter is **All** or **Game data** and hides items for games you do not own.
-Each row shows the item's preview, name, kind, author, and download count, plus an **Update available** or **Installed** marker when it applies.
+Each row shows the item's cover image (or its preview when it has no cover, or an icon for its kind when it has neither), name, kind, author, and download count, plus an **Update available** or **Installed** marker when it applies.
 **Installed** means the thing the install created still exists: the preset named after the item for a look, a page by that name for a showcase page, or custom data on the matched game; deleting the preset or clearing the data clears the marker the next time the list loads.
 The download count in the list comes from the index, which is rebuilt daily and whenever an item is merged; selecting an item fetches the live count from the item's release, and the row and the detail pane show that count from then on.
 
-Selecting a row fills the detail pane with the preview, author, version, downloads, license, update date, tags, a **Contains** summary of what the package carries, the description, and the author's notes.
+Selecting a row fills the detail pane with the cover image above the preview, author, version, downloads, license, update date, tags, a **Contains** summary of what the package carries, the description, and the author's notes.
 Game data items also name the game the package was made for and the library game it matched.
 
 - **Install** downloads the package and saves or applies it as described below; the button reads **Update** when the Workshop has a newer version than the one you installed, and **Installed** (disabled) when you are up to date.
@@ -99,11 +99,14 @@ Share to Workshop opens a dialog with these fields.
 - **Tags**: comma-separated, up to 10.
 - **License**: **CC-BY-4.0** or **CC0-1.0** (CC-BY-4.0).
 - **Notes shown on the item's page**: longer text shown under the description.
+- **Cover image**: optional picture shown in listings, such as a game's banner art; **Browse** picks a PNG, JPG, GIF, or WebP image of up to 5 MB and **Clear** removes it.
+  For game data it starts filled with the game's background image from Playnite, or its cover image when there is no background.
 - **Update my earlier submission**: pick one of your published items of this kind (the list is filled from the Workshop index, so it also covers items shared from this install before they had an id), or type an item's id, to submit a new version of it instead of a new item.
 - A rights checkbox confirming the package is your own work or licensed for redistribution and holds no personal progress you want to keep private.
 - **Submit** uploads the package.
 
 Every submission carries a preview image the plugin draws from the package itself, in a fixed dark look that is the same for every sharer, so Workshop listings look consistent.
+For game data the preview is the achievement grid of the achievements the package changes, as your game shows them with the package applied, without your unlock status.
 A published item's preview changes when you share an update of it with **Update my earlier submission**.
 
 Game data is stripped of personal progress (unlock times, manual-link unlocks, and goals) before it is uploaded.
