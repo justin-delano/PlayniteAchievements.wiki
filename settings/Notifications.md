@@ -83,27 +83,21 @@ The notification is composited into the clip, the clip runs from the lead-in thr
 The Appearance page customizes how the unlock notification and the framed unlock screenshot look.
 A pinned preview band stays on top while the editor cards scroll below it.
 
-The preview band has **Notification** and **Screenshot frame** sub-tabs; the cards below switch with the sub-tab.
-A summary line names where the previewed style comes from, above a live preview of the surface.
-**Example unlock** picks the sample the preview and test buttons use: one per rarity tier, **Capstone Completion**, **100% Completion**, and, on the Notification tab only, **Friend unlock** and **Achievement progress**.
+The preview band has **Notification** and **Screenshot frame** sub-tabs; everything else on the page switches with the sub-tab.
+Beside the sub-tabs sit the sample dropdown, the platform dropdown, and the **Plugin** and **Theme** test buttons.
+The sample dropdown picks the example the preview and test buttons use: one per rarity tier, **Capstone Completion**, **100% Completion**, and, on the Notification tab only, **Friend unlock** and **Achievement progress**.
+The platform dropdown chooses the scope: leave it on **Default** to edit the appearance every platform inherits, or pick a platform.
 **Plugin** and **Theme** fire the example on screen with the plugin's template or the active theme's; **Theme** is disabled when the theme ships no template for that surface.
-The Screenshot frame tab adds **Preview frame on screen**.
 
-Each notification kind, Common, Uncommon, Rare, Ultra Rare, Capstone, Completion, Friend, and Progress, can have its own style; the kind being edited follows the **Example unlock** selection.
-**Style "..." notifications separately** gives that kind its own copy of the shared style, images included; later changes to the shared style do not reach that copy, while custom templates still come from the shared style.
-**Reset to Shared Style** discards the separate style after confirmation.
+A column beside the live preview holds the scope toggles.
 
-The **Platform** card chooses the scope.
-Leave it on **Default** to edit the appearance every platform inherits, or pick a platform and check **Customize for this platform** to give it a full independent copy; unchecking deletes that copy and its images after confirmation.
-A game's own Notifications tab in Manage Achievements offers a per-game version; see [Notification Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Notification-Overrides).
+- **Customize for this platform**: shown for a picked platform; gives it a full independent copy of the appearance. Unchecking deletes that copy and its images after confirmation (off).
+- **Style "..." notifications separately**: shown when the sample is a special kind (Capstone, Completion, Friend, or Progress); gives that kind its own copy of the shared style, images included. Later changes to the shared style do not reach that copy, while custom templates still come from the shared style. **Reset to Shared Style** discards the copy after confirmation (off).
+- **Use my theme's design when available**: one checkbox per surface; when on, a theme that ships its own notification or frame template styles that surface, and the line under it names the look the preview uses. At platform scope it applies to all platforms; only in a game's own tab is it per game (on).
 
-The **General** card has three controls.
+A game's own Notifications tab in Manage Achievements shows **Customize notifications for this game** in place of the platform controls; see [Notification Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Notification-Overrides).
 
-- **Use my theme's design when available**: one checkbox per surface; when on, a theme that ships its own notification or frame template styles that surface (on). At platform scope these apply to all platforms; only in a game's own tab are they per game.
-- **Reset to default**: clears the surface's style edits, badge images, background image, header texts, and any custom template for the current scope, after confirmation.
-- **Export default template (.xaml)**: saves the surface's bundled template as a starting point for a custom one.
-
-The **Presets** card keeps named looks per surface.
+The **Presets** card keeps named looks per surface and ends with two surface actions: **Reset to default** clears the surface's style edits, badge images, background image, header texts, and any custom template for the current scope, after confirmation, and **Export default template (.xaml)** saves the surface's bundled template as a starting point for a custom one.
 The dropdown lists presets saved for the surface shown above and reloads each time it opens, so a Workshop install appears without reopening settings; **Apply** loads one onto the current scope, **Save preset** prompts for a name of up to 64 characters (up to 50 presets per surface), and **Delete** removes the selection.
 Imported style files and Workshop installs land in this list, so applying one is how they reach a platform or game.
 Two sharing buttons sit in the same card: **Export Style** offers **To file...**, which saves the sub-tab's surface as `.panotif` (Notification) or `.paframe` (Screenshot frame), and **Share to Workshop**; **Import Style** offers **From file...**, which accepts either file from either tab and saves it as a preset of the surface it carries, named after the file, without changing the current look, and **From Workshop...**, which opens the Workshop's notification styles or screenshot frames (see [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop)).
