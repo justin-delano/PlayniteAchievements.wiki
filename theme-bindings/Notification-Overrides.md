@@ -24,7 +24,7 @@ Merging from a theme file Playnite loads (for example `Views/Main.xaml`) gives t
 ## Lookup order
 
 Each key is resolved most specific first: a loaded theme resource, then the theme file above, then the user's installed custom template, then the bundled default.
-Turning off *Use my theme's design when available* on the Notifications settings page skips the first two steps for that surface.
+Turning off *Use my theme's template when available* on the Notifications settings page skips the first two steps for that surface.
 Storyboards, position, and duration are read only from loaded theme resources or `AchievementToast.xaml`, never from a custom template or from `ScreenshotFrame.xaml`.
 
 ## Template contract
@@ -81,7 +81,7 @@ Toast styling (each `Show*` flag follows the toast appearance settings):
 
 | Property | Type | Meaning |
 | --- | --- | --- |
-| `ToastUseThemeStyling` | `bool` | The toast's *Use my theme's design when available* setting. |
+| `ToastUseThemeStyling` | `bool` | The toast's *Use my theme's template when available* setting. |
 | `ShowHeader`, `ShowName`, `ShowDescription`, `ShowCategory`, `ShowGameName`, `ShowGameCategorySeparator`, `ShowUnlockTime`, `ShowHeaderDateSeparator`, `ShowFriendAvatar` | `bool` | Text visibility. |
 | `ShowIcon`, `ShowIconColumn`, `ShowBadge`, `ShowInlineBadge`, `ShowRightBadge`, `ShowPercent`, `ShowRightPercent`, `ShowProviderIcon`, `HasIconFooter` | `bool` | Icon, badge, percent, and provider icon placement. |
 | `ShowAccentStrip`, `ShowCountdownBar`, `CountdownBarBrush` | `bool`, `Brush` | Left accent spine and countdown bar. |
@@ -97,7 +97,7 @@ Frame styling (each follows the frame appearance settings):
 
 | Property | Type | Meaning |
 | --- | --- | --- |
-| `FrameUseThemeStyling` | `bool` | The frame's *Use my theme's design when available* setting. |
+| `FrameUseThemeStyling` | `bool` | The frame's *Use my theme's template when available* setting. |
 | `FrameShowHeader`, `FrameShowName`, `FrameShowDescription`, `FrameShowCategory`, `FrameShowGameName`, `FrameShowGameCategorySeparator`, `FrameShowUnlockTime`, `FrameShowHeaderDateSeparator` | `bool` | Text visibility. |
 | `FrameShowIcon`, `FrameShowIconColumn`, `FrameShowBadge`, `FrameShowInlineBadge`, `FrameShowRightBadge`, `FrameShowPercent`, `FrameShowRightPercent`, `FrameShowProviderIcon`, `FrameHasIconFooter` | `bool` | Icon, badge, percent, and provider icon placement. |
 | `FrameShowShineBorder`, `FrameShowRayBurst`, `FrameRarityGlowEffect`, `FrameRarityEdgeEffect`, `FrameTitleBrush` | `bool`, `Effect`, `Brush` | Rarity visuals. |
