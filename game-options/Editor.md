@@ -16,9 +16,9 @@ The buttons on the right act on the tab or on the current selection; Undo, Redo,
 - Delete removes the selected achievements and is offered only when every selected row is one you authored.
 - Auto Capstone points a capstone at the game's platinum trophy, or authors one when the game has no platinum (see [Capstones](https://github.com/justin-delano/PlayniteAchievements/wiki/Capstones)).
 - Reset Custom Order drops the custom order and returns the game to provider order; it is enabled only while a custom order exists.
-- Import is a menu: **From file...** reads a `.pa` package, where a custom-achievements package merges into the list and a whole-game package replaces the game's custom data; **From Workshop...** opens the [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop) filtered to this game's shared data.
+- Import is a menu: **From file...** reads a `.csv` spreadsheet or a `.pa` package, where a spreadsheet edits the rows it names (see [Spreadsheet import and export](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor#spreadsheet-import-and-export)), a custom-achievements package merges into the list, and a whole-game package replaces the game's custom data; **From Workshop...** opens the [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop) filtered to this game's shared data.
   A whole-game package names the game it was exported from; when that is not the game you are on, a confirmation names both games before anything is replaced.
-- Export is a menu with four entries: Custom Data (the whole game), Share to Workshop (the whole game's data, to the share dialog), Export Custom Achievements (the authored rows) and Export Template (an empty package to author against).
+- Export is a menu with four entries: Custom Data (the whole game), Share to Workshop (the whole game's data, to the share dialog), Export Custom Achievements (the authored rows with their icons) and Export CSV Template (every row as a spreadsheet).
 - Reset All drops every customization the game carries, authored achievements included, after a confirmation.
 
 ## Narrowing the list
@@ -102,9 +102,29 @@ Revealing lasts for the session only, and the masking itself follows [Display](h
 Add creates an achievement of your own, and Duplicate copies the selected achievements into authored ones.
 An authored achievement owns every field, including its unlock state and unlock time, and takes part in the order like any other row.
 The details pane's category picker ends with New Category..., which creates a category and files the selected achievements in it in one step.
-Import and Export move authored achievements between games as `.pa` packages, and Template exports an empty package to author against.
-A custom-achievements package holds a `custom-achievements.csv` that can be edited in a spreadsheet, plus bundled icons; importing one updates rows with a matching ID and adds the rest.
-The CSV has no unlocked, unlock time or progress columns, so updated rows keep their unlock state and added rows start locked.
+Export Custom Achievements saves the authored achievements as a `.pa` package with their icons, for moving them to another game or sharing them.
+The package holds a `custom-achievements.csv` with the spreadsheet columns below plus Unlocked Icon and Locked Icon; importing one updates rows with a matching ID and adds the rest.
+A package never carries unlock state, so updated rows keep theirs and added rows start locked.
+
+## Spreadsheet import and export
+
+Export CSV Template saves every achievement in the editor, provider and authored, as a `.csv` named after the game that opens in Excel.
+Its columns, in order, are ID, Title, Description, Points, Trophy Type, Hidden, Rarity, Category, Progress, Progress Total, Unlocked and Unlock Time; icons are not included.
+
+- ID: the provider's achievement ID or the authored achievement's ID, and how an imported row finds its achievement.
+- Trophy Type: bronze, silver, gold or platinum.
+- Rarity: a percent such as `12.5%`, or a tier name (Common, Uncommon, Rare, Ultra Rare).
+- Category: written as `Parent > Child`; on import, a category that does not exist is created with any missing parents, and matching ignores case.
+- Unlock Time: local time as `yyyy-MM-dd HH:mm:ss`.
+
+Import > **From file...** applies an edited spreadsheet to the rows it names.
+A blank cell or a missing column leaves that field unchanged, and achievements missing from the file are never deleted.
+An ID that matches no achievement adds an authored achievement, and that row needs a Title.
+On a provider achievement only the fields the editor allows are applied: title, description, points, trophy type, hidden, category, and the unlock time of an achievement that is already unlocked, plus unlock state on a manually tracked game.
+Other values, such as a provider achievement's rarity or progress, are skipped and counted in the import summary, which also lists created categories and any columns it did not recognize.
+Any bad value rejects the whole import and nothing changes; examples are an unknown trophy type, a rarity outside 0 to 100, an unlock time in the future, an Unlock Time with Unlocked set to false, progress above its total, or a repeated ID.
+The status line then lists up to eight errors as "Row N, Column: ...", where N is the spreadsheet row and the header is row 1.
+A successful import is one step in the undo history.
 
 ## Revert and reset
 
