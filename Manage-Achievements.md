@@ -25,6 +25,8 @@ Editor stays available even then, because custom achievements are authored there
 
 A panel on the left shows on every tab: the game cover, a Completion bar, and stat chips for capstones, rarity tiers, trophy grades, points, goals, categorized, filters and notes.
 Right-click the chips to show or hide groups of them; the choice applies to every game.
+The bar and chips cover the categories the current tab is focused on, and the Completion label shows their names: the categories ticked in the Editor's Category filter, or on the Categories tab the selected category rows (or that tab's Category filter when no row is selected).
+With nothing selected, and on the Overview and Notifications tabs, they cover the whole game.
 
 ## Notifications tab
 
