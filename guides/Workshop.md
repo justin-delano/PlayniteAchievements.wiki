@@ -55,10 +55,10 @@ The library item takes the item's name, with " (2)" appended when one of your pr
 Each preset dropdown reloads when it opens, so an install shows up on its card without reopening settings, and every library item is also listed on the Library page described below.
 
 - Color sets join the preset dropdown on the Display tab's Colors page, where picking one replaces the badge colors, platform colors, and advanced theme resources (see [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display)).
-- Notifications and frames join the **Presets** card of the Notifications tab's Appearance page, under the matching sub-tab, with any custom template the package carries; **Apply** loads one onto the selected platform scope (see [Notifications](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications)).
+- Notifications and frames join the **Presets** card of the Notifications tab's Appearance page, under the matching sub-tab, with any custom template the package carries; picking one applies it to the selected scope, the default look, a platform, or a game (see [Notifications](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications)).
 - Sounds join the preset dropdown of the Unlock sounds card on the Notifications tab's Behavior page, where picking one sets the tiers it carries and leaves the other tiers on their current sound.
 - Bundles open a part picker for **Colors**, **Sounds**, **Notification**, and **Frame** and add one library item per ticked part under the bundle's name; parts the bundle does not carry are disabled, every carried part starts ticked from the **All** or **Bundles** filter, and only the matching part starts ticked from a part's own filter.
-- Showcase pages are added as a new page alongside your existing ones (see [Showcase and Pin Collections](https://github.com/justin-delano/PlayniteAchievements/wiki/Showcase-And-Pin-Collections)).
+- Showcase pages are added as a new page alongside your existing ones, and that page follows the item; when a page already follows it, an update goes into that page instead (see [Showcase and Pin Collections](https://github.com/justin-delano/PlayniteAchievements/wiki/Showcase-And-Pin-Collections)).
 - Game data installs onto the matching library game and replaces that game's custom data: icons, categories, capstones, notes, and order (see [Manage Achievements](https://github.com/justin-delano/PlayniteAchievements/wiki/Manage-Achievements)). Your unlock progress is kept.
 Installing an update keeps the achievement, category, note, order, and icon edits you made to that game since the previous install and updates everything you left alone; the status line reports how many of your edits were kept. The game is matched by the platform identity stored in the package, then by a unique name match; when neither finds exactly one game you pick it from a list. A confirmation names the target game before anything is replaced, and a refresh of that game runs afterwards if the package changed how its achievements are matched.
 
@@ -66,8 +66,9 @@ Installing an update keeps the achievement, category, note, order, and icon edit
 
 A place that uses a library item follows it: the colors, the unlock sounds, a notification or frame scope, a showcase page, or a game's data.
 When the item gets a new version, every place that follows it takes the new version and keeps what you changed there since you applied it; values you left alone follow the new version.
-Updating a color set or a sound pack merges into the colors and the unlock sounds at once.
-Notifications, frames, and showcase pages that follow an updated item take the new version when you apply it again, and the status line says so.
+An update merges into every place that follows the item at once, and the status line reports how many of your edits were kept.
+A notification or frame scope merges field by field, with each image and the custom template taken whole, and a kind you styled separately or stopped styling separately stays as you left it.
+A showcase page merges widget by widget: each widget's title, options, and grid settings, the page's layout as a whole, its name and track sizes, and a profile card's background, while widgets you added or removed stay as you left them; your pin collections and search and filter state on its widgets are never touched.
 Saving your own preset again under the same name is a new version of it, and the places that follow it update from the Library page.
 A Workshop item whose preset file you changed outside the plugin is kept as your own preset when an update arrives, and the new version is added beside it under a numbered name, which the status line reports.
 
@@ -104,13 +105,13 @@ Export offers **To file...**, which writes a package to disk, and **Share to Wor
 
 - Color sets: the **Presets** row's Export and Import on the Display tab's Colors page.
 - Bundles: **Export bundle...** and **Import bundle...** on the Workshop tab's Bundles page, which is the only place bundles are packed and unpacked (see [Workshop Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop-Settings)); both entries of the Export menu open the bundle composer first, where each part is built from your current settings or from a saved preset of that kind.
-- Notifications and frames: **Export** and **Import** in the Presets card of the Notifications tab's Appearance page, acting on the sub-tab shown; in a game's own Notifications tab in Manage Achievements the same two menus act on the game's look, and From file... there applies the file straight onto the game (see [Notifications](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications)).
+- Notifications and frames: **Export** and **Import** in the Presets card of the Notifications tab's Appearance page, acting on the sub-tab shown; in a game's own Notifications tab in Manage Achievements the same two menus act on the game's look, and From file... there adds the file to your library and applies it to the game, which then follows it (see [Notifications](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications)).
 - Sounds: Export and Import above the tier table on the Notifications tab's Behavior page; Share is disabled while every tier is on the bundled default sound.
 - Showcase pages: the **Export page** and **Import page** submenus of the page actions menu.
 - Game data: Export and Import on the Custom Data card of the Manage Achievements Overview tab, and the Import and Export icons on the [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor) tab's toolbar; From Workshop... there opens the window filtered to that game.
 - Library items of any kind: **Export** on the Library page, whose Share to Workshop entry shares the selected item's file as it was saved, without applying it.
 
-Importing a color set, notification, frame, sounds, or bundle file adds it to your library as a preset named after the file, with " (2)" appended when the name is taken, and applies nothing; a bundle file shows the part picker and adds one preset per ticked part.
+Importing a color set, notification, frame, sounds, or bundle file adds it to your library as a preset named after the file, with " (2)" appended when the name is taken, and applies nothing, except in a game's own Notifications tab as described above; a bundle file shows the part picker and adds one preset per ticked part.
 Importing a showcase page file adds the page, and importing a game data file replaces the game's custom data.
 
 ## Sharing
