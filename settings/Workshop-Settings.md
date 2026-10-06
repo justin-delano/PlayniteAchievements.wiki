@@ -1,10 +1,11 @@
-The Workshop tab gathers everything that touches the community [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop): browsing and installing items, what you have installed, what you have shared, bundles, every saved preset, and the identity your submissions carry.
-It has six pages: Browse, Installed, My submissions, Bundles, Presets, and Account.
+The Workshop tab gathers everything that touches the community [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop): browsing and installing items, your library of saved presets and Workshop items, what you have shared, bundles, and the identity your submissions carry.
+It has five pages: Browse, Library, My submissions, Bundles, and Account.
 **Workshop** in Playnite's main menu opens the settings window on this tab; in fullscreen mode it opens the plugin's settings popout on it.
 
-## Browse, Installed, and My submissions pages
+## Browse, Library, and My submissions pages
 
-These three pages are the Browse, Installed, and My submissions views of the Workshop window, one per page, and behave as described on [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop).
+These three pages are the Browse, Library, and My submissions views of the Workshop window, one per page, and behave as described on [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop).
+The Library lists every saved preset and every item added from the Workshop in one place, with where each is used, and offers update, reinstall, export, share, rename, and delete; applying an item stays on the card that owns its kind (see [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display) and [Notifications](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications)).
 Browse here lists every kind; a window scoped to one kind opens from the **From Workshop...** entry of a surface's Import menu, and one scoped to a game's data from the game's right-click menu.
 
 ## Bundles page
@@ -20,17 +21,6 @@ The dropdown lists **Current settings** first and then every saved preset of tha
 **Current settings** is offered for the sounds part only while some tier plays a file of your own or a theme sound, so with every tier on the bundled default sound the sounds row lists only your saved sound presets and is disabled when there are none.
 Every row that has a source starts included, the dropdown is enabled only while its row is included and has more than one source, and **OK** with nothing included closes the composer without exporting or sharing anything.
 
-## Presets page
-
-One list with **Kind** and **Name** columns shows every saved preset across notifications, frames, color sets, and sounds, whether you saved it, imported it from a file, or installed it from the Workshop.
-Select a row to enable the first two buttons.
-
-- **Export**: a menu whose **To file...** entry saves a copy of the preset's package file wherever you choose, and whose **Share to Workshop** entry opens the share dialog with that file as the package, the item name prefilled with the preset name and the preview image rendered from that file, so a preset of any kind can be shared without applying it (see [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop)).
-- **Delete**: removes the preset after confirmation.
-- **Refresh**: reloads the list.
-
-Applying a preset stays on the card that owns its kind; see [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display) and [Notifications](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications).
-
 ## Account page
 
 The **Account** section holds who you are on the Workshop.
@@ -40,5 +30,5 @@ The **Account** section holds who you are on the Workshop.
 
 The **Advanced** section points the plugin at a different Workshop.
 
-- **Workshop index URL**: the item index the Browse and Installed pages read (blank, which uses the official Workshop).
+- **Workshop index URL**: the item index the Browse and Library pages read (blank, which uses the official Workshop).
 - **Workshop submission service URL**: the service that receives Share to Workshop uploads (blank, which uses the official Workshop). Set both to use a fork or a local test service.
