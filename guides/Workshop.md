@@ -1,29 +1,29 @@
 The Workshop is a community repository of user-made customizations: color sets, notifications, frames, sounds, bundles, showcase pages, and per-game achievement data.
-This page covers browsing and installing items, applying what you installed, and sharing your own work.
+This page covers browsing and installing items, the library they go into, applying them, and sharing your own work.
 The repository itself is at [github.com/justin-delano/PlayniteAchievements-Workshop](https://github.com/justin-delano/PlayniteAchievements-Workshop), where every item can also be browsed and its package downloaded from the item's release.
 
 ## Opening the Workshop
 
-**Workshop** in Playnite's main menu, under the Playnite Achievements section, opens the settings window on its Workshop tab, whose Browse, Installed, and My submissions pages are the three views described below and whose Bundles, Presets, and Account pages are covered on [Workshop Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop-Settings).
+**Workshop** in Playnite's main menu, under the Playnite Achievements section, opens the settings window on its Workshop tab, whose Browse, Library, and My submissions pages are the three views described below and whose Bundles and Account pages are covered on [Workshop Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop-Settings).
 **Workshop** in a game's right-click menu opens a separate Workshop window scoped to game data for that game.
 The **Import** button of every surface that owns a Workshop kind is a menu whose **From Workshop...** entry opens that window scoped to that kind; the surfaces are listed under Importing and exporting from each surface below.
-A scoped window hides the kind filter, lists only items of that kind on the Browse tab (bundles that carry the part appear under it too), and filters the Installed tab's list the same way.
-The window has three tabs, **Browse**, **Installed**, and **My submissions**, and the settings tab shows the same three views one per page.
+A scoped window hides the kind filter, lists only items of that kind on the Browse tab (bundles that carry the part appear under it too), and opens the Library tab filtered to that kind.
+The window has three tabs, **Browse**, **Library**, and **My submissions**, and the settings tab shows the same three views one per page.
 
 ## Browse tab
 
 The toolbar has a search box, a kind filter (**All**, **Color sets**, **Notifications**, **Frames**, **Showcase pages**, **Sounds**, **Bundles**, **Game data**) when the window is not scoped, a sort (**Most downloaded**, **Newest**, **Name**), and **Refresh**, which reloads the index.
 The **Color sets**, **Notifications**, **Frames**, and **Sounds** filters also list the bundles that carry that part, after the standalone items.
 **Only games in my library** appears while the kind filter is **All** or **Game data** and hides items for games you do not own.
-Each row shows the item's cover image (or its preview when it has no cover, or an icon for its kind when it has neither), name, kind, author, and download count, plus an **Update available** or **Installed** marker when it applies.
-**Installed** means the thing the install created still exists: the preset named after the item for a look, a page by that name for a showcase page, or custom data on the matched game; deleting the preset or clearing the data clears the marker the next time the list loads.
+Each row shows the item's cover image (or its preview when it has no cover, or an icon for its kind when it has neither), name, kind, author, and download count, plus an **Update available** or **In library** marker when it applies.
+**In library** means the item is in your library; deleting it from the Library page clears the marker.
 The download count in the list comes from the index, which is rebuilt daily and whenever an item is merged; selecting an item fetches the live count from the item's release, and the row and the detail pane show that count from then on.
 
 Selecting a row fills the detail pane with the cover image above the preview, author, version, downloads, license, update date, tags, a **Contains** summary of what the package carries, the description, and the author's notes.
 Game data items also name the game the package was made for and the library game it matched.
 
-- **Install** downloads the package and saves or applies it as described below; the button reads **Update** when the Workshop has a newer version than the one you installed, and **Installed** (disabled) when you are up to date.
-  Installed game data reads **Reinstall** instead, which applies the package again, while **Update** keeps the changes you made since installing.
+- **Install** downloads the package and adds it to your library as described below; the button reads **Update** when the Workshop has a newer version than the one in your library, and **In library** (disabled) when you are up to date.
+  Game data in your library reads **Reinstall** instead, which applies the package again, while **Update** keeps the changes you made since installing.
   When the game already has custom data, Install and Reinstall ask whether to **Merge** (everything you set stays and the package fills in only what you have not set) or **Replace** (the game's custom data becomes the package's).
 - **Preview** downloads the package and shows it in a preview window before anything is installed, as described under Previewing an item below.
 - **Open on GitHub** opens the item's folder in the repository.
@@ -49,24 +49,45 @@ The preview window names the item, its kind, version and author, and for game da
 
 ## What installing does
 
-Color sets, notifications, frames, sounds, and bundles are saved as presets and change nothing until you apply them from the preset list on their own settings card.
-The preset takes the item's name, and the status line under the list names the presets an install created.
-Installing an update replaces the preset of that name unless you changed that preset after installing it; then your preset stays as it is and the new version is saved beside it under a numbered name, which the status line reports.
-Each preset dropdown reloads when it opens, so an install shows up on its card without reopening settings, and every saved preset is also listed on the Workshop tab's Presets page, where **Export** and **Delete** act on any of them (see [Workshop Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop-Settings)).
+Installing adds the item to your library, the one list of your own saved presets and everything added from the Workshop.
+Color sets, notifications, frames, sounds, and bundles change nothing when installed; you apply one from the preset dropdown on its own settings card, which mixes your presets and Workshop items in one list.
+The library item takes the item's name, with " (2)" appended when one of your presets already has it, and the status line names what the install added.
+Each preset dropdown reloads when it opens, so an install shows up on its card without reopening settings, and every library item is also listed on the Library page described below.
 
-- Color sets join the **Presets** row on the Display tab's Colors page, where **Apply** replaces the badge colors, platform colors, and advanced theme resources (see [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display)).
+- Color sets join the preset dropdown on the Display tab's Colors page, where picking one replaces the badge colors, platform colors, and advanced theme resources (see [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display)).
 - Notifications and frames join the **Presets** card of the Notifications tab's Appearance page, under the matching sub-tab, with any custom template the package carries; **Apply** loads one onto the selected platform scope (see [Notifications](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications)).
-- Sounds join the **Presets** row of the Unlock sounds card on the Notifications tab's Behavior page, where **Apply** sets the tiers the preset carries and leaves the other tiers on their current sound.
-- Bundles open a part picker for **Colors**, **Sounds**, **Notification**, and **Frame** and save one preset per ticked part under the bundle's name in each of those lists; parts the bundle does not carry are disabled, every carried part starts ticked from the **All** or **Bundles** filter, and only the matching part starts ticked from a part's own filter.
+- Sounds join the preset dropdown of the Unlock sounds card on the Notifications tab's Behavior page, where picking one sets the tiers it carries and leaves the other tiers on their current sound.
+- Bundles open a part picker for **Colors**, **Sounds**, **Notification**, and **Frame** and add one library item per ticked part under the bundle's name; parts the bundle does not carry are disabled, every carried part starts ticked from the **All** or **Bundles** filter, and only the matching part starts ticked from a part's own filter.
 - Showcase pages are added as a new page alongside your existing ones (see [Showcase and Pin Collections](https://github.com/justin-delano/PlayniteAchievements/wiki/Showcase-And-Pin-Collections)).
 - Game data installs onto the matching library game and replaces that game's custom data: icons, categories, capstones, notes, and order (see [Manage Achievements](https://github.com/justin-delano/PlayniteAchievements/wiki/Manage-Achievements)). Your unlock progress is kept.
 Installing an update keeps the achievement, category, note, order, and icon edits you made to that game since the previous install and updates everything you left alone; the status line reports how many of your edits were kept. The game is matched by the platform identity stored in the package, then by a unique name match; when neither finds exactly one game you pick it from a list. A confirmation names the target game before anything is replaced, and a refresh of that game runs afterwards if the package changed how its achievements are matched.
 
-## Installed tab
+## Updates keep your edits
 
-The list on the left shows every item installed from the Workshop, with an **Update available** marker when the index has a newer version; select one to fill the detail pane on the right, which is the same pane as on Browse, and update it from there.
-While Playnite runs, the extension checks the Workshop for newer versions of your installed items about once an hour and posts a Playnite notification naming how many have updates; clicking it opens this tab.
-Presets are removed with **Delete** on their own card or on the Workshop tab's Presets page.
+A place that uses a library item follows it: the colors, the unlock sounds, a notification or frame scope, a showcase page, or a game's data.
+When the item gets a new version, every place that follows it takes the new version and keeps what you changed there since you applied it; values you left alone follow the new version.
+Updating a color set or a sound pack merges into the colors and the unlock sounds at once.
+Notifications, frames, and showcase pages that follow an updated item take the new version when you apply it again, and the status line says so.
+Saving your own preset again under the same name is a new version of it, and the places that follow it update from the Library page.
+A Workshop item whose preset file you changed outside the plugin is kept as your own preset when an update arrives, and the new version is added beside it under a numbered name, which the status line reports.
+
+## Library tab
+
+The Library lists every item in your library, your own presets and Workshop items alike, grouped by kind.
+Chips along the top filter it to **All** or one kind (**Color sets**, **Notifications**, **Frames**, **Sounds**, **Showcase pages**, **Game data**), each with its count, and the box beside them searches by name.
+Each row shows a thumbnail (the Workshop cover or preview, the colors of a color set, or an icon for the kind), the name, the author and version for a Workshop item or the saved date for your own, and tags: **In use** when something follows it, **Edited** when you changed a place that follows it, and **Update** when a newer version is waiting.
+
+Selecting a row fills the detail pane with a larger preview, the version, and a **Used in** list of every place that follows the item, each with its state.
+A place you changed shows an undo button that applies the item there again as published, and **Stop following** ends tracking while that place keeps its current look.
+The icon buttons below act on the item.
+
+- **Update** brings in a newer Workshop version, or for your own preset its latest save, and merges it into every place that follows it, keeping your edits.
+- **Reinstall** downloads a Workshop item again; when places follow it, it asks whether to **Merge** (your edits there stay) or **Replace** (the item is applied as published).
+- **Export** is a menu whose **To file...** entry saves a copy of the item's package and whose **Share to Workshop** entry opens the share dialog with that file, so an item can be shared without applying it.
+- **Rename** renames the item; places that follow it keep following it.
+- **Delete** removes the item after a confirmation; places that used it keep their current look.
+
+While Playnite runs, the extension checks the Workshop for newer versions of your library's Workshop items about once an hour and posts a Playnite notification naming how many have updates; clicking it opens the Library page.
 Installing game data replaces that game's custom data, so export the game's `.pa` file from the Manage Achievements [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview) tab first if you may want it back.
 
 ## My submissions tab
@@ -87,9 +108,9 @@ Export offers **To file...**, which writes a package to disk, and **Share to Wor
 - Sounds: Export and Import above the tier table on the Notifications tab's Behavior page; Share is disabled while every tier is on the bundled default sound.
 - Showcase pages: the **Export page** and **Import page** submenus of the page actions menu.
 - Game data: Export and Import on the Custom Data card of the Manage Achievements Overview tab, and the Import and Export icons on the [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor) tab's toolbar; From Workshop... there opens the window filtered to that game.
-- Saved presets of any kind: **Export** on the Workshop tab's Presets page, whose Share to Workshop entry shares the selected preset's file as it was saved, without applying it (see [Workshop Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop-Settings)).
+- Library items of any kind: **Export** on the Library page, whose Share to Workshop entry shares the selected item's file as it was saved, without applying it.
 
-Importing a color set, notification, frame, sounds, or bundle file saves it as a preset named after the file, with " (2)" appended when the name is taken, and applies nothing; a bundle file shows the part picker and saves one preset per ticked part.
+Importing a color set, notification, frame, sounds, or bundle file adds it to your library as a preset named after the file, with " (2)" appended when the name is taken, and applies nothing; a bundle file shows the part picker and adds one preset per ticked part.
 Importing a showcase page file adds the page, and importing a game data file replaces the game's custom data.
 
 ## Sharing
@@ -120,4 +141,4 @@ The repository also has a submission issue form for sharing by hand.
 
 **Workshop index URL** and **Workshop submission service URL** under Advanced on the Workshop tab's Account page switch the plugin to a fork or a local test service; leave both blank for the official Workshop (see [Workshop Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop-Settings)).
 
-See also [Notifications](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications) and [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display) for the preset lists that installs and file imports land in.
+See also [Notifications](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications) and [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display) for the preset dropdowns that library items are applied from.
