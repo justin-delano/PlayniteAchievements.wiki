@@ -22,7 +22,7 @@ The **Formatting** section covers dates, playtime, and progress bars.
 - **Highlight Missable Achievements**: draws the status lock of locked missable and unobtainable achievements in red (on).
 - **Category completion badge**: which category rows show the completed badge in category mode: **All**, **First** (only the first category in your configured order), or **None** (All). See [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories).
 
-The **Rarity** section styles rarity badges and glows.
+The **Rarity** section styles rarity badges and glows, including the score card badges.
 
 - **Use Uniform Rarity Badges**: one badge shape across all tiers (off).
 - **Use Trophies for Rarity**: trophy icons in place of rarity badges (off).
@@ -59,7 +59,7 @@ The **Presets** section has one card with two rows.
 
 Bundles, which carry colors together with sounds, a notification, and a frame, are exported, imported, and shared on the Workshop tab's Bundles page (see [Workshop Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop-Settings)).
 
-- **Badge colors**: a **Select** and **Reset** per rarity tier, per trophy grade, and for the **Completed game badge**, whose gradient start `#9C27B0` and gradient end `#2196F3` also color the completion glow and completed progress bars.
+- **Badge colors**: a **Select** and **Reset** per rarity tier, per trophy grade, and for the **Completed game badge**, whose gradient start `#9C27B0` and gradient end `#2196F3` also color the completion glow and completed progress bars. Score cards take their badge, tier text and bar from their rank's tier color, and Master ranks from the completed game badge.
 - **Platform colors**: a **Select** and **Reset** per platform, used for icons, charts, and other platform visuals, plus **Reset All**.
 - **Advanced theme resources** (in the **Advanced** expander): each entry can **Follow Playnite**, be **Custom**, or be **Transparent**; the list includes the text font picker, which lists weight variants and previews each entry in its own face, and three editable text size entries.
 
