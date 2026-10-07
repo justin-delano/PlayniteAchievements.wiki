@@ -34,7 +34,7 @@ Each widget's options are edited in its settings dialog, opened from the widget'
 - **Screenshot Slideshow**: cycles through your captures. **Source** is All captures, Game collection or Achievement collection; **Show** picks a variant (All, Clean, Notification or Framed); **Interval**, **Fit** (Fit or Fill) and **Shuffle** control playback; **Info panel** is off or docked Left, Right or Bottom and shows the achievement's details beside the image.
 - **Achievements Grid**: an achievement grid whose **Source** is Unlocked achievements, Pinned collection or Unlock next.
 - **Game Summaries Grid**: a game grid whose **Source** is All games, Pinned collection, Playnite favorites or Finish next.
-- **Activity Calendar**: a calendar heat map of unlocks per day over a time window; clicking a day lists that day's unlocks, and clicking one opens it in the View Achievements window.
+- **Activity Calendar**: a calendar heat map of unlocks per day over a time window; clicking a day lists that day's unlocks, and clicking one opens it in the View Achievements window, except in the Overview's [mini showcase](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window), where a day click filters the games grid.
 
 ### Time windows
 
