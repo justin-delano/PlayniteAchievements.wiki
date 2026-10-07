@@ -19,21 +19,21 @@ The Friends view is described on [Friends Overview](https://github.com/justin-de
 
 The header holds a refresh mode dropdown and a **Refresh** button that becomes **Cancel** while a refresh runs; both are hidden on the Showcase view.
 The dropdown offers Recent, Full, Installed, Favorites, Single, Missing and Custom, and starts on the mode set by **Default Overview Refresh Mode** on the General tab's Sync & Updates page.
-Single refreshes the game selected in the Game Summaries grid.
+Single refreshes the game selected in the Games grid.
 Every mode is explained on [Refreshing](https://github.com/justin-delano/PlayniteAchievements/wiki/Refreshing).
 
 ## Score cards
 
-The header of the Overview view shows the Collection and Prestige score cards; each can be hidden from the [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display) tab's General page.
+The header of the Overview view shows the Collection and Prestige score cards, each with its tier badge on the left; each can be hidden from the [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display) tab's General page.
 Clicking a score card opens the **Collection and Prestige Scores** dialog, which explains how each score is earned and how levels and tiers advance.
-Right-clicking a card offers a **Collection Badge Position** or **Prestige Badge Position** submenu with **Left** and **Right**, which applies and saves at once; Right mirrors the card so the label, tier and caption right-align beside the badge and the points sit on the far left.
 
-## Game Summaries grid
+## Games grid
 
-The Game Summaries grid lists every game with achievement data.
-Its control bar has a search box and **Platform**, **Progress** (Complete, In Progress, No Progress) and **Activity** (Played, Unplayed) filters, plus an **Unlocked** chip while a period picked in the mini showcase filters the grid.
+The Games grid on the left lists every game with achievement data.
+Its control bar has a search box and **Platform**, **Progress** (Complete, In Progress, No Progress) and **Activity** (Played, Unplayed) filters.
+While the Achievements grid's date range, **Rarity** or **Trophy** filter is set, the Games grid keeps only games with at least one matching unlock.
 Pressing Enter in the search box applies the search and leaves the box.
-Selecting a game fills the Selected Game grid below.
+Selecting a game shows its achievements in the Selected Game grid on the right.
 
 Right-clicking a game row offers:
 
@@ -44,14 +44,19 @@ Right-clicking a game row offers:
 - A **Maintenance** submenu with **Clear Data** and the same exclusion toggles as the Playnite game menu (see [Menus and Hotkeys](https://github.com/justin-delano/PlayniteAchievements/wiki/Menus-And-Hotkeys)).
 - **Display Settings...**, described below.
 
-## Recent Achievements grid
+## Achievements grid
 
-The Recent Achievements grid lists your latest unlocks across all games.
-Its control bar has a search box and a **Platform** filter, and its rows offer the achievement row menu described below.
+While no game is selected, the right side shows the Achievements grid, which lists your unlocks across all games, newest first unless **Sort By** in its Display Settings chooses another order.
+It lists only unlocks from games the Games grid currently shows, so the Games grid's search and filters narrow it too.
+Its control bar has a search box, a date range dropdown, and **Rarity** and **Trophy** filters; the Trophy filter appears only when some unlock has a trophy grade.
+The date range dropdown reads **All Time** until a range is set, and opens a popup with **From** and **To** date pickers.
+Either date alone makes a one-way range, shown as **Since** or **Until** the date; each date has its own × button to clear it, and **Clear** removes both.
+**Rarity** and **Trophy** keep the unlocks of the chosen tiers or grades.
+Its rows offer the achievement row menu described below.
 
 ## Selected Game grid
 
-The Selected Game grid shows the achievements of the game selected in the Game Summaries grid.
+The Selected Game grid shows the achievements of the game selected in the Games grid.
 Its control bar has a search box, **Type** and **Category** dropdowns, a **Compare** dropdown when a friend has data for the game, **Unlocked**, **Locked** and **Hidden** toggles, and a category mode toggle.
 Category mode groups the rows under category rows in the game's category order; the C hotkey toggles it as well.
 Right-clicking a category row offers **Manage Categories**, which opens the game's [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories) tab.
@@ -72,17 +77,24 @@ Right-clicking an achievement row offers:
 
 Below the grids, the mini showcase holds one row of widgets linked to the Overview; **Show Mini Showcase** on the Display tab's General page hides it.
 By default it holds Completions, Platform, Rarity and Trophy pie charts followed by a Timeline twice as wide.
-It accepts four widget kinds, Pie Chart, Timeline, Overall Statistics and Activity Calendar, with the options described on [Showcase and Pin Collections](https://github.com/justin-delano/PlayniteAchievements/wiki/Showcase-And-Pin-Collections), except that pies have no **Show Control Bar** option.
+It accepts four widget kinds, Pie Chart, Timeline, Overall Statistics and Activity Calendar, with the options described on [Showcase and Pin Collections](https://github.com/justin-delano/PlayniteAchievements/wiki/Showcase-And-Pin-Collections), except that pies have no **Show Control Bar** option and no widget has a custom title.
 
-Every widget follows the Game Summaries grid's search, **Platform**, **Progress** and **Activity** filters, except that a pie ignores the filter it sets itself.
-The Platform pie keeps every platform and highlights the selected ones, and the Completions pie keeps both sides and highlights the selected one.
-Selecting a game narrows the Timeline, the Activity Calendar and Overall Statistics to that game, and the Rarity and Trophy pies too when the game has rarity or trophy data; a narrowed widget is titled with the game's name.
+Every widget follows the Games grid's search, **Platform**, **Progress** and **Activity** filters and the Achievements grid's date range, **Rarity** and **Trophy** filters, except the filter it sets itself.
+The Platform and Completions pies count whole games, so the achievement filters only choose which games they count; the Rarity and Trophy pies, the Timeline, the Activity Calendar and Overall Statistics count only the matching unlocks.
+The Platform pie keeps every platform and highlights the selected ones, the Completions pie keeps both sides and highlights the selected one, and the Rarity and Trophy pies highlight the selected tiers or grades.
+Selecting a game narrows the Timeline, the Activity Calendar and Overall Statistics to that game, and the Rarity and Trophy pies too when the game has rarity or trophy data.
+A widget's title, in small text over its top-left corner, names the game it is narrowed to, otherwise the platforms selected in the **Platform** filter, and is blank when neither applies.
+A linked Activity Calendar shows only the weeks its unlocks span.
 
 Clicking in a widget filters the Overview:
 
-- A Platform pie slice toggles that platform in the **Platform** filter, and the Locked slice clears the filter.
+- A Platform pie slice toggles that platform in the **Platform** filter.
 - A Completions pie slice toggles complete or incomplete in the **Progress** filter.
-- A Timeline column or Activity Calendar day limits the Game Summaries grid to games with unlocks in that period, shades or outlines the selection, and shows an **Unlocked:** chip with the dates in the grid's control bar; clicking the chip, or the same column or day again, clears it.
+- A Rarity or Trophy pie slice toggles that tier or grade in the Achievements grid's **Rarity** or **Trophy** filter.
+- A Locked slice clears that pie's filter.
+- A Timeline column or Activity Calendar day sets the Achievements grid's date range to its days, and clicking it again clears the range.
+
+While the date range matches a Timeline column, that column stays at full color with an outline and the others fade; the Activity Calendar outlines the matching day.
 
 Right-click the mini showcase and choose **Edit** to change its layout, then choose **View** or press Esc to finish.
 Editing works as on the Showcase page editor, limited to one row: the + button in an empty block adds a widget, cutting along column lines splits a block, the edge chevrons merge blocks, and each widget's gear button opens its settings and its trash button deletes it.
@@ -100,7 +112,7 @@ Depending on the grid, the popup offers:
 - **Use Cover Images Instead of Icons** shows Playnite cover art on game rows.
 - **Show Rarity Glow on Unlocked Icons** and **Color Names by Rarity**.
 - **Game metadata** toggles for the Platform, Playtime and Region line under game names.
-- **Show Name Above Progress Bar** and **Show Rarity Badges Below Progress Bar** for the Progress cell of summary rows.
+- **Show Name Above Progress Bar** and **Show Rarity Badges Below Progress Bar** for the Progress cell of game rows.
 - **Show Completion Glow** behind the art of completed games and categories.
 - **Show Column Headers** and **Show Control Bar**.
 - **Start in Category Mode** for single-game achievement grids.
