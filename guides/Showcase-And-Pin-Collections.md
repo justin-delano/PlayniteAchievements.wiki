@@ -26,7 +26,7 @@ A file exported by a newer version of the plugin is refused with a message askin
 Each widget's options are edited in its settings dialog, opened from the widget's settings button and titled with the widget's name.
 
 - **Profile**: a card with a display name, subtitle, avatar, background image and profile links; a blank name uses your provider profile. Options include **Medals** (Rarity tiers or Trophy grades), **Full-size background** and **Layout**.
-- **Scores**: the Collection and Prestige score cards and a **Score over time** line. **Cards** and **Score over time** each choose Both, Collection or Prestige, **Collection Badge Position** and **Prestige Badge Position** put each card's tier badge on the Left or Right (Left) and show only while **Cards** includes that card, and the widget has a time window. Clicking a card, here or on the start page score card widget, opens the score system dialog described on [Overview Window](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window).
+- **Score Card**: one score card, so a page can hold several. **Type** is Collection, Prestige, Gamerscore, Epic XP or RetroAchievements Points (Collection), **Badge Position** puts the tier badge on the Left or Right (Left), and **Score over time** adds a line of the score across the widget's time window (on). Clicking the card opens the score system dialog; the five scores and their ranks are described on [Overview Window](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window).
 - **Pie Chart**: one of Completions, Provider distribution, Rarity distribution or Trophy distribution, with **Pie Center**, **Show Pie Legend**, **Legend Position**, **Show Pie Icons**, **Small Slice Handling** and **Show Control Bar** options.
 - **Timeline**: unlocks per bar over a time window, with **Granularity** Automatic, Day, Week or Month, **Split by platform**, and **Show Control Bar**, which puts the time window picker and the split-by-platform toggle below the chart; a window with no unlocks reads *No unlocks in this period*.
 - **Overall Statistics**: a choice of completion, tracked games, played games, completions, unlocks per active day, 30-day rate, average global unlock, current streak and longest streak, all shown by default and picked in the widget's settings.
@@ -38,7 +38,7 @@ Each widget's options are edited in its settings dialog, opened from the widget'
 
 ### Time windows
 
-The Timeline, Scores and Activity Calendar widgets, and the **Played within** option below, share one time window picker.
+The Timeline, Score Card and Activity Calendar widgets, and the **Played within** option below, share one time window picker.
 It has preset chips **7D**, **1M**, **3M**, **6M**, **1Y** and **All**, and in widget settings a **From** and a **To** date picker.
 A blank To means today, a blank From means your earliest unlock, and picking a preset clears the dates; From must be on or before To.
 
