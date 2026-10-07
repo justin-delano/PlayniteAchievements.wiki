@@ -3,13 +3,13 @@ The capture settings themselves are on the [Notifications](https://github.com/ju
 
 ## The Captures column
 
-Achievement grids and game summary grids have a **Captures** column holding a play button, hidden on rows without captures.
+Achievement grids and game grids have a **Captures** column holding a play button, hidden on rows without captures.
 The column is visible by default on your own grids (Overview, View Achievements and theme grids) and never on friend grids; toggle it through the column header menu.
 Clicking the button opens the gallery for that achievement or game.
 
 ## View Captures
 
-**View Captures** also appears in the Playnite game menu when the game has captures, in the game summary row menu (disabled when the game has none) and in the achievement row menu.
+**View Captures** also appears in the Playnite game menu when the game has captures, in the game row menu (disabled when the game has none) and in the achievement row menu.
 
 ## The gallery
 
