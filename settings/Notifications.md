@@ -22,7 +22,7 @@ The **Behavior** card sets timing, placement, and vibration.
 - **Duration (seconds)**: how long a notification stays on screen (6).
 - **Notification delay (seconds)**: holds the whole notification, including its sound and captures, this long after the unlock; the Styles page's test buttons and the retrigger hotkey are never delayed (0).
 - **Concurrent notifications**: how many show at once (3).
-- **Position**: Bottom right, Bottom left, Bottom center, Top right, or Top left, with stacked notifications at Bottom center each centered (Bottom right).
+- **Position**: Bottom right, Bottom left, Bottom center, Top right, or Top left, with stacked notifications at Bottom center each centered; a style's own **Position** on the Styles page overrides it (Bottom right).
 - **Vibrate controller on notification**: pulses connected controllers when a notification appears (off). Supported are XInput pads, DualSense, DualSense Edge, DualShock 4, and the Steam Controller over USB or Bluetooth.
 - **Vibration strength (%)** (50) and **Vibration duration (ms)** (650), with a **Test** button that pulses at the current values.
 
@@ -101,7 +101,8 @@ To carry both surfaces together with colors and sounds, export a bundle from the
 
 The editor cards below are stored per surface and save automatically.
 
-- **Display**: toggles for **Header line**, **Achievement name**, **Description**, **Game name**, **Category**, **Unlock Time**, and the **Platform** icon. The Notification tab adds **Left rarity accent**, **Timer bar**, and **Timer bar color** with **Select** and **Reset**, followed by four motion dropdowns; any of them off its default replaces the theme's own notification animations, clips recorded with notifications show the chosen motion, and the dropdowns are hidden while the sample is a kind styled separately because a stack of notifications moves together. The Frame tab adds **Vignette** (**Full**, **Bottom**, or **None**) with a **Strength** slider from 0 to 100 (Full, 50).
+- **Display**: toggles for **Header line**, **Achievement name**, **Description**, **Game name**, **Category**, **Unlock Time**, and the **Platform** icon. The Notification tab adds **Left rarity accent**, **Timer bar**, and **Timer bar color** with **Select** and **Reset**, followed by a **Position** dropdown and four motion dropdowns; any motion dropdown off its default replaces the theme's own notification animations, clips recorded with notifications show the chosen motion, and all five dropdowns are hidden while the sample is a kind styled separately because a stack of notifications moves together. The Frame tab adds **Vignette** (**Full**, **Bottom**, or **None**) with a **Strength** slider from 0 to 100 (Full, 50).
+  - **Position**: the screen corner for notifications using this style, from the same list as the Behavior page's **Position**, which **Default** follows; any other value also overrides a theme's position (Default).
   - **Entrance**: how the notification appears: **Slide** moves it in vertically from the screen edge its corner is on, **Slide from side** moves it in horizontally from its corner's side, or up from the bottom edge at Bottom center, **Fade** fades it in place, **Zoom** grows it from 85% while fading in, **None** shows it instantly, and **Default** plays the theme's slide-in or the built-in slide (Default).
   - **Exit**: the motion played in reverse when the notification leaves, from the same list plus **Match entrance** (Match entrance).
   - **Easing**: **Default** overshoots slightly on entry and accelerates on exit, **Smooth** has no overshoot, and **Bouncy** overshoots on entry and winds up briefly before exit (Default).
