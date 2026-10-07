@@ -154,6 +154,7 @@ The plugin clones the whole slide storyboard and aims every child without a `Sto
 A child that animates `TranslateTransform.Y`, or has no `Storyboard.TargetProperty` at all, is treated as the slide: its property path is rewritten to the host's translate transform and its `From` and `To` are supplied at runtime from the card's laid-out height and the configured corner.
 Other untargeted children, such as an `Opacity` animation, run as authored.
 The storyboard's duration is the longest child duration and must be finite and non-zero; otherwise the built-in slide is used.
+When the user sets any of the notification style's **Entrance**, **Exit**, **Easing**, or **Speed** options away from its default, for the global, platform, or game style that applies, the plugin plays that motion and ignores `PlayAch.Storyboard.ToastSlideIn` and `PlayAch.Storyboard.ToastSlideOut`; with all four at their defaults the theme storyboards apply.
 
 ```xml
 <Storyboard x:Key="PlayAch.Storyboard.ToastSlideIn">
