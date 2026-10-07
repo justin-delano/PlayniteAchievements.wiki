@@ -48,10 +48,12 @@ The types, in the order every menu lists them:
 - Default: no type assigned.
 - Base, DLC, Update, Subset: which set the achievement belongs to; Update marks content added to the base game after launch, and Subset a RetroAchievements subset.
 - Singleplayer, Multiplayer: which play mode it needs.
-- Progression, Side Progression, Win Condition, Collectable, Difficulty, Miscellaneous: what kind of goal it is; Side Progression marks optional content such as side quests, and Miscellaneous fits none of the other kinds.
+- Progression, Side Quest, Win Condition, Post Game, Completion: where it sits in a playthrough; Side Quest marks optional content, Post Game content after the credits, and Completion finishing everything a game or mode offers.
+- Collectable, Cumulative: what kind of task it is; Cumulative marks running totals built up across play.
+- Challenge, Difficulty, Stackable: what the run asks of the player; Challenge marks self-imposed or restricted runs.
 - Missable, Unobtainable: whether it can still be earned; Missable means only for a limited time or before a point of no return, and Unobtainable means not any more.
-- Stackable.
-- Softcore, Hardcore: how a RetroAchievements achievement was earned; these are derived and cannot be assigned by hand.
+- Miscellaneous: fits none of the other kinds.
+- Softcore, Hardcore: how a RetroAchievements achievement was earned; only a RetroAchievements refresh sets them, and they cannot be assigned or changed by hand.
 
 Some platforms assign types automatically, and any of them except Softcore and Hardcore can be changed in the Editor:
 
