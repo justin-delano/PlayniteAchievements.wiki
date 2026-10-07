@@ -62,7 +62,7 @@ Grid and Mosaic widgets have a **Show Control Bar** option that adds a search bo
 The bar filters the whole source before the widget's count applies.
 Pie Chart widgets, on the Showcase and on the start page, have the same option (off) with a **Platform** dropdown and a **Progress** filter (Complete or In Progress).
 These filters narrow the games the pie's totals are counted from in every pie type, so a Provider distribution filtered to Steam shows only Steam and locked slices.
-In a narrow widget, the filters move below the search box and wrap onto further lines.
+In a narrow widget, the control bar filters wrap onto further lines.
 Each widget saves its own search, filter and sort choices, which stay in effect while the bar is hidden.
 The **Platform** dropdown lists every platform in your library, not only those the widget currently shows.
 Pressing Enter in the search box applies the search and leaves the box.
