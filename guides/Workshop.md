@@ -46,6 +46,7 @@ The preview window names the item, its kind, version and author, and for game da
 - Game data is compared against your copy of the game when the item matches a game in your library: each changed achievement shows its before and after icon, name, description, category, and capstone, added custom achievements are marked, and **Show unchanged achievements** reveals the rest.
   When you edited that game's data after installing an earlier version of the item, the preview says how many of your edits will be kept.
   When the game is not in your library, the package contents are shown without a comparison.
+  When the result has two or more categories, **Categories** shows its category tree with each category's art, as the category list in View Achievements does.
 
 **Install** (or **Update**) in the preview window installs the item exactly as the detail pane's button does, and installing right after a preview uses the package already downloaded.
 
