@@ -1,11 +1,11 @@
-The Workshop tab gathers everything that touches the community [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop): browsing and installing items, your library of saved presets and Workshop items, what you have shared, bundles, and the identity your submissions carry.
-It has five pages: Browse, Library, My submissions, Bundles, and Account.
+The Workshop tab gathers everything that touches the community [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop): browsing and installing items, your library of saved presets and Workshop items, bundles, and the identity your submissions carry.
+It has four pages: Browse, Library, Bundles, and Account.
 **Workshop** in Playnite's main menu opens the settings window on this tab; in fullscreen mode it opens the plugin's settings popout on it.
 
-## Browse, Library, and My submissions pages
+## Browse and Library pages
 
-These three pages are the Browse, Library, and My submissions views of the Workshop window, one per page, and behave as described on [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop).
-The Library lists every saved preset and every item added from the Workshop in one place, with where each is used, and offers update, reinstall, export, share, rename, and delete; applying an item stays on the card that owns its kind (see [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display) and [Notifications](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications)).
+These two pages are the Browse and Library views of the Workshop window, one per page, and behave as described on [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop).
+The Library lists every saved preset and every item added from the Workshop in one place, with where each is used, and the games that have Workshop game data; it offers update, reinstall, export, share, rename, and delete, and applying an item stays on the card that owns its kind (see [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display) and [Notifications](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications)).
 Browse here lists every kind; a window scoped to one kind opens from the **From Workshop...** entry of a surface's Import menu, and one scoped to a game's data from the game's right-click menu.
 
 ## Bundles page
