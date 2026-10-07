@@ -28,6 +28,8 @@ The top of the Overview view shows the Collection and Prestige score cards and t
 Each card and pie can be hidden from the [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display) tab's General page, which also sets each score card's badge position, the pie center, pie icons, the pie legend, the locked slice and small-slice handling.
 Clicking a score card opens the **Collection and Prestige Scores** dialog, which explains how each score is earned and how levels and tiers advance.
 Clicking a slice of the Completed Games or Platform pie, or its legend entry, filters the game list to that slice; clicking it again clears the filter.
+Each pie follows the platform, completion and played filters except its own: the clicked pie keeps all its slices and highlights the selection, while the other pies narrow to the filtered games.
+The Achievements Over Time chart always counts the whole library, or the selected game.
 
 The **Achievements Over Time** chart counts your unlocks per bar over a time window.
 Preset chips choose the window: **7D**, **1M**, **3M**, **6M**, **1Y**, **All** and **Custom**.
