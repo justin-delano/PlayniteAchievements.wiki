@@ -4,7 +4,7 @@ The repository itself is at [github.com/justin-delano/PlayniteAchievements-Works
 
 ## Opening the Workshop
 
-**Workshop** in Playnite's main menu, under the Playnite Achievements section, opens the settings window on its Workshop tab, whose Browse and Library pages are the two views described below and whose Bundles and Account pages are covered on [Workshop Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop-Settings).
+The Workshop tab of the plugin's settings holds the Browse and Library pages are the two views described below and whose Bundles and Account pages are covered on [Workshop Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop-Settings).
 **Workshop** in a game's right-click menu opens a separate Workshop window scoped to game data for that game.
 The **Import** button of every surface that owns a Workshop kind is a menu whose **From Workshop...** entry opens that window scoped to that kind; the surfaces are listed under Importing and exporting from each surface below.
 A scoped window hides the kind filter, lists only items of that kind on the Browse tab (bundles that carry the part appear under it too), and opens the Library tab filtered to that kind, with the game's item selected when the window is for a game.
