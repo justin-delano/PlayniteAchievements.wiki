@@ -22,7 +22,7 @@ The **Behavior** card sets timing, placement, and vibration.
 - **Duration (seconds)**: how long a notification stays on screen (6).
 - **Notification delay (seconds)**: holds the whole notification, including its sound and captures, this long after the unlock; the Styles page's test buttons and the retrigger hotkey are never delayed (0).
 - **Concurrent notifications**: how many show at once (3).
-- **Position**: Bottom right, Bottom left, Top right, or Top left (Bottom right).
+- **Position**: Bottom right, Bottom left, Bottom center, Top right, or Top left, with stacked notifications at Bottom center each centered (Bottom right).
 - **Vibrate controller on notification**: pulses connected controllers when a notification appears (off). Supported are XInput pads, DualSense, DualSense Edge, DualShock 4, and the Steam Controller over USB or Bluetooth.
 - **Vibration strength (%)** (50) and **Vibration duration (ms)** (650), with a **Test** button that pulses at the current values.
 
