@@ -35,8 +35,7 @@ The **Rarity** section styles rarity badges and glows, including the score card 
 
 The **Achievements Overview** section chooses which parts of the Overview window show; the mini showcase's widgets and layout are edited from its right-click menu in the window itself (see [Overview Window](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window)).
 
-- **Show Collection Score Card**: the Collection score card in the Overview header (on).
-- **Show Prestige Score Card**: the Prestige score card in the Overview header (on).
+- **Score Cards**: two dropdowns choosing the score card in each of the Overview header's two slots, from Collection, Prestige, Gamerscore, Epic XP, RetroAchievements Points or None (Collection, Prestige).
 - **Show Mini Showcase**: the row of widgets below the Overview's grids that follow its filters and selected game (on).
 
 The **Advanced** expander holds two items.
