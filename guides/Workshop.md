@@ -57,8 +57,8 @@ The library item takes the item's name, with " (2)" appended when one of your pr
 Each preset dropdown reloads when it opens, so an install shows up on its card without reopening settings, and every library item is also listed on the Library page described below.
 
 - Color sets join the preset dropdown on the Display tab's Colors page, where picking one replaces the badge colors, platform colors, and advanced theme resources (see [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display)).
-- Notifications and frames join the **Presets** card of the Notifications tab's Appearance page, under the matching sub-tab, with any custom template the package carries; picking one applies it to the selected scope, the default look, a platform, or a game (see [Notifications](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications)).
-- Sounds join the preset dropdown of the Unlock sounds card on the Notifications tab's Behavior page, where picking one sets the tiers it carries and leaves the other tiers on their current sound.
+- Notifications and frames join the **Presets** card of the Notifications tab's Styles page, under the matching sub-tab, with any custom template the package carries; picking one applies it to the selected scope, the default look, a platform, or a game (see [Notifications](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications)).
+- Sounds join the **Presets** card of the same page's Sounds sub-tab, where picking one applies it to the selected scope, the global pack, a platform, or a game, setting the tiers it carries and leaving the other tiers on their current sound.
 - Bundles open a part picker for **Colors**, **Sounds**, **Notification**, and **Frame** and add one library item per ticked part under the bundle's name; parts the bundle does not carry are disabled, every carried part starts ticked from the **All** or **Bundles** filter, and only the matching part starts ticked from a part's own filter.
 - Showcase pages are added as a new page alongside your existing ones, and that page is linked to the item; when a page is already linked to it, an update goes into that page instead (see [Showcase and Pin Collections](https://github.com/justin-delano/PlayniteAchievements/wiki/Showcase-And-Pin-Collections)).
 
@@ -72,7 +72,7 @@ The game's Workshop source, with its Update, Reset, and Unlink buttons, is on th
 
 ## Updates keep your edits
 
-A place that uses an item is linked to it: the colors, the unlock sounds, a notification or frame scope, a showcase page, or a game's data.
+A place that uses an item is linked to it: the colors, a sound pack scope, a notification or frame scope, a showcase page, or a game's data.
 When the item gets a new version, every linked place takes the new version and keeps what you changed there since you applied it; values you left alone take the new version.
 An update merges into every place linked to the item at once, and the status line reports how many of your edits were kept.
 A notification or frame scope merges field by field, with each image and the custom template taken whole, and a kind you styled separately or stopped styling separately stays as you left it.
@@ -91,7 +91,7 @@ Selecting a row fills the detail pane with a larger preview, the version, the Wo
 Each place shows its state: `v<version>` for a Workshop item, **Edited** when you changed it there, and **Update available** when a newer version is waiting.
 Its icon buttons act on that place.
 
-- **Open** goes to where the place is set up: the colors to the Display tab's Colors page, the unlock sounds to the Notifications tab's Behavior page, a notification or frame scope for the default look or a platform to the Notifications tab's Appearance page with that scope picked and the Notification or Frame sub-tab shown, a game's scope to that game's Notifications tab in Manage Achievements, a showcase page to the Overview window on that page, and a game's data to that game's Manage Achievements Overview tab.
+- **Open** goes to where the place is set up: the colors to the Display tab's Colors page, a notification, frame, or sound pack scope for the default or a platform to the Notifications tab's Styles page with that scope picked and the Notification, Frame, or Sounds sub-tab shown, a game's scope to that game's Notifications tab in Manage Achievements on the matching sub-tab, a showcase page to the Overview window on that page, and a game's data to that game's Manage Achievements Overview tab.
   From the separate Workshop window, opening a settings page closes the Workshop window.
 - **Reset**, shown on a place you changed, applies the item there again as published.
 - **Unlink** keeps everything at that place as it is and stops taking updates from the item.
@@ -118,8 +118,7 @@ Export offers **To file...**, which writes a package to disk, and **Share to Wor
 
 - Color sets: the **Presets** row's Export and Import on the Display tab's Colors page.
 - Bundles: **Export bundle...** and **Import bundle...** on the Workshop tab's Bundles page, which is the only place bundles are packed and unpacked (see [Workshop Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop-Settings)); both entries of the Export menu open the bundle composer first, where each part is built from your current settings or from a saved preset of that kind.
-- Notifications and frames: **Export** and **Import** in the Presets card of the Notifications tab's Appearance page, acting on the sub-tab shown; in a game's own Notifications tab in Manage Achievements the same two menus act on the game's look, and From file... there adds the file to your library and applies it to the game, which is then linked to it (see [Notifications](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications)).
-- Sounds: Export and Import above the tier table on the Notifications tab's Behavior page; Share is disabled while every tier is on the bundled default sound.
+- Notifications, frames, and sounds: **Export** and **Import** in the Presets card of the Notifications tab's Styles page, acting on the sub-tab shown and the selected scope; in a game's own Notifications tab in Manage Achievements the same two menus act on the game's look or sound pack, and From file... there adds the file to your library and applies it to the game, which is then linked to it (see [Notifications](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications)); sounds' Share is disabled while every tier of the pack shown is on the bundled default sound.
 - Showcase pages: the **Export page** and **Import page** submenus of the page actions menu.
 - Game data: Export and Import on the Custom Data card of the Manage Achievements Overview tab, and the Import and Export icons on the [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor) tab's toolbar; From Workshop... there opens the window filtered to that game.
 - Library items of any kind: **Export** on the Library page, whose Share to Workshop entry shares the selected item's file as it was saved, without applying it.
