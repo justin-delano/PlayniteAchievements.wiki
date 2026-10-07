@@ -22,26 +22,16 @@ The dropdown offers Recent, Full, Installed, Favorites, Single, Missing and Cust
 Single refreshes the game selected in the Game Summaries grid.
 Every mode is explained on [Refreshing](https://github.com/justin-delano/PlayniteAchievements/wiki/Refreshing).
 
-## Score cards, pie charts and the chart
+## Score cards
 
-The top of the Overview view shows the Collection and Prestige score cards and the Completed Games, Platform, Rarity and Trophy pie charts.
-Each card and pie can be hidden from the [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display) tab's General page, which also sets each score card's badge position, the pie center, pie icons, the pie legend, the locked slice and small-slice handling.
+The header of the Overview view shows the Collection and Prestige score cards; each can be hidden from the [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display) tab's General page.
 Clicking a score card opens the **Collection and Prestige Scores** dialog, which explains how each score is earned and how levels and tiers advance.
-Clicking a slice of the Completed Games or Platform pie, or its legend entry, filters the game list to that slice; clicking it again clears the filter.
-Each pie follows the platform, completion and played filters except its own: the clicked pie keeps all its slices and highlights the selection, while the other pies narrow to the filtered games.
-The Achievements Over Time chart always counts the whole library, or the selected game.
-
-The **Achievements Over Time** chart counts your unlocks per bar over a time window.
-Preset chips choose the window: **7D**, **1M**, **3M**, **6M**, **1Y**, **All** and **Custom**.
-Custom opens a popup with **From** and **To** date pickers; a blank To means today, a blank From means your earliest unlock, **Clear** returns to All, and while a custom range is active the chip shows the range itself.
-A **Granularity** dropdown sets the bar width to **Automatic**, **Day**, **Week** or **Month**; an entry that would need more bars than the chart can draw for the current window is greyed out.
-The window and granularity are remembered between sessions.
-Hovering a bar shows its date or date range, and a window with no unlocks reads *No unlocks in this period*.
+Right-clicking a card offers a **Collection Badge Position** or **Prestige Badge Position** submenu with **Left** and **Right**, which applies and saves at once; Right mirrors the card so the label, tier and caption right-align beside the badge and the points sit on the far left.
 
 ## Game Summaries grid
 
 The Game Summaries grid lists every game with achievement data.
-Its control bar has a search box and **Platform**, **Progress** (Complete, In Progress, No Progress) and **Activity** (Played, Unplayed) filters.
+Its control bar has a search box and **Platform**, **Progress** (Complete, In Progress, No Progress) and **Activity** (Played, Unplayed) filters, plus an **Unlocked** chip while a period picked in the mini showcase filters the grid.
 Pressing Enter in the search box applies the search and leaves the box.
 Selecting a game fills the Selected Game grid below.
 
@@ -77,6 +67,29 @@ Right-clicking an achievement row offers:
 - **Filters**, with **Filter** and **Filter from Summaries**; filter scopes are explained on [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor).
 - **Notes**, with **View** and **Edit**.
 - **Display Settings...**.
+
+## Mini showcase
+
+Below the grids, the mini showcase holds one row of widgets linked to the Overview; **Show Mini Showcase** on the Display tab's General page hides it.
+By default it holds Completions, Platform, Rarity and Trophy pie charts followed by a Timeline twice as wide.
+It accepts four widget kinds, Pie Chart, Timeline, Overall Statistics and Activity Calendar, with the options described on [Showcase and Pin Collections](https://github.com/justin-delano/PlayniteAchievements/wiki/Showcase-And-Pin-Collections), except that pies have no **Show Control Bar** option.
+
+Every widget follows the Game Summaries grid's search, **Platform**, **Progress** and **Activity** filters, except that a pie ignores the filter it sets itself.
+The Platform pie keeps every platform and highlights the selected ones, and the Completions pie keeps both sides and highlights the selected one.
+Selecting a game narrows the Timeline, the Activity Calendar and Overall Statistics to that game, and the Rarity and Trophy pies too when the game has rarity or trophy data; a narrowed widget is titled with the game's name.
+
+Clicking in a widget filters the Overview:
+
+- A Platform pie slice toggles that platform in the **Platform** filter, and the Locked slice clears the filter.
+- A Completions pie slice toggles complete or incomplete in the **Progress** filter.
+- A Timeline column or Activity Calendar day limits the Game Summaries grid to games with unlocks in that period, shades or outlines the selection, and shows an **Unlocked:** chip with the dates in the grid's control bar; clicking the chip, or the same column or day again, clears it.
+
+Right-click the mini showcase and choose **Edit** to change its layout, then choose **View** or press Esc to finish.
+Editing works as on the Showcase page editor, limited to one row: the + button in an empty block adds a widget, cutting along column lines splits a block, the edge chevrons merge blocks, and each widget's gear button opens its settings and its trash button deletes it.
+Drag widgets to move or swap them; Ctrl+C, Ctrl+X, Ctrl+V, Ctrl+Z and Ctrl+Y copy, cut, paste, undo and redo.
+Drag a column border, or type a width into a column's size label, to resize columns, and right-click a column's edge strip to insert or delete columns.
+Drag the handles on the strip's top corners, or type a height into the size label on its left edge, to set the row's height; the widgets fit it.
+The mini showcase has no pages, templates, import, export or Workshop actions.
 
 ## Display Settings popup
 
