@@ -137,8 +137,9 @@ Game audio only needs Windows 10 20H1 or newer; on older builds, or when per-pro
 
 ### I hear no unlock sound
 
-- Check **Play a sound on unlock notifications** and **Volume (%)** on the Notifications tab's Behavior page, then press a tier's **Test** button.
-- **Use unlock sounds provided by the active theme** must be on for a theme's sounds to play; with it off, a tier with no file of your own uses the bundled default.
+- Check **Play a sound on unlock notifications** and **Volume (%)** on the Sounds tab of the Notifications tab's Styles page, then press a tier's **Test** button.
+- A game or platform with separate sounds plays its own pack, not the global one; pick the platform on the Sounds tab, or open the game's Notifications tab in Manage Achievements, to see what it plays.
+- **Use unlock sounds provided by the active theme** must be on for a theme's sounds to play; with it off, a blank tier uses the bundled default.
 - A row's **Theme** button plays what the theme ships for that tier and is disabled when neither the desktop nor the fullscreen theme provides one; theme `.ogg` files are skipped, so use `.wav`, `.mp3` or `.flac`.
 - Progress notifications play nothing.
 
@@ -168,7 +169,7 @@ Captures from an HDR display are tone-mapped to SDR using the monitor's SDR whit
 ### My custom notification or frame appearance changes do not show up
 
 The active theme is probably supplying its own notification or frame template, which ignores the plugin's appearance customization.
-Turn off **Use my theme's template when available** for that surface on the Notifications tab's Appearance page, or the theme must adopt the plugin's bindings; see [Notification Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Notification-Overrides).
+Turn off **Use my theme's template when available** for that surface on the Notifications tab's Styles page, or the theme must adopt the plugin's bindings; see [Notification Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Notification-Overrides).
 
 ### My badge images and custom text disappeared after Reset to default
 
@@ -177,7 +178,7 @@ Save a preset or export a style file first if you want a snapshot to return to.
 
 ### The notification card got smaller when I enabled the border glow
 
-The border glow reserves a margin around the card so the glow is never clipped, which insets the card body; turn the glow off or adjust the card's size settings on the Appearance page.
+The border glow reserves a margin around the card so the glow is never clipped, which insets the card body; turn the glow off or adjust the card's size settings on the Notifications tab's Styles page.
 
 ## Display and windows
 
