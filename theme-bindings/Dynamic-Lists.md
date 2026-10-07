@@ -186,7 +186,7 @@ Every facet accepts `All` plus the keys of its group.
 | Progress | achievements | `InProgress`, `NoProgress` |
 | Rarity | achievements | `Common`, `Uncommon`, `Rare`, `UltraRare` |
 | Trophy | achievements | `Platinum`, `Gold`, `Silver`, `Bronze` |
-| Category type | achievements | `Base`, `DLC`, `Update`, `Subset`, `Singleplayer`, `Multiplayer`, `Progression`, `SideProgression`, `WinCondition`, `Collectable`, `Difficulty`, `Miscellaneous`, `Missable`, `Unobtainable`, `Stackable`, `Softcore`, `Hardcore` |
+| Category type | achievements | `Base`, `DLC`, `Update`, `Subset`, `Singleplayer`, `Multiplayer`, `Progression`, `SideQuest`, `WinCondition`, `PostGame`, `Completion`, `Collectable`, `Cumulative`, `Challenge`, `Difficulty`, `Stackable`, `Missable`, `Unobtainable`, `Miscellaneous`, `Softcore`, `Hardcore` |
 | Customization | achievements | `HasNotes`, `Capstone` |
 | Progress | game summaries | `Completed`, `Incomplete`, `NotStarted` |
 | Activity | game summaries | `Played`, `Unplayed` |
