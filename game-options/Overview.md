@@ -50,7 +50,7 @@ Playnite Game ID shows the game's identifier in the Playnite database.
 
 ## Custom data
 
-Everything you customize about a game is its custom data: achievement edits, authored achievements, order, categories, filters, goals, capstones, notes, icon overrides, the manual link, the platform override and the notification appearance.
+Everything you customize about a game is its custom data: achievement edits, authored achievements, order, categories, filters, goals, capstones, notes, icon overrides, the manual link, the platform override, the notification appearance and the game's own sound pack.
 Custom data survives Clear and cache clears, and is removed by Clear Custom Data or by removing the game from the Playnite library.
 A game removed while the plugin was not running can leave a row behind with no game; Maintenance > Clear Data on that row's right-click menu deletes both its achievements and its custom data.
 
@@ -69,6 +69,7 @@ Its icon buttons act on that link.
 - **Unlink** keeps the game's data as it is and stops taking updates from the item.
 
 Refresh and summary exclusions are not part of the package and are not changed by import.
+The game's own sound pack is not part of the package either; share it from the Sounds tab of the game's Notifications tab instead.
 Your own progress is not part of the package either: unlock states, unlock times, progress counts and goals stay out of an export, and progress totals travel.
 Importing a `.pa` package never changes unlock state, unlock times, progress or goals, so updated achievements keep their unlocks, a whole-game import keeps the game's goals, and manual-tracking unlocks survive when the package links the same source game.
 A spreadsheet imported on the Editor tab can set unlock state, unlock times and progress where the editor allows it (see [Spreadsheet import and export](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor#spreadsheet-import-and-export)).
