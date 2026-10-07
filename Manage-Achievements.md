@@ -34,6 +34,7 @@ The Notifications tab holds the same appearance editor as [Notifications setting
 Ticking **Style this game's notifications separately** gives the game its own copy of the style, so later changes to the platform style do not affect it.
 Until it is ticked the presets, Import Style and Export Style are disabled; Import Style's From file... entry applies a style file straight onto the game and its From Workshop... entry opens the Workshop, while Export Style's To file... entry saves the game's look to a file and its Share to Workshop entry shares the surface shown.
 Discarding the customization returns the game to the platform style and deletes the game's custom notification images.
+Its Sounds tab has **Use separate sounds for "..."**, named after the game, which gives the game its own sound pack copied from the one it plays now, its platform's or else the global pack; unchecking it after a confirmation makes the game play that pack again.
 
 ## Concepts
 
