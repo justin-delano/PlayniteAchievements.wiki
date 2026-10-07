@@ -24,8 +24,21 @@ Every mode is explained on [Refreshing](https://github.com/justin-delano/Playnit
 
 ## Score cards
 
-The header of the Overview view shows the Collection and Prestige score cards, each with its tier badge on the left; each can be hidden from the [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display) tab's General page.
-Clicking a score card opens the **Collection and Prestige Scores** dialog, which explains how each score is earned and how levels and tiers advance.
+The header of the Overview view has two score card slots, each with its tier badge on the left; **Score Cards** on the [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display) tab's General page picks the card in each slot or leaves it empty, and shows Collection and Prestige by default.
+Clicking a score card opens the **Score System** dialog, which explains how each score is earned and how levels and tiers advance.
+
+There are five scores:
+
+- **Collection** gives each unlock fixed points by its rarity tier.
+- **Prestige** weights rare unlocks far above common ones.
+- **Gamerscore** adds up the Gamerscore of your Xbox and Xenia games, including Xbox games tracked through Exophase.
+- **Epic XP** adds up the XP of your Epic games.
+- **RetroAchievements Points** adds up the points of your hardcore RetroAchievements unlocks.
+
+Every score climbs 25 ranks from Bronze V through Silver, Gold and Platinum to Master I, with 10 levels per rank.
+Completing Master I earns a Mastery and starts the ranks again from Bronze V while the level and score keep counting.
+The three platform scores rank on a ladder built on Xbox's lifetime Gamerscore milestones, with ranks starting at 0, 1,000, 2,000, 3,000, 5,000, 7,500, 10,000, 15,000, 20,000, 35,000, 50,000, 75,000, 100,000, 150,000, 200,000, 300,000, 500,000, 750,000, 1,000,000, 1,500,000, 2,000,000, 3,000,000, 4,000,000, 5,000,000 and 7,500,000 Gamerscore and a Mastery at 10,000,000.
+Epic XP uses the same ladder scaled by 1.25, reaching Mastery at 12,500,000 XP, and RetroAchievements Points scaled by 0.4, reaching Mastery at 4,000,000 points.
 
 ## Games grid
 
