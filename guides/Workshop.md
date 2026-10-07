@@ -4,27 +4,28 @@ The repository itself is at [github.com/justin-delano/PlayniteAchievements-Works
 
 ## Opening the Workshop
 
-**Workshop** in Playnite's main menu, under the Playnite Achievements section, opens the settings window on its Workshop tab, whose Browse, Library, and My submissions pages are the three views described below and whose Bundles and Account pages are covered on [Workshop Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop-Settings).
+**Workshop** in Playnite's main menu, under the Playnite Achievements section, opens the settings window on its Workshop tab, whose Browse and Library pages are the two views described below and whose Bundles and Account pages are covered on [Workshop Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop-Settings).
 **Workshop** in a game's right-click menu opens a separate Workshop window scoped to game data for that game.
 The **Import** button of every surface that owns a Workshop kind is a menu whose **From Workshop...** entry opens that window scoped to that kind; the surfaces are listed under Importing and exporting from each surface below.
-A scoped window hides the kind filter, lists only items of that kind on the Browse tab (bundles that carry the part appear under it too), and opens the Library tab filtered to that kind.
-The window has three tabs, **Browse**, **Library**, and **My submissions**, and the settings tab shows the same three views one per page.
+A scoped window hides the kind filter, lists only items of that kind on the Browse tab (bundles that carry the part appear under it too), and opens the Library tab filtered to that kind, or on its **Game data** list for game data.
+The window has two tabs, **Browse** and **Library**, and the settings tab shows the same two views one per page.
 
 ## Browse tab
 
 The toolbar has a search box, a kind filter (**All**, **Color sets**, **Notifications**, **Frames**, **Showcase pages**, **Sounds**, **Bundles**, **Game data**) when the window is not scoped, a sort (**Most downloaded**, **Newest**, **Name**), and **Refresh**, which reloads the index.
 The **Color sets**, **Notifications**, **Frames**, and **Sounds** filters also list the bundles that carry that part, after the standalone items.
-**Only games in my library** appears while the kind filter is **All** or **Game data** and hides items for games you do not own.
-Each row shows the item's cover image (or its preview when it has no cover, or an icon for its kind when it has neither), name, kind, author, and download count, plus an **Update available** or **In library** marker when it applies.
-**In library** means the item is in your library; deleting it from the Library page clears the marker.
+**Only games in my library** appears while the kind filter is **All** or **Game data** and **Mine** is off, and hides items for games you do not own.
+**Mine** lists only the items published with your submitter key, of every kind.
+Each row shows the item's cover image (or its preview when it has no cover, or an icon for its kind when it has neither), name, kind, author, and download count, plus an **Update available**, **In library**, or **Applied** marker when it applies and a **Mine** tag on items you published.
+**In library** means the item is in your library, and deleting it from the Library page clears the marker; **Applied** marks game data that is on its game.
 The download count in the list comes from the index, which is rebuilt daily and whenever an item is merged; selecting an item fetches the live count from the item's release, and the row and the detail pane show that count from then on.
 
-Selecting a row fills the detail pane with the cover image above the preview, author, version, downloads, license, update date, tags, a **Contains** summary of what the package carries, the description, and the author's notes.
-Game data items also name the game the package was made for and the library game it matched.
+Selecting a row fills the detail pane with the cover image above the preview, author, version, downloads, update date, tags, a **Contains** summary of what the package carries, the description, and the author's notes.
+Game data items also name the game the package was made for and the library game it is applied to or matched.
 
 - **Install** downloads the package and adds it to your library as described below; the button reads **Update** when the Workshop has a newer version than the one in your library, and **In library** (disabled) when you are up to date.
-  Game data in your library reads **Reinstall** instead, which applies the package again, while **Update** keeps the changes you made since installing.
-  When the game already has custom data, Install and Reinstall ask whether to **Merge** (everything you set stays and the package fills in only what you have not set) or **Replace** (the game's custom data becomes the package's).
+  For game data the button reads **Install** until the item is on its game, **Update** when the Workshop has a newer version than the one applied there, which keeps the changes you made since, and **Applied** (disabled) when the game has the current version.
+  When the game already has other custom data, Install asks whether to **Merge** (everything you set stays and the package fills in only what you have not set) or **Replace** (the game's custom data becomes the package's).
 - **Preview** downloads the package and shows it in a preview window before anything is installed, as described under Previewing an item below.
 - **Open on GitHub** opens the item's folder in the repository.
 - **Report this item** opens a GitHub issue for the item.
@@ -49,7 +50,7 @@ The preview window names the item, its kind, version and author, and for game da
 
 ## What installing does
 
-Installing adds the item to your library, the one list of your own saved presets and everything added from the Workshop.
+Installing any kind except game data adds the item to your library, the one list of your own saved presets and everything added from the Workshop.
 Color sets, notifications, frames, sounds, and bundles change nothing when installed; you apply one from the preset dropdown on its own settings card, which mixes your presets and Workshop items in one list.
 The library item takes the item's name, with " (2)" appended when one of your presets already has it, and the status line names what the install added.
 Each preset dropdown reloads when it opens, so an install shows up on its card without reopening settings, and every library item is also listed on the Library page described below.
@@ -58,44 +59,55 @@ Each preset dropdown reloads when it opens, so an install shows up on its card w
 - Notifications and frames join the **Presets** card of the Notifications tab's Appearance page, under the matching sub-tab, with any custom template the package carries; picking one applies it to the selected scope, the default look, a platform, or a game (see [Notifications](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications)).
 - Sounds join the preset dropdown of the Unlock sounds card on the Notifications tab's Behavior page, where picking one sets the tiers it carries and leaves the other tiers on their current sound.
 - Bundles open a part picker for **Colors**, **Sounds**, **Notification**, and **Frame** and add one library item per ticked part under the bundle's name; parts the bundle does not carry are disabled, every carried part starts ticked from the **All** or **Bundles** filter, and only the matching part starts ticked from a part's own filter.
-- Showcase pages are added as a new page alongside your existing ones, and that page follows the item; when a page already follows it, an update goes into that page instead (see [Showcase and Pin Collections](https://github.com/justin-delano/PlayniteAchievements/wiki/Showcase-And-Pin-Collections)).
-- Game data installs onto the matching library game and replaces that game's custom data: icons, categories, capstones, notes, and order (see [Manage Achievements](https://github.com/justin-delano/PlayniteAchievements/wiki/Manage-Achievements)). Your unlock progress is kept.
-Installing an update keeps the achievement, category, note, order, and icon edits you made to that game since the previous install and updates everything you left alone; the status line reports how many of your edits were kept. The game is matched by the platform identity stored in the package, then by a unique name match; when neither finds exactly one game you pick it from a list. A confirmation names the target game before anything is replaced, and a refresh of that game runs afterwards if the package changed how its achievements are matched.
+- Showcase pages are added as a new page alongside your existing ones, and that page is linked to the item; when a page is already linked to it, an update goes into that page instead (see [Showcase and Pin Collections](https://github.com/justin-delano/PlayniteAchievements/wiki/Showcase-And-Pin-Collections)).
+
+Game data is not a library item: it installs onto the matching library game, which is then linked to the item, and replaces that game's custom data, meaning icons, categories, capstones, notes, and order (see [Manage Achievements](https://github.com/justin-delano/PlayniteAchievements/wiki/Manage-Achievements)).
+Your unlock progress is kept.
+The game is matched by the platform identity stored in the package, then by a unique name match; when neither finds exactly one game you pick it from a list.
+A confirmation names the target game before anything is replaced, and a refresh of that game runs afterwards if the package changed how its achievements are matched.
+Export the game's `.pa` file from the Manage Achievements [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview) tab first if you may want its current data back.
+Installing an update keeps the achievement, category, note, order, and icon edits you made to that game since the previous install and updates everything you left alone; the status line reports how many of your edits were kept.
+The game's Workshop source, with its Update, Reset, and Unlink buttons, is on the Custom Data card of that Overview tab.
 
 ## Updates keep your edits
 
-A place that uses a library item follows it: the colors, the unlock sounds, a notification or frame scope, a showcase page, or a game's data.
-When the item gets a new version, every place that follows it takes the new version and keeps what you changed there since you applied it; values you left alone follow the new version.
-An update merges into every place that follows the item at once, and the status line reports how many of your edits were kept.
+A place that uses an item is linked to it: the colors, the unlock sounds, a notification or frame scope, a showcase page, or a game's data.
+When the item gets a new version, every linked place takes the new version and keeps what you changed there since you applied it; values you left alone take the new version.
+An update merges into every place linked to the item at once, and the status line reports how many of your edits were kept.
 A notification or frame scope merges field by field, with each image and the custom template taken whole, and a kind you styled separately or stopped styling separately stays as you left it.
 A showcase page merges widget by widget: each widget's title, options, and grid settings, the page's layout as a whole, its name and track sizes, and a profile card's background, while widgets you added or removed stay as you left them; your pin collections and search and filter state on its widgets are never touched.
-Saving your own preset again under the same name is a new version of it, and the places that follow it update from the Library page.
+Saving your own preset again under the same name is a new version of it, and the places linked to it update from the Library page.
 A Workshop item whose preset file you changed outside the plugin is kept as your own preset when an update arrives, and the new version is added beside it under a numbered name, which the status line reports.
 
 ## Library tab
 
 The Library lists every item in your library, your own presets and Workshop items alike, grouped by kind.
-Chips along the top filter it to **All** or one kind (**Color sets**, **Notifications**, **Frames**, **Sounds**, **Showcase pages**, **Game data**), each with its count, and the box beside them searches by name.
-Each row shows a thumbnail (the Workshop cover or preview, the colors of a color set, or an icon for the kind), the name, the author and version for a Workshop item or the saved date for your own, and tags: **In use** when something follows it, **Edited** when you changed a place that follows it, and **Update** when a newer version is waiting.
+Chips along the top filter it to **All** or one kind (**Color sets**, **Notifications**, **Frames**, **Sounds**, **Showcase pages**), each with its count, or to **Game data**, and the box beside them searches by name.
+Each row shows a thumbnail (the Workshop cover or preview, the colors of a color set, or an icon for the kind), the name, the author and version for a Workshop item or the saved date for your own, and tags: **Mine** when you published it, **Applied** when a place uses it, **Edited** when you changed a place that uses it, and **Update** when a newer version is waiting.
+**Mine** marks Workshop items published with your submitter key and presets you shared from the Library once the Workshop lists them.
 
-Selecting a row fills the detail pane with a larger preview, the version, and a **Used in** list of every place that follows the item, each with its state.
-A place you changed shows an undo button that applies the item there again as published, and **Stop following** ends tracking while that place keeps its current look.
-The icon buttons below act on the item.
+Selecting a row fills the detail pane with a larger preview, the version, and a **Used in** list of every place linked to the item.
+Each place shows its state: `v<version>` for a Workshop item, **Edited** when you changed it there, and **Update available** when a newer version is waiting.
+Its icon buttons act on that place.
 
-- **Update** brings in a newer Workshop version, or for your own preset its latest save, and merges it into every place that follows it, keeping your edits.
-- **Reinstall** downloads a Workshop item again; when places follow it, it asks whether to **Merge** (your edits there stay) or **Replace** (the item is applied as published).
+- **Open** goes to where the place is set up: the colors to the Display tab's Colors page, the unlock sounds to the Notifications tab's Behavior page, a notification or frame scope for the default look or a platform to the Notifications tab's Appearance page with that scope picked and the Notification or Frame sub-tab shown, a game's scope to that game's Notifications tab in Manage Achievements, and a showcase page to the Overview window on that page.
+  From the separate Workshop window, opening a settings page closes the Workshop window.
+- **Reset**, shown on a place you changed, applies the item there again as published.
+- **Unlink** keeps everything at that place as it is and stops taking updates from the item.
+
+The icon buttons below the list act on the item.
+
+- **Update** brings in a newer Workshop version, or for your own preset its latest save, and merges it into every linked place, keeping your edits.
+- **Reinstall** downloads a Workshop item again; when places are linked to it, it asks whether to **Merge** (your edits there stay) or **Replace** (the item is applied as published).
+- **Open on GitHub**, shown on an item marked **Mine**, opens the published item's folder in the repository.
 - **Export** is a menu whose **To file...** entry saves a copy of the item's package and whose **Share to Workshop** entry opens the share dialog with that file, so an item can be shared without applying it.
-- **Rename** renames the item; places that follow it keep following it.
+- **Rename** renames the item; linked places stay linked.
 - **Delete** removes the item after a confirmation; places that used it keep their current look.
 
-While Playnite runs, the extension checks the Workshop for newer versions of your library's Workshop items about once an hour and posts a Playnite notification naming how many have updates; clicking it opens the Library page.
-Installing game data replaces that game's custom data, so export the game's `.pa` file from the Manage Achievements [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview) tab first if you may want it back.
+**Game data** lists one row per game that has Workshop game data, with the game, the item and the version applied, and **Edited** and **Update** tags.
+Clicking a row opens that game's Manage Achievements on the Overview tab, where the data is updated, reset, or unlinked (see [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview)).
 
-## My submissions tab
-
-The list shows every item you have shared from this install, each with its name, kind, submission date, and state (**Checking**, **Needs changes**, **In review**, **Published**, or **Closed**), and an **Open on GitHub** button for the submission's issue.
-**Refresh** reads each submission's current state from GitHub.
-The list reads *You have not shared anything yet.* until you share an item.
+While Playnite runs, the extension checks the Workshop for newer versions of your library's Workshop items and of each game's Workshop game data about once an hour and posts a Playnite notification naming how many have updates; clicking it opens the Library page.
 
 ## Importing and exporting from each surface
 
@@ -105,14 +117,14 @@ Export offers **To file...**, which writes a package to disk, and **Share to Wor
 
 - Color sets: the **Presets** row's Export and Import on the Display tab's Colors page.
 - Bundles: **Export bundle...** and **Import bundle...** on the Workshop tab's Bundles page, which is the only place bundles are packed and unpacked (see [Workshop Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop-Settings)); both entries of the Export menu open the bundle composer first, where each part is built from your current settings or from a saved preset of that kind.
-- Notifications and frames: **Export** and **Import** in the Presets card of the Notifications tab's Appearance page, acting on the sub-tab shown; in a game's own Notifications tab in Manage Achievements the same two menus act on the game's look, and From file... there adds the file to your library and applies it to the game, which then follows it (see [Notifications](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications)).
+- Notifications and frames: **Export** and **Import** in the Presets card of the Notifications tab's Appearance page, acting on the sub-tab shown; in a game's own Notifications tab in Manage Achievements the same two menus act on the game's look, and From file... there adds the file to your library and applies it to the game, which is then linked to it (see [Notifications](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications)).
 - Sounds: Export and Import above the tier table on the Notifications tab's Behavior page; Share is disabled while every tier is on the bundled default sound.
 - Showcase pages: the **Export page** and **Import page** submenus of the page actions menu.
 - Game data: Export and Import on the Custom Data card of the Manage Achievements Overview tab, and the Import and Export icons on the [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor) tab's toolbar; From Workshop... there opens the window filtered to that game.
 - Library items of any kind: **Export** on the Library page, whose Share to Workshop entry shares the selected item's file as it was saved, without applying it.
 
 Importing a color set, notification, frame, sounds, or bundle file adds it to your library as a preset named after the file, with " (2)" appended when the name is taken, and applies nothing, except in a game's own Notifications tab as described above; a bundle file shows the part picker and adds one preset per ticked part.
-Importing a showcase page file adds the page, and importing a game data file replaces the game's custom data.
+Importing a showcase page file adds the page, and importing a game data file replaces the game's custom data and unlinks the game from any Workshop game data.
 
 ## Sharing
 
@@ -125,6 +137,7 @@ Share to Workshop opens a dialog with these fields.
 - **Cover image**: optional picture shown in listings, such as a game's banner art; **Browse** picks a PNG, JPG, GIF, or WebP image of up to 5 MB and **Clear** removes it.
   For game data it starts filled with the game's background image from Playnite, or its cover image when there is no background.
 - **Update my earlier submission**: pick one of your published items of this kind (the list is filled from the Workshop index, so it also covers items shared from this install before they had an id), or type an item's id, to submit a new version of it instead of a new item.
+  Sharing a Library item marked **Mine** starts with that item picked.
 - **Submit** uploads the package.
 
 Items shared from Playnite are published under CC-BY-4.0.
