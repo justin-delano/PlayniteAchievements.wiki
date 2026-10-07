@@ -63,7 +63,7 @@ The [Friends](https://github.com/justin-delano/PlayniteAchievements/wiki/Friends
 ## Display
 
 The [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display) tab has four pages: General, Colors, Spoilers, and Theme Migration.
-It covers alignment, date and playtime formatting, rarity badges and glows, Overview chart visibility, colors and fonts, and what locked or hidden achievements reveal.
+It covers alignment, date and playtime formatting, rarity badges and glows, which Overview panels show, colors and fonts, and what locked or hidden achievements reveal.
 
 ## Themes
 
