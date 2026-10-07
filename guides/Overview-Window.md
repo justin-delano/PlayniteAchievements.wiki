@@ -127,7 +127,7 @@ Depending on the grid, the popup offers:
 - **Game metadata** toggles for the Platform, Playtime and Region line under game names.
 - **Show Name Above Progress Bar** and **Show Rarity Badges Below Progress Bar** for the Progress cell of game rows.
 - **Show Completion Glow** behind the art of completed games and categories.
-- **Show Completion Frame** on game grids with a Cover column draws an ornate frame in the completed-game color on the cover of each game that shows a completion badge, with that badge, or the platinum trophy, on a crest at the bottom of the cover (off).
+- **Show Completion Frame** on game grids with a Cover column draws a thick frame in the completed-game color on the cover of each game that shows a completion badge, with that badge, or the platinum trophy, between laurel branches along the bottom of the cover (off).
 - **Show Column Headers** and **Show Control Bar**.
 - **Start in Category Mode** for single-game achievement grids.
 - **Date display**: Date and time, Date only, or Relative (Today, Yesterday, This Week, This Month, This Year, or a year count); sorting always uses the underlying date.
