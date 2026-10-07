@@ -103,26 +103,28 @@ Add creates an achievement of your own, and Duplicate copies the selected achiev
 An authored achievement owns every field, including its unlock state and unlock time, and takes part in the order like any other row.
 The details pane's category picker ends with New Category..., which creates a category and files the selected achievements in it in one step.
 To move authored achievements with their icons to another game or another person, export Custom Data or share to the Workshop.
-A custom-achievements `.pa` package, which holds a `custom-achievements.csv` with the spreadsheet columns below plus Unlocked Icon and Locked Icon, imports through From file...: rows with a matching ID are updated and the rest are added.
+A custom-achievements `.pa` package, which holds a `custom-achievements.csv` with the spreadsheet columns below and the icon files, imports through From file...: rows with a matching ID are updated and the rest are added.
 A package never carries unlock state, so updated rows keep theirs and added rows start locked.
 
 ## Spreadsheet import and export
 
 Export CSV Template saves every achievement in the editor, provider and authored, as a `.csv` named after the game that opens in Excel.
-Its columns, in order, are ID, Title, Description, Points, Trophy Type, Hidden, Rarity, Category, Progress, Progress Total, Unlocked and Unlock Time; icons are not included.
+Its columns, in order, are ID, Title, Description, Points, Trophy Type, Hidden, Rarity, Category, Progress, Progress Total, Unlocked, Unlock Time, Unlocked Icon and Locked Icon.
 
 - ID: the provider's achievement ID or the authored achievement's ID, and how an imported row finds its achievement.
 - Trophy Type: bronze, silver, gold or platinum.
 - Rarity: a percent such as `12.5%`, or a tier name (Common, Uncommon, Rare, Ultra Rare).
 - Category: written as `Parent > Child`; on import, a category that does not exist is created with any missing parents, and matching ignores case.
 - Unlock Time: local time as `yyyy-MM-dd HH:mm:ss`.
+- Unlocked Icon and Locked Icon: a web address, or a path to an image file, where a relative path is read from the spreadsheet's folder. Export fills them only for icons you set yourself, and the file paths it writes point into this PC's plugin data. Locked Icon applies only to a game that shows separate locked icons.
 
 Import > **From file...** applies an edited spreadsheet to the rows it names.
 A blank cell or a missing column leaves that field unchanged, and achievements missing from the file are never deleted.
 An ID that matches no achievement adds an authored achievement, and that row needs a Title.
-On a provider achievement only the fields the editor allows are applied: title, description, points, trophy type, hidden, category, and the unlock time of an achievement that is already unlocked, plus unlock state on a manually tracked game.
+On a provider achievement only the fields the editor allows are applied: title, description, points, trophy type, hidden, category, icons, and the unlock time of an achievement that is already unlocked, plus unlock state on a manually tracked game.
+An icon is fetched and stored when the import applies it, as when you set one in the details pane; art identical to the provider's own icon is not kept as a customization, and an icon that fails to download is reported in the status line.
 Other values, such as a provider achievement's rarity or progress, are skipped and counted in the import summary, which also lists created categories and any columns it did not recognize.
-Any bad value rejects the whole import and nothing changes; examples are an unknown trophy type, a rarity outside 0 to 100, an unlock time in the future, an Unlock Time with Unlocked set to false, progress above its total, or a repeated ID.
+Any bad value rejects the whole import and nothing changes; examples are an unknown trophy type, a rarity outside 0 to 100, an unlock time in the future, an Unlock Time with Unlocked set to false, progress above its total, an icon file that does not exist, or a repeated ID.
 The status line then lists up to eight errors as "Row N, Column: ...", where N is the spreadsheet row and the header is row 1.
 A successful import is one step in the undo history.
 
