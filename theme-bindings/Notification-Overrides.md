@@ -182,6 +182,7 @@ Name the countdown bar `PART_ToastCountdown` and give it `RenderTransformOrigin=
 ```
 
 `PlayAch.Toast.Position` accepts `BottomRight`, `BottomLeft`, `BottomCenter`, `TopRight`, or `TopLeft`, case-insensitively; an invalid value falls back to the plugin setting.
+When the notification style that applies (global, platform, or game) sets its own **Position**, that position wins over `PlayAch.Toast.Position`.
 The position also sets the slide direction: top positions slide down, bottom positions slide up.
 At `BottomCenter`, stacked notifications are each centered horizontally.
 `PlayAch.Toast.DurationSeconds` accepts a `double`, an `int`, or an invariant-culture numeric string, with a minimum of 2 seconds.
