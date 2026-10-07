@@ -24,7 +24,7 @@ On each row:
 - Drag the row to reorder it, or drop it onto the middle of another row to make it a subcategory; two arrow buttons nest the row under the one above or move it out one level.
 - The name box renames the category.
 - Category Art takes a URL, a file or a dropped image, with a clear button that returns to the provider's art when there is one; a category without art uses the game's cover or icon, per the Use Covers Instead of Icons for Missing Art display option.
-- Use for Game Summaries makes the category's art the game's image in game summary grids.
+- Use for Games makes the category's art the game's image in game grids.
 - Filters applies None, Summaries or All to every achievement directly in the category; subcategories keep their own scope, and the button is blank when the achievements differ.
 
 These platforms supply category art, and art you set on a row always takes precedence:
