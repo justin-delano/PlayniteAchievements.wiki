@@ -18,7 +18,7 @@ The buttons on the right act on the tab or on the current selection; Undo, Redo,
 - Reset Custom Order drops the custom order and returns the game to provider order; it is enabled only while a custom order exists.
 - Import is a menu: **From file...** reads a `.csv` spreadsheet or a `.pa` package, where a spreadsheet edits the rows it names (see [Spreadsheet import and export](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor#spreadsheet-import-and-export)), a custom-achievements package merges into the list, and a whole-game package replaces the game's custom data; **From Workshop...** opens the [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop) filtered to this game's shared data.
   A whole-game package names the game it was exported from; when that is not the game you are on, a confirmation names both games before anything is replaced.
-- Export is a menu with four entries: Custom Data (the whole game), Share to Workshop (the whole game's data, to the share dialog), Export Custom Achievements (the authored rows with their icons) and Export CSV Template (every row as a spreadsheet).
+- Export is a menu with three entries: Custom Data (the whole game, including icons), Share to Workshop (the whole game's data, to the share dialog) and Export CSV Template (every row as a spreadsheet).
 - Reset All drops every customization the game carries, authored achievements included, after a confirmation.
 
 ## Narrowing the list
@@ -102,8 +102,8 @@ Revealing lasts for the session only, and the masking itself follows [Display](h
 Add creates an achievement of your own, and Duplicate copies the selected achievements into authored ones.
 An authored achievement owns every field, including its unlock state and unlock time, and takes part in the order like any other row.
 The details pane's category picker ends with New Category..., which creates a category and files the selected achievements in it in one step.
-Export Custom Achievements saves the authored achievements as a `.pa` package with their icons, for moving them to another game or sharing them.
-The package holds a `custom-achievements.csv` with the spreadsheet columns below plus Unlocked Icon and Locked Icon; importing one updates rows with a matching ID and adds the rest.
+To move authored achievements with their icons to another game or another person, export Custom Data or share to the Workshop.
+A custom-achievements `.pa` package, which holds a `custom-achievements.csv` with the spreadsheet columns below plus Unlocked Icon and Locked Icon, imports through From file...: rows with a matching ID are updated and the rest are added.
 A package never carries unlock state, so updated rows keep theirs and added rows start locked.
 
 ## Spreadsheet import and export
