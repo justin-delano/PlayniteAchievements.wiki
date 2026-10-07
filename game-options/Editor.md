@@ -27,7 +27,7 @@ The search box matches achievement name, description and API name.
 Four dropdowns narrow the list further, and a dropdown with nothing ticked restricts nothing:
 
 - Category lists the game's categories as a tree.
-- Type offers Default, which matches achievements with no type, every assignable type, and the Softcore and Hardcore modes RetroAchievements derives; a row matches when any ticked type applies to it.
+- Type lists the types the game's achievements carry, including Default when some have no type and the Softcore and Hardcore modes RetroAchievements derives; a row matches when any ticked type applies to it.
 - Status offers Unlocked, Locked and Hidden; Hidden adds the hidden rows to whatever else is ticked, and on its own shows only the hidden achievements.
 - Customization narrows to the rows you have edited, or to the rows you have not.
 
