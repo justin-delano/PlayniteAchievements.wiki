@@ -10,7 +10,7 @@ Start here if you just installed the plugin.
 
 ## Using the plugin
 
-- [Overview Window](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window): your whole library, recent unlocks, charts, and the selected game's achievements.
+- [Overview Window](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window): your whole library, every unlock with date, rarity and trophy filters, linked charts, and the selected game's achievements.
 - [View Achievements Window](https://github.com/justin-delano/PlayniteAchievements/wiki/View-Achievements-Window): one game's achievements.
 - [Friends Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Friends-Overview): what your friends have unlocked and how you compare.
 - [Refreshing](https://github.com/justin-delano/PlayniteAchievements/wiki/Refreshing): the quick refresh modes, Custom Refresh, and friend refreshes.
