@@ -13,7 +13,7 @@ The view stacks a friend list, a game list and, once both a friend and a game ar
 The friend list shows each friend with avatar, name and counts.
 Its control bar has a search box and a **Platform** multi-select that filters by the friend's platform.
 Friends marked as favorites in Friends settings carry a star in a star column that collapses when no listed friend is a favorite.
-Selecting a friend scopes the Game Summaries grid to that friend.
+Selecting a friend scopes the Games grid to that friend.
 
 Right-clicking a friend offers:
 
@@ -21,7 +21,7 @@ Right-clicking a friend offers:
 - **Ignore Friend** deletes the friend's cached data and skips them during friend refreshes; the item reads **Unignore Friend** for an ignored friend.
 - **Clear Friend** deletes the cached data, which is fetched again on the next friend refresh.
 
-### Game Summaries grid
+### Games grid
 
 The game list shows the games your friends have played, for all friends or for the selected friend.
 Its control bar has a search box, a **Platform** filter and an **Ownership** filter with **Owned** and **Unowned**.
