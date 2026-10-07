@@ -27,7 +27,7 @@ Each widget's options are edited in its settings dialog, opened from the widget'
 
 - **Profile**: a card with a display name, subtitle, avatar, background image and profile links; a blank name uses your provider profile. Options include **Medals** (Rarity tiers or Trophy grades), **Full-size background** and **Layout**.
 - **Scores**: the Collection and Prestige score cards and a **Score over time** line. **Cards** and **Score over time** each choose Both, Collection or Prestige, **Collection Badge Position** and **Prestige Badge Position** put each card's tier badge on the Left or Right (Left) and show only while **Cards** includes that card, and the widget has a time window. Clicking a card, here or on the start page score card widget, opens the score system dialog described on [Overview Window](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window).
-- **Pie Chart**: one of Completions, Provider distribution, Rarity distribution or Trophy distribution, with **Pie Center**, **Show Pie Legend**, **Legend Position** and **Show Pie Icons** options.
+- **Pie Chart**: one of Completions, Provider distribution, Rarity distribution or Trophy distribution, with **Pie Center**, **Show Pie Legend**, **Legend Position**, **Show Pie Icons** and **Show Control Bar** options.
 - **Timeline**: unlocks per bar over a time window, with **Granularity** Automatic, Day, Week or Month; a window with no unlocks reads *No unlocks in this period*.
 - **Overall Statistics**: completion, tracked games, played games, completions, unlocks per active day, 30-day rate, average global unlock, current streak and longest streak.
 - **Mosaic**: a tile grid of achievement icons or game art. **Mode** switches between Achievements and Games; in Achievements mode the **Source** is Recent achievements, Rarest achievements, Capstone achievements, Pinned achievements or Unlock next, and in Games mode it is Completed games, All games, Pinned games, Playnite favorites or Finish next. Each mode has **Sort By** and **Sort Direction**, and the widget has **Item count** and **Tile spacing**.
@@ -60,6 +60,7 @@ Finish next has a criterion of **Closest to completion**, **Fewest remaining** o
 
 Grid and Mosaic widgets have a **Show Control Bar** option that adds a search box, a **Platform** dropdown and, for game sources, **Progress** and **Activity** filters.
 The bar filters the whole source before the widget's count applies.
+Pie Chart widgets, on the Showcase and on the start page, have the same option (off) with the game control bar, whose filters narrow the games the pie's totals are counted from in every pie type, so a Provider distribution filtered to Steam shows only Steam and locked slices.
 Each widget saves its own search, filter and sort choices, which stay in effect while the bar is hidden.
 The **Platform** dropdown lists every platform in your library, not only those the widget currently shows.
 Pressing Enter in the search box applies the search and leaves the box.
