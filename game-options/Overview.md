@@ -6,7 +6,7 @@ The header names the game and shows chips for Platform and Library Source, the L
 
 Three buttons sit beside it:
 
-- Clear removes the game's cached achievements and icons, and with them any manual link and stored unlock times; customization is kept.
+- Clear removes the game's cached achievements and icons, and with them any manual link and stored unlock times; customization is kept, but the game is unlinked from its Workshop game data.
 - Refresh refreshes only this game.
 - View Achievements opens the game in the View Achievements window.
 
@@ -57,9 +57,16 @@ A game removed while the plugin was not running can leave a row behind with no g
 The Custom Data card offers:
 
 - Export is a menu: **To file...** writes the whole game's custom data as a `.pa` package, including icon and category images, and **Share to Workshop** opens the share dialog for this game's data (see [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop)).
-- Import is a menu: **From file...** reads a `.pa` package, where a whole-game package replaces the game's custom data and a custom-achievements package merges its achievements into the game; **From Workshop...** opens the Workshop filtered to this game's shared data.
+- Import is a menu: **From file...** reads a `.pa` package, where a whole-game package replaces the game's custom data and unlinks the game from its Workshop game data, and a custom-achievements package merges its achievements into the game; **From Workshop...** opens the Workshop filtered to this game's shared data.
   A whole-game package names the game it was exported from; when that is not the game you are on, a confirmation names both games before anything is replaced, because overrides keyed by another game's achievement ids would otherwise land unseen.
-- Clear Custom Data deletes every customization the game carries, after a confirmation.
+- Clear Custom Data deletes every customization the game carries and unlinks its Workshop game data, after a confirmation.
+
+When the game's data was installed from the Workshop, a Workshop line on the card names the item and the version applied, with an **Edited** tag when you changed the data since and an **Update available** tag when the Workshop has a newer version.
+Its icon buttons act on that link.
+
+- **Update**, shown while an update is available, downloads the newer version and merges it in, keeping the edits you made since it was applied.
+- **Reset** applies the package again as published after a confirmation, replacing the changes you made since; your unlock progress is kept.
+- **Unlink** keeps the game's data as it is and stops taking updates from the item.
 
 Refresh and summary exclusions are not part of the package and are not changed by import.
 Your own progress is not part of the package either: unlock states, unlock times, progress counts and goals stay out of an export, and progress totals travel.
