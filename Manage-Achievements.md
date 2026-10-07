@@ -13,7 +13,7 @@ Manage Achievements opens for one game from any of these places:
 
 The window has four tabs.
 
-- [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview): status, platform override, exclusions, and custom data import and export.
+- [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview): status, platform override, exclusions, custom data import and export, and the game's Workshop game data.
 - [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor): every achievement the game has, where names, icons, order, categories, filters, goals, capstones and notes are edited and custom achievements are authored.
 - [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories): the game's category list, with its order, nesting, names and art.
 - Notifications: the game's notification appearance.
