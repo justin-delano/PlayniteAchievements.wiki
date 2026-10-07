@@ -35,8 +35,10 @@ The **Rarity** section styles rarity badges and glows, including the score card 
 
 The **Overview Charts** section toggles the Overview's charts; see [Overview Window](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window) for how they behave.
 
-- **Show Collection Score Card** and **Show Prestige Score Card** (both on).
-- **Badge Position**: puts the Overview score cards' tier badge on the **Left** or **Right**, where Right mirrors the card so the label, tier and caption right-align beside the badge and the points sit on the far left (Left).
+- **Show Collection Score Card**: the Collection score card (on).
+- **Collection Badge Position**: puts the Collection card's tier badge on the **Left** or **Right**, where Right mirrors the card so the label, tier and caption right-align beside the badge and the points sit on the far left (Left; disabled while the card is hidden).
+- **Show Prestige Score Card**: the Prestige score card (on).
+- **Prestige Badge Position**: the same choice for the Prestige card (Left; disabled while the card is hidden).
 - **Show Completions Pie Chart**, **Show Platform Pie Chart**, **Show Rarity Pie Chart**, and **Show Trophy Pie Chart** (all on).
 - **Show Bar Charts**: the Achievements Over Time chart (on).
 - **Pie Center**: **Percentage** shows the unlocked percentage inside the ring, **Empty** leaves the ring open, and **Filled** draws a full pie (Percentage).
