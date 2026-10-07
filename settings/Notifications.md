@@ -1,5 +1,5 @@
 The Notifications tab controls what happens when an achievement unlocks: on-screen notifications, sounds and vibration, unlock screenshots and clips, how the notification and screenshot frame look, and per-platform overrides; read it to tune or silence any of these.
-It has four pages: Behavior, Captures, Appearance, and Platforms.
+It has four pages: Behavior, Captures, Styles, and Platforms.
 Viewing saved screenshots and clips is covered on [Captures](https://github.com/justin-delano/PlayniteAchievements/wiki/Captures).
 
 ## Behavior page
@@ -20,26 +20,13 @@ Background refreshes notify only when a platform failed or needs re-authenticati
 The **Behavior** card sets timing, placement, and vibration.
 
 - **Duration (seconds)**: how long a notification stays on screen (6).
-- **Notification delay (seconds)**: holds the whole notification, including its sound and captures, this long after the unlock; the Appearance page's test buttons and the retrigger hotkey are never delayed (0).
+- **Notification delay (seconds)**: holds the whole notification, including its sound and captures, this long after the unlock; the Styles page's test buttons and the retrigger hotkey are never delayed (0).
 - **Concurrent notifications**: how many show at once (3).
 - **Position**: Bottom right, Bottom left, Top right, or Top left (Bottom right).
 - **Vibrate controller on notification**: pulses connected controllers when a notification appears (off). Supported are XInput pads, DualSense, DualSense Edge, DualShock 4, and the Steam Controller over USB or Bluetooth.
 - **Vibration strength (%)** (50) and **Vibration duration (ms)** (650), with a **Test** button that pulses at the current values.
 
-The **Unlock sounds** card chooses what plays with an unlock notification.
-
-- **Play a sound on unlock notifications** (on).
-- **Volume (%)** (50).
-- **Use unlock sounds provided by the active theme**: lets a tier without a file of your own use the theme's sound (on).
-- **Use the hidden achievement sound instead of the rarity sound**: a hidden achievement plays the Hidden row rather than its rarity's row (off).
-- **Presets**: the sound packs in your library, your own and from the Workshop; the dropdown reloads each time it opens, so a Workshop install or a file imported elsewhere appears without reopening settings. Picking one copies its files onto the tiers it carries while other tiers keep their current sound, **Save preset** asks for a name of up to 64 characters and saves every tier that is not on the bundled default, confirming before overwriting a preset of that name, and **Delete** removes the selection after confirmation.
-- A table with one row per tier: Common, Uncommon, Rare, Ultra Rare, Hidden, and Capstone. Each row shows where its sound comes from (**Custom**, **Theme**, or **Default**), a path box, **Browse**, **Clear**, **Test**, and **Theme**, which plays the sound the active desktop or fullscreen theme ships for that tier. Game completion uses the Capstone sound.
-
-For each tier the plugin plays the first available of your file, the theme's sound (while theme sounds are on), and the bundled default, so a blank row is never silent.
-Supported formats are `.wav`, `.mp3`, and `.flac`.
-**Export** above the table offers **To file...**, which saves every tier that is not on the bundled default, your own files and theme sounds alike, as a `.pasounds` file, and **Share to Workshop**, which is disabled while every tier is on the bundled default.
-**Import** offers **From file...**, which adds a pack to the **Presets** list under its file name without changing any tier, and **From Workshop...**, which opens the Workshop's sounds (see [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop)).
-When several achievements unlock at once, one sound plays for the batch, taken from its highest-ranked achievement: a capstone or completion first, then a hidden achievement, then the rarest tier present.
+Unlock sounds are set on the Styles page's Sounds tab.
 
 ## Captures page
 
@@ -78,13 +65,13 @@ Recording needs all of the following; when one is missing, recording is skipped 
 Clips are MP4 files saved as `<recordings root>\<Game>\NNN_AchievementName.mp4`.
 The notification is composited into the clip, the clip runs from the lead-in through the notification duration, and only one game records at a time.
 
-## Appearance page
+## Styles page
 
-The Appearance page customizes how the unlock notification and the framed unlock screenshot look.
+The Styles page customizes how the unlock notification and the framed unlock screenshot look and which sounds play on unlock.
 A pinned preview band stays on top while the editor cards scroll below it.
 
-The preview band has **Notification** and **Frame** sub-tabs; everything else on the page switches with the sub-tab.
-Beside the sub-tabs sit the sample dropdown, the platform dropdown, the **Plugin** and **Theme** test buttons, and the circular-arrow **Reset to default** button.
+The preview band has **Notification**, **Frame**, and **Sounds** sub-tabs; everything else on the page switches with the sub-tab.
+Beside the sub-tabs sit the sample dropdown, the platform dropdown, the **Plugin** and **Theme** test buttons, and the circular-arrow **Reset to default** button; the Sounds tab shows only the platform dropdown.
 The sample dropdown picks the example the preview and test buttons use: one per rarity tier, **Capstone Completion**, **100% Completion**, and, on the Notification tab only, **Friend Unlock** and **Achievement Progress**.
 The platform dropdown chooses the scope: leave it on **Default** to edit the appearance every platform inherits, or pick a platform.
 **Plugin** and **Theme** fire the example on screen with the plugin's template or the active theme's; **Theme** is disabled when the theme ships no template for that surface.
@@ -121,6 +108,37 @@ The editor cards below are stored per surface and save automatically.
 - **Badge images**: **Common**, **Uncommon**, **Rare**, **Ultra Rare**, and **Completed** slots that replace the built-in badge art; each accepts **Browse** or a dropped image file or link in PNG, JPG, GIF, BMP, TIFF, or WebP. WebP needs the Windows WebP Image Extension.
 - **Background image** (Notification tab only): an image behind the notification; animated GIF and WebP play, and **Fit card to image** sets the card size to match.
 - **Header text**: the wording for **Achievement unlocked**, **Friend unlocked**, **100% Completion**, **Friend completed the game**, and **Achievement Progress**; a blank field uses the localized default, `{0}` in the friend rows is the friend's name, and edits commit with **Apply**.
+
+### Sounds tab
+
+The Sounds tab edits a sound pack: one sound per tier, played with the unlock notification.
+Leave the platform dropdown on **Default** to edit the global pack, or pick a platform.
+An unlock plays its game's own pack if the game has one, else its platform's pack, else the global pack.
+
+- **Use separate sounds for "..."**: shown for a picked platform and named after it; gives the platform its own pack, starting as a copy of the global one. Unchecking, after a confirmation, makes the platform play the global pack again. While it is unchecked, the tier rows are read-only and only **Test** works (off).
+
+A game's own Notifications tab in Manage Achievements shows **Use separate sounds for "..."** named after the game in place of the platform dropdown, starting from the pack the game plays now.
+
+These switches apply to every pack and show only while the dropdown is on **Default**.
+
+- **Play a sound on unlock notifications** (on).
+- **Volume (%)** (50).
+- **Use unlock sounds provided by the active theme**: lets a blank tier use the theme's sound (on).
+- **Use the hidden achievement sound instead of the rarity sound**: a hidden achievement plays the Hidden row rather than its rarity's row (off).
+
+The tier table has one row per tier: Common, Uncommon, Rare, Ultra Rare, Hidden, and Capstone, which also plays on game completion.
+Each row shows where its sound comes from (**Custom**, **Theme**, or **Default**), a path box, **Browse**, **Clear**, **Test**, and **Theme**, which plays the sound the active desktop or fullscreen theme ships for that tier.
+For each tier the plugin plays the first available of the pack's file, the theme's sound (while theme sounds are on), and the bundled default, so a blank row is never silent and never plays the file of the pack it was copied from.
+Supported formats are `.wav`, `.mp3`, and `.flac`.
+When several achievements unlock at once, one sound plays for the batch, taken from its highest-ranked achievement: a capstone or completion first, then a hidden achievement, then the rarest tier present.
+
+On this tab the **Presets** card lists the sound packs in your library.
+Picking one applies it to the pack shown, the global pack, the picked platform's, or the game's, which then takes the preset's new versions; tiers the preset does not carry keep their current sound, and a platform that plays the global pack gets its own copy.
+**Save preset** saves every tier of the shown pack that is not on the bundled default.
+**Export** offers **To file...**, which saves the shown pack's tiers that are not on the bundled default, your own files and theme sounds alike, as a `.pasounds` file, and **Share to Workshop**, which is disabled while every tier is on the bundled default.
+**Import** offers **From file...**, which adds a pack to the presets under its file name without changing any tier, and **From Workshop...**, which opens the Workshop's sounds.
+In a game's own Notifications tab the presets row, Export, and Import are disabled until **Use separate sounds for "..."** is ticked, and **From file...** there also applies the pack to the game.
+A game's own pack is not part of its `.pa` custom data export.
 
 ## Platforms page
 
