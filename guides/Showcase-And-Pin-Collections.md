@@ -3,7 +3,7 @@ This page describes the Showcase, a set of dashboard pages built from widgets, a
 ## Opening the Showcase
 
 The Showcase is a view of the [Overview window](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window), third when friends features are on and second otherwise; the header refresh controls are hidden while it is showing.
-The Showcase widgets are also available as Playnite start page widgets through the StartPage extension, alongside the plugin's Game Summaries, Recent Achievements, Friends' Recent Achievements, pie chart and score card widgets.
+The Showcase widgets are also available as Playnite start page widgets through the StartPage extension, alongside the plugin's Games, Achievements, Friends' Recent Achievements, pie chart and score card widgets.
 
 ## Pages and layout
 
@@ -27,14 +27,14 @@ Each widget's options are edited in its settings dialog, opened from the widget'
 
 - **Profile**: a card with a display name, subtitle, avatar, background image and profile links; a blank name uses your provider profile. Options include **Medals** (Rarity tiers or Trophy grades), **Full-size background** and **Layout**.
 - **Scores**: the Collection and Prestige score cards and a **Score over time** line. **Cards** and **Score over time** each choose Both, Collection or Prestige, **Collection Badge Position** and **Prestige Badge Position** put each card's tier badge on the Left or Right (Left) and show only while **Cards** includes that card, and the widget has a time window. Clicking a card, here or on the start page score card widget, opens the score system dialog described on [Overview Window](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window).
-- **Pie Chart**: one of Completions, Provider distribution, Rarity distribution or Trophy distribution, with **Pie Center**, **Show Pie Legend**, **Legend Position**, **Show Pie Icons** and **Show Control Bar** options.
-- **Timeline**: unlocks per bar over a time window, with **Granularity** Automatic, Day, Week or Month; a window with no unlocks reads *No unlocks in this period*.
-- **Overall Statistics**: completion, tracked games, played games, completions, unlocks per active day, 30-day rate, average global unlock, current streak and longest streak.
+- **Pie Chart**: one of Completions, Provider distribution, Rarity distribution or Trophy distribution, with **Pie Center**, **Show Pie Legend**, **Legend Position**, **Show Pie Icons**, **Small Slice Handling** and **Show Control Bar** options.
+- **Timeline**: unlocks per bar over a time window, with **Granularity** Automatic, Day, Week or Month, **Split by platform**, and **Show Control Bar**, which puts the time window picker and the split-by-platform toggle below the chart; a window with no unlocks reads *No unlocks in this period*.
+- **Overall Statistics**: a choice of completion, tracked games, played games, completions, unlocks per active day, 30-day rate, average global unlock, current streak and longest streak, all shown by default and picked in the widget's settings.
 - **Mosaic**: a tile grid of achievement icons or game art. **Mode** switches between Achievements and Games; in Achievements mode the **Source** is Recent achievements, Rarest achievements, Capstone achievements, Pinned achievements or Unlock next, and in Games mode it is Completed games, All games, Pinned games, Playnite favorites or Finish next. Each mode has **Sort By** and **Sort Direction**, and the widget has **Item count** and **Tile spacing**.
 - **Screenshot Slideshow**: cycles through your captures. **Source** is All captures, Game collection or Achievement collection; **Show** picks a variant (All, Clean, Notification or Framed); **Interval**, **Fit** (Fit or Fill) and **Shuffle** control playback; **Info panel** is off or docked Left, Right or Bottom and shows the achievement's details beside the image.
 - **Achievements Grid**: an achievement grid whose **Source** is Unlocked achievements, Pinned collection or Unlock next.
-- **Game Summaries Grid**: a game grid whose **Source** is All games, Pinned collection, Playnite favorites or Finish next.
-- **Activity Calendar**: a calendar heat map of unlocks per day over a time window; clicking a day lists that day's unlocks, and clicking one opens it in the View Achievements window, except in the Overview's [mini showcase](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window), where a day click filters the games grid.
+- **Game Grid**: a game grid whose **Source** is All games, Pinned collection, Playnite favorites or Finish next.
+- **Activity Calendar**: a calendar heat map of unlocks per day over a time window (All by default), with **Show Control Bar** putting the time window picker below the calendar; clicking a day lists that day's unlocks, and clicking one opens it in the View Achievements window, except in the Overview's [mini showcase](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window), where a day click sets the Achievements grid's date range.
 
 ### Time windows
 
@@ -59,7 +59,9 @@ Finish next has a criterion of **Closest to completion**, **Fewest remaining** o
 ### Control bars
 
 Grid and Mosaic widgets have a **Show Control Bar** option that adds a search box, a **Platform** dropdown and, for game sources, **Progress** and **Activity** filters.
+For achievement sources the bar also has an unlock date range dropdown, which works like the one on the Overview's [Achievements grid](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window), and a **Rarity** filter, plus a **Trophy** filter when your library has trophies.
 The bar filters the whole source before the widget's count applies.
+Every widget's control bar sits below its content.
 Pie Chart widgets, on the Showcase and on the start page, have the same option (off) with a **Platform** dropdown and a **Progress** filter (Complete or In Progress).
 These filters narrow the games the pie's totals are counted from in every pie type, so a Provider distribution filtered to Steam shows only Steam and locked slices.
 In a narrow widget, the control bar filters wrap onto further lines.
@@ -73,14 +75,14 @@ Achievement pins and game pins are separate named collections.
 An item can be in several collections but appears once within each.
 There is always a protected Default collection for achievements and one for games; Default can be renamed or cleared but not deleted.
 
-Right-click one of your achievement rows or game summary rows and open **Pin to Showcase**:
+Right-click one of your achievement rows or game rows and open **Pin to Showcase**:
 
 - Select a collection to add or remove the item; a check mark shows membership.
 - Select the pencil beside a collection to rename it; names must be non-empty and unique for that pin type regardless of case.
 - Select the trash button to clear Default or, after confirmation, delete another collection.
 - Select **New Collection...** to name a collection; the item is pinned into it immediately.
 
-Friend-owned rows cannot be pinned, and Playnite's own game menu has no pin item, so pin games from the plugin's game summary rows.
+Friend-owned rows cannot be pinned, and Playnite's own game menu has no pin item, so pin games from the plugin's game rows.
 Widgets choose a collection with **Pin collection** in their settings when their source is a pinned one, and a widget whose collection is deleted falls back to Default.
 Pin changes save immediately and update every open Showcase and start page instance.
 Each placement of a grid widget keeps its own columns, display settings and collection.
