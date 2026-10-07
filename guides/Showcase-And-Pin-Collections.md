@@ -3,7 +3,8 @@ This page describes the Showcase, a set of dashboard pages built from widgets, a
 ## Opening the Showcase
 
 The Showcase is a view of the [Overview window](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window), third when friends features are on and second otherwise; the header refresh controls are hidden while it is showing.
-The Showcase widgets are also available as Playnite start page widgets through the StartPage extension, alongside the plugin's Games, Achievements, Friends' Recent Achievements, pie chart and score card widgets.
+Every Showcase widget is also a Playnite start page widget through the StartPage extension, under the same name and with the same settings: Profile, Score Card, Pie Chart, Timeline, Overall Statistics, Mosaic, Screenshot Slideshow, Achievements Grid, Game Grid and Activity Calendar.
+A start page Pie Chart picks its pie type in its settings, and every start page widget except Profile can be added more than once.
 
 ## Pages and layout
 
