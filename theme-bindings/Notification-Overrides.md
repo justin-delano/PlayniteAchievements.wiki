@@ -9,7 +9,7 @@ This page is for theme authors who want to replace the unlock notification card,
 | `PlayAch.Storyboard.ToastSlideIn` | `Storyboard` | Slide-in animation. |
 | `PlayAch.Storyboard.ToastSlideOut` | `Storyboard` | Slide-out animation. |
 | `PlayAch.Storyboard.ToastCountdown` | `Storyboard` | Countdown bar animation. |
-| `PlayAch.Toast.Position` | `string` | Screen corner override. |
+| `PlayAch.Toast.Position` | `string` | Screen position override. |
 | `PlayAch.Toast.DurationSeconds` | `string` or number | Display time override. |
 
 Define the keys in a `ResourceDictionary`, either merged into the theme's own resources or saved as `PlayniteAchievements\AchievementToast.xaml` (toast, storyboards, position, duration) and `PlayniteAchievements\ScreenshotFrame.xaml` (frame) in the theme folder.
@@ -180,8 +180,9 @@ Name the countdown bar `PART_ToastCountdown` and give it `RenderTransformOrigin=
 <sys:String x:Key="PlayAch.Toast.DurationSeconds">8</sys:String>
 ```
 
-`PlayAch.Toast.Position` accepts `BottomRight`, `BottomLeft`, `TopRight`, or `TopLeft`, case-insensitively; an invalid value falls back to the plugin setting.
-The corner also sets the slide direction: top corners slide down, bottom corners slide up.
+`PlayAch.Toast.Position` accepts `BottomRight`, `BottomLeft`, `BottomCenter`, `TopRight`, or `TopLeft`, case-insensitively; an invalid value falls back to the plugin setting.
+The position also sets the slide direction: top positions slide down, bottom positions slide up.
+At `BottomCenter`, stacked notifications are each centered horizontally.
 `PlayAch.Toast.DurationSeconds` accepts a `double`, an `int`, or an invariant-culture numeric string, with a minimum of 2 seconds.
 Both keys are resolved per theme, so a desktop theme and a fullscreen theme can each set their own.
 
