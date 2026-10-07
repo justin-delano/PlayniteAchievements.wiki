@@ -109,6 +109,8 @@ A package never carries unlock state, so updated rows keep theirs and added rows
 ## Spreadsheet import and export
 
 Export CSV Template saves every achievement in the editor, provider and authored, as a `.csv` named after the game that opens in Excel.
+It separates cells with your Windows list separator, a semicolon in regions that write decimals with a comma, so Excel opens it in columns.
+Import reads files separated by commas, semicolons or tabs, and honors an Excel `sep=` first line; a file must use one separator throughout, and a row that uses another, or has more cells than the header, is an error.
 Its columns, in order, are ID, Title, Description, Points, Trophy Type, Hidden, Rarity, Category, Progress, Progress Total, Unlocked, Unlock Time, Unlocked Icon and Locked Icon.
 
 - ID: the provider's achievement ID or the authored achievement's ID, and how an imported row finds its achievement.
