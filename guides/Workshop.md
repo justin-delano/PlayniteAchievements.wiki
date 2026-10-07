@@ -121,13 +121,13 @@ Share to Workshop opens a dialog with these fields.
 - **Name** and **Your name**; the latter starts from the name on the Workshop tab's Account page and is saved back there when you submit.
 - **Description**: a short summary shown in the list.
 - **Tags**: comma-separated, up to 10.
-- **License**: **CC-BY-4.0** or **CC0-1.0** (CC-BY-4.0).
 - **Notes shown on the item's page**: longer text shown under the description.
 - **Cover image**: optional picture shown in listings, such as a game's banner art; **Browse** picks a PNG, JPG, GIF, or WebP image of up to 5 MB and **Clear** removes it.
   For game data it starts filled with the game's background image from Playnite, or its cover image when there is no background.
 - **Update my earlier submission**: pick one of your published items of this kind (the list is filled from the Workshop index, so it also covers items shared from this install before they had an id), or type an item's id, to submit a new version of it instead of a new item.
-- A rights checkbox confirming the package is your own work or licensed for redistribution and holds no personal progress you want to keep private.
 - **Submit** uploads the package.
+
+Items shared from Playnite are published under CC-BY-4.0.
 
 Every submission carries a preview image the plugin draws from the package itself, in a fixed dark look that is the same for every sharer, so Workshop listings look consistent.
 For game data the preview is the achievement grid of the achievements the package changes, as your game shows them with the package applied, without your unlock status.
