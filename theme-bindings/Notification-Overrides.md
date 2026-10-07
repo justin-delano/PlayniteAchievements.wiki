@@ -83,7 +83,7 @@ Toast styling (each `Show*` flag follows the toast appearance settings):
 | --- | --- | --- |
 | `ToastUseThemeStyling` | `bool` | The toast's *Use my theme's template when available* setting. |
 | `ShowHeader`, `ShowName`, `ShowDescription`, `ShowCategory`, `ShowGameName`, `ShowGameCategorySeparator`, `ShowUnlockTime`, `ShowHeaderDateSeparator`, `ShowFriendAvatar` | `bool` | Text visibility. |
-| `ShowIcon`, `ShowIconColumn`, `ShowBadge`, `ShowInlineBadge`, `ShowRightBadge`, `ShowPercent`, `ShowRightPercent`, `ShowProviderIcon`, `HasIconFooter` | `bool` | Icon, badge, percent, and provider icon placement. |
+| `ShowIcon`, `ShowIconColumn`, `ShowBadge`, `ShowInlineBadge`, `ShowInlineGameBadge`, `ShowRightBadge`, `ShowPercent`, `ShowRightPercent`, `ShowProviderIcon`, `HasIconFooter` | `bool` | Icon, badge, percent, and provider icon placement. |
 | `ShowAccentStrip`, `ShowCountdownBar`, `CountdownBarBrush` | `bool`, `Brush` | Left accent spine and countdown bar. |
 | `ShowShineBorder`, `IconBorderBrush`, `RarityGlowEffect`, `AnimateRarityGlows`, `HasSoftGlowTier`, `ShowRayBurst`, `ShowCardRayBurst` | `bool`, `Brush`, `Effect` | Rarity glow visuals. |
 | `HasBorderGlow`, `BorderGlowEffect`, `ToastGlowMargin` | `bool`, `Effect`, `Thickness` | Card border glow and the margin reserved for it. |
@@ -99,7 +99,7 @@ Frame styling (each follows the frame appearance settings):
 | --- | --- | --- |
 | `FrameUseThemeStyling` | `bool` | The frame's *Use my theme's template when available* setting. |
 | `FrameShowHeader`, `FrameShowName`, `FrameShowDescription`, `FrameShowCategory`, `FrameShowGameName`, `FrameShowGameCategorySeparator`, `FrameShowUnlockTime`, `FrameShowHeaderDateSeparator` | `bool` | Text visibility. |
-| `FrameShowIcon`, `FrameShowIconColumn`, `FrameShowBadge`, `FrameShowInlineBadge`, `FrameShowRightBadge`, `FrameShowPercent`, `FrameShowRightPercent`, `FrameShowProviderIcon`, `FrameHasIconFooter` | `bool` | Icon, badge, percent, and provider icon placement. |
+| `FrameShowIcon`, `FrameShowIconColumn`, `FrameShowBadge`, `FrameShowInlineBadge`, `FrameShowInlineGameBadge`, `FrameShowRightBadge`, `FrameShowPercent`, `FrameShowRightPercent`, `FrameShowProviderIcon`, `FrameHasIconFooter` | `bool` | Icon, badge, percent, and provider icon placement. |
 | `FrameShowShineBorder`, `FrameShowRayBurst`, `FrameRarityGlowEffect`, `FrameRarityEdgeEffect`, `FrameTitleBrush` | `bool`, `Effect`, `Brush` | Rarity visuals. |
 | `FrameShowRadialVignette`, `FrameShowBottomWash`, `FrameRadialVignetteBrush`, `FrameBottomWashBrush` | `bool`, `Brush` | Vignette layers built from the frame's vignette strength setting. |
 | `FrameBadgeImage`, `FrameCompletedBadgeImage` | `ImageSource` | Synchronously decoded badge images. |
@@ -144,7 +144,7 @@ Every `ToastLineDescriptor` exposes `Parent`, `RowIndex`, `FontSize`, `FontFamil
 The header line adds `ShowHeader`, `ShowUnlockTime`, `ShowDateSeparator`, `ShowFriendAvatar`, `HeaderText`, `CompletionHeaderText`, and `FriendCompletionHeaderText`, resolved for its own surface.
 The title line adds `ShowName`, `TitleBrush`, `CompletedTitleBrush`, `ShowInlineBadge`, `InlineBadgeSource`, and `InlineBadgeSize`.
 The description line adds `ShowDescription`, `MaxLines`, `LineBoxHeight`, and `MaxTextHeight`.
-The game/category line adds `ShowGameName`, `ShowCategory`, `ShowSeparator`, `GameCategoryText`, and `HasGameCategoryContent`.
+The game/category line adds `ShowGameName`, `ShowCategory`, `ShowSeparator`, `GameCategoryText`, `HasGameCategoryContent`, `ShowInlineBadge`, `InlineBadgeSource`, and `InlineBadgeSize`.
 The progress line adds `ShowProgress`, `ProgressText`, `ProgressFraction`, `PreviousProgressFraction`, `BarBrush`, `TrackBrush`, `BarHeight`, and `BarCornerRadius`.
 Bind `Grid.Row="{Binding TitleLine.RowIndex}"` on one block per line to honor the user's line order, or render `ToastLines` in an `ItemsControl`.
 
