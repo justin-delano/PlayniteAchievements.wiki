@@ -1,6 +1,6 @@
 The Workshop tab gathers everything that touches the community [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop): browsing and installing items, your library of saved presets and Workshop items, bundles, and the identity your submissions carry.
 It has four pages: Browse, Library, Bundles, and Account.
-**Workshop** in Playnite's main menu opens the settings window on this tab; in fullscreen mode it opens the plugin's settings popout on it.
+In fullscreen mode the tab is in the plugin's settings popout.
 
 ## Browse and Library pages
 
