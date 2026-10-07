@@ -29,6 +29,7 @@ Game data items also name the game the package was made for and the library game
 - **Preview** downloads the package and shows it in a preview window before anything is installed, as described under Previewing an item below.
 - **Open on GitHub** opens the item's folder in the repository.
 - **Report this item** opens a GitHub issue for the item.
+- **Remove from Workshop**, shown on an item marked **Mine**, takes the item down after a confirmation; nobody can install it afterwards, while copies already installed stay where they are.
 
 An item built for a newer plugin shows *Requires extension version X or newer* and cannot be installed until you update.
 
@@ -100,6 +101,7 @@ The icon buttons below the list act on the item.
 - **Update** brings in a newer Workshop version, or for your own preset its latest save, and merges it into every linked place, keeping your edits.
 - **Reinstall** downloads a Workshop item again; when places are linked to it, it asks whether to **Merge** (your edits there stay) or **Replace** (the item is applied as published).
 - **Open on GitHub**, shown on an item marked **Mine**, opens the published item's folder in the repository.
+- **Remove from Workshop**, shown on an item marked **Mine**, takes the published item down after a confirmation and keeps your library copy.
 - **Export** is a menu whose **To file...** entry saves a copy of the item's package and whose **Share to Workshop** entry opens the share dialog with that file, so an item can be shared without applying it.
 - **Rename** renames the item; linked places stay linked.
 - **Delete** removes the item after a confirmation; places that used it keep what they have now.
