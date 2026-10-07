@@ -1,4 +1,4 @@
-The Display tab controls how the plugin renders everywhere: alignment and formatting, rarity badges and glows, Overview chart visibility, colors and fonts, and what locked or hidden achievements reveal; read it when the defaults do not suit you.
+The Display tab controls how the plugin renders everywhere: alignment and formatting, rarity badges and glows, which Overview panels show, colors and fonts, and what locked or hidden achievements reveal; read it when the defaults do not suit you.
 It has four pages: General, Colors, Spoilers, and Theme Migration.
 Per-grid options such as columns, row height, sort order, and cover images are set from each grid's right-click **Display Settings...** menu; see [Overview Window](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window) and [View Achievements Window](https://github.com/justin-delano/PlayniteAchievements/wiki/View-Achievements-Window).
 
@@ -33,25 +33,16 @@ The **Rarity** section styles rarity badges and glows, including the score card 
 - **Hardcore Border on RetroAchievements Unlocks**: gives Hardcore RetroAchievements unlocks a metallic border instead of a glow (on).
 - **Animate Rarity Glows**: fades glows in and out and turns the rays, with **Minimum Glow**, **Maximum Glow**, and **Speed** setting the pulse range and rate (on).
 
-The **Overview Charts** section toggles the Overview's charts; see [Overview Window](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window) for how they behave.
+The **Achievements Overview** section chooses which parts of the Overview window show; score card badge positions and the mini showcase's widgets are set in the window itself (see [Overview Window](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window)).
 
-- **Show Collection Score Card**: the Collection score card (on).
-- **Collection Badge Position**: puts the Collection card's tier badge on the **Left** or **Right**, where Right mirrors the card so the label, tier and caption right-align beside the badge and the points sit on the far left (Left; disabled while the card is hidden).
-- **Show Prestige Score Card**: the Prestige score card (on).
-- **Prestige Badge Position**: the same choice for the Prestige card (Left; disabled while the card is hidden).
-- **Show Completions Pie Chart**, **Show Platform Pie Chart**, **Show Rarity Pie Chart**, and **Show Trophy Pie Chart** (all on).
-- **Show Bar Charts**: the Achievements Over Time chart (on).
-- **Pie Center**: **Percentage** shows the unlocked percentage inside the ring, **Empty** leaves the ring open, and **Filled** draws a full pie (Percentage).
-- **Show Pie Icons**: the icons around each pie slice (on).
-- **Show Pie Legend**: a legend of up to eight entries beside each pie (off).
-- **Legend Position**: puts the legend on the **Left** or **Right** of the pie (Right).
-- **Show locked slice**: includes locked achievements as a slice (on).
-- **Small Slice Handling**: **Exact**, **Hide** (drops slices under 5%), or **Round** (rounds them up to 5%); the center percentage always uses exact counts (Round).
+- **Show Collection Score Card**: the Collection score card in the Overview header (on).
+- **Show Prestige Score Card**: the Prestige score card in the Overview header (on).
+- **Show Mini Showcase**: the row of linked widgets below the Overview's grids (on).
 
 The **Advanced** expander holds two items.
 
 - **Use Separate Locked Icons When Available**: downloads platform-supplied locked icons where they differ from the unlocked icon; otherwise the unlocked icon is shown in grayscale (off).
-- **Reset Display Settings**: reverts Display tab options, grid visibility, column layouts, row sizing, and Overview layout to defaults, including the Spoilers page and its cover images.
+- **Reset Display Settings**: reverts Display tab options, grid visibility, column layouts, row sizing, and Overview layout, including the mini showcase's widgets and height, to defaults, including the Spoilers page and its cover images.
 
 ## Colors page
 
