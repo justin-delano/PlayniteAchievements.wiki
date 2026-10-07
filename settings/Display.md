@@ -33,11 +33,11 @@ The **Rarity** section styles rarity badges and glows, including the score card 
 - **Hardcore Border on RetroAchievements Unlocks**: gives Hardcore RetroAchievements unlocks a metallic border instead of a glow (on).
 - **Animate Rarity Glows**: fades glows in and out and turns the rays, with **Minimum Glow**, **Maximum Glow**, and **Speed** setting the pulse range and rate (on).
 
-The **Achievements Overview** section chooses which parts of the Overview window show; score card badge positions and the mini showcase's widgets are set in the window itself (see [Overview Window](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window)).
+The **Achievements Overview** section chooses which parts of the Overview window show; the mini showcase's widgets and layout are edited from its right-click menu in the window itself (see [Overview Window](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window)).
 
 - **Show Collection Score Card**: the Collection score card in the Overview header (on).
 - **Show Prestige Score Card**: the Prestige score card in the Overview header (on).
-- **Show Mini Showcase**: the row of linked widgets below the Overview's grids (on).
+- **Show Mini Showcase**: the row of widgets below the Overview's grids that follow its filters and selected game (on).
 
 The **Advanced** expander holds two items.
 
