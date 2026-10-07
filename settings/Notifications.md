@@ -138,7 +138,6 @@ Picking one applies it to the pack shown, the global pack, the picked platform's
 **Export** offers **To file...**, which saves the shown pack's tiers that are not on the bundled default, your own files and theme sounds alike, as a `.pasounds` file, and **Share to Workshop**, which is disabled while every tier is on the bundled default.
 **Import** offers **From file...**, which adds a pack to the presets under its file name without changing any tier, and **From Workshop...**, which opens the Workshop's sounds.
 In a game's own Notifications tab the presets row, Export, and Import are disabled until **Use separate sounds for "..."** is ticked, and **From file...** there also applies the pack to the game.
-A game's own pack is not part of its `.pa` custom data export.
 
 ## Platforms page
 
