@@ -71,8 +71,8 @@ The [Themes](https://github.com/justin-delano/PlayniteAchievements/wiki/Themes) 
 
 ## Notifications
 
-The [Notifications](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications) tab has four pages: Behavior, Captures, Appearance, and Platforms.
-It covers unlock, friend, and progress notifications, sounds and controller vibration, unlock screenshots and clips, the look of the notification and screenshot frame, and per-platform on and off overrides.
+The [Notifications](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications) tab has four pages: Behavior, Captures, Styles, and Platforms.
+It covers unlock, friend, and progress notifications, controller vibration, unlock screenshots and clips, the look of the notification and screenshot frame, unlock sounds, and per-platform on and off overrides.
 
 ## Workshop
 
