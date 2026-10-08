@@ -153,8 +153,4 @@ Submissions upload directly from Playnite without an account; a workflow validat
 Your submissions are tied to the **Submitter key** shown on the Workshop tab's Account page, so later updates to an item have to come from an install that holds the same key; copy it there to carry the identity to another Playnite install (see [Workshop Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop-Settings)).
 The repository also has a submission issue form for sharing by hand.
 
-## Pointing at a fork
-
-**Workshop index URL** and **Workshop submission service URL** under Advanced on the Workshop tab's Account page switch the plugin to a fork or a local test service; leave both blank for the official Workshop (see [Workshop Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop-Settings)).
-
 See also [Notifications](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications) and [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display) for the preset dropdowns that library items are applied from.
