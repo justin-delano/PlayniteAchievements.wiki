@@ -9,7 +9,6 @@ With one game selected it holds:
 - **View Friends' Achievements** opens the friends variant of that window; it is shown only while friends features are on (see [Friends Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Friends-Overview)).
 - **Refresh Game** refreshes that one game and is hidden while a refresh is running.
 - **Manage Achievements** opens the [Manage Achievements](https://github.com/justin-delano/PlayniteAchievements/wiki/Manage-Achievements) window.
-- **Workshop** opens the [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop) filtered to that game's shared game data.
 - **View Captures** opens the [captures gallery](https://github.com/justin-delano/PlayniteAchievements/wiki/Captures) and is shown only when the game has captures.
 - A **Maintenance** submenu with **Clear Data**, **Exclude from Summaries**, **Exclude from Refreshes** and **Exclude from Refreshes and Clear Data**.
 
