@@ -45,6 +45,7 @@ Every row is on by default under the **Enable achievement hotkeys** master switc
 | Ctrl+Alt+M | Open Manage Achievements for the target game |
 | Ctrl+Alt+O | Open the Overview |
 | Ctrl+Alt+P | Open the plugin settings |
+| Ctrl+Alt+W | Open the Workshop |
 | C | Toggle category mode in the active achievement grid |
 | Ctrl+Alt+T | Retrigger the notification for the running game's most recent unlock |
 | F5 | Refresh the active plugin view (not rebindable) |
@@ -53,6 +54,7 @@ Game hotkeys act on the running game first, then on the game selected in the lib
 The category shortcut works while the active window shows an achievement grid with a category toggle, and applies to that whole window.
 Retrigger re-fires the full notification flow, including the screenshot and clip, and saves the captures to the game's capture folder; with **Write retriggers to a test folder** on, it also works with no game running, using the most recent unlock in your library.
 **Enable global hotkeys** is off by default; with it on, function keys and shortcuts with modifiers work outside Playnite, while plain letters and digits only work while Playnite is focused.
+The Workshop shortcut works only while Playnite is focused, even with global hotkeys on.
 
 ## Theme buttons
 
