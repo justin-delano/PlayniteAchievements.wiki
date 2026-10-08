@@ -90,7 +90,8 @@ Right-clicking an achievement row offers:
 
 Below the grids, the mini showcase holds one row of widgets linked to the Overview; **Show Mini Showcase** on the Display tab's General page hides it.
 By default it holds Completions, Platform, Rarity and Trophy pie charts followed by a Timeline twice as wide.
-It accepts four widget kinds, Pie Chart, Timeline, Overall Statistics and Activity Calendar, with the options described on [Showcase and Pin Collections](https://github.com/justin-delano/PlayniteAchievements/wiki/Showcase-And-Pin-Collections), except that pies have no **Show Control Bar** option and no widget has a custom title.
+It accepts four widget kinds, Pie Chart, Timeline, Overall Statistics and Activity Calendar, with the options described on [Showcase and Pin Collections](https://github.com/justin-delano/PlayniteAchievements/wiki/Showcase-And-Pin-Collections), except that no widget has a custom title.
+A pie's own control bar, when shown, narrows what it counts further than the Overview's filters do.
 
 Every widget follows the Games grid's search, **Platform**, **Progress** and **Activity** filters and the Achievements grid's date range, **Rarity** and **Trophy** filters, except the filter it sets itself.
 The Platform and Completions pies count whole games, so the achievement filters only choose which games they count; the Rarity and Trophy pies, the Timeline, the Activity Calendar and Overall Statistics count only the matching unlocks.
