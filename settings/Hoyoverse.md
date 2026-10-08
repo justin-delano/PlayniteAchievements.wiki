@@ -9,9 +9,9 @@ The Enable this platform switch at the top of the page turns HoYoverse tracking 
 
 ## Settings
 
-- **Enable Genshin Impact**: tracks Genshin Impact (on).
-- **Enable Honkai: Star Rail**: tracks Honkai: Star Rail (on).
-- **Enable Zenless Zone Zero**: tracks Zenless Zone Zero (on).
+- **Genshin Impact**: tracks Genshin Impact (on).
+- **Honkai: Star Rail**: tracks Honkai: Star Rail (on).
+- **Zenless Zone Zero**: tracks Zenless Zone Zero (on).
 - **Tracker Export Files**: one optional export file per game, picked with **Browse**, that marks achievements unlocked (empty). Supported formats are stardb-exporter, StarDB, Paimon.moe, SEELIE.me and rng.moe JSON, plus Star Rail Station `.dat`.
 
 ## Getting an export file
