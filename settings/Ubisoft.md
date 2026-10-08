@@ -15,11 +15,11 @@ The Enable this platform switch at the top of the page turns Ubisoft tracking on
 - **Sign out** clears the stored session.
 
 The sign-in stays valid across Playnite restarts, and the plugin resumes the remembered account on its own when Ubisoft's short-lived session expires.
-If Ubisoft forgets the account, after about a month without use or after signing out, refreshes report that a Ubisoft sign-in is required.
+If Ubisoft forgets the account, after about a month without use or after signing out, refreshes report that authentication is required.
 
 ## Settings
 
-- **Use Exophase for Metadata**: fills achievement rarity from Exophase, since Ubisoft publishes no completion rates; needs an Exophase sign-in (on).
+- **Use Exophase for Metadata**: fills achievement rarity from Exophase, since Ubisoft publishes no completion rates; needs an Exophase sign-in, and finds the game on Exophase by its Ubisoft title, so a renamed Playnite game still matches (on).
 
 ## Notes
 
