@@ -81,7 +81,7 @@ Open [Battle.net settings](https://github.com/justin-delano/PlayniteAchievements
 - Confirm Game Jolt is enabled and signed in on its page in the Platforms settings tab; only your own unlocked trophies are read, and nothing is available without a session.
 - Game Jolt matches games from the Game Jolt Library extension, whose game id is the numeric Game Jolt id, or games given a numeric Game Jolt game ID through the Platform Override on the Manage Achievements Overview tab; for any other game, set that override and refresh.
 
-### Ubisoft refreshes say a Ubisoft sign-in is required
+### Ubisoft refreshes say authentication is required
 
 Ubisoft forgets a remembered account after about a month without use or after a sign-out.
 Open [Ubisoft settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Ubisoft), click **Sign in**, finish signing in to Ubisoft Connect, then refresh.
