@@ -27,8 +27,3 @@ The **Account** section holds who you are on the Workshop.
 
 - **Your name**: the author name shown on your submissions; the share dialog starts from it, and the name you submit with is saved back here (blank; up to 40 characters).
 - **Submitter key**: the read-only key that ties your submissions to this install and is what lets you update them later. **Copy** puts it on the clipboard so another Playnite install can take over the same identity; **Paste** replaces it with the key on the clipboard after a confirmation, rejects clipboard text that is not a key, and leaves items submitted with the old key unupdatable from this install until you paste that key back.
-
-The **Advanced** section points the plugin at a different Workshop.
-
-- **Workshop index URL**: the item index the Browse and Library pages read (blank, which uses the official Workshop).
-- **Workshop submission service URL**: the service that receives Share to Workshop uploads (blank, which uses the official Workshop). Set both to use a fork or a local test service.
