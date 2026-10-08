@@ -45,7 +45,7 @@ Every row is on by default under the **Enable achievement hotkeys** master switc
 | Ctrl+Alt+M | Open Manage Achievements for the target game |
 | Ctrl+Alt+O | Open the Overview |
 | Ctrl+Alt+P | Open the plugin settings |
-| Ctrl+Alt+W | Open the Workshop |
+| Ctrl+Alt+W | Open the Workshop settings tab |
 | C | Toggle category mode in the active achievement grid |
 | Ctrl+Alt+T | Retrigger the notification for the running game's most recent unlock |
 | F5 | Refresh the active plugin view (not rebindable) |
