@@ -134,9 +134,9 @@ Importing a showcase page file adds the page, and importing a game data file rep
 
 Share to Workshop opens a dialog with these fields.
 
-- **Update my earlier submission**: **New item** (the default) shares a new item; picking one of your published items of this kind, or typing an item's id, submits a new version of it instead.
+- **Update my earlier submission**: **New submission** (the default) shares a new item; picking one of your published items of this kind, or typing an item's id, submits a new version of it instead.
   The list is filled from the Workshop index, so it also covers items shared from this install before they had an id.
-  Picking an item fills every field below with its published details, and picking **New item** puts the defaults back.
+  Picking an item fills every field below with its published details, and picking **New submission** puts the defaults back.
   Sharing a Library item marked **Mine** starts with that item picked.
 - **Name** and **Your name**; the latter starts from the name on the Workshop tab's Account page and is saved back there when you submit.
 - **Description**: a short summary shown in the list.
