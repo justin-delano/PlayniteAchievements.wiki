@@ -30,6 +30,7 @@ Game data items also name the game the package was made for and the library game
 - **Preview** downloads the package and shows it in a preview window before anything is installed, as described under Previewing an item below.
 - **Open on GitHub** opens the item's folder in the repository.
 - **Report this item** opens a GitHub issue for the item.
+- **Edit**, shown on an item marked **Mine**, opens the share dialog to change the item's published details, as described under Editing a published item below.
 - **Remove from Workshop**, shown on an item marked **Mine**, takes the item down after a confirmation; nobody can install it afterwards, while copies already installed stay where they are.
 
 An item built for a newer plugin shows *Requires extension version X or newer* and cannot be installed until you update.
@@ -103,6 +104,7 @@ The icon buttons below the list act on the item.
 - **Update** brings in a newer Workshop version, or for your own preset its latest save, and merges it into every linked place, keeping your edits.
 - **Reinstall** downloads a Workshop item again; when places are linked to it, it asks whether to **Merge** (your edits there stay) or **Replace** (the item is applied as published).
 - **Open on GitHub**, shown on an item marked **Mine**, opens the published item's folder in the repository.
+- **Edit**, shown on an item marked **Mine**, opens the share dialog to change the published item's details, as described under Editing a published item below.
 - **Remove from Workshop**, shown on an item marked **Mine**, takes the published item down after a confirmation and keeps your library copy.
 - **Export** is a menu whose **To file...** entry saves a copy of the item's package and whose **Share to Workshop** entry opens the share dialog with that file, so an item can be shared without applying it.
 - **Rename** renames the item; linked places stay linked.
@@ -132,17 +134,25 @@ Importing a showcase page file adds the page, and importing a game data file rep
 
 Share to Workshop opens a dialog with these fields.
 
+- **Update my earlier submission**: **New item** (the default) shares a new item; picking one of your published items of this kind, or typing an item's id, submits a new version of it instead.
+  The list is filled from the Workshop index, so it also covers items shared from this install before they had an id.
+  Picking an item fills every field below with its published details, and picking **New item** puts the defaults back.
+  Sharing a Library item marked **Mine** starts with that item picked.
 - **Name** and **Your name**; the latter starts from the name on the Workshop tab's Account page and is saved back there when you submit.
 - **Description**: a short summary shown in the list.
 - **Tags**: comma-separated, up to 10.
 - **Notes shown on the item's page**: longer text shown under the description.
 - **Cover image**: optional picture shown in listings, such as a game's banner art; **Browse** picks a PNG, JPG, GIF, or WebP image of up to 5 MB, **Clear** removes it, and clicking the picture below opens it full size.
   For game data it starts filled with the game's background image from Playnite, or its cover image when there is no background.
-- **Update my earlier submission**: pick one of your published items of this kind (the list is filled from the Workshop index, so it also covers items shared from this install before they had an id), or type an item's id, to submit a new version of it instead of a new item.
-  Sharing a Library item marked **Mine** starts with that item picked.
-- **Submit** uploads the package.
+- **Submit** uploads the package with these details.
 
 Items shared from Playnite are published under CC-BY-4.0.
+
+## Editing a published item
+
+**Edit** on an item marked **Mine**, in Browse or the Library, opens the same dialog without **Update my earlier submission**, filled with the item's published name, author, description, tags, notes, and cover image.
+**Submit** changes only those details: the package, version, and preview image stay as published, so nobody who installed the item is offered an update.
+The published cover image can be replaced with another but not removed.
 
 Every submission carries a preview image the plugin draws from the package itself, in a fixed dark look that is the same for every sharer, so Workshop listings look consistent.
 For game data the preview is the achievement grid of the achievements the package changes, as your game shows them with the package applied, without your unlock status.
