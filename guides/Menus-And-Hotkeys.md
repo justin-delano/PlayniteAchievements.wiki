@@ -24,10 +24,10 @@ View is not offered while the fullscreen progress display is on screen.
 
 ## Main menu
 
-Playnite's main menu has a **Playnite Achievements** section with **Achievements Overview**, which opens the [Overview window](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window), **Open Plugin Settings**, and **Workshop**, which opens the Workshop tab of the settings in its own window.
-In fullscreen mode Open Plugin Settings opens the settings in a popout window that saves when closed; fullscreen mode has no sidebar or top panel, so these items are the way in.
+Playnite's main menu has a **Playnite Achievements** section with **Overview**, which opens the [Overview window](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window), **Settings**, and **Workshop**, which opens the Workshop tab of the settings in its own window.
+In fullscreen mode Settings opens the settings in a popout window that saves when closed; fullscreen mode has no sidebar or top panel, so these items are the way in.
 A **Refresh** submenu holds **Recent Refresh**, **Full Refresh**, **Installed Refresh**, **Favorites Refresh**, **Selected Refresh**, **Missing Refresh** and **Custom Refresh...**; each refresh is described on [Refreshing](https://github.com/justin-delano/PlayniteAchievements/wiki/Refreshing).
-While a refresh is running, the section instead begins with **[Refresh in Progress]**, **View** and **Cancel**, followed by Achievements Overview, Open Plugin Settings and Workshop, and the Refresh submenu is hidden.
+While a refresh is running, the section instead begins with **[Refresh in Progress]**, **View** and **Cancel**, followed by Overview, Settings and Workshop, and the Refresh submenu is hidden.
 
 ## Sidebar and top panel
 
