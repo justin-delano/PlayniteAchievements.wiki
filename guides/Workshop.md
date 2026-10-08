@@ -21,6 +21,7 @@ Each row shows the item's cover image (or its preview when it has no cover, or a
 The download count in the list comes from the index, which is rebuilt daily and whenever an item is merged; selecting an item fetches the live count from the item's release, and the row and the detail pane show that count from then on.
 
 Selecting a row fills the detail pane with the cover image above the preview, author, version, downloads, update date, tags, a **Contains** summary of what the package carries, the description, and the author's notes.
+Click the cover or the preview to view it full size; click again or press Esc to close it.
 Game data items also name the game the package was made for and the library game it is applied to or matched.
 
 - **Install** downloads the package and adds it to your library as described below; the button reads **Update** when the Workshop has a newer version than the one in your library, and **In library** (disabled) when you are up to date.
@@ -135,7 +136,7 @@ Share to Workshop opens a dialog with these fields.
 - **Description**: a short summary shown in the list.
 - **Tags**: comma-separated, up to 10.
 - **Notes shown on the item's page**: longer text shown under the description.
-- **Cover image**: optional picture shown in listings, such as a game's banner art; **Browse** picks a PNG, JPG, GIF, or WebP image of up to 5 MB and **Clear** removes it.
+- **Cover image**: optional picture shown in listings, such as a game's banner art; **Browse** picks a PNG, JPG, GIF, or WebP image of up to 5 MB, **Clear** removes it, and clicking the picture below opens it full size.
   For game data it starts filled with the game's background image from Playnite, or its cover image when there is no background.
 - **Update my earlier submission**: pick one of your published items of this kind (the list is filled from the Workshop index, so it also covers items shared from this install before they had an id), or type an item's id, to submit a new version of it instead of a new item.
   Sharing a Library item marked **Mine** starts with that item picked.
