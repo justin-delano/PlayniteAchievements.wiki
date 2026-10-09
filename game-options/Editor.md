@@ -43,7 +43,7 @@ Columns can be resized, reordered and hidden through the menu on any column head
 - Status: the unlocked, capstone and goal glyphs the other achievement grids use.
 - Unlocked: editable only on an achievement you authored or on a manually tracked game.
 - Icon: the achievement's art, and a drop target for an unlocked icon.
-- Achievement Name and Description: editable text; Enter commits and Shift+Enter starts a new line.
+- Achievement Name and Description: editable text; Enter commits and Shift+Enter starts a new line, and text dropped on a cell replaces that achievement's name or description.
 - Unlock Time: a date and time, available only on an unlocked achievement.
 - Hidden, Goal, Capstone: per-achievement flags.
 - Rarity: editable only on an authored achievement, which starts at Common; a provider achievement derives it from the provider's percentages.
