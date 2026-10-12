@@ -12,17 +12,17 @@ The window has two tabs, **Browse** and **Library**, and the settings tab shows 
 
 ## Browse tab
 
-The toolbar has a search box, a kind filter (**All**, **Color sets**, **Notifications**, **Frames**, **Showcase pages**, **Sounds**, **Bundles**, **Game data**) when the window is not scoped, a sort (**Most downloaded**, **Most liked**, **Newest**, **Name**), and **Refresh**, which reloads the index.
+The toolbar has a search box, a kind filter (**All**, **Color sets**, **Notifications**, **Frames**, **Showcase pages**, **Sounds**, **Bundles**, **Game data**) when the window is not scoped, a sort (**Most installed**, the default, plus **Most liked**, **Newest**, and **Name**), and **Refresh**, which reloads the index.
 The **Color sets**, **Notifications**, **Frames**, and **Sounds** filters also list the bundles that carry that part, after the standalone items.
 **Only games in my library** appears while the kind filter is **All** or **Game data** and **Mine** is off, and hides items for games you do not own.
 **Mine** lists only the items published with your submitter key, of every kind.
-Each row shows the item's cover image (or its preview when it has no cover, or an icon for its kind when it has neither), name, kind, author, download count, and like count, plus an **Update available**, **In library**, or **Applied** marker when it applies and a **Mine** tag on items you published.
+Each row shows the item's cover image (or its preview when it has no cover, or an icon for its kind when it has neither), name, kind, author, install count, and like count, plus an **Update available**, **In library**, or **Applied** marker when it applies and a **Mine** tag on items you published.
 **In library** means the item is in your library, and deleting it from the Library page clears the marker; **Applied** marks game data that is on its game.
-The download count in the list comes from the index, which is rebuilt daily and whenever an item is merged; selecting an item fetches the live count from the item's release, and the row and the detail pane show that count from then on.
+The install count rises by one each time an install of the item succeeds, so a reinstall or a version update adds to it as well, while previewing an item or opening it does not.
 The like count beside it is a heart button: press it to add your like, press it again to take it back, and the heart is filled while you have liked the item.
 Liking is described under Liking an item below.
 
-Selecting a row fills the detail pane with the cover image above the preview, author, version, downloads, the same heart button and like count, update date, tags, a **Contains** summary of what the package carries, the description, and the author's notes.
+Selecting a row fills the detail pane with the cover image above the preview, author, version, installs, the same heart button and like count, update date, tags, a **Contains** summary of what the package carries, the description, and the author's notes.
 Click the cover or the preview to view it full size; click again or press Esc to close it.
 Game data items also name the game the package was made for and the library game it is applied to or matched.
 
@@ -42,7 +42,7 @@ An item built for a newer plugin shows *Requires extension version X or newer* a
 A like counts once per installation, and an item is liked from a Browse row, from the detail pane, or from the Library page.
 Your likes are recorded under the **Submitter key** on the Workshop tab's Account page, the same key that proves your submissions are yours, so there is no account and nothing else about you is sent; copying that key to another install carries your likes with it, and liking something creates the key when you have never shared anything (see [Workshop Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop-Settings)).
 Items you published are liked for you the first time the plugin sees them.
-When the Workshop's like service cannot be reached the hearts and counts are not shown at all, and browsing and installing work as usual.
+Install counts and like counts both come from the Workshop service; when it cannot be reached neither number is shown and the heart button is hidden, and browsing and installing work as usual.
 
 ## Previewing an item
 
