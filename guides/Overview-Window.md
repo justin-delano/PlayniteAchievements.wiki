@@ -25,7 +25,7 @@ Every mode is explained on [Refreshing](https://github.com/justin-delano/Playnit
 ## Score cards
 
 The header of the Overview view has two score card slots; **Score Cards** on the [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display) tab's General page picks the card in each slot or leaves it empty, and shows Collection and Prestige by default.
-Clicking a score card opens the **Score System** dialog, which explains how each score is earned and how levels and tiers advance.
+Clicking the Collection or Prestige card opens the **Score System** dialog, which explains how each score is earned and how levels and tiers advance.
 
 Collection and Prestige score your whole library, and each points card adds up one platform family's own points:
 
@@ -37,7 +37,7 @@ Collection and Prestige score your whole library, and each points card adds up o
 - **PlayStation Points** adds up the points of your PSN, RPCS3 and ShadPS4 games.
 - **_Platform_ Points** adds up the points of one other platform, with one card per platform, custom providers included.
 
-A points card shows the points earned out of the points its games hold, such as 10,000/40,000, with no badge, rank or level.
+A points card shows the points earned out of the points its games hold, such as 10,000/40,000, with a bar filled to that share, in the theme accent color until every point is earned and in the completed-game color after; it has no badge, rank or level and does not open the dialog.
 The earned figure counts every unlocked point of each game in its family, and the total counts the points of every achievement in those games, unlocked or not; both include point values edited in Manage Achievements and the points of custom achievements.
 A RetroAchievements achievement unlocked in softcore counts toward the total but not toward the points earned.
 Custom-only games with no custom provider count toward no points card.
