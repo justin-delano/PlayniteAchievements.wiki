@@ -38,6 +38,14 @@ Excluded from Summaries keeps the game out of the Overview window and all-games 
 With Include Hidden Games in Summaries off in [General settings](https://github.com/justin-delano/PlayniteAchievements/wiki/General), games hidden in Playnite are left out of summaries the same way, without changing this dropdown.
 The Maintenance submenu of the Playnite game menu toggles the same two states, and [Tag Sync](https://github.com/justin-delano/PlayniteAchievements/wiki/Tag-Sync) can mirror them as tags.
 
+## Points
+
+Points picks the points card this game's unlocked points count toward, and the choice saves as soon as it is made.
+**Default** follows the game's platform and names the card it implies, such as Default · PlayStation Points.
+Picking another card from the list counts the game's points there instead, and **None** counts them toward no card.
+Collection and Prestige are not affected.
+The points cards are described on [Overview Window](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window#score-cards).
+
 ## Separate locked icons
 
 Always use separate locked icons for this game downloads separate locked icons for this game when the platform provides them, whatever the global setting in [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display) says.
@@ -50,7 +58,7 @@ Playnite Game ID shows the game's identifier in the Playnite database.
 
 ## Custom data
 
-Everything you customize about a game is its custom data: achievement edits, authored achievements, order, categories, filters, goals, capstones, notes, icon overrides, the manual link, the platform override, the notification appearance and the game's own sound pack.
+Everything you customize about a game is its custom data: achievement edits, authored achievements, order, categories, filters, goals, capstones, notes, icon overrides, the manual link, the platform override, the points card choice, the notification appearance and the game's own sound pack.
 Custom data survives Clear and cache clears, and is removed by Clear Custom Data or by removing the game from the Playnite library.
 A game removed while the plugin was not running can leave a row behind with no game; Maintenance > Clear Data on that row's right-click menu deletes both its achievements and its custom data.
 
