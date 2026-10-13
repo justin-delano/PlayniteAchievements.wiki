@@ -76,6 +76,12 @@ Open [Battle.net settings](https://github.com/justin-delano/PlayniteAchievements
 - If the game carries a Platform Override for another provider, that provider refreshes it exclusively and RPCS3 never runs.
 - An NPWR override is a last resort; games are matched from the disc image or install folder on their own.
 
+### A Vita3K game shows no trophies
+
+- Install the game in Vita3K first; the trophy list appears only after installation, and unlock progress only after Vita3K has booted the game once.
+- Only the active Vita3K user is read, so check that the user you play on is the one selected in Vita3K.
+- When several Vita3K emulators are registered in Playnite, none is picked automatically; set the Executable Path on the [Vita3K settings page](https://github.com/justin-delano/PlayniteAchievements/wiki/Vita3K) or give the game a play action that launches with Vita3K.
+
 ### Game Jolt shows no trophies for a game
 
 - Confirm Game Jolt is enabled and signed in on its page in the Platforms settings tab; only your own unlocked trophies are read, and nothing is available without a session.
