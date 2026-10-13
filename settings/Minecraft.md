@@ -11,7 +11,7 @@ Each game's folders are found in this order, and the first match wins:
 - For a game whose title contains Minecraft, the folders in the Root Folder list below, or `%AppData%\.minecraft` when the list is empty.
 
 Titles naming another edition or spin-off, such as Minecraft Dungeons, Minecraft Legends, Minecraft: Story Mode, Bedrock, Windows 10 or Education Edition, and Hypixel, are not matched by name.
-A game is covered only when its folders contain at least one world.
+A game is covered only when its folders contain at least one world with advancements; worlds from versions before advancements existed, such as 1.7.10 packs, are not read.
 
 ## Settings
 
@@ -23,12 +23,12 @@ The status card above the list reports Succeeded when a listed folder, or `%AppD
 ## Notes
 
 - Every advancement shown in-game is read, including those added by mods and datapacks; recipe advancements and advancements without a display are left out.
-- Progress is merged across all of a game's worlds: an advancement is unlocked once any world completes it, with the earliest completion time.
+- Each instance keeps its own advancements, so a game covering several instances lists each instance separately; within an instance, progress is merged across its worlds and an advancement is unlocked once any world completes it, with the earliest completion time. Point the override at a single world folder to read only that world.
 - A locked advancement with several requirements shows progress from the world that is furthest along, except for hidden advancements.
-- Each in-game tab becomes a category, such as Minecraft, Nether, The End, Adventure and Husbandry plus any mod or datapack tabs, and the tab's icon becomes the category's default art.
+- Categories are the instance, named as the launcher shows it, with each in-game tab beneath it, such as Minecraft, Nether, The End, Adventure and Husbandry plus any mod or datapack tabs; the tab's icon becomes the subcategory's default art. Advancements in tabs the game never shows, such as a mod's internal tracking advancements, are left out.
 - Vanilla advancements are typed Base; mod and datapack advancements have no type.
 - Rarity follows the advancement frame: task is Common, goal Uncommon, challenge Rare and a hidden challenge Ultra Rare; there are no completion percentages.
-- Icons are the item and block textures from the game and its mods, and an advancement whose item has no flat texture shows no icon.
+- Icons are the textures the game and its mods draw each item with; an item drawn from a 3D or code-built model shows no icon.
 - Advancement names and descriptions follow the Language setting on the [General](https://github.com/justin-delano/PlayniteAchievements/wiki/General) page and fall back to English.
 - The game's own files are needed for the advancement list, so the folder must contain the installed game version; without it the game does not refresh and achievements already fetched stay in place.
 - Progress on multiplayer servers is stored on the server and is not read.
