@@ -33,6 +33,7 @@ These platforms supply category art, and art you set on a row always takes prece
 - PSN: each game's own icon in a collection that bundles several trophy sets.
 - RPCS3: each sub-game's icon in a collection, and each DLC trophy group's icon.
 - ShadPS4: each trophy group's icon, with the trophy set icon for the base game.
+- Vita3K: each DLC trophy group's icon.
 - RetroAchievements: the set icon for the base set and each subset.
 - Guild Wars 2: each achievement category's icon.
 - Riot: each challenge group's top-tier capstone token; the five top-level groups (Imagination, Expertise, Veterancy, Teamwork & Strategy, Collection) have no art of their own.
@@ -58,7 +59,7 @@ The types, in the order every menu lists them:
 Some platforms assign types automatically, and any of them except Softcore and Hardcore can be changed in the Editor:
 
 - Steam assigns Base, DLC and Update from SteamHunters groups when Use SteamHunters for Categories is on, and Unobtainable to achievements SteamHunters reports as unobtainable (see [Steam](https://github.com/justin-delano/PlayniteAchievements/wiki/Steam)).
-- PSN, RPCS3 and ShadPS4 assign Base or DLC from trophy groups.
+- PSN, RPCS3, ShadPS4 and Vita3K assign Base or DLC from trophy groups.
 - RetroAchievements assigns Base or Subset from the set, Progression, Win Condition or Missable from the achievement's own type, and Softcore or Hardcore from how it was unlocked (see [RetroAchievements](https://github.com/justin-delano/PlayniteAchievements/wiki/RetroAchievements)).
 - Riot marks archived challenges and past seasons' challenges Unobtainable, and challenges whose end date is still ahead Missable (see [Riot](https://github.com/justin-delano/PlayniteAchievements/wiki/Riot)).
 - Battle.net marks officially unobtainable World of Warcraft achievements Unobtainable, Guild Wars 2 marks historical achievements Unobtainable, Hypixel marks legacy achievements Unobtainable, and FFXIV marks limited-time achievements Missable.
