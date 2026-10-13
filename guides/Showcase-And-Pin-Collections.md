@@ -3,7 +3,7 @@ This page describes the Showcase, a set of dashboard pages built from widgets, a
 ## Opening the Showcase
 
 The Showcase is a view of the [Overview window](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window), third when friends features are on and second otherwise; the header refresh controls are hidden while it is showing.
-Every Showcase widget is also a Playnite start page widget through the StartPage extension, under the same name and with the same settings: Profile, Score Card, Pie Chart, Timeline, Overall Statistics, Mosaic, Screenshot Slideshow, Achievements Grid, Game Grid and Activity Calendar.
+Every Showcase widget is also a Playnite start page widget through the StartPage extension, under the same name and with the same settings: Profile, Score Card, Pie Chart, Timeline, Overall Statistics, Mosaic, Screenshot Slideshow, Achievements Grid, Game Grid, Activity Calendar, Image and Text.
 A start page Pie Chart picks its pie type in its settings, and every start page widget except Profile can be added more than once.
 
 ## Pages and layout
@@ -16,7 +16,7 @@ A duplicated page is independent of its source, except that pinned widgets keep 
 The pencil button in the header switches the page into layout editing, and the eye button switches back.
 While editing, select a block to assign a widget to it, split it or merge it with a neighbour, drag widgets to move or swap them, and open a widget's settings or delete it.
 
-**Export page** is a submenu: **To file...** writes the page to a `.pashowcase` file holding the layout, each widget's settings and any profile card background image, while pin collections, search and filter state, and a profile card's name, subtitle, avatar and links are left out; **Share to Workshop** opens the share dialog for the page (see [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop)).
+**Export page** is a submenu: **To file...** writes the page to a `.pashowcase` file holding the layout, each widget's settings, any profile card background image and each Image widget's picture, while pin collections, search and filter state, and a profile card's name, subtitle, avatar and links are left out; **Share to Workshop** opens the share dialog for the page (see [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop)).
 **Import page** is a submenu: **From file...** adds the file's page after the current one and points pinned widgets at your default collections; **From Workshop...** opens the Workshop's showcase pages, which install as a new page linked to the Workshop item.
 A page linked to a Workshop item takes the item's updates and keeps the widgets, titles, options, layout, and grid settings you changed since; its state, a reset to the item as published, and Unlink are on the Workshop's Library page (see [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop)).
 Deleting a page removes its link.
@@ -36,6 +36,8 @@ Each widget's options are edited in its settings dialog, opened from the widget'
 - **Achievements Grid**: an achievement grid whose **Source** is Unlocked achievements, Pinned collection or Unlock next.
 - **Game Grid**: a game grid whose **Source** is All games, Pinned collection, Playnite favorites or Finish next.
 - **Activity Calendar**: a calendar heat map of unlocks per day over a time window (All by default), with **Show Control Bar** putting the time window picker below the calendar; clicking a day lists that day's unlocks, and clicking one opens it in the View Achievements window, except in the Overview's [mini showcase](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window), where a day click sets the Achievements grid's date range.
+- **Image**: one picture you choose with **Browse** and remove with **Clear**, filling the card edge to edge. The plugin keeps its own copy of the picture, so moving or deleting the original file does not affect the widget. **Fit** is Fit, which keeps the whole picture visible, or Fill, which covers the card and crops the overflow (Fill). **Horizontal alignment** (Left, Center or Right) and **Vertical alignment** (Top, Center or Bottom) choose where a fitted picture sits or which part of a filled picture stays visible (Center, Center).
+- **Text**: text you write in the **Text** box of its settings, where Enter adds a line and the text saves when the box loses focus or on Ctrl+Enter. Inline formatting covers `**bold**`, `*italic*`, `__underline__`, `~~strikethrough~~` and links written as `[label](https://...)` or as a bare `http`, `https` or `www` address, and links are clickable. **Text size** is Small, Normal, Large or Huge, sized to match the Playnite theme (Normal); **Font family** is Theme default or any installed font, with a search box (Theme default); **Horizontal alignment** and **Vertical alignment** place the text (Center, Center). Text longer than the card scrolls.
 
 ### Time windows
 
