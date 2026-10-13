@@ -26,7 +26,7 @@ The status card above the list reports Succeeded when a listed folder, or `%AppD
 - Progress is merged across all of a game's worlds: an advancement is unlocked once any world completes it, with the earliest completion time.
 - A locked advancement with several requirements shows progress from the world that is furthest along, except for hidden advancements.
 - Each in-game tab becomes a category, such as Minecraft, Nether, The End, Adventure and Husbandry plus any mod or datapack tabs, and the tab's icon becomes the category's default art.
-- Vanilla advancements are typed Base, and challenge advancements are also typed Challenge.
+- Vanilla advancements are typed Base; mod and datapack advancements have no type.
 - Rarity follows the advancement frame: task is Common, goal Uncommon, challenge Rare and a hidden challenge Ultra Rare; there are no completion percentages.
 - Icons are the item and block textures from the game and its mods, and an advancement whose item has no flat texture shows no icon.
 - Advancement names and descriptions follow the Language setting on the [General](https://github.com/justin-delano/PlayniteAchievements/wiki/General) page and fall back to English.
