@@ -94,21 +94,12 @@ Each achievement list holds `AchievementDetail` items.
 | `PrestigeRank` | `string` | Prestige rank. |
 | `PrestigeMastery` | `int` | Completed Prestige mastery passes. |
 | `GamerscoreScore` | `int` | Library-wide Gamerscore from Xbox and Xenia games. |
-| `GamerscoreLevel` | `int` | Gamerscore level. |
-| `GamerscoreLevelProgress` | `double` | Progress through the current Gamerscore level, 0 to 100. |
-| `GamerscoreRank` | `string` | Gamerscore rank. |
-| `GamerscoreMastery` | `int` | Completed Gamerscore mastery passes. |
+| `GamerscoreTotal` | `int` | Points of every achievement in Xbox and Xenia games, unlocked or not. |
 | `EpicXpScore` | `int` | Library-wide Epic XP. |
-| `EpicXpLevel` | `int` | Epic XP level. |
-| `EpicXpLevelProgress` | `double` | Progress through the current Epic XP level, 0 to 100. |
-| `EpicXpRank` | `string` | Epic XP rank. |
-| `EpicXpMastery` | `int` | Completed Epic XP mastery passes. |
+| `EpicXpTotal` | `int` | Points of every achievement in Epic games, unlocked or not. |
 | `RetroPointsScore` | `int` | Library-wide RetroAchievements points from hardcore unlocks. |
-| `RetroPointsLevel` | `int` | RetroAchievements points level. |
-| `RetroPointsLevelProgress` | `double` | Progress through the current RetroAchievements points level, 0 to 100. |
-| `RetroPointsRank` | `string` | RetroAchievements points rank. |
-| `RetroPointsMastery` | `int` | Completed RetroAchievements points mastery passes. |
-| `PointsScores` | `List<PointsScoreItem>` | Every points card with points, largest score first; each item has `FamilyKey` (`string`, the platform key, with `Xbox` for Gamerscore and `PSN` for PlayStation Points), `Name` (`string`, the card name such as Gamerscore or PlayStation Points), `Score` (`int`), `Level` (`int`), `LevelProgress` (`double`, 0 to 100), `Rank` (`string`) and `Mastery` (`int`). |
+| `RetroPointsTotal` | `int` | Points of every achievement in RetroAchievements games, unlocked or not. |
+| `PointsScores` | `List<PointsScoreItem>` | Every points card with points to earn, most earned first; each item has `FamilyKey` (`string`, the platform key, with `Xbox` for Gamerscore and `PSN` for PlayStation Points), `Name` (`string`, the card name such as Gamerscore or PlayStation Points), `Score` (`int`, the points earned) and `Total` (`int`, the points of every achievement in the card's games, unlocked or not). |
 
 Rank values are `Bronze5` to `Bronze1`, `Silver5` to `Silver1`, `Gold5` to `Gold1`, `Plat5` to `Plat1`, and `Master5` to `Master1`.
 How each score is earned and where its ranks start is described on [Overview Window](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window).
