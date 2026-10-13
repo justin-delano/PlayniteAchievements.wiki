@@ -108,6 +108,7 @@ Each achievement list holds `AchievementDetail` items.
 | `RetroPointsLevelProgress` | `double` | Progress through the current RetroAchievements points level, 0 to 100. |
 | `RetroPointsRank` | `string` | RetroAchievements points rank. |
 | `RetroPointsMastery` | `int` | Completed RetroAchievements points mastery passes. |
+| `PointsScores` | `List<PointsScoreItem>` | Every points card with points, largest score first; each item has `FamilyKey` (`string`, the platform key, with `Xbox` for Gamerscore and `PSN` for PlayStation Points), `Name` (`string`, the card name such as Gamerscore or PlayStation Points), `Score` (`int`), `Level` (`int`), `LevelProgress` (`double`, 0 to 100), `Rank` (`string`) and `Mastery` (`int`). |
 
 Rank values are `Bronze5` to `Bronze1`, `Silver5` to `Silver1`, `Gold5` to `Gold1`, `Plat5` to `Plat1`, and `Master5` to `Master1`.
 How each score is earned and where its ranks start is described on [Overview Window](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window).
