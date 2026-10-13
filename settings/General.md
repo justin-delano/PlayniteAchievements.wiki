@@ -21,6 +21,17 @@ It has six pages: General, Sync & Updates, Hotkeys, Editor, Tag Sync, and Mainte
 - **Default Overview Refresh Mode**: the mode the Overview's refresh button starts on: Recent, Full, Installed, Favorites, or Missing Refresh (Installed Refresh). See [Refreshing](https://github.com/justin-delano/PlayniteAchievements/wiki/Refreshing).
 - **Recent Games to Refresh**: how many recently played games a Recent Refresh targets (10).
 
+The **Filter presets** group excludes games automatically by your saved Playnite filters.
+Each setting opens a multi-select list of your saved filters in Playnite's order; filters that only sort or group, with no conditions, are greyed out.
+
+- **Exclude from Refreshes**: games matching any selected filter are excluded from refreshes; refreshing a game you selected still works, as with a manual exclusion (none).
+- **Exclude from Summaries**: games matching any selected filter are excluded from summaries (none).
+
+Anything a saved filter can match works, such as tags, categories, completion status, platform or source; to require several conditions together, save them as one filter in Playnite.
+For example, a saved filter for the completion statuses No Status and Unavailable keeps those games out once selected here.
+A game is excluded while it matches a selected filter and included again once it stops matching, and games are checked again when they change, when a saved filter is edited or deleted, when the selection changes, at startup, and before a newly added game's first refresh.
+Including or excluding a game yourself, from the game menu, an Overview row menu or [Manage Achievements](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview#game-exclusion), keeps your choice while the filters still match it, and the filters take over again once it stops matching; a game you excluded by hand is never included by a filter.
+
 An **Advanced** expander holds the less common refresh options.
 
 - **Include Hidden Games in Bulk Refreshes**: includes games hidden in Playnite in bulk refreshes; single-game and other targeted refreshes always include them (on).
@@ -64,9 +75,9 @@ Each template has **Reset to default**, a template that does not format shows an
 ## Tag Sync page
 
 - **Enable Tag Sync**: tags games in Playnite by achievement status; every other row on the page is hidden until this is on (off).
-- **Set Completion Status for Completed Games**: also sets Playnite's completion status on games you have completed (off). A completion status combo appears beside it while it is checked; Default uses the status named Completed.
+- **Set Completion Status for Completed Games**: gives games you have completed the chosen Playnite completion status and restores the status they had before once they are no longer completed or this option is turned off (off). A completion status combo appears beside it while it is checked; Default uses the status named Completed.
 - **Apply & Sync**: saves tag changes and runs a sync now.
-- **Remove All Tags**: removes the plugin's tags from your games.
+- **Remove All Tags**: removes the plugin's tags from your games and restores the completion statuses it set.
 
 An **Advanced** expander holds the **Tag Configuration** table, where each of the eight tags can be enabled and renamed.
 See [Tag Sync](https://github.com/justin-delano/PlayniteAchievements/wiki/Tag-Sync) for the tag list and how default names follow Playnite's language.
