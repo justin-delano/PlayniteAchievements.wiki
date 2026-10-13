@@ -76,12 +76,15 @@ The details pane spells the same action out in words and names the category's cu
 
 ## Notes
 
-The Edit button in the Note column, the Note entry in the row menu, and the details pane all open the same note dialog, with Bold, Italic and Underline buttons, a Preview, Save and Clear.
-Notes support three markers:
+The Edit button in the Note column, the Note entry in the row menu, and the details pane all open the same note dialog, with Bold, Italic, Underline, Strikethrough and Link buttons, a Preview, Save and Clear.
+Ctrl+B, Ctrl+I, Ctrl+U, Ctrl+Shift+X and Ctrl+K do the same from the keyboard, and pressing one again on formatted text removes the formatting.
+Notes support these markers, which can also be typed directly:
 
 - `**bold**`
 - `*italic*`
 - `__underline__`
+- `~~strikethrough~~`
+- `[label](https://...)` for a link; a bare `http`, `https` or `www` address is also a link
 
 ## Icons
 
