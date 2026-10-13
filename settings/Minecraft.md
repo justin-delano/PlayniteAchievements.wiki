@@ -15,7 +15,7 @@ A game is covered only when its folders contain at least one world.
 
 ## Settings
 
-- **Root Folder**: a list of Minecraft folders or launcher instances used for games named Minecraft that have no folder of their own; **Add** adds a row, **Browse** picks the folder for a row, and **Remove** deletes a row (empty, meaning `%AppData%\.minecraft`).
+- **Root Folder**: a list of .minecraft folders, single instances, or launcher folders such as `%AppData%PrismLauncher` whose instances are all read, used for games named Minecraft that have no folder of their own; **Add** adds a row, **Browse** picks the folder for a row, and **Remove** deletes a row (empty, meaning `%AppData%\.minecraft`).
 - **Player UUID**: the player whose progress is read, with or without dashes (empty, meaning the accounts signed in to the official launcher or to Prism Launcher, MultiMC or PolyMC).
 
 The status card above the list reports Succeeded when a listed folder, or `%AppData%\.minecraft` when the list is empty, is a Minecraft folder.
