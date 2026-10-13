@@ -41,7 +41,6 @@ A points card shows the points earned out of the points its games hold, such as 
 The earned figure counts every unlocked point of each game in its family, and the total counts the points of every achievement in those games, unlocked or not; both include point values edited in Manage Achievements and the points of custom achievements.
 A RetroAchievements achievement unlocked in softcore counts toward the total but not toward the points earned.
 Custom-only games with no custom provider count toward no points card.
-The **Points** dropdown on the Manage Achievements [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview#points) tab sends a game's points to a different card or to none.
 Card pickers always list Gamerscore, Epic XP and RetroAchievements Points, plus every other points card your library has points to earn; a card already picked stays listed even when its total is zero.
 
 Collection and Prestige each climb 25 ranks from Bronze V through Silver, Gold and Platinum to Master I, with 10 levels per rank.
