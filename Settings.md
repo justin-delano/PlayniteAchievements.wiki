@@ -41,6 +41,7 @@ Emulators & Retro:
 - [RetroAchievements](https://github.com/justin-delano/PlayniteAchievements/wiki/RetroAchievements)
 - [RPCS3](https://github.com/justin-delano/PlayniteAchievements/wiki/RPCS3)
 - [ShadPS4](https://github.com/justin-delano/PlayniteAchievements/wiki/ShadPS4)
+- [Vita3K](https://github.com/justin-delano/PlayniteAchievements/wiki/Vita3K)
 - [Xenia](https://github.com/justin-delano/PlayniteAchievements/wiki/Xenia)
 
 Manual & Aggregators:
