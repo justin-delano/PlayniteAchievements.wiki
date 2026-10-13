@@ -30,5 +30,5 @@ Their games are recognised from a library Source or platform named after the sto
 
 - A per-game Exophase override on the Manage Achievements [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview) tab assigns that game to Exophase exclusively and accepts an Exophase game id or slug.
 - Exophase is a friends source; friends are added by Exophase username on the [Friends](https://github.com/justin-delano/PlayniteAchievements/wiki/Friends) page.
-- The Use Exophase for Metadata switches on the EA, Ubisoft, Xbox, RPCS3, ShadPS4 and Xenia pages also need this sign-in.
+- The Use Exophase for Metadata switches on the EA, Ubisoft, Xbox, RPCS3, ShadPS4, Vita3K and Xenia pages also need this sign-in.
 - Games tracked by Exophase stay grouped under their own platform in platform-based views rather than under a separate Exophase group.
