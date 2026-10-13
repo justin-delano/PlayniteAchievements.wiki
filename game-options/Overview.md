@@ -37,6 +37,9 @@ Excluded from Bulk Refreshes keeps the game out of library-wide refreshes and le
 Excluded from Summaries keeps the game out of the Overview window and all-games summary data while its own views keep working.
 With Include Hidden Games in Summaries off in [General settings](https://github.com/justin-delano/PlayniteAchievements/wiki/General), games hidden in Playnite are left out of summaries the same way, without changing this dropdown.
 The Maintenance submenu of the Playnite game menu toggles the same two states, and [Tag Sync](https://github.com/justin-delano/PlayniteAchievements/wiki/Tag-Sync) can mirror them as tags.
+Saved Playnite filters selected under Filter presets in [General settings](https://github.com/justin-delano/PlayniteAchievements/wiki/General#sync--updates-page) can set these states too, and the row reads Set by a saved filter when the current exclusion came from one.
+Picking a state here keeps your choice over the filters while they still match the game.
+When you have included a game that a selected filter would exclude, Follow Saved Filters hands the choice back to the filters.
 
 ## Points
 
