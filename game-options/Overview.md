@@ -20,6 +20,7 @@ An override assigns the game to that platform exclusively, so no other platform 
 What the value box asks for depends on the platform:
 
 - An ID or slug: Steam App ID, RetroAchievements Game ID, Epic Game ID, GOG Product ID, PSN NP Communication ID, Xbox Title ID, EA Offer ID, Ubisoft Product ID, Game Jolt Game ID, ShadPS4 Match ID, RPCS3 NP Communication ID, Vita3K Title ID or NP Communication ID, Xenia Title ID, and Exophase Game ID or Slug, which may be left empty to match by name.
+- A folder: Minecraft takes a Minecraft folder, a launcher instance folder or a single world folder, and accepts Playnite path variables.
 - A fixed choice: HoYoverse and Battle.net offer a picker of their supported games.
 - No value: FFXIV, Guild Wars 2, Hypixel and Riot take only the platform itself.
 
