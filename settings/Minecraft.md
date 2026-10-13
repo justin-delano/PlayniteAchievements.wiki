@@ -19,7 +19,6 @@ A game is covered only when its folders contain at least one world.
 - **Player UUID**: the player whose progress is read, with or without dashes (empty, meaning the accounts signed in to the official launcher or to Prism Launcher, MultiMC or PolyMC).
 
 The status card above the list reports Succeeded when a listed folder, or `%AppData%\.minecraft` when the list is empty, is a Minecraft folder.
-A world that holds only one player's advancement file is always read, whatever the Player UUID.
 
 ## Notes
 
