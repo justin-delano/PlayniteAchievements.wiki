@@ -24,7 +24,7 @@ Every mode is explained on [Refreshing](https://github.com/justin-delano/Playnit
 
 ## Score cards
 
-The header of the Overview view has two score card slots, each with its tier badge on the left; **Score Cards** on the [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display) tab's General page picks the card in each slot or leaves it empty, and shows Collection and Prestige by default.
+The header of the Overview view has two score card slots; **Score Cards** on the [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display) tab's General page picks the card in each slot or leaves it empty, and shows Collection and Prestige by default.
 Clicking a score card opens the **Score System** dialog, which explains how each score is earned and how levels and tiers advance.
 
 Collection and Prestige score your whole library, and each points card adds up one platform family's own points:
@@ -37,15 +37,15 @@ Collection and Prestige score your whole library, and each points card adds up o
 - **PlayStation Points** adds up the points of your PSN, RPCS3 and ShadPS4 games.
 - **_Platform_ Points** adds up the points of one other platform, with one card per platform, custom providers included.
 
-A points card counts every unlocked point of each game in its family, including point values edited in Manage Achievements and the points of custom achievements.
+A points card shows the points earned out of the points its games hold, such as 10,000/40,000, with no badge, rank or level.
+The earned figure counts every unlocked point of each game in its family, and the total counts the points of every achievement in those games, unlocked or not; both include point values edited in Manage Achievements and the points of custom achievements.
+A RetroAchievements achievement unlocked in softcore counts toward the total but not toward the points earned.
 Custom-only games with no custom provider count toward no points card.
 The **Points** dropdown on the Manage Achievements [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview#points) tab sends a game's points to a different card or to none.
-Card pickers always list Gamerscore, Epic XP and RetroAchievements Points, plus every other points card your library has points for; a card already picked stays listed even when its total is zero.
+Card pickers always list Gamerscore, Epic XP and RetroAchievements Points, plus every other points card your library has points to earn; a card already picked stays listed even when its total is zero.
 
-Every score climbs 25 ranks from Bronze V through Silver, Gold and Platinum to Master I, with 10 levels per rank.
+Collection and Prestige each climb 25 ranks from Bronze V through Silver, Gold and Platinum to Master I, with 10 levels per rank.
 Completing Master I earns a Mastery and starts the ranks again from Bronze V while the level and score keep counting.
-The points cards rank on a ladder built on Xbox's lifetime Gamerscore milestones, with ranks starting at 0, 1,000, 2,000, 3,000, 5,000, 7,500, 10,000, 15,000, 20,000, 35,000, 50,000, 75,000, 100,000, 150,000, 200,000, 300,000, 500,000, 750,000, 1,000,000, 1,500,000, 2,000,000, 3,000,000, 4,000,000, 5,000,000 and 7,500,000 points and a Mastery at 10,000,000.
-Epic XP uses the same ladder scaled by 1.25, reaching Mastery at 12,500,000 XP, and RetroAchievements Points scaled by 0.4, reaching Mastery at 4,000,000 points.
 
 ## Games grid
 
