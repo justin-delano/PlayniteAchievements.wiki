@@ -34,7 +34,7 @@ Collection and Prestige score your whole library, and each points card adds up o
 - **Gamerscore** adds up the Gamerscore of your Xbox and Xenia games, including Xbox games tracked through Exophase.
 - **Epic XP** adds up the XP of your Epic games.
 - **RetroAchievements Points** adds up the points of your hardcore RetroAchievements unlocks.
-- **PlayStation Points** adds up the points of your PSN, RPCS3 and ShadPS4 games.
+- **PlayStation Points** adds up the points of your PSN, RPCS3, ShadPS4 and Vita3K games.
 - **_Platform_ Points** adds up the points of one other platform, with one card per platform, custom providers included.
 
 A points card shows the points earned out of the points its games hold, such as 10,000/40,000, with a bar filled to that share, in the theme accent color until every point is earned and in the completed-game color after; it has no badge, rank or level and does not open the dialog.
