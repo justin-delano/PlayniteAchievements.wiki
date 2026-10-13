@@ -116,6 +116,13 @@ Open [Ubisoft settings](https://github.com/justin-delano/PlayniteAchievements/wi
 
 - hypixel.net updates its profile pages on its own schedule, which can lag hours behind play, so an unlock appears on a refresh after the site has caught up rather than during the session.
 
+### A Minecraft game shows no advancements or does not update
+
+- When a world holds advancement files for several players and none belongs to an account signed in to the official launcher or to Prism Launcher, MultiMC or PolyMC, the game is skipped and its existing advancements stay in place; enter your Player UUID in [Minecraft settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Minecraft).
+- The advancement list comes from the installed game version, so the Minecraft folder or instance must still contain it; a folder with worlds but no installed version does not refresh.
+- Progress on multiplayer servers is stored on the server and is not read; only worlds saved in the game's own folder count.
+- A game not named Minecraft, or one launched through a launcher the plugin does not recognise, needs the Minecraft platform override on the Manage Achievements [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview) tab pointing at its folder, instance or world.
+
 ## Notifications and captures
 
 ### I enabled unlock recordings but get no clips
