@@ -88,7 +88,7 @@ A place that uses an item is linked to it: the colors, a sound pack scope, a not
 When the item gets a new version, every linked place takes the new version and keeps what you changed there since you applied it; values you left alone take the new version.
 An update merges into every place linked to the item at once, and the status line reports how many of your edits were kept.
 A notification or frame scope merges field by field, with each image and the custom template taken whole, and a kind you styled separately or stopped styling separately stays as you left it.
-A showcase page merges widget by widget: each widget's title, options, and grid settings, the page's layout as a whole, its name and track sizes, and a profile card's background, while widgets you added or removed stay as you left them; your pin collections and search and filter state on its widgets are never touched.
+A showcase page merges widget by widget: each widget's title, options, and grid settings, the page's layout as a whole, its name and track sizes, a profile card's background, and an Image widget's picture, while widgets you added or removed stay as you left them; your pin collections and search and filter state on its widgets are never touched.
 Saving your own preset again under the same name is a new version of it, and the places linked to it update from the Library page.
 A Workshop item whose preset file you changed outside the plugin is kept as your own preset when an update arrives, and the new version is added beside it under a numbered name, which the status line reports.
 
