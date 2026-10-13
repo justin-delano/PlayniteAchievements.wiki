@@ -7,7 +7,7 @@ Platform enablement and sign-in are set on the Platforms tab (see [Settings](htt
 The first refresh of a game records its current state and shows no notifications, so already-earned achievements do not fire a backlog.
 A refresh never removes an unlock already recorded, even when the platform reports it as locked again, so playing offline or resetting stats on the platform cannot make old unlocks notify again.
 To start a game over from the platform's current state, use **Clear Data** in the game menu's Maintenance submenu or **Clear** on the Manage Achievements [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview) tab.
-Games excluded from refreshes, through the Overview tab's Game Exclusion dropdown or the game menu, are skipped by the bulk modes.
+Games excluded from refreshes, through the Overview tab's Game Exclusion dropdown, the game menu, or a saved Playnite filter selected on the General tab's Sync & Updates page, are skipped by the bulk modes.
 
 ## Quick modes
 
