@@ -36,6 +36,7 @@ The **Rarity** section styles rarity badges and glows, including the score card 
 The **Achievements Overview** section chooses which parts of the Overview window show; the mini showcase's widgets and layout are edited from its right-click menu in the window itself (see [Overview Window](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window)).
 
 - **Score Cards**: two dropdowns choosing the score card in each of the Overview header's two slots, from Collection, Prestige, the points cards described on [Overview Window](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window#score-cards), or None (Collection, Prestige).
+- **Use Custom Rarity Colors**: draws both header score cards' badge, tier text and bar in the **Badge colors** set below instead of the shipped colors (off).
 - **Show Mini Showcase**: the row of widgets below the Overview's grids that follow its filters and selected game (on).
 
 The **Advanced** expander holds two items.
@@ -52,7 +53,7 @@ The **Presets** section has one card with two rows.
 
 Bundles, which carry colors together with sounds, a notification, and a frame, are exported, imported, and shared on the Workshop tab's Bundles page (see [Workshop Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop-Settings)).
 
-- **Badge colors**: a **Select** and **Reset** per rarity tier, per trophy grade, and for the **Completed game badge**, whose gradient start `#9C27B0` and gradient end `#2196F3` also color the completion glow and completed progress bars. Score cards take their badge, tier text and bar from their rank's tier color, and Master ranks from the completed game badge.
+- **Badge colors**: a **Select** and **Reset** per rarity tier, per trophy grade, and for the **Completed game badge**, whose gradient start `#9C27B0` and gradient end `#2196F3` also color the completion glow and completed progress bars. Score cards set to **Use Custom Rarity Colors** take their badge, tier text and bar from their rank's tier color, and Master ranks from the completed game badge; other score cards keep the shipped colors.
 - **Platform colors**: a **Select** and **Reset** per platform, used for icons, charts, and other platform visuals, plus **Reset All**.
 - **Advanced theme resources** (in the **Advanced** expander): each entry can **Follow Playnite**, be **Custom**, or be **Transparent**; the list includes the text font picker, which lists weight variants and previews each entry in its own face, and three editable text size entries.
 
