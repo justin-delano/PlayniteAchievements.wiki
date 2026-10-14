@@ -40,5 +40,6 @@ Turning it off stops new ones and keeps existing capstones, and a generated caps
 
 Auto Capstone can also give one category its own capstone, for a game whose achievements span several categories; the setting above only ever adds one for the whole game.
 A category auto capstone unlocks when every achievement in its category is unlocked, and adding one means the game is not finished until that category is.
+Moving an auto capstone to a named category makes it stand for that category, and moving it back to the default category makes it stand for the whole game; renaming or nesting its category leaves what it stands for unchanged.
 
 Capstones are part of the game's custom data: they survive cache clears and are removed by Clear Custom Data on the [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview) tab.
