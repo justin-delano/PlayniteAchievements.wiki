@@ -17,7 +17,7 @@ In the Open submenu, **Game** launches the game through Playnite and is disabled
 
 The grid lists the game's achievements with a control bar holding a search box, **Type** and **Category** dropdowns, a **Compare** dropdown when a friend has data for the game, and **Unlocked**, **Locked** and **Hidden** toggles.
 A category toggle groups the achievements under category rows; while a category is opened, a breadcrumb above the grid leads back out.
-The row menu, the Display Settings popup, the column header menu and Compare work as described on the [Overview window](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window) page.
+The row menu, the Display Settings popup, the column header menu, Compare and the grid behaviours, including which games show rarity, work as described on the [Overview window](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window) page.
 
 ## Category Grid
 
