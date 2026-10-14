@@ -186,7 +186,7 @@ Turn off **Use my theme's template when available** for that surface on the Noti
 
 ### My badge images and custom text disappeared after Reset to default
 
-**Reset to default** returns the selected surface to its built-in look: it deletes that surface's badge images, the notification background image and its header texts, and removes any custom template, after confirmation and with no undo.
+**Reset to default** returns the selected surface to its built-in look: it deletes that surface's badge images, background image and header texts, and removes any custom template, after confirmation and with no undo.
 Save a preset or export a style file first if you want a snapshot to return to.
 
 ### The notification card got smaller when I enabled the border glow
