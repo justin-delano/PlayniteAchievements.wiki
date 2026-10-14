@@ -24,7 +24,14 @@ Every mode is explained on [Refreshing](https://github.com/justin-delano/Playnit
 
 ## Score cards
 
-The header of the Overview view has two score card slots; **Score Cards** on the [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display) tab's General page picks the card in each slot or leaves it empty, and shows Collection and Prestige by default.
+The header of the Overview view has two score cards, Collection and Prestige by default; **Score Cards** on the [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display) tab's General page shows or hides each one.
+Right-clicking a card and choosing **Widget settings** opens that card's settings dialog, and each card keeps its own settings:
+
+- **Type**: Collection, Prestige or one of the points cards below (Collection for the first card, Prestige for the second).
+- **Badge Position**: puts the rank badge or platform icon on the Left or Right (Left).
+- **Show Total Points**: shows the points earned out of the total, or the points earned alone, while the bar fills by earned out of total either way (on); shown only for points cards.
+- **Use Custom Rarity Colors**: draws the card in the **Badge colors** set on the Display tab instead of the shipped colors (off); shown only for Collection and Prestige.
+
 Clicking the Collection or Prestige card opens the **Score System** dialog, which explains how each score is earned and how levels and tiers advance.
 
 Collection and Prestige score your whole library, and each points card adds up one platform family's own points:
@@ -37,11 +44,13 @@ Collection and Prestige score your whole library, and each points card adds up o
 - **PlayStation Points** adds up the points of your PSN, RPCS3, ShadPS4 and Vita3K games.
 - **_Platform_ Points** adds up the points of one other platform, with one card per platform, custom providers included.
 
-A points card shows the points earned out of the points its games hold, such as 10,000/40,000, with a bar filled to that share, in the theme accent color until every point is earned and in the completed-game color after; it has no badge, rank or level and does not open the dialog.
+A points card shows the points earned out of the points its games hold, such as 10,000/40,000, with a bar filled to that share.
+The platform's icon fills the card's height on the badge side, and the bar and points text are drawn in the platform's color from the Display tab's **Platform colors**, including after every point is earned.
+A points card has no badge, rank or level and does not open the dialog.
 The earned figure counts every unlocked point of each game in its family, and the total counts the points of every achievement in those games, unlocked or not; both include point values edited in Manage Achievements and the points of custom achievements.
 A RetroAchievements achievement unlocked in softcore counts toward the total but not toward the points earned.
 Custom-only games with no custom provider count toward no points card.
-Card pickers always list Gamerscore, Epic XP and RetroAchievements Points, plus every other points card your library has points to earn; a card already picked stays listed even when its total is zero.
+The **Type** picker always lists Gamerscore, Epic XP and RetroAchievements Points, plus every other points card your library has points to earn; a card already picked stays listed even when its total is zero.
 
 Collection and Prestige each climb 25 ranks from Bronze V through Silver, Gold and Platinum to Master I, with 10 levels per rank.
 Completing Master I earns a Mastery and starts the ranks again from Bronze V while the level and score keep counting.
