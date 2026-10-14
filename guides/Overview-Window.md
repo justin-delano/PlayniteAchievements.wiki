@@ -164,4 +164,6 @@ Picking the same friend again clears the comparison, and the choice resets when 
 - Clicking a column header cycles ascending, descending and the default sort.
 - Cells show tooltips: the description on name cells, counts on progress cells, the exact date on date cells, and the tier or rarity on badge cells.
 - Score, points and count cells that are zero render blank.
+- A game has rarity when its platform supplies unlock percentages or its own tiers, such as trophy grades or Gamerscore, or when one of its custom achievements sets a percent or tier; each refresh settles this again.
+- A game without rarity shows no **Rarity**, **Rarity Tier** or **Rarity Percent** column in its single-game achievement grids, including the theme achievement grid, and no rarity badges under its progress bar, while trophy badges still show.
 - The chevron at the right edge of a section header flips **Show Control Bar** for the grid beneath it.
