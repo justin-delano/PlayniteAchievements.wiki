@@ -101,7 +101,8 @@ Frame styling (each follows the frame appearance settings):
 | `FrameShowHeader`, `FrameShowName`, `FrameShowDescription`, `FrameShowCategory`, `FrameShowGameName`, `FrameShowGameCategorySeparator`, `FrameShowUnlockTime`, `FrameShowHeaderDateSeparator` | `bool` | Text visibility. |
 | `FrameShowIcon`, `FrameShowIconColumn`, `FrameShowBadge`, `FrameShowInlineBadge`, `FrameShowInlineGameBadge`, `FrameShowRightBadge`, `FrameShowPercent`, `FrameShowRightPercent`, `FrameShowProviderIcon`, `FrameHasIconFooter` | `bool` | Icon, badge, percent, and provider icon placement. |
 | `FrameShowShineBorder`, `FrameShowRayBurst`, `FrameRarityGlowEffect`, `FrameRarityEdgeEffect`, `FrameTitleBrush` | `bool`, `Effect`, `Brush` | Rarity visuals. |
-| `FrameShowRadialVignette`, `FrameShowBottomWash`, `FrameRadialVignetteBrush`, `FrameBottomWashBrush` | `bool`, `Brush` | Vignette layers built from the frame's vignette strength setting. |
+| `FrameShowRadialVignette`, `FrameShowBottomWash`, `FrameRadialVignetteBrush`, `FrameBottomWashBrush` | `bool`, `Brush` | Vignette layers built from the frame's vignette strength setting; `FrameShowBottomWash` is true only for the Full and Bottom vignettes. |
+| `FrameBackgroundImage`, `FrameShowBackgroundImage` | `ImageSource`, `bool` | The frame's background image, synchronously decoded and `null` unless the vignette is Background image and the file exists; the default template draws it first with `Stretch="Fill"`. |
 | `FrameBadgeImage`, `FrameCompletedBadgeImage` | `ImageSource` | Synchronously decoded badge images. |
 | `FrameFontFamily`, `FrameHeaderFontSize`, `FrameTitleFontSize`, `FrameRarityFontSize` | `FontFamily`, `double` | Fonts. |
 | `FrameIconSize`, `FrameBadgeSize`, `FrameRightBadgeSize`, `FrameProviderIconSize` | `double` | Render sizes. |
