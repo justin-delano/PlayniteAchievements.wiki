@@ -28,6 +28,7 @@ The status card above the list reports Succeeded when a listed folder, or `%AppD
 - Categories are the instance, named as the launcher shows it, with each in-game tab beneath it, such as Minecraft, Nether, The End, Adventure and Husbandry plus any mod or datapack tabs; the tab's icon becomes the subcategory's default art. Advancements in tabs the game never shows, such as a mod's internal tracking advancements, are left out.
 - Vanilla advancements are typed Base; mod and datapack advancements have no type.
 - Rarity follows the advancement frame: task is Common, goal Uncommon, challenge Rare and a hidden challenge Ultra Rare; there are no completion percentages.
+- While the game runs, an unlock is notified as soon as the game announces it in chat; advancements the game does not announce, or announcements in a language other than English, are notified when the world next saves (pausing, autosave or quitting).
 - Icons are the textures the game and its mods draw each item with; an item drawn from a 3D or code-built model shows no icon.
 - Advancement names and descriptions follow the Language setting on the [General](https://github.com/justin-delano/PlayniteAchievements/wiki/General) page and fall back to English.
 - The game's own files are needed for the advancement list, so the folder must contain the installed game version; without it the game does not refresh and achievements already fetched stay in place.
