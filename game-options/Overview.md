@@ -77,4 +77,4 @@ The game's own sound pack is not part of the package either; share it from the S
 Your own progress is not part of the package either: unlock states, unlock times, progress counts and goals stay out of an export, and progress totals travel.
 Importing a `.pa` package never changes unlock state, unlock times, progress or goals, so updated achievements keep their unlocks, a whole-game import keeps the game's goals, and manual-tracking unlocks survive when the package links the same source game.
 A spreadsheet imported on the Editor tab can set unlock state, unlock times and progress where the editor allows it (see [Spreadsheet import and export](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor#spreadsheet-import-and-export)).
-Chips under the card list what the game has customized, with counts, or read Not Customized when there is nothing.
+Chips under the card list what the game has customized, with counts that include the fields your custom achievements carry, or read Not Customized when there is nothing.
