@@ -73,7 +73,7 @@ Images:
 | `IconImage` | `ImageSource` | The achievement icon with locked, hidden, and grayscale decisions applied. |
 | `IconPath` | `string` | The same artwork as a path or pack URI. |
 | `GameIconPath`, `GameCoverPath` | `string` | Absolute paths to the Playnite game's icon and cover, or `null`. |
-| `BadgeImage` | `ImageSource` | Drawn rarity, capstone, or completed badge. |
+| `BadgeImage` | `ImageSource` | Drawn rarity, trophy, or completed badge; a capstone that is a platinum trophy draws the platinum. |
 | `FriendAvatar`, `HasFriendAvatar` | `string`, `bool` | Friend avatar path. |
 | `ToastBadgeSource`, `ToastBackgroundRenderSource`, `ToastBackgroundImagePath`, `HasToastBackground` | `object`, `object`, `string`, `bool` | Toast badge and user background image sources. |
 
