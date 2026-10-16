@@ -9,20 +9,17 @@ The Enable this platform switch at the top of the page turns Final Fantasy XIV t
 
 ## Sign in
 
-The character is identified by name, home world and region and looked up on the Lodestone.
+The character is identified by its profile URL from the Lodestone or FFXIV Collect.
 Unlock data comes from FFXIV Collect at ffxivcollect.com/characters, which indexes characters on demand: search for the character there, and if the result offers **Add** rather than **View**, select Add once to import it.
 Achievements must be set to public on the Lodestone.
-**Check** looks the character up and the status card reports the outcome: the resolved character and server on success, or that no character matched, that the Lodestone could not be reached, that the character is not yet on FFXIV Collect, or that its achievements are private.
+**Check** reads the character from FFXIV Collect and the status card reports the outcome: the character and server on success, or that the URL contains no character id, that the character is not yet on FFXIV Collect, or that its achievements are private.
 
 ## Settings
 
-- **Character name**: the in-game character name, for example `Raelys Skyborn` (empty).
-- **Home world**: the character's home world, for example `Behemoth` (empty).
-- **Region**: the Lodestone region used for the search, one of North America, Europe, Germany, France or Japan (North America).
+- **Lodestone or FFXIV Collect character profile URL**: the character's profile page, for example `https://na.finalfantasyxiv.com/lodestone/character/12345678/` or `https://ffxivcollect.com/characters/12345678`; the number on its own also works (empty).
 
 ## Notes
 
-- Name, home world and region must all match exactly; a partial name or the wrong region returns no match.
-- Editing any of the three fields clears the verified state, so run Check again after a change.
+- Editing the URL clears the verified state, so run Check again after a change.
 - When the achievements are private, a refresh reports the problem and leaves the achievements already imported untouched.
 - Final Fantasy XIV is not polled while the game runs; unlocks appear on the next refresh.
