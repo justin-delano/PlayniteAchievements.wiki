@@ -55,7 +55,7 @@ Identity and text:
 
 | Property | Type | Meaning |
 | --- | --- | --- |
-| `HeaderText`, `TitleText`, `Description`, `GameName`, `Category` | `string` | Card texts; `HeaderText` resolves the toast surface's header. |
+| `HeaderText`, `TitleText`, `Description`, `GameName`, `Category` | `string` | Card texts; `HeaderText` resolves the toast surface's header, and `Category` is the category's own name without its parent path, blank for Default. |
 | `FriendDisplayName`, `IsFriendUnlock` | `string`, `bool` | The friend for a friend unlock. |
 | `ProviderKey`, `ProviderName`, `ProviderColorHex` | `string` | The unlocking provider; drive per-provider `DataTrigger`s from `ProviderKey`. |
 | `ProviderIconKey`, `ProviderIcon` | `string`, `ImageSource` | Provider icon geometry key, and a ready-to-bind tinted image. |
