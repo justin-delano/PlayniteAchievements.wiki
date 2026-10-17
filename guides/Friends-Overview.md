@@ -8,7 +8,7 @@ Its header has its own refresh dropdown offering Recent, Full, Shared, Installed
 The scopes are explained on [Refreshing](https://github.com/justin-delano/PlayniteAchievements/wiki/Refreshing).
 The view stacks a friend list, a game list and, once both a friend and a game are selected, their achievements.
 
-### Friend Summaries grid
+### Friends grid
 
 The friend list shows each friend with avatar, name and counts.
 Its control bar has a search box and a **Platform** multi-select that filters by the friend's platform.
