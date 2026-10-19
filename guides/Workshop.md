@@ -16,6 +16,7 @@ The toolbar has a search box, a kind filter (**All**, **Color sets**, **Notifica
 The **Color sets**, **Notifications**, **Frames**, and **Sounds** filters also list the bundles that carry that part, after the standalone items.
 **Only games in my library** appears while the kind filter is **All** or **Game data** and **Mine** is off, and hides items for games you do not own.
 **Mine** lists only the items published with your submitter key, of every kind.
+The tags box beside the search box takes a comma-separated list of tags and matches them exactly; the button next to it switches between **Include**, which lists only items carrying any of those tags, and **Exclude**, which hides them.
 Each row shows the item's cover image (or its preview when it has no cover, or an icon for its kind when it has neither), name, kind, author, install count, and like count, plus an **Update available**, **In library**, or **Applied** marker when it applies and a **Mine** tag on items you published.
 **In library** means the item is in your library, and deleting it from the Library page clears the marker; **Applied** marks game data that is on its game.
 The install count rises by one each time an install of the item succeeds, so a reinstall or a version update adds to it as well, while previewing an item or opening it does not.
