@@ -88,7 +88,7 @@ Notes support these markers, which can also be typed directly:
 
 ## Icons
 
-The details pane carries the unlocked icon on top and the locked icon below, each with a preview, a path box, a clear button, and Browse and Paste buttons.
+The details pane carries the unlocked icon on top and the locked icon below, each with a preview, a path box, a clear button, and Paste and Browse buttons.
 The path boxes accept `http://` or `https://` URLs, local files, and images dragged from disk or a browser.
 Paste, or Ctrl+V on the slot, takes a copied image file, image URL or path, or image data such as a screenshot.
 Browse opens a file picker for `png`, `jpg`, `jpeg`, `bmp`, `gif`, `tif` and `tiff`.
