@@ -66,7 +66,7 @@ Clicking an achievement's row reveals every masked field on that row for the res
 
 - **Show (Hidden Achievement) Suffix**: appends a hidden marker to the title while the title itself stays masked (on).
 - **Show Friend Spoilers**: reveals friend achievement details you have not earned yourself (off; shown only while friends features are on).
-- **Cover Images**: your own **Locked** and **Hidden** images that cover a masked icon; drag an image file or link onto a row or use **Browse**, and **Clear** restores the built-in image. They are kept outside the icon cache, so clearing it leaves them in place, while **Reset Display Settings** clears them.
+- **Cover Images**: your own **Locked** and **Hidden** images that cover a masked icon; drag an image file or link onto a row, use **Browse**, or use **Paste** (or Ctrl+V) for a copied image file, link or screenshot, and **Clear** restores the built-in image. They are kept outside the icon cache, so clearing it leaves them in place, while **Reset Display Settings** clears them.
 
 ## Theme Migration page
 
