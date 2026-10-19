@@ -88,11 +88,12 @@ Notes support these markers, which can also be typed directly:
 
 ## Icons
 
-The details pane carries the unlocked icon on top and the locked icon below, each with a preview, a path box, a clear button and a Browse button.
+The details pane carries the unlocked icon on top and the locked icon below, each with a preview, a path box, a clear button, and Browse and Paste buttons.
 The path boxes accept `http://` or `https://` URLs, local files, and images dragged from disk or a browser.
+Paste, or Ctrl+V on the slot, takes a copied image file, image URL or path, or image data such as a screenshot.
 Browse opens a file picker for `png`, `jpg`, `jpeg`, `bmp`, `gif`, `tif` and `tiff`.
 The clear button reverts that variant to the provider icon and appears only when there is something to clear.
-There is no save button; an override commits on focus loss, Enter, file selection, drop or clear, and local files are copied so they keep working if the original moves.
+There is no save button; an override commits on focus loss, Enter, file selection, drop, paste or clear, and local files are copied so they keep working if the original moves.
 
 ## Revealing hidden achievements
 
