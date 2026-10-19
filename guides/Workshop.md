@@ -152,7 +152,7 @@ Share to Workshop opens a dialog with these fields.
 - **Description**: a short summary shown in the list.
 - **Tags**: comma-separated, up to 10.
 - **Notes shown on the item's page**: longer text shown under the description.
-- **Cover image**: optional picture shown in listings, such as a game's banner art; **Browse** picks a PNG, JPG, GIF, or WebP image of up to 5 MB, **Clear** removes it, and clicking the picture below opens it full size.
+- **Cover image**: optional picture shown in listings, such as a game's banner art; **Browse** picks a PNG, JPG, GIF, or WebP image of up to 5 MB, **Paste** takes a copied image file of those types or image data such as a screenshot, **Clear** removes it, and clicking the picture below opens it full size.
   For game data it starts filled with the game's background image from Playnite, or its cover image when there is no background.
 - **Submit** uploads the package with these details.
 
