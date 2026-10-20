@@ -42,7 +42,7 @@ On each row:
 - Drag the handle at the left to reorder the tag, which sets its place in tag menus.
 - The icon button shows a dimmed tag until an icon is chosen; clicking it opens a picker of Playnite's icon font, searchable by name, whose **None** clears the icon.
 - The name box renames the tag; a built-in tag shows its translated name until renamed, and clearing the box restores that name.
-- The color has a swatch (empty when the tag uses the default), a hex box that takes `#RRGGBB` or blank for the default, **Select** to open the color picker, and **Reset** to clear it.
+- The color has a swatch, a hex box that takes `#RRGGBB` or blank for the default (the theme's text color, shown in the swatch and dimmed in the box), **Select** to open the color picker, and **Reset** to clear it.
 - Remove deletes the tag and takes it off every achievement; Missable and Unobtainable show a lock instead, since they can be renamed and recolored but not removed.
 
 **Add**, under the list, creates a tag named Tag.
