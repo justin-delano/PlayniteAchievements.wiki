@@ -86,6 +86,7 @@ Its rows offer the achievement row menu described below.
 
 The Selected Game grid shows the achievements of the game selected in the Games grid.
 Its control bar has a search box, **Type** and **Category** dropdowns, a **Compare** dropdown when a friend has data for the game, **Unlocked**, **Locked** and **Hidden** toggles, and a category mode toggle.
+**Type** lists the category kinds and achievement tags the game's achievements carry (see [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories)), and the **Tags** column shows each achievement's tags.
 Category mode groups the rows under category rows in the game's category order; the C hotkey toggles it as well.
 Right-clicking a category row offers **Manage Categories**, which opens the game's [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories) tab.
 
@@ -96,7 +97,7 @@ Right-clicking an achievement row offers:
 - **Unlocked**, only on a locked achievement whose unlock state you own: one you authored in the Editor, or any achievement of a manually tracked game.
 - **Set as Goal**, which marks the achievement as a goal (see [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor)).
 - **Set Capstone**, which adds, replaces or removes a capstone (see [Capstones](https://github.com/justin-delano/PlayniteAchievements/wiki/Capstones)).
-- **Categories**, with **Type**, **Set Label...** and **Clear**.
+- **Categories**, with **Tags**, **Set Label...** and **Clear**.
 - **Filters**, with **Filter** and **Filter from Summaries**; filter scopes are explained on [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor).
 - **Notes**, with **View** and **Edit**.
 - **Display Settings...**.
