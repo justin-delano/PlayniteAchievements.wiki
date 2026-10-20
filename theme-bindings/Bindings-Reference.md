@@ -144,6 +144,7 @@ The dynamic-list filter, sort, scope, and reset commands are documented on [Dyna
 | `UnlockedCount` | `int` | Unlocked achievements. |
 | `AchievementCount` | `int` | Total achievements. |
 | `IsBaseCategory`, `IsDlcCategory`, `IsUpdateCategory`, `IsSubsetCategory` | `bool` | Category kind flags; set only on category summary items, and kinds combine, so a category that is both DLC and Update sets both `IsDlcCategory` and `IsUpdateCategory`. |
+| `CategoryKind` | `string` | The category's kind, such as `Base`, or kinds joined with a pipe when they combine; `null` when it has none and on ordinary game summaries. |
 | `Common`, `Uncommon`, `Rare`, `UltraRare` | `AchievementRarityStats` | Per-tier stats. |
 | `RareAndUltraRare` | `AchievementRarityStats` | Combined rare and ultra-rare stats. |
 | `Overall` | `AchievementRarityStats` | Aggregate across all rarity-classified achievements. |
@@ -186,9 +187,11 @@ The legacy trophy buckets on this type are listed on [Legacy Bindings](https://g
 | `PrestigeScore` | `int` | Prestige Score contribution. |
 | `ProgressNum`, `ProgressDenom` | `int?` | Current and target values for progress-tracked achievements. |
 | `TrophyType` | `string` | Provider trophy type, mainly PSN. |
-| `CategoryType` | `string` | Canonical category type values, pipe-delimited when there are several. |
+| `CategoryType` | `string` | The category kind and tag keys together, pipe-delimited. |
 | `CategoryKind` | `string` | Kind of the achievement's category (`Base`, `DLC`, `Update`, `Subset`), pipe-delimited when kinds combine, or `null`. |
 | `Tags` | `string` | Tag keys, pipe-delimited: built-in tags by name, such as `Missable`, and user tags as `u-` keys; also carries `Softcore` or `Hardcore` for RetroAchievements. |
+| `TagsDisplay` | `string` | Names of the achievement's tags, comma-separated, without `Softcore` and `Hardcore`. |
+| `CategoryTypeDisplay` | `string` | The kind and tag names together, comma-separated. |
 | `Category` | `string` | Category label. |
 | `ProviderCategory` | `string` | Category label as supplied by the provider. |
 | `CategoryArtPath` | `string` | Full path to the category's art, or `null`. |
