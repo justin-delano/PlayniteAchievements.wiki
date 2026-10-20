@@ -1,17 +1,14 @@
 This page covers the Tags tab of the Manage Achievements window, where the tags only one game uses are edited; read it to add a tag for a single game or to offer one of them to every game.
 
-## The tag list
+## The tab
 
-The tab lists the game's own tags, which its achievements can carry alongside the global tags on the settings window's Metadata tab.
+The tab has two columns.
+On the left, **This Game's Tags** lists the game's own tags, which its achievements can carry alongside the global tags.
+On the right, **Global Tags** shows the global tag list greyed and read-only, with each tag's icon, color and name; it is edited on the [Metadata](https://github.com/justin-delano/PlayniteAchievements/wiki/Metadata#tags) settings tab.
 What tags are and where achievements are tagged is described on [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories).
-Every edit is saved at once.
 
-On each row:
+## Editing the game's tags
 
-- The icon and color buttons set the tag's icon, picked from Playnite's icon font with a search by name, and its color; right-clicking the color button offers Reset.
-- The name box renames the tag, and the new name shows everywhere the tag is used.
-- The up and down arrows move the tag, which sets its place in tag menus after the global tags.
-- Make Global moves the tag into the global list, and achievements carrying it keep it.
-- Remove deletes the tag and takes it off every achievement of the game.
-
-Add, under the list, creates a tag named Tag.
+The game's tag list has the same rows, **Add** button and behaviour as the global list on [Metadata](https://github.com/justin-delano/PlayniteAchievements/wiki/Metadata#tags): drag handle, icon slot, name box, color, and Remove, with every edit saved at once.
+A game's tags come after the global tags in tag menus.
+Each row also has Make Global, which moves the tag into the global list; achievements carrying it keep it.
