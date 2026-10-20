@@ -197,7 +197,7 @@ A combined filter key joins keys with `+`, for example `Locked+Rare+UltraRare`.
 Keys from different groups combine with AND; keys from the same group combine with OR.
 Separate facet ComboBoxes compose the combined key automatically, and each facet key property reads its group back out of the combined key.
 A category type key matches an achievement whose category has that kind (`Base`, `DLC`, `Update`, `Subset`) or that carries that tag, and kinds combine, so an achievement in a `DLC|Update` category matches either key.
-The category type option collections list `All`, the kinds, every tag in the global tag list, then `Softcore` and `Hardcore`; the selected-game collection also lists that game's own tags, and a global tag option's `Label` is the tag's current name.
+The category type option collections list `All`, the kinds, every tag in the global tag list, then `Softcore` and `Hardcore`; the selected-game collection also lists that game's own tags, and every tag option's `Label` is the tag's current name.
 
 ## Sort keys
 
