@@ -1,0 +1,48 @@
+The Metadata tab chooses where each platform's icons, categories, rarity and auto capstone art come from, controls auto capstones, and holds the global tag list; read it to fill in data a platform lacks or to set up tags.
+It is one scrolling page with three sections: Sources, Auto Capstone, and Tags.
+
+## Sources
+
+The Sources grid has a **Default** row followed by one row per platform.
+Each platform cell offers **Default**, which follows the Default row, plus the sources listed below; **Own** is the platform's own data.
+Each choice is saved as soon as it is picked.
+When a source has matched a game to the wrong page, fix the match on the game's [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview) tab in Manage Achievements.
+
+- **Icons**: **Own**, or **PlayStation**, which takes original-size trophy icons from PlayStation trophy pages on Exophase without a sign-in; PlayStation is not offered on the PSN, RPCS3, ShadPS4 and Vita3K rows (Own).
+- **Categories**: **Own**; **Own + SteamHunters**, which keeps the platform's categories and fills the rest from SteamHunters; or **SteamHunters**, which replaces the platform's categories with the SteamHunters groups; SteamHunters also supplies category kinds, tags and DLC category art (Own, and Own + SteamHunters on the Steam row).
+- **Rarity**: **Own**, or **Exophase**, which fills rarity from Exophase; offered only on the Xbox, Xenia, EA, Ubisoft, RPCS3, ShadPS4 and Vita3K rows, and other rows show a dash (Exophase).
+- **Auto Capstone**: **Own**, or **PlayStation**, which gives auto capstones the art of the matching PlayStation platinum trophy where one exists; PlayStation is not offered on the PSN, RPCS3, ShadPS4 and Vita3K rows (PlayStation).
+
+How kinds and tags from these sources are shown is described on [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories).
+
+## Auto Capstone
+
+This section controls automatic capstones and the text authored auto capstones get (see [Capstones](https://github.com/justin-delano/PlayniteAchievements/wiki/Capstones)).
+
+- **Automatically Generate Auto Capstones**: after a game refreshes, gives it an auto capstone once if it has none yet; turning it on asks whether to also process games already in your library, and turning it off keeps existing capstones (off).
+
+The templates sit under **Game**, for capstones that stand for the whole game, and **Category**, for capstones that stand for one category.
+In a template, `{0}` is the game's name and `{1}` is the category's name.
+Each template has **Reset to default**, a template that does not format shows an error and is not saved, and a template left at its default follows Playnite's language.
+Saving a template also updates existing auto capstones whose title or description is still default text; text you edited is kept.
+
+- **Game** > **Name**: the title of a whole-game auto capstone (`{0}`).
+- **Game** > **Description**: the description of a whole-game auto capstone (`Obtain every base game achievement.`).
+- **Category** > **Name**: the title of a category auto capstone (`{0}: {1}`).
+- **Category** > **Description**: the description of a category auto capstone (`Obtain every achievement in {1}.`).
+
+## Tags
+
+This section is the global tag list every game can put on its achievements; a game's own tags are edited on its [Tags](https://github.com/justin-delano/PlayniteAchievements/wiki/Tags) tab, and what tags do is described on [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories).
+The list starts with the built-in tags, and every edit is saved at once.
+Renaming or removing a tag applies everywhere, because achievements refer to the tag rather than its name.
+
+On each row:
+
+- Drag the handle at the left to reorder the tag, which sets its place in tag menus.
+- The icon slot is dashed until an icon is chosen; clicking it opens a picker of Playnite's icon font, searchable by name, whose **None** clears the icon.
+- The name box renames the tag; a built-in tag shows its translated name until renamed, and clearing the box restores that name.
+- The color has a swatch, a hex box that takes `#RRGGBB` or blank for the default, **Select** to open the color picker, and **Reset** to clear it.
+- Remove deletes the tag and takes it off every achievement; Missable and Unobtainable show a lock instead, since they can be renamed and recolored but not removed.
+
+**Add**, under the list, creates a tag named Tag.
