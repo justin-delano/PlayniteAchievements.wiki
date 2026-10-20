@@ -186,7 +186,7 @@ Every facet accepts `All` plus the keys of its group.
 | Progress | achievements | `InProgress`, `NoProgress` |
 | Rarity | achievements | `Common`, `Uncommon`, `Rare`, `UltraRare` |
 | Trophy | achievements | `Platinum`, `Gold`, `Silver`, `Bronze` |
-| Category type | achievements | `Base`, `DLC`, `Update`, `Subset`, `Singleplayer`, `Multiplayer`, `Progression`, `SideQuest`, `WinCondition`, `PostGame`, `Completion`, `Collectable`, `Cumulative`, `Challenge`, `Difficulty`, `Stackable`, `Missable`, `Unobtainable`, `Miscellaneous`, `Softcore`, `Hardcore` |
+| Category type | achievements | `Base`, `DLC`, `Update`, `Subset`, `Singleplayer`, `Multiplayer`, `Progression`, `SideQuest`, `WinCondition`, `PostGame`, `Completion`, `Collectable`, `Cumulative`, `Challenge`, `Difficulty`, `Stackable`, `Missable`, `Unobtainable`, `Miscellaneous`, `Softcore`, `Hardcore`, and user tag keys such as `u-1a2b3c4d` |
 | Customization | achievements | `HasNotes`, `Capstone` |
 | Progress | game summaries | `Completed`, `Incomplete`, `NotStarted` |
 | Activity | game summaries | `Played`, `Unplayed` |
@@ -196,7 +196,8 @@ Every facet accepts `All` plus the keys of its group.
 A combined filter key joins keys with `+`, for example `Locked+Rare+UltraRare`.
 Keys from different groups combine with AND; keys from the same group combine with OR.
 Separate facet ComboBoxes compose the combined key automatically, and each facet key property reads its group back out of the combined key.
-An achievement with a multi-valued category type such as `Base|DLC` matches either key.
+A category type key matches an achievement whose category has that kind (`Base`, `DLC`, `Update`, `Subset`) or that carries that tag, and kinds combine, so an achievement in a `DLC|Update` category matches either key.
+The category type option collections list `All`, the kinds, every tag in the global tag list, then `Softcore` and `Hardcore`; the selected-game collection also lists that game's own tags, and a global tag option's `Label` is the tag's current name.
 
 ## Sort keys
 
