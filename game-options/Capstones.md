@@ -27,15 +27,15 @@ A whole-game auto capstone is filed in the first category the base game sits in,
 
 ## Auto capstone text
 
-An authored auto capstone takes its title and description from the templates on the Editor page of [General](https://github.com/justin-delano/PlayniteAchievements/wiki/General), one pair for whole-game capstones and one for category capstones.
+An authored auto capstone takes its title and description from the templates in the Auto Capstone section of [Metadata](https://github.com/justin-delano/PlayniteAchievements/wiki/Metadata), one pair for whole-game capstones and one for category capstones.
 By default a whole-game capstone is titled with the game's name and a category capstone with the game's name and the category's, and the descriptions follow Playnite's language.
-Apply on that page updates existing auto capstones whose title or description is still default text, meaning text that any template you have used, or a shipped default in any language, produces for that game.
+Saving a template updates existing auto capstones whose title or description is still default text, meaning text that any template you have used, or a shipped default in any language, produces for that game.
 A title or description you edited keeps its text, and so does text that contains the game's old name after the game was renamed.
 When the templates in effect differ from the ones last applied, the same update runs at startup, so changing Playnite's language also updates existing auto capstones.
 
 ## Automatic generation
 
-Automatically Generate Auto Capstones, on the Editor page of [General](https://github.com/justin-delano/PlayniteAchievements/wiki/General), gives each game an auto capstone once after it refreshes if it has no capstone yet, and turning it on asks whether to add them to games already in your library.
+Automatically Generate Auto Capstones, in the Auto Capstone section of [Metadata](https://github.com/justin-delano/PlayniteAchievements/wiki/Metadata), gives each game an auto capstone once after it refreshes if it has no capstone yet, and turning it on asks whether to add them to games already in your library.
 Turning it off stops new ones and keeps existing capstones, and a generated capstone you delete is not recreated.
 
 ## Category auto capstones
