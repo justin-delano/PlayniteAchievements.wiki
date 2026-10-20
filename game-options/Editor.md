@@ -1,4 +1,4 @@
-This page covers the Editor tab of the Manage Achievements window, where every achievement of one game is edited; read it to rename, re-icon, reorder, categorize, filter, note or author achievements, or to set goals and capstones.
+This page covers the Editor tab of the Manage Achievements window, where every achievement of one game is edited; read it to rename, re-icon, reorder, categorize, tag, filter, note or author achievements, or to set goals and capstones.
 
 ## The header
 
@@ -27,7 +27,7 @@ The search box matches achievement name, description and API name.
 Four dropdowns narrow the list further, and a dropdown with nothing ticked restricts nothing:
 
 - Category lists the game's categories as a tree.
-- Type lists the types the game's achievements carry, including Default when some have no type and the Softcore and Hardcore modes RetroAchievements derives; a row matches when any ticked type applies to it.
+- Tags lists the tags the game's achievements carry, plus the Softcore and Hardcore modes RetroAchievements records; a row matches when it carries any ticked tag.
 - Status offers Unlocked, Locked and Hidden; Hidden adds the hidden rows to whatever else is ticked, and on its own shows only the hidden achievements.
 - Customization narrows to the rows you have edited, or to the rows you have not.
 
@@ -48,11 +48,11 @@ Columns can be resized, reordered and hidden through the menu on any column head
 - Hidden, Goal, Capstone: per-achievement flags.
 - Rarity: editable only on an authored achievement, which starts at Common; a provider achievement derives it from the provider's percentages.
 - Trophy, Points, Progress: the trophy grade, the point value, and the progress numerator and denominator; a trophy of None removes the provider's grade and leaves the achievement out of trophy counts.
-- Category and Type: picked from the cell's menu.
+- Category and Tags: picked from the cell's menu; the tags on offer are described on [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories#tags).
 - Filters: None, Summaries (still listed, but left out of summary surfaces and their counts) or All (hidden from achievement views and all counts as well).
 - Note: a one-line preview with the full note in the tooltip and an Edit button.
 
-Right-clicking a row opens a menu built from the whole selection with Capstone (single row only), Goal, Filters, Category, Type, Note, Duplicate, Revert and Delete.
+Right-clicking a row opens a menu built from the whole selection with Capstone (single row only), Goal, Filters, Category, Type (which ticks tags), Note, Duplicate, Revert and Delete.
 
 ## Editing several achievements at once
 
