@@ -23,6 +23,7 @@ When the game's achievements sit in more than one category, Auto Capstone asks w
 An authored auto capstone derives its rarity, unlock state and unlock time from the achievements it stands for, so a game that is already finished gets a capstone that is already unlocked.
 An authored auto capstone is placed first in the achievement order, ahead of the rest of its category when it stands for one.
 It also takes the type of the achievements it stands for, such as Base or DLC, so it sits with them wherever achievements are grouped by type.
+A whole-game auto capstone is filed in the first category the base game sits in, and stays in the default category when that comes first.
 
 ## Auto capstone text
 
