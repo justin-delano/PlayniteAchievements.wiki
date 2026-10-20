@@ -1,5 +1,6 @@
-The General tab holds plugin-wide behavior: language, the friends features switch, background and in-game refreshes, hotkeys, auto capstones, Playnite tag sync, and maintenance tools; every user passes through it at least once.
-It has six pages: General, Sync & Updates, Hotkeys, Editor, Tag Sync, and Maintenance.
+The General tab holds plugin-wide behavior: language, the friends features switch, background and in-game refreshes, hotkeys, Playnite tag sync, and maintenance tools; every user passes through it at least once.
+It has five pages: General, Sync & Updates, Hotkeys, Tag Sync, and Maintenance.
+Auto capstones are set on the [Metadata](https://github.com/justin-delano/PlayniteAchievements/wiki/Metadata) tab.
 
 ## General page
 
@@ -55,22 +56,6 @@ Game-specific shortcuts act on the running game first, then the selected game.
 - **Group achievements by category**: flips category mode in the active window's achievement grid when that grid has a category toggle (`C`).
 - **Retrigger notification**: re-fires the full notification flow, including the screenshot and the clip when those are enabled, for the running game's most recently earned achievement, and saves the captures to that game's capture folder (`Ctrl+Alt+T`). It ignores the notification and capture delays, and it does nothing while no game is running unless the option below is on.
 - **Write retriggers to a test folder**: sends retriggered captures to a shared `Test` folder that the captures gallery never shows, and lets the retrigger shortcut fire for your most recent unlock across the whole library while no game is running (off).
-
-## Editor page
-
-The **Auto Capstone** card controls automatic capstones and the text authored auto capstones get (see [Capstones](https://github.com/justin-delano/PlayniteAchievements/wiki/Capstones)).
-
-- **Automatically Generate Auto Capstones**: after a game refreshes, gives it an auto capstone once if it has none yet; turning it on asks whether to also process games already in your library, and turning it off keeps existing capstones (off).
-
-The templates sit under **Game**, for capstones that stand for the whole game, and **Category**, for capstones that stand for one category.
-In a template, `{0}` is the game's name and `{1}` is the category's name.
-Each template has **Reset to default**, a template that does not format shows an error and is not saved, and a template left at its default follows Playnite's language.
-
-- **Game** > **Name**: the title of a whole-game auto capstone (`{0}`).
-- **Game** > **Description**: the description of a whole-game auto capstone (`Obtain every base game achievement.`).
-- **Category** > **Name**: the title of a category auto capstone (`{0}: {1}`).
-- **Category** > **Description**: the description of a category auto capstone (`Obtain every achievement in {1}.`).
-- **Apply**: after a confirmation, updates every existing auto capstone whose title or description is still default text to the current templates; text you edited is kept.
 
 ## Tag Sync page
 
