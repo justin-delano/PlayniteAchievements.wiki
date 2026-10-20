@@ -52,7 +52,7 @@ Columns can be resized, reordered and hidden through the menu on any column head
 - Filters: None, Summaries (still listed, but left out of summary surfaces and their counts) or All (hidden from achievement views and all counts as well).
 - Note: a one-line preview with the full note in the tooltip and an Edit button.
 
-Right-clicking a row opens a menu built from the whole selection with Capstone (single row only), Goal, Filters, Category, Type (which ticks tags), Note, Duplicate, Revert and Delete.
+Right-clicking a row opens a menu built from the whole selection with Capstone (single row only), Goal, Filters, Category, Tags, Note, Duplicate, Revert and Delete.
 
 ## Editing several achievements at once
 
