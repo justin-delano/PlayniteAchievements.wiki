@@ -19,6 +19,7 @@
 
 - [Settings Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Settings)
 - [General](https://github.com/justin-delano/PlayniteAchievements/wiki/General)
+- [Metadata](https://github.com/justin-delano/PlayniteAchievements/wiki/Metadata)
 - [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display)
 - [Themes](https://github.com/justin-delano/PlayniteAchievements/wiki/Themes)
 - [Notifications](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications)
