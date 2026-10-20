@@ -58,6 +58,7 @@
 - [Overview Tab](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview)
 - [Editor Tab](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor)
 - [Categories Tab](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories)
+- [Tags Tab](https://github.com/justin-delano/PlayniteAchievements/wiki/Tags)
 - [Capstones](https://github.com/justin-delano/PlayniteAchievements/wiki/Capstones)
 - [Manual Tracking](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual-Tracking)
 
