@@ -15,7 +15,7 @@ The Enable this platform switch at the top of the page turns Steam tracking on o
 ## Settings
 
 - **Steam Install Path Override**: the Steam installation whose local files are read for instant in-game unlock detection and for offline refreshes; leave it empty to detect Steam from the registry (empty).
-- **Use SteamHunters for Categories**: fills achievement categories and category types from SteamHunters during Steam refreshes, with default DLC category art taken from the Steam store (off). How category types are assigned and how art is replaced per game is described on [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories).
+- **Use SteamHunters for Categories**: fills achievement categories, category kinds and tags from SteamHunters during Steam refreshes, with default DLC category art taken from the Steam store (off). How kinds and tags are assigned and how art is replaced per game is described on [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories).
 
 ## Notes
 
