@@ -143,7 +143,7 @@ The dynamic-list filter, sort, scope, and reset commands are documented on [Dyna
 | `LastPlayed` | `DateTime?` | The Playnite game's `LastActivity`. |
 | `UnlockedCount` | `int` | Unlocked achievements. |
 | `AchievementCount` | `int` | Total achievements. |
-| `IsBaseCategory`, `IsDlcCategory`, `IsUpdateCategory`, `IsSubsetCategory` | `bool` | Category type flags; set only on category summary items. |
+| `IsBaseCategory`, `IsDlcCategory`, `IsUpdateCategory`, `IsSubsetCategory` | `bool` | Category kind flags; set only on category summary items, and kinds combine, so a category that is both DLC and Update sets both `IsDlcCategory` and `IsUpdateCategory`. |
 | `Common`, `Uncommon`, `Rare`, `UltraRare` | `AchievementRarityStats` | Per-tier stats. |
 | `RareAndUltraRare` | `AchievementRarityStats` | Combined rare and ultra-rare stats. |
 | `Overall` | `AchievementRarityStats` | Aggregate across all rarity-classified achievements. |
@@ -187,6 +187,8 @@ The legacy trophy buckets on this type are listed on [Legacy Bindings](https://g
 | `ProgressNum`, `ProgressDenom` | `int?` | Current and target values for progress-tracked achievements. |
 | `TrophyType` | `string` | Provider trophy type, mainly PSN. |
 | `CategoryType` | `string` | Canonical category type values, pipe-delimited when there are several. |
+| `CategoryKind` | `string` | Kind of the achievement's category (`Base`, `DLC`, `Update`, `Subset`), pipe-delimited when kinds combine, or `null`. |
+| `Tags` | `string` | Tag keys, pipe-delimited: built-in tags by name, such as `Missable`, and user tags as `u-` keys; also carries `Softcore` or `Hardcore` for RetroAchievements. |
 | `Category` | `string` | Category label. |
 | `ProviderCategory` | `string` | Category label as supplied by the provider. |
 | `CategoryArtPath` | `string` | Full path to the category's art, or `null`. |
@@ -263,7 +265,7 @@ Each exposes `Key`, `Label`, and `Count`, so a friend list can feed a ComboBox d
 | `TrophyPlatinumCount`, `TrophyGoldCount`, `TrophySilverCount`, `TrophyBronzeCount` and the matching `*Total` | `int` | Trophy counts; `HasTrophyTypes` is `true` when the game has trophy types. |
 | `SetDynamicFriendScopeProviderCommand`, `SetDynamicFriendScopeGameCommand` | `ICommand` | Scope the friend lists to this game's provider or to this game. |
 
-`FriendAchievementDisplayItem` (items of `DynamicFriendAchievements`) derives from `AchievementDisplayItem`, which exposes `DisplayName`, `Description`, `Unlocked`, `UnlockTimeUtc`, `UnlockTimeLocal`, `IconPath`, `Rarity`, `GlobalPercentUnlocked`, `RarityDetailText`, `TrophyType`, `Points`, `CategoryType`, `CategoryLabel`, `GameName`, `ProviderKey`, `FriendName`, `FriendAvatarPath`, and `FriendIsFavorite`, and adds:
+`FriendAchievementDisplayItem` (items of `DynamicFriendAchievements`) derives from `AchievementDisplayItem`, which exposes `DisplayName`, `Description`, `Unlocked`, `UnlockTimeUtc`, `UnlockTimeLocal`, `IconPath`, `Rarity`, `GlobalPercentUnlocked`, `RarityDetailText`, `TrophyType`, `Points`, `CategoryKind`, `Tags`, `TagsDisplay` (tag names), `CategoryType` and `CategoryTypeDisplay` (kind and tags together, as keys and as names), `CategoryLabel`, `GameName`, `ProviderKey`, `FriendName`, `FriendAvatarPath`, and `FriendIsFavorite`, and adds:
 
 | Path | Type | Meaning |
 | --- | --- | --- |
