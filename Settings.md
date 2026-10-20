@@ -1,15 +1,15 @@
 This page maps the plugin's settings window so you can find a setting quickly; each section links to the page that documents it in full.
 
-The settings window has seven tabs, in this order: **General**, **Platforms**, **Friends**, **Display**, **Themes**, **Notifications**, and **Workshop**.
-Every tab shows a page list on the left; select a page to see its settings on the right.
+The settings window has eight tabs, in this order: **General**, **Platforms**, **Metadata**, **Friends**, **Display**, **Themes**, **Notifications**, and **Workshop**.
+Every tab except Metadata shows a page list on the left; select a page to see its settings on the right.
 The Friends tab is shown only while **Enable Friends Features** on the General tab is on.
 In fullscreen mode the same window opens from the plugin's main menu item **Open Plugin Settings**, and closing it saves.
 Per-grid display options such as columns, row height, sort order, and cover images are not in the settings window; open them from a grid's right-click **Display Settings...** menu (see [Overview Window](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window)).
 
 ## General
 
-The [General](https://github.com/justin-delano/PlayniteAchievements/wiki/General) tab has six pages: General, Sync & Updates, Hotkeys, Editor, Tag Sync, and Maintenance.
-It covers language, the friends features switch, background and in-game refreshes, keyboard shortcuts, auto capstones, Playnite tag sync, and cache maintenance.
+The [General](https://github.com/justin-delano/PlayniteAchievements/wiki/General) tab has five pages: General, Sync & Updates, Hotkeys, Tag Sync, and Maintenance.
+It covers language, the friends features switch, background and in-game refreshes, keyboard shortcuts, Playnite tag sync, and cache maintenance.
 
 ## Platforms
 
@@ -58,6 +58,11 @@ Other:
 - [Minecraft](https://github.com/justin-delano/PlayniteAchievements/wiki/Minecraft)
 
 Google Play and Apple are listed with the subtitle "Uses Exophase" and have no settings of their own; selecting one opens the [Exophase](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase) page, which supplies their data.
+
+## Metadata
+
+The [Metadata](https://github.com/justin-delano/PlayniteAchievements/wiki/Metadata) tab is one scrolling page with three sections: Sources, Auto Capstone, and Tags.
+It covers where each platform's icons, categories, rarity and auto capstone art come from, automatic capstones and their text, and the global achievement tag list.
 
 ## Friends
 
