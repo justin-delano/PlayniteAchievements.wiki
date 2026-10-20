@@ -23,7 +23,7 @@ There is no sign-in; the player is identified by Minecraft username.
 - Hypixel does not record when an achievement was earned, so Hypixel achievements show no unlock date.
 - Tiered achievements become one entry per tier, named with the threshold that tier is earned at, for example Collectors Edition (250), with progress toward it.
 - Points come from Hypixel's achievement definitions, and rarity is shown only for one-time achievements, since Hypixel publishes completion rates only for those.
-- Legacy achievements are typed Unobtainable, and each minigame category uses that minigame's icon from hypixel.net as its art where the site shows one.
+- Legacy achievements are tagged Unobtainable, and each minigame category uses that minigame's icon from hypixel.net as its art where the site shows one.
 - Wool Games and Crazy Walls show no achievements, because the hypixel.net profile page lists none for them.
 - Hypixel is not polled while you play: hypixel.net can serve a profile page that is hours old, so new unlocks appear on a later refresh.
 - Editing the username clears the verified state, so run Check again after a change.
