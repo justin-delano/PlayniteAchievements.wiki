@@ -4,7 +4,7 @@ This page covers the Tags tab of the Manage Achievements window, where the tags 
 
 The tab has two columns.
 On the left are the game's own tags, which its achievements can carry alongside the global tags, followed by its fetched tags.
-On the right, greyed and read-only, is the global tag list, with each tag's icon, color and name; it is edited on the [Metadata](https://github.com/justin-delano/PlayniteAchievements/wiki/Metadata#tags) settings tab.
+On the right, greyed and read-only, is the global tag list, with each tag's icon, color and name; it is edited on the Tags page of the [Metadata](https://github.com/justin-delano/PlayniteAchievements/wiki/Metadata#tags) settings tab, which the gear beside the Global Tags heading opens.
 What tags are and where achievements are tagged is described on [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories).
 
 ## Editing the game's tags
