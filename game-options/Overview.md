@@ -30,6 +30,7 @@ Metadata links sets which sources fill in this game's data and which game page e
 It starts with the game's own row of the Metadata Sources grid, without the Platform and Rarity columns, where **Default** follows the game's platform row and **Off** turns a column's source off for this game; press Refresh to apply changed choices.
 Below it is one row per source that one of the game's choices uses, or whose link you entered yourself, and changing a choice adds or removes rows at once.
 PlayStation on a PSN, RPCS3, ShadPS4 or Vita3K game and Xbox on an Xbox or Xenia game have no row, since that data is the platform's own.
+A game on a platform no source has (RetroAchievements, Battle.net, Game Jolt, Riot Games, Final Fantasy XIV, Minecraft, Guild Wars 2, Hypixel or HoYoverse) has no Metadata links section.
 Each row has a link box, Apply, which pins the page and refreshes the game, and Reset, shown for a link you entered, which lets matching find the page again and refreshes the game.
 Under the box is what the source supplies to this game, and beside it how many of the game's achievements it matched at the last refresh.
 Edit, shown when some achievements are unmatched or you have paired some, opens a window for pairing the source's achievements with the game's by hand.
