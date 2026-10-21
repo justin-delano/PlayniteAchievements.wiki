@@ -25,4 +25,4 @@ The page walks you through three steps.
 ## Notes
 
 - NPSSO is a browser cookie; when it expires or stops validating, fetch a new one the same way.
-- Trophy groups become categories; how they are named and given a kind is described on [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories).
+- Trophy groups become categories; how they are named and given a type is described on [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories).
