@@ -59,7 +59,7 @@ Completing Master I earns a Mastery and starts the ranks again from Bronze V whi
 
 The Games grid on the left lists every game with achievement data.
 Its control bar has a search box and **Platform**, **Progress** (Complete, In Progress, No Progress) and **Activity** (Played, Unplayed) filters.
-While the Achievements grid's date range, **Rarity** or **Trophy** filter is set, the Games grid keeps only games with at least one matching unlock.
+While the Achievements grid's date range, **Rarity**, **Trophy** or **Tags** filter is set, the Games grid keeps only games with at least one matching unlock.
 Pressing Enter in the search box applies the search and leaves the box.
 Selecting a game shows its achievements in the Selected Game grid on the right.
 
@@ -76,10 +76,10 @@ Right-clicking a game row offers:
 
 While no game is selected, the right side shows the Achievements grid, which lists your unlocks across all games, newest first unless **Sort By** in its Display Settings chooses another order.
 It lists only unlocks from games the Games grid currently shows, so the Games grid's search and filters narrow it too.
-Its control bar has a search box, a date range dropdown, and **Rarity** and **Trophy** filters; the Trophy filter appears only when some unlock has a trophy grade.
+Its control bar has a search box, a date range dropdown, and **Rarity**, **Trophy** and **Tags** filters; the Trophy filter appears only when some unlock has a trophy grade.
 The date range dropdown reads **All Time** until a range is set, and opens a popup with **From** and **To** date pickers.
 Either date alone makes a one-way range, shown as **Since** or **Until** the date; each date has its own × button to clear it, and **Clear** removes both.
-**Rarity** and **Trophy** keep the unlocks of the chosen tiers or grades.
+**Rarity** and **Trophy** keep the unlocks of the chosen tiers or grades, and **Tags** lists the global tags and keeps the unlocks carrying any chosen tag.
 Its rows offer the achievement row menu described below.
 
 ## Selected Game grid
@@ -110,10 +110,10 @@ By default it holds Completions, Platform, Rarity and Trophy pie charts followed
 It accepts four widget kinds, Pie Chart, Timeline, Overall Statistics and Activity Calendar, with the options described on [Showcase and Pin Collections](https://github.com/justin-delano/PlayniteAchievements/wiki/Showcase-And-Pin-Collections), except that no widget has a custom title.
 A pie's own control bar, when shown, narrows what it counts further than the Overview's filters do.
 
-Every widget follows the Games grid's search, **Platform**, **Progress** and **Activity** filters and the Achievements grid's date range, **Rarity** and **Trophy** filters, except the filter it sets itself.
-The Platform and Completions pies count whole games, so the achievement filters only choose which games they count; the Rarity and Trophy pies, the Timeline, the Activity Calendar and Overall Statistics count only the matching unlocks.
+Every widget follows the Games grid's search, **Platform**, **Progress** and **Activity** filters and the Achievements grid's date range, **Rarity**, **Trophy** and **Tags** filters, except the filter it sets itself.
+The Platform and Completions pies count whole games, so the achievement filters only choose which games they count; the Rarity, Trophy and Tag pies, the Timeline, the Activity Calendar and Overall Statistics count only the matching unlocks.
 The Platform pie keeps every platform and highlights the selected ones, the Completions pie keeps both sides and highlights the selected one, and the Rarity and Trophy pies highlight the selected tiers or grades.
-Selecting a game narrows the Timeline, the Activity Calendar and Overall Statistics to that game, and the Rarity and Trophy pies too when the game has rarity or trophy data.
+Selecting a game narrows the Timeline, the Activity Calendar and Overall Statistics to that game, the Rarity and Trophy pies too when the game has rarity or trophy data, and a Tag pie, which then offers that game's tags.
 A widget's title, in small text over its top-left corner, names the game it is narrowed to, otherwise the platforms selected in the **Platform** filter, and is blank when neither applies.
 A linked Activity Calendar shows only the weeks its unlocks span.
 
@@ -122,6 +122,7 @@ Clicking in a widget filters the Overview:
 - A Platform pie slice toggles that platform in the **Platform** filter.
 - A Completions pie slice toggles complete or incomplete in the **Progress** filter.
 - A Rarity or Trophy pie slice toggles that tier or grade in the Achievements grid's **Rarity** or **Trophy** filter.
+- A Tag pie slice toggles that tag in the Achievements grid's **Tags** filter, and while a game is selected it picks or drops the tag in the Selected Game grid's **Tags** filter too.
 - A Locked slice clears that pie's filter.
 - A Timeline column or Activity Calendar day sets the Achievements grid's date range to its days, and clicking it again clears the range.
 
