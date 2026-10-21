@@ -8,7 +8,7 @@ A category's kind says which part of the game it covers, such as the base game o
 A tag marks an achievement, such as Missable or Multiplayer, and an achievement can carry several tags.
 The Tags filters in achievement grids offer the tags present on the listed achievements.
 
-Achievements are filed and tagged on the [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor) tab: the Category and Tags cells pick from menus, and the details pane's category picker ends with New Category..., which creates a category and files the selected achievements in it.
+Achievements are filed and tagged on the [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor) tab: the Category and Tags cells pick from menus, and searching a category or tag that does not exist offers Add, which creates it and applies it to the selected achievements.
 Achievement row menus in the achievement views offer Tags, Set Label... and Clear under Categories.
 The Categories tab manages the categories themselves and sets their kinds.
 The tags on offer are the global tag list on the [Metadata](https://github.com/justin-delano/PlayniteAchievements/wiki/Metadata) settings tab plus the game's own tags on the [Tags](https://github.com/justin-delano/PlayniteAchievements/wiki/Tags) tab.
