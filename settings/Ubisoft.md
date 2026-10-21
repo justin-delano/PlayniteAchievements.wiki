@@ -1,4 +1,4 @@
-Ubisoft tracks achievements for Ubisoft Connect games and needs a Ubisoft sign-in; read this page to sign in and to decide whether Exophase fills in rarity.
+Ubisoft tracks achievements for Ubisoft Connect games and needs a Ubisoft sign-in; read this page to sign in and to see where Ubisoft games get their rarity.
 The Enable this platform switch at the top of the page turns Ubisoft tracking on or off.
 
 ## Which games it covers
@@ -17,14 +17,11 @@ The Enable this platform switch at the top of the page turns Ubisoft tracking on
 The sign-in stays valid across Playnite restarts, and the plugin resumes the remembered account on its own when Ubisoft's short-lived session expires.
 If Ubisoft forgets the account, after about a month without use or after signing out, refreshes report that authentication is required.
 
-## Settings
-
-- **Use Exophase for Metadata**: fills achievement rarity from Exophase, since Ubisoft publishes no completion rates; needs an Exophase sign-in, and finds the game on Exophase by its Ubisoft title, so a renamed Playnite game still matches (on).
-
 ## Notes
 
 - Titles, descriptions, icons and unlock times come from Ubisoft, with text in the plugin's language.
 - Ubisoft marks no achievements as hidden.
+- Ubisoft publishes no completion rates, so the Ubisoft row on [Metadata](https://github.com/justin-delano/PlayniteAchievements/wiki/Metadata) takes rarity from Exophase by default, finding the game by its Ubisoft title so a game renamed in Playnite still matches.
 - Exophase can take over Ubisoft games entirely when Ubisoft is checked under Managed Platforms on the [Exophase](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase) page.
 
 See also: [Troubleshooting](https://github.com/justin-delano/PlayniteAchievements/wiki/Troubleshooting) for sign-in problems.
