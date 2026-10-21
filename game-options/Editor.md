@@ -105,7 +105,7 @@ Revealing lasts for the session only, and the masking itself follows [Display](h
 
 Add creates an achievement of your own, and Duplicate copies the selected achievements into authored ones.
 An authored achievement owns every field, including its unlock state and unlock time, and takes part in the order like any other row.
-The details pane's category picker ends with New Category..., which creates a category and files the selected achievements in it in one step.
+Searching the details pane's category picker or Tags list, or the row menu's Category and Tags lists, for a name that does not exist offers Add, which creates it and applies it to the selected achievements in one step.
 To move authored achievements with their icons to another game or another person, export Custom Data or share to the Workshop.
 A custom-achievements `.pa` package, which holds a `custom-achievements.csv` with the spreadsheet columns below and the icon files, imports through From file...: rows with a matching ID are updated and the rest are added.
 A package never carries unlock state, so updated rows keep theirs and added rows start locked.
