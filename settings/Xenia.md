@@ -10,7 +10,6 @@ The Enable this platform switch at the top of the page turns Xenia achievement t
 ## Settings
 
 - **Account Path**: a list of Xenia account folders, one per Xenia build such as stock, Canary or Netplay; **Add** adds a row, **Browse** picks the folder for a row, and **Remove** deletes a row (empty). Each entry is the innermost profile folder, `<Xenia Path>\content\<Account ID>\FFFE07D1\00010000\<Account ID>\`, which is the folder that contains a file named exactly `Account`.
-- **Use Exophase for Metadata**: fills missing achievement metadata from Exophase while the achievement data itself still comes from Xenia; needs an Exophase sign-in (off).
 
 The status card above the list shows whether the configured folders are valid.
 
@@ -20,4 +19,5 @@ The status card above the list shows whether the configured folders are valid.
 - Results from several folders are merged: an achievement is unlocked if any copy has it unlocked, and the earliest unlock time is kept.
 - Only progress that Xenia writes locally to the profile is tracked.
 - Pointing a row at the `xenia.exe` folder instead of the inner account folder is reported as an invalid account path.
+- Rarity comes from Exophase while the Xenia row's Rarity on [Metadata](https://github.com/justin-delano/PlayniteAchievements/wiki/Metadata) is Exophase, its default; achievements Exophase has no share for keep a rarity that follows their gamerscore.
 - A refresh that cannot locate a game's data leaves the achievements already fetched in place.
