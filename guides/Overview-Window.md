@@ -85,8 +85,8 @@ Its rows offer the achievement row menu described below.
 ## Selected Game grid
 
 The Selected Game grid shows the achievements of the game selected in the Games grid.
-Its control bar has a search box, **Type** and **Category** dropdowns, a **Compare** dropdown when a friend has data for the game, **Unlocked**, **Locked** and **Hidden** toggles, and a category mode toggle.
-**Type** lists the category types and achievement tags the game's achievements carry (see [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories)), and the **Tags** column shows each achievement's tags.
+Its control bar has a search box, **Tags** and **Category** dropdowns, a **Compare** dropdown when a friend has data for the game, **Unlocked**, **Locked** and **Hidden** toggles, and a category mode toggle.
+**Tags** lists the category types and achievement tags the game's achievements carry (see [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories)), and the **Tags** column shows each achievement's tags.
 Category mode groups the rows under category rows in the game's category order; the C hotkey toggles it as well.
 The **Type** column, off by default in both the achievement rows and the category rows, shows the category type (Base, DLC, Update or Subset) and sorts in that order.
 Right-clicking a category row offers **Manage Categories**, which opens the game's [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories) tab.
