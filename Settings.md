@@ -62,7 +62,7 @@ Google Play and Apple are listed with the subtitle "Uses Exophase" and have no s
 ## Metadata
 
 The [Metadata](https://github.com/justin-delano/PlayniteAchievements/wiki/Metadata) tab is one scrolling page with three sections: Sources, Auto Capstone, and Tags.
-It covers where each platform's icons, categories, rarity and auto capstone art come from, automatic capstones and their text, and the global achievement tag list.
+It covers where each platform's icons, categories, tags, rarity and auto capstone art come from, automatic capstones and their text, and the global achievement tag list.
 
 ## Friends
 
