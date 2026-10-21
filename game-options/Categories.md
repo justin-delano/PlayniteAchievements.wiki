@@ -1,16 +1,16 @@
-This page covers categories, category kinds and achievement tags, how they are assigned, and how the Categories tab of the Manage Achievements window manages a game's category list; read it to group achievements, tag them, or change how a game's categories are ordered and drawn.
+This page covers categories, category types and achievement tags, how they are assigned, and how the Categories tab of the Manage Achievements window manages a game's category list; read it to group achievements, tag them, or change how a game's categories are ordered and drawn.
 
-## Categories, kinds and tags
+## Categories, types and tags
 
 A category groups a game's achievements, and categories can nest inside one another.
 Providers supply categories such as a base set and its DLC, and you can add your own; achievements with no category form the Default category.
-A category's kind says which part of the game it covers, such as the base game or a DLC, and kinds combine, so a category can be both DLC and Update.
+A category's type says which part of the game it covers, such as the base game or a DLC, and types combine, so a category can be both DLC and Update.
 A tag marks an achievement, such as Missable or Multiplayer, and an achievement can carry several tags.
 The Tags filters in achievement grids offer the tags present on the listed achievements.
 
 Achievements are filed and tagged on the [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor) tab: the Category and Tags cells pick from menus, and searching a category or tag that does not exist offers Add, which creates it and applies it to the selected achievements.
 Achievement row menus in the achievement views offer Tags, Set Label... and Clear under Categories.
-The Categories tab manages the categories themselves and sets their kinds.
+The Categories tab manages the categories themselves and sets their types.
 The tags on offer are the global tag list on the [Metadata](https://github.com/justin-delano/PlayniteAchievements/wiki/Metadata) settings tab plus the game's own tags on the [Tags](https://github.com/justin-delano/PlayniteAchievements/wiki/Tags) tab.
 
 ## Manage categories
@@ -28,7 +28,7 @@ On each row:
 - The name box renames the category.
 - Category Art takes a URL, a file, a dropped image, or a copied image file, link or screenshot through Paste or Ctrl+V, with a clear button that returns to the provider's art when there is one; a category without art uses the game's cover or icon, per the Use Covers Instead of Icons for Missing Art display option.
 - Use for Games makes the category's art the game's image in game grids.
-- Kind is a menu that ticks Base, DLC, Update and Subset on and off, so kinds combine; None marks the category as having no kind, and Reset hands the kind back to the platform, which the cell shows dimmed and only when all the category's achievements agree on one.
+- Type is a menu that ticks Base, DLC, Update and Subset on and off, so types combine; None marks the category as having no type, and Reset hands the type back to the platform, which the cell shows dimmed and only when all the category's achievements agree on one.
 - Filters applies None, Summaries or All to every achievement directly in the category; subcategories keep their own scope, and the button is blank when the achievements differ.
 
 These platforms supply category art, and art you set on a row always takes precedence:
@@ -46,7 +46,7 @@ These platforms supply category art, and art you set on a row always takes prece
 Right-clicking a row offers Make subcategory of, Make top level, Merge into, Duplicate and Delete; deleting a category moves its achievements back to Default.
 Dragging categories here sets the category order on every surface; otherwise categories follow the order in which they first appear in the achievement list.
 
-## Kinds
+## Types
 
 - Base: the base game.
 - DLC: downloadable content.
@@ -67,7 +67,7 @@ The tag list starts with these built-in tags, in this order:
 Tag menus list the global tags in the tag list's order, followed by the game's own tags.
 Softcore and Hardcore record how a RetroAchievements achievement was earned; only a RetroAchievements refresh sets them, and they are offered in the Tags filters but cannot be assigned.
 
-Some platforms set kinds and tags automatically, and you can change any of them:
+Some platforms set types and tags automatically, and you can change any of them:
 
 - SteamHunters, for platforms whose Categories source includes it, sets Base, DLC and Update from its groups, tags achievements in multiplayer groups Multiplayer, and tags achievements SteamHunters reports as unobtainable Unobtainable (see [Metadata](https://github.com/justin-delano/PlayniteAchievements/wiki/Metadata)).
 - PSN, RPCS3, ShadPS4 and Vita3K set Base or DLC from trophy groups.
