@@ -27,17 +27,18 @@ What the value box asks for depends on the platform:
 ## Metadata links
 
 Metadata links sets which sources fill in this game's data and which game page each source uses (see [Metadata](https://github.com/justin-delano/PlayniteAchievements/wiki/Metadata)).
-It starts with the game's own row of the Metadata Sources grid, without Rarity, where **Default** follows the game's platform row and **Own** turns a source off for this game; press Refresh to apply changed choices.
-Below it is one row per source the game can use, each with a link box, Apply, which pins the page and refreshes the game, and Reset, shown for a link you entered, which lets matching find the page again.
+It starts with the game's own row of the Metadata Sources grid, without the Platform and Rarity columns, where **Default** follows the game's platform row and **Off** turns a column's source off for this game; press Refresh to apply changed choices.
+Below it is one row per source that one of the game's choices uses, or whose link you entered yourself, and changing a choice adds or removes rows at once.
+PlayStation on a PSN, RPCS3, ShadPS4 or Vita3K game and Xbox on an Xbox or Xenia game have no row, since that data is the platform's own.
+Each row has a link box, Apply, which pins the page and refreshes the game, and Reset, shown for a link you entered, which lets matching find the page again and refreshes the game.
 Under the box is what the source supplies to this game, and beside it how many of the game's achievements it matched at the last refresh.
 Edit, shown when some achievements are unmatched or you have paired some, opens a window for pairing the source's achievements with the game's by hand.
 
 What the link box takes:
 
-- PlayStation and Xbox: an Exophase game ID.
+- PlayStation, Xbox and Exophase: an Exophase game slug or exophase.com game URL; for Exophase it is the game's own platform's page, and an RPCS3 collection holds one page per trophy set, separated by commas.
 - SteamHunters: a Steam App ID.
 - TrueGaming: a page slug from the game's name, such as `Fallout-4`, or a full page URL from TrueAchievements, TrueTrophies or TrueSteamAchievements, which may be a different site from the platform's.
-- Exophase: an exophase.com game URL or the bare slug of the page rarity comes from; the row appears only when the platform's Rarity source is Exophase, and its link takes effect on the next refresh instead of refreshing the game.
 
 ## Game exclusion
 
