@@ -15,7 +15,7 @@ The window has five tabs.
 
 - [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview): status, platform override, exclusions, custom data import and export, and the game's Workshop game data.
 - [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor): every achievement the game has, where names, icons, order, categories, tags, filters, goals, capstones and notes are edited and custom achievements are authored.
-- [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories): the game's category list, with its order, nesting, names, art and kinds.
+- [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories): the game's category list, with its order, nesting, names, art and types.
 - [Tags](https://github.com/justin-delano/PlayniteAchievements/wiki/Tags): the tags only this game uses.
 - Notifications: the game's notification appearance.
 
