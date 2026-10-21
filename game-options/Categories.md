@@ -5,13 +5,13 @@ This page covers categories, category types and achievement tags, how they are a
 A category groups a game's achievements, and categories can nest inside one another.
 Providers supply categories such as a base set and its DLC, and you can add your own; achievements with no category form the Default category.
 A category's type says which part of the game it covers, such as the base game or a DLC, and types combine, so a category can be both DLC and Update.
-A tag marks an achievement, such as Missable or Multiplayer, and an achievement can carry several tags.
+A tag marks an achievement, such as Missable or Multiplayer, and an achievement can carry several tags; the tag lists name and color tags, while the tags themselves sit on the achievements.
 The Tags filters in achievement grids offer the tags present on the listed achievements.
 
 Achievements are filed and tagged on the [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor) tab: the Category and Tags cells pick from menus, and searching a category or tag that does not exist offers Add, which creates it and applies it to the selected achievements.
 Achievement row menus in the achievement views offer Tags, Set Label... and Clear under Categories.
 The Categories tab manages the categories themselves and sets their types.
-The tags on offer are the global tag list on the [Metadata](https://github.com/justin-delano/PlayniteAchievements/wiki/Metadata) settings tab plus the game's own tags on the [Tags](https://github.com/justin-delano/PlayniteAchievements/wiki/Tags) tab.
+The tags on offer are the global tag list on the [Metadata](https://github.com/justin-delano/PlayniteAchievements/wiki/Metadata) settings tab plus the game's own and fetched tags on the [Tags](https://github.com/justin-delano/PlayniteAchievements/wiki/Tags) tab.
 
 ## Manage categories
 
@@ -33,7 +33,7 @@ On each row:
 
 These platforms supply category art, and art you set on a row always takes precedence:
 
-- SteamHunters: DLC art from the Steam store for platforms whose Categories source on the [Metadata](https://github.com/justin-delano/PlayniteAchievements/wiki/Metadata) tab includes SteamHunters.
+- The Categories source chosen on the [Metadata](https://github.com/justin-delano/PlayniteAchievements/wiki/Metadata) tab: DLC art from the Steam store for SteamHunters, each DLC pack's art for TrueGaming, and each DLC's image for PlayStation and Xbox.
 - PSN: each game's own icon in a collection that bundles several trophy sets.
 - RPCS3: each sub-game's icon in a collection, and each DLC trophy group's icon.
 - ShadPS4: each trophy group's icon, with the trophy set icon for the base game.
@@ -69,7 +69,10 @@ Softcore and Hardcore record how a RetroAchievements achievement was earned; onl
 
 Some platforms set types and tags automatically, and you can change any of them:
 
-- SteamHunters, for platforms whose Categories source includes it, sets Base, DLC and Update from its groups, tags achievements in multiplayer groups Multiplayer, and tags achievements SteamHunters reports as unobtainable Unobtainable (see [Metadata](https://github.com/justin-delano/PlayniteAchievements/wiki/Metadata)).
+- SteamHunters, as a platform's Categories source, sets Base, DLC and Update from its groups; as its Tags source, it tags achievements in multiplayer groups Multiplayer and achievements SteamHunters reports as unobtainable Unobtainable (see [Metadata](https://github.com/justin-delano/PlayniteAchievements/wiki/Metadata)).
+- TrueGaming, as a Categories source, files base-game achievements under the game's name as Base and each DLC pack's under the pack's name as DLC.
+- TrueGaming, as a Tags source, turns each site flag into a tag: Single Player becomes Singleplayer, Main Storyline Progression, Story Completed Win Condition, Difficulty Specific Difficulty, and Collectable, Stackable, Missable and Unobtainable their built-in tags; Discontinued and Partly Discontinued also tag Unobtainable, and other flags, such as Cooperative, Versus, Buggy+ or Offline Mode, become fetched tags of their own name (see [Tags](https://github.com/justin-delano/PlayniteAchievements/wiki/Tags)).
+- PlayStation and Xbox, as a Categories source, file base-game achievements under the game's name as Base and DLC achievements under the DLC's name as DLC.
 - PSN, RPCS3, ShadPS4 and Vita3K set Base or DLC from trophy groups.
 - RetroAchievements sets Base or Subset from the set and tags Progression, Win Condition or Missable from the achievement's own type (see [RetroAchievements](https://github.com/justin-delano/PlayniteAchievements/wiki/RetroAchievements)).
 - Riot tags archived challenges and past seasons' challenges Unobtainable, and challenges whose end date is still ahead Missable (see [Riot](https://github.com/justin-delano/PlayniteAchievements/wiki/Riot)).
