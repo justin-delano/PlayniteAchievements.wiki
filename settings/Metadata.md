@@ -1,4 +1,4 @@
-The Metadata tab chooses where each platform's icons, categories, rarity and auto capstone art come from, controls auto capstones, and holds the global tag list; read it to fill in data a platform lacks or to set up tags.
+The Metadata tab chooses where each platform's icons, categories, tags, rarity and auto capstone art come from, controls auto capstones, and holds the global tag list; read it to fill in data a platform lacks or to set up tags.
 It is one scrolling page with three sections: Sources, Auto Capstone, and Tags.
 
 ## Sources
@@ -9,11 +9,16 @@ Each choice is saved as soon as it is picked.
 When a source has matched a game to the wrong page, fix the match on the game's [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview) tab in Manage Achievements.
 
 - **Icons**: **Own**, or **PlayStation**, which takes original-size trophy icons from PlayStation trophy pages on Exophase without a sign-in; PlayStation is not offered on the PSN, RPCS3, ShadPS4 and Vita3K rows (Own).
-- **Categories**: **Own**; **Own + SteamHunters**, which keeps the platform's categories and fills the rest from SteamHunters; or **SteamHunters**, which replaces the platform's categories with the SteamHunters groups; SteamHunters also supplies category kinds, tags and DLC category art (Own, and Own + SteamHunters on the Steam row).
+- **Categories**: **Own**, or one source whose categories replace the platform's: **PlayStation** or **Xbox**, from Exophase trophy and achievement pages, **SteamHunters**, or **TrueGaming**; the source also sets category types and supplies DLC category art (Own, and SteamHunters on the Steam row).
+- **Tags**: **Own**, or **SteamHunters** or **TrueGaming**, whose tags replace the platform's on each achievement; it is chosen separately from Categories (Own, and SteamHunters on the Steam row).
 - **Rarity**: **Own**, or **Exophase**, which fills rarity from Exophase; offered only on the Xbox, Xenia, EA, Ubisoft, RPCS3, ShadPS4 and Vita3K rows, and other rows show a dash (Exophase).
 - **Auto Capstone**: **Own**, or **PlayStation**, which gives auto capstones the art of the matching PlayStation platinum trophy where one exists; PlayStation is not offered on the PSN, RPCS3, ShadPS4 and Vita3K rows (PlayStation).
 
-How kinds and tags from these sources are shown is described on [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories).
+SteamHunters supplies its groups as categories, and Multiplayer and Unobtainable as tags.
+TrueGaming reads TrueAchievements for Xbox and Xenia games, TrueTrophies for PSN, RPCS3, ShadPS4 and Vita3K games, and TrueSteamAchievements for every other platform, without a sign-in.
+It turns each site flag on an achievement into a tag and each DLC pack into a DLC category with the pack's art.
+The TrueGaming sites are English only, so their achievements are matched to the game's by English title; pair the rest by hand from the game's [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview#metadata-links) tab.
+How the categories, types and tags from these sources are assigned is described on [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories).
 
 ## Auto Capstone
 
@@ -35,7 +40,7 @@ Saving a template also updates existing auto capstones whose title or descriptio
 
 This section is the global tag list every game can put on its achievements; a game's own tags are edited on its [Tags](https://github.com/justin-delano/PlayniteAchievements/wiki/Tags) tab, and what tags do is described on [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories).
 The list starts with the built-in tags, and every edit is saved at once.
-Renaming or removing a tag applies everywhere, because achievements refer to the tag rather than its name.
+Tags belong to achievements, and this list names and colors them, so renaming a tag applies everywhere.
 
 On each row:
 
@@ -43,6 +48,6 @@ On each row:
 - The icon button shows a dimmed tag until an icon is chosen; clicking it opens a picker of Playnite's icon font, searchable by name, whose **None** clears the icon.
 - The name box renames the tag; a built-in tag shows its translated name until renamed, and clearing the box restores that name.
 - The color has a swatch, a hex box that takes `#RRGGBB` or blank for the default (the theme's text color, shown in the swatch and dimmed in the box), **Select** to open the color picker, and **Reset** to clear it.
-- Remove deletes the tag and takes it off every achievement; Missable and Unobtainable show a lock instead, since they can be renamed and recolored but not removed.
+- Remove deletes the tag from the list; a tag you made also leaves every achievement, while achievements that a platform or source tagged with it keep it as that game's fetched tag (see [Tags](https://github.com/justin-delano/PlayniteAchievements/wiki/Tags)); Missable and Unobtainable show a lock instead, since they can be renamed and recolored but not removed.
 
 **Add**, under the list, creates a tag named Tag.
