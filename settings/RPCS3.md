@@ -11,7 +11,6 @@ The Enable this platform switch at the top of the page turns RPCS3 trophy tracki
 ## Settings
 
 - **Executable Path**: a list of `rpcs3.exe` paths, one per RPCS3 install; **Add** adds a row, **Browse** picks the executable for a row, and **Remove** deletes a row (empty).
-- **Use Exophase for Metadata**: fills missing trophy metadata from Exophase while the trophy data itself still comes from RPCS3; needs an Exophase sign-in (off).
 
 The status card above the list shows whether trophy data can be found from the configured paths.
 
@@ -21,4 +20,5 @@ The status card above the list shows whether trophy data can be found from the c
 - A `dev_hdd0` relocated through RPCS3's virtual file system settings is followed automatically.
 - A disc image holding several same-title trophy sets, such as a multi-region dump, is left unmatched rather than guessed; set the NP Communication ID override on that game to pick one.
 - Trophy names and descriptions follow the Language setting on the [General](https://github.com/justin-delano/PlayniteAchievements/wiki/General) page and fall back to the trophy pack's default language.
+- Rarity comes from Exophase while the RPCS3 row's Rarity on [Metadata](https://github.com/justin-delano/PlayniteAchievements/wiki/Metadata) is Exophase, its default, with one Exophase page per trophy set for a collection that holds several; trophies Exophase has no share for keep a rarity that follows the trophy grade.
 - A refresh that cannot locate a game's trophy data leaves the trophies already fetched in place.
