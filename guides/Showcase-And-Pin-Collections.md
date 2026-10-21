@@ -10,14 +10,14 @@ A start page Pie Chart picks its pie type in its settings, and every start page 
 
 A Showcase holds named pages, switched with the previous and next page buttons in its header.
 The page actions menu offers **Add page**, **Duplicate page**, **Rename page**, **Move page left**, **Move page right**, **Reset row and column sizes**, **Reset page**, **Delete page**, **Export page** and **Import page**.
-A new page starts from a template: **Blank**, **Analytics** or **Collection**.
-A duplicated page is independent of its source, except that pinned widgets keep pointing at the same collections, which are shared across the whole Showcase.
+A new page starts from a template: **Blank**, **Analytics**, **Collection**, **Up Next**, **Trophy Case** or **Library**.
+A duplicated page is independent of its source, except that widgets keep pointing at the same pin collections, which are shared across the whole Showcase.
 
 The pencil button in the header switches the page into layout editing, and the eye button switches back.
 While editing, select a block to assign a widget to it, split it or merge it with a neighbour, drag widgets to move or swap them, and open a widget's settings or delete it.
 
 **Export page** is a submenu: **To file...** writes the page to a `.pashowcase` file holding the layout, each widget's settings including which control bar items it shows, any profile card background image and each Image widget's picture, while pin collections, search and filter state, and a profile card's name, subtitle, avatar and links are left out; **Share to Workshop** opens the share dialog for the page (see [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop)).
-**Import page** is a submenu: **From file...** adds the file's page after the current one and points pinned widgets at your default collections; **From Workshop...** opens the Workshop's showcase pages, which install as a new page linked to the Workshop item.
+**Import page** is a submenu: **From file...** adds the file's page after the current one and points widgets limited to a pin collection at your Default collections; **From Workshop...** opens the Workshop's showcase pages, which install as a new page linked to the Workshop item.
 A page linked to a Workshop item takes the item's updates and keeps the widgets, titles, options, layout, and grid settings you changed since; its state, a reset to the item as published, and Unlink are on the Workshop's Library page (see [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop)).
 Deleting a page removes its link.
 A file exported by a newer version of the plugin is refused with a message asking you to update.
@@ -28,13 +28,13 @@ Each widget's options are edited in its settings dialog, opened from the widget'
 
 - **Profile**: a card with a display name, subtitle, avatar, background image and profile links; a blank name uses your provider profile. Options include **Medals** (Rarity tiers or Trophy grades), **Full-size background** and **Layout**.
 - **Score Card**: one score card, so a page can hold several. **Type** is Collection, Prestige or one of the points cards (Collection), **Badge Position** puts the rank badge of Collection and Prestige, or the platform icon of a points card, on the Left or Right (Left), **Show Total Points** (points cards only) shows the points earned out of the total or the points earned alone, with the bar filled by earned out of total either way (on), **Use Custom Rarity Colors** (Collection and Prestige only) draws the card in the badge colors set on [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display) instead of the shipped colors (off), and **Score over time** adds a line of the score across the widget's time window (on). Clicking a Collection or Prestige card opens the score system dialog; the scores, which points cards are listed, and how they are counted are described on [Overview Window](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window).
-- **Pie Chart**: one of Completions, Provider distribution, Rarity distribution or Trophy distribution, with **Pie Center**, **Show Pie Legend**, **Legend Position**, **Show Pie Icons**, **Small Slice Handling** options and a control bar (see [Control bars](https://github.com/justin-delano/PlayniteAchievements/wiki/Showcase-And-Pin-Collections#control-bars)).
+- **Pie Chart**: a **Mode** of Completions, Provider distribution, Rarity distribution, Trophy distribution or Tag distribution (see [Tag pies](https://github.com/justin-delano/PlayniteAchievements/wiki/Showcase-And-Pin-Collections#tag-pies)), with **Pie Center**, **Show Pie Legend**, **Legend Position**, **Show Pie Icons**, **Show locked slice**, **Small Slice Handling** and **Pin collection** options and a control bar (see [Control bars](https://github.com/justin-delano/PlayniteAchievements/wiki/Showcase-And-Pin-Collections#control-bars)). A game collection limits the games the pie counts.
 - **Timeline**: unlocks per bar over a time window, with **Granularity** Automatic, Day, Week or Month and **Split by platform**; its control bar can hold the time window picker and the split-by-platform toggle below the chart; a window with no unlocks reads *No unlocks in this period*.
 - **Overall Statistics**: a choice of completion, tracked games, played games, completions, unlocks per active day, 30-day rate, average global unlock, current streak and longest streak, all shown by default and picked in the widget's settings.
-- **Mosaic**: a tile grid of achievement icons or game art. **Mode** switches between Achievements and Games; in Achievements mode the **Source** is Recent achievements, Rarest achievements, Capstone achievements, Pinned achievements or Unlock next, and in Games mode it is Completed games, All games, Pinned games, Playnite favorites or Finish next. Each mode has **Sort By** and **Sort Direction**, and the widget has **Item count** and **Tile spacing**. In Games mode, **Show Completion Frame** (off) frames each game that shows a completion badge the way the game grids' option of the same name does (see [Overview Window](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window)).
+- **Mosaic**: a tile grid of achievement icons or game art. **Mode** switches between Achievements and Games; in Achievements mode the **Source** is Recent achievements, Rarest achievements, Capstone achievements or Unlock next, and in Games mode it is Completed games, All games, Playnite favorites or Finish next. Each mode has **Sort By**, **Sort Direction** and **Pin collection**, and the widget has **Item count** and **Tile spacing**. In Games mode, **Show Completion Frame** (off) frames each game that shows a completion badge the way the game grids' option of the same name does (see [Overview Window](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window)).
 - **Screenshot Slideshow**: cycles through your captures. **Source** is All captures, Game collection or Achievement collection; **Show** picks a variant (All, Clean, Notification or Framed); **Interval**, **Fit** (Fit or Fill) and **Shuffle** control playback; **Info panel** is off or docked Left, Right or Bottom and shows the achievement's details beside the image.
-- **Achievements Grid**: an achievement grid whose **Source** is Unlocked achievements, Pinned collection or Unlock next.
-- **Game Grid**: a game grid whose **Source** is All games, Pinned collection, Playnite favorites or Finish next.
+- **Achievements Grid**: an achievement grid whose **Source** is Unlocked achievements or Unlock next, with a **Pin collection** option.
+- **Game Grid**: a game grid whose **Source** is All games, Playnite favorites or Finish next, with a **Pin collection** option.
 - **Activity Calendar**: a calendar heat map of unlocks per day over a time window (All by default), whose control bar can hold the time window picker below the calendar; clicking a day lists that day's unlocks, and clicking one opens it in the View Achievements window, except in the Overview's [mini showcase](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window), where a day click sets the Achievements grid's date range.
 - **Image**: one picture you choose with **Paste** (a copied image file or image data such as a screenshot) or **Browse** and remove with **Clear**, filling the card edge to edge. The plugin keeps its own copy of the picture, so moving or deleting the original file does not affect the widget. **Fit** is Fit, which keeps the whole picture visible, or Fill, which covers the card and crops the overflow (Fill). **Horizontal alignment** (Left, Center or Right) and **Vertical alignment** (Top, Center or Bottom) choose where a fitted picture sits or which part of a filled picture stays visible (Center, Center).
 - **Text**: text you write in the **Text** box of its settings, where Enter adds a line and the text saves when the box loses focus or on Ctrl+Enter. The buttons above the box, or Ctrl+B, Ctrl+I, Ctrl+U, Ctrl+Shift+X and Ctrl+K, toggle bold, italic, underline, strikethrough and insert a link; the same `**bold**`, `*italic*`, `__underline__`, `~~strikethrough~~` and `[label](https://...)` markers can be typed directly, a bare `http`, `https` or `www` address also becomes a link, and links are clickable. **Text size** is Small, Normal, Large or Huge, sized to match the Playnite theme, or Custom with a size in pixels (Normal); **Font family** is Theme default or any installed font, with a search box (Theme default); **Horizontal alignment** and **Vertical alignment** place the text (Center, Center). Text longer than the card scrolls.
@@ -59,12 +59,23 @@ Unlock next has these options:
 
 Finish next has a criterion of **Closest to completion**, **Fewest remaining** or **Easiest to get**, plus **Minimum progress (%)**, **Most remaining (0 = any)**, **Include unplayed games** and the same **Played within** window.
 
+### Tag pies
+
+A Tag distribution pie has one slice per achievement tag, counting your unlocked achievements, and an achievement with several tags counts under each of them.
+**Show locked slice** adds a Locked slice for the achievements still locked.
+Slices use each tag's color and icon, and tags without a color get distinct colors.
+The pie's **Tags** bar item picks which tags become slices, and with none picked every offered tag does.
+It offers the global tags, the tags of the one game picked in the pie's **Game** filter including that game's own tags, or with several games picked only the tags they all share.
+The pie updates when you tag achievements or rename or recolor a tag.
+
 ### Control bars
 
 A widget's settings dialog has a **Show Control Bar** section with one row per bar item: a checkbox named for the item, which shows the item in the widget's bar, beside that item's filter.
-Grid and Mosaic widgets offer **Search Achievements** or **Search Games**, **Platform** and, for game sources, **Progress** and **Activity**.
-For achievement sources they also offer **Unlocked**, an unlock date range dropdown that works like the one on the Overview's [Achievements grid](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window), **Rarity**, and **Trophy** when your library has trophies.
-Pie Chart widgets, on the Showcase and on the start page, offer **Platform** and **Progress** (Complete or In Progress).
+Grid and Mosaic widgets offer **Search Achievements** or **Search Games**, **Platform**, **Game** and, for game sources, **Progress** and **Activity**.
+**Game** is a searchable list of games by name; on a widget limited to a pin collection it lists only the collection's games, or the games of an achievement collection's pins.
+For achievement sources they also offer **Tags**, **Unlocked**, an unlock date range dropdown that works like the one on the Overview's [Achievements grid](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window), **Rarity**, and **Trophy** when your library has trophies.
+**Tags** keeps achievements carrying any picked tag; it offers the global tags while no game is picked, a picked game's tags including its own tags, and with several games picked only the tags they all share.
+Pie Chart widgets, on the Showcase and on the start page, offer **Platform**, **Game** and **Progress** (Complete or In Progress), and a Tag distribution pie also offers **Tags**.
 These filters narrow the games the pie's totals are counted from in every pie type, so a Provider distribution filtered to Steam shows only Steam and locked slices.
 Timeline widgets offer **Range**, the time window picker with the bar width, and **Split by Platform**, and Activity Calendar widgets offer **Range**; their values are the widget's time window and split options, so these rows have only a checkbox.
 A filter set in the dialog is the same filter as the one in the widget's bar, so it applies to the widget at once and **Cancel** does not undo it, while the checkboxes are saved with **Save** like the other options.
@@ -90,6 +101,13 @@ Right-click one of your achievement rows or game rows and open **Pin to Showcase
 - Select **New Collection...** to name a collection; the item is pinned into it immediately.
 
 Friend-owned rows cannot be pinned, and Playnite's own game menu has no pin item, so pin games from the plugin's game rows.
-Widgets choose a collection with **Pin collection** in their settings when their source is a pinned one, and a widget whose collection is deleted falls back to Default.
+The Achievements Grid, Game Grid, Mosaic and Pie Chart widgets have a **Pin collection** option in their settings, just before the control bar items.
+It offers **None** and the game collections, and on the Achievements Grid and an Achievements-mode Mosaic also the achievement collections, with each name followed by its kind when both kinds are listed.
+A collection limits whatever the widget's source picks.
+On the Achievements Grid's Unlocked achievements source and the Mosaic's Recent achievements source, an achievement collection shows its pins in pin order, locked ones included, and dragging reorders the collection.
+On the Game Grid's and the Games-mode Mosaic's All games source, a game collection shows its games in pin order, and dragging reorders the collection.
+Other sources show only their own entries that are in the collection, and a game collection on an achievement widget keeps the achievements of its games.
+The first Showcase page's Achievements Grid and Game Grid show the Default achievement and game collections, and a widget whose collection is deleted falls back to Default.
+The Screenshot Slideshow picks a collection through its own **Source**.
 Pin changes save immediately and update every open Showcase and start page instance.
 Each placement of a grid widget keeps its own columns, display settings and collection.
