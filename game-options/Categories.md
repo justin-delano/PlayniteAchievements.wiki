@@ -6,7 +6,7 @@ A category groups a game's achievements, and categories can nest inside one anot
 Providers supply categories such as a base set and its DLC, and you can add your own; achievements with no category form the Default category.
 A category's kind says which part of the game it covers, such as the base game or a DLC, and kinds combine, so a category can be both DLC and Update.
 A tag marks an achievement, such as Missable or Multiplayer, and an achievement can carry several tags.
-The Type filters in achievement grids match both kinds and tags.
+The Tags filters in achievement grids offer the tags present on the listed achievements.
 
 Achievements are filed and tagged on the [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor) tab: the Category and Tags cells pick from menus, and the details pane's category picker ends with New Category..., which creates a category and files the selected achievements in it.
 Achievement row menus in the achievement views offer Tags, Set Label... and Clear under Categories.
@@ -65,7 +65,7 @@ The tag list starts with these built-in tags, in this order:
 - Miscellaneous: fits none of the other tags.
 
 Tag menus list the global tags in the tag list's order, followed by the game's own tags.
-Softcore and Hardcore record how a RetroAchievements achievement was earned; only a RetroAchievements refresh sets them, and they are offered in the Type filters but not as tags.
+Softcore and Hardcore record how a RetroAchievements achievement was earned; only a RetroAchievements refresh sets them, and they are offered in the Tags filters but cannot be assigned.
 
 Some platforms set kinds and tags automatically, and you can change any of them:
 
