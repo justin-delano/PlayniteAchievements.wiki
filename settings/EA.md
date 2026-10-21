@@ -1,4 +1,4 @@
-EA tracks achievements for games from the EA app and needs an EA sign-in; read this page to sign in and to decide whether Exophase fills in missing metadata.
+EA tracks achievements for games from the EA app and needs an EA sign-in; read this page to sign in and to see where EA games get their icons and rarity.
 The Enable this platform switch at the top of the page turns EA tracking on or off.
 
 ## Which games it covers
@@ -13,13 +13,10 @@ The Enable this platform switch at the top of the page turns EA tracking on or o
 - **Check** re-tests the stored session and updates the status card.
 - **Sign out** clears the stored session.
 
-## Settings
-
-- **Use Exophase for Metadata**: fills missing achievement metadata from Exophase while the achievement data itself still comes from EA; needs an Exophase sign-in (off).
-
 ## Notes
 
-- Refreshes need a valid EA session; Exophase metadata does not replace the EA sign-in.
+- EA achievements come without icons or rarity, so the EA row on [Metadata](https://github.com/justin-delano/PlayniteAchievements/wiki/Metadata) takes both from Exophase by default.
+- Refreshes need a valid EA session; the Exophase sources do not replace the EA sign-in.
 - Exophase can take over EA games entirely when EA is checked under Managed Platforms on the [Exophase](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase) page.
 
 See also: [Troubleshooting](https://github.com/justin-delano/PlayniteAchievements/wiki/Troubleshooting) for sign-in problems.
