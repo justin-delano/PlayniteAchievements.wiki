@@ -21,7 +21,7 @@ If Ubisoft forgets the account, after about a month without use or after signing
 
 - Titles, descriptions, icons and unlock times come from Ubisoft, with text in the plugin's language.
 - Ubisoft marks no achievements as hidden.
-- Ubisoft publishes no completion rates, so the Ubisoft row on [Metadata](https://github.com/justin-delano/PlayniteAchievements/wiki/Metadata) takes rarity from Exophase by default, finding the game by its Ubisoft title so a game renamed in Playnite still matches.
+- Ubisoft publishes no completion rates, so the Ubisoft row on [Metadata](https://github.com/justin-delano/PlayniteAchievements/wiki/Metadata) takes rarity and icons from Exophase by default, finding the game by its Ubisoft title so a game renamed in Playnite still matches.
 - Exophase can take over Ubisoft games entirely when Ubisoft is checked under Managed Platforms on the [Exophase](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase) page.
 
 See also: [Troubleshooting](https://github.com/justin-delano/PlayniteAchievements/wiki/Troubleshooting) for sign-in problems.
