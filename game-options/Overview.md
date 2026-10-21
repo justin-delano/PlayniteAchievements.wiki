@@ -1,4 +1,4 @@
-This page covers the Overview tab of the Manage Achievements window, where a game's status, platform override, exclusions and custom data are handled; read it when a game is matched to the wrong platform, should be left out of refreshes or summaries, or needs its customization moved to another install.
+This page covers the Overview tab of the Manage Achievements window, where a game's status, platform override, metadata links, exclusions and custom data are handled; read it when a game is matched to the wrong platform or metadata page, should be left out of refreshes or summaries, or needs its customization moved to another install.
 
 ## Status and actions
 
@@ -24,11 +24,20 @@ What the value box asks for depends on the platform:
 - A fixed choice: HoYoverse and Battle.net offer a picker of their supported games.
 - No value: FFXIV, Guild Wars 2, Hypixel and Riot take only the platform itself.
 
-## Exophase rarity slug
+## Metadata links
 
-Exophase Rarity Slug appears only when the game's platform enriches rarity from Exophase and that option is on in the platform's settings.
-It pins the exact Exophase game page used for rarity instead of name matching; paste an exophase.com game URL or the bare slug and press Apply.
-The value takes effect on the next refresh (see [Exophase](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase)).
+Metadata links sets which sources fill in this game's data and which game page each source uses (see [Metadata](https://github.com/justin-delano/PlayniteAchievements/wiki/Metadata)).
+It starts with the game's own row of the Metadata Sources grid, without Rarity, where **Default** follows the game's platform row and **Own** turns a source off for this game; press Refresh to apply changed choices.
+Below it is one row per source the game can use, each with a link box, Apply, which pins the page and refreshes the game, and Reset, shown for a link you entered, which lets matching find the page again.
+Under the box is what the source supplies to this game, and beside it how many of the game's achievements it matched at the last refresh.
+Edit, shown when some achievements are unmatched or you have paired some, opens a window for pairing the source's achievements with the game's by hand.
+
+What the link box takes:
+
+- PlayStation and Xbox: an Exophase game ID.
+- SteamHunters: a Steam App ID.
+- TrueGaming: a page slug from the game's name, such as `Fallout-4`, or a full page URL from TrueAchievements, TrueTrophies or TrueSteamAchievements, which may be a different site from the platform's.
+- Exophase: an exophase.com game URL or the bare slug of the page rarity comes from; the row appears only when the platform's Rarity source is Exophase, and its link takes effect on the next refresh instead of refreshing the game.
 
 ## Game exclusion
 
