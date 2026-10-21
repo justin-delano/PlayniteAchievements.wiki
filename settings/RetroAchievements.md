@@ -23,7 +23,7 @@ There is no sign-in flow; the two credentials are entered as settings.
 - **Enable archive scanning (.zip/.7z/.rar/.rvz/.cso/.ciso)**: looks inside these archives and compressed images when matching a game (on).
 - **Enable disc hashing (for disc-based consoles)**: hashes disc images given as .cue, .gdi, .pbp, .iso or a bare .bin, or as an .m3u playlist, which is hashed by its first disc (on).
 - **Enable fuzzy name matching**: makes name matching more forgiving when a game is matched by name instead of by hash (on).
-- **Fetch RetroAchievements subsets**: pulls subset sets alongside the base set and merges them into the same game as separate categories; see [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories) for the kinds and tags sets and achievements get (on).
+- **Fetch RetroAchievements subsets**: pulls subset sets alongside the base set and merges them into the same game as separate categories; see [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories) for the types and tags sets and achievements get (on).
 - **File Scan Cache Max Age (days)**: how long remembered file hashes are kept before the plugin rebuilds them; while a file is unchanged its hash is reused instead of reading the file again (30).
 - **Rebuild File Scan Cache**: **Rebuild Now** deletes the remembered hashes so the next refresh hashes every file again.
 - **Instant unlocks (emulator log)**: one row per supported emulator with an optional log path override and a **Browse** button; leave a row blank to use the default path shown under it (blank).
