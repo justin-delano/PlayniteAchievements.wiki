@@ -1,7 +1,7 @@
 This page maps the plugin's settings window so you can find a setting quickly; each section links to the page that documents it in full.
 
 The settings window has eight tabs, in this order: **General**, **Platforms**, **Metadata**, **Friends**, **Display**, **Themes**, **Notifications**, and **Workshop**.
-Every tab except Metadata shows a page list on the left; select a page to see its settings on the right.
+Every tab shows a page list on the left; select a page to see its settings on the right.
 The Friends tab is shown only while **Enable Friends Features** on the General tab is on.
 In fullscreen mode the same window opens from the plugin's main menu item **Open Plugin Settings**, and closing it saves.
 Per-grid display options such as columns, row height, sort order, and cover images are not in the settings window; open them from a grid's right-click **Display Settings...** menu (see [Overview Window](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window)).
@@ -61,8 +61,8 @@ Google Play and Apple are listed with the subtitle "Uses Exophase" and have no s
 
 ## Metadata
 
-The [Metadata](https://github.com/justin-delano/PlayniteAchievements/wiki/Metadata) tab is one scrolling page with three sections: Sources, Auto Capstone, and Tags.
-It covers where each platform's icons, categories, tags, rarity and auto capstone art come from, automatic capstones and their text, and the global achievement tag list.
+The [Metadata](https://github.com/justin-delano/PlayniteAchievements/wiki/Metadata) tab has three pages: Sources, Tags, and Auto Capstone.
+It covers where each platform's icons, categories, tags, rarity, auto capstone art, trophy types and points come from, the global achievement tag list, and automatic capstones and their text.
 
 ## Friends
 
