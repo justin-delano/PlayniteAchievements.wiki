@@ -12,7 +12,7 @@ A game can override its platform's choices, and fix a source that matched the wr
 
 The defaults below are the Default row's.
 
-- **Icons**: **Off**, or **PlayStation**, **Xbox** or **Exophase**, whose icons replace the platform's (Off; the EA row is set to Exophase, since EA achievements come without icons).
+- **Icons**: **Off**, or **PlayStation**, **Xbox** or **Exophase**, whose icons replace the platform's (Off; the EA and Ubisoft rows follow Exophase, since EA achievements come without icons and Ubisoft's without locked ones).
 - **Categories**: **Off**, or one source whose categories replace the platform's: **PlayStation**, **Xbox**, **SteamHunters** or **TrueGaming**; the source also sets category types and supplies DLC category art (SteamHunters, which the Steam row also sets for itself).
 - **Tags**: **Off**, or **SteamHunters** or **TrueGaming**, whose tags replace the platform's on each achievement; it is chosen separately from Categories (TrueGaming).
 - **Rarity**: **Off**, or **Exophase**, whose share of players who unlocked an achievement replaces the platform's rarity wherever Exophase has one; offered only on the Xbox, Xenia, EA, Ubisoft, RPCS3, ShadPS4 and Vita3K rows (Exophase).
