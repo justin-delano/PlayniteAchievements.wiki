@@ -18,7 +18,6 @@ The Enable this platform switch at the top of the page turns Vita3K trophy track
 ## Settings
 
 - **Executable Path**: a list of `Vita3K.exe` paths, one per Vita3K install; **Add** adds a row, **Browse** picks the executable for a row, and **Remove** deletes a row (empty).
-- **Use Exophase for Metadata**: fills missing trophy metadata such as rarity from Exophase while the trophy data itself still comes from Vita3K; needs an Exophase sign-in (off).
 
 The status card above the list shows whether a configured executable's active user has a trophy folder.
 
@@ -26,7 +25,7 @@ The status card above the list shows whether a configured executable's active us
 
 - Trophies appear once the game is installed in Vita3K; before its first boot the full trophy list shows with everything locked, and unlocks and unlock times appear after Vita3K has booted it.
 - Unlocks earned while the game runs are picked up without a manual refresh.
-- Without Exophase, rarity follows the trophy grade: platinum is Ultra Rare, gold Rare, silver Uncommon and bronze Common.
+- Rarity comes from Exophase while the Vita3K row's Rarity on [Metadata](https://github.com/justin-delano/PlayniteAchievements/wiki/Metadata) is Exophase, its default; trophies Exophase has no share for follow the trophy grade: platinum is Ultra Rare, gold Rare, silver Uncommon and bronze Common.
 - The platinum trophy is the game's capstone, and DLC trophy groups become DLC categories with the group's icon as their art.
 - Trophy points count toward the PlayStation Points card, and friends' PlayStation games are compared against Vita3K games.
 - Trophy names and descriptions follow the Language setting on the [General](https://github.com/justin-delano/PlayniteAchievements/wiki/General) page and fall back to the trophy pack's default language.
