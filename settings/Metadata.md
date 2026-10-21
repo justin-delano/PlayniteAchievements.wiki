@@ -22,7 +22,7 @@ The defaults below are the Default row's.
 
 PlayStation and Xbox read that platform's Exophase page for a game another platform services, found by the game's name, and take the PS5 or Xbox Series version when the page links one.
 Exophase reads the game's own platform's Exophase page, which exists for Xbox, Xenia, EA, Ubisoft, RPCS3, ShadPS4 and Vita3K games.
-That page is found by an Exophase search for the platform's own title for the game and its region, so a game renamed in Playnite still matches, and an RPCS3 collection gets one page per trophy set, found by that set's title.
+All three find a game's page the same way: first by the page addresses its names make, then by an Exophase search, trying the platform's own title for the game before its Playnite name and preferring its region where the platform knows one, so a game renamed in Playnite still matches; an RPCS3 collection gets one page per trophy set, found by that set's title.
 The Exophase sources read public pages and need no sign-in.
 
 SteamHunters supplies its groups as categories, and Multiplayer and Unobtainable as tags.
