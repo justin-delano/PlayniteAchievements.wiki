@@ -79,14 +79,14 @@ It lists only unlocks from games the Games grid currently shows, so the Games gr
 Its control bar has a search box, a date range dropdown, and **Rarity**, **Trophy** and **Tags** filters; the Trophy filter appears only when some unlock has a trophy grade.
 The date range dropdown reads **All Time** until a range is set, and opens a popup with **From** and **To** date pickers.
 Either date alone makes a one-way range, shown as **Since** or **Until** the date; each date has its own × button to clear it, and **Clear** removes both.
-**Rarity** and **Trophy** keep the unlocks of the chosen tiers or grades, and **Tags** lists the global tags and keeps the unlocks carrying any chosen tag.
+**Rarity** and **Trophy** keep the unlocks of the chosen tiers or grades, and **Tags** lists the global tags and keeps the unlocks carrying any chosen tag. All three show each option's badge (a tag's badge is its icon) and, once options are chosen, show their badges comma separated in place of their names, unless a chosen tag has no icon.
 Its rows offer the achievement row menu described below.
 
 ## Selected Game grid
 
 The Selected Game grid shows the achievements of the game selected in the Games grid.
 Its control bar has a search box, **Tags** and **Category** dropdowns, a **Compare** dropdown when a friend has data for the game, **Unlocked**, **Locked** and **Hidden** toggles, and a category mode toggle.
-**Tags** lists the category types and achievement tags the game's achievements carry (see [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories)), and the **Tags** column shows each achievement's tags.
+**Tags** lists the category types and achievement tags the game's achievements carry, tags with their icons (see [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories)), and the **Tags** column shows each achievement's tags.
 Category mode groups the rows under category rows in the game's category order; the C hotkey toggles it as well.
 The **Type** column, off by default in both the achievement rows and the category rows, shows the category type (Base, DLC, Update or Subset) and sorts in that order.
 Right-clicking a category row offers **Manage Categories**, which opens the game's [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories) tab.
