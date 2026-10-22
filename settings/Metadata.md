@@ -48,6 +48,7 @@ On each row:
 - The icon button shows a dimmed tag until an icon is chosen; clicking it opens a picker of Playnite's icon font, searchable by name, whose grid fits as many icons per row as the window is wide and whose **None** clears the icon.
 - The name box renames the tag; a built-in tag shows its translated name until renamed, and clearing the box restores that name.
 - The color has a swatch, a hex box that takes `#RRGGBB` or blank for the default (the theme's text color, shown in the swatch and dimmed in the box), **Select** to open the color picker, and **Reset** to clear it.
+- The eye shows or hides the tag; a hidden tag stays on its achievements and keeps its behavior, but it is left out of every view, filter, pie and menu except the [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor) tab and the tag lists (default shown).
 - Remove deletes the tag from the list; when the settings are saved, its name, color and icon are copied into the own tag list (see [Tags](https://github.com/justin-delano/PlayniteAchievements/wiki/Tags)) of each game whose achievements carry it, whether you tagged them or a platform or source did, and other games are left as they are; Missable and Unobtainable show a lock instead, since they can be renamed and recolored but not removed.
 
 **Add**, under the list, creates a tag named Tag.
