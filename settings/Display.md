@@ -19,7 +19,6 @@ The **Formatting** section covers dates, playtime, and progress bars.
 - **Unlock date format**: **Date and time**, **Date only**, or **Relative**, which shows Today, Yesterday, This Week, This Month, This Year, or a year count; sorting always uses the underlying date (Date and time).
 - **Playtime format**: Hours and minutes, or Hours only (Hours and minutes).
 - **Color Completed Progress Bars**: fills the progress bars of fully completed games with the completed game badge colors from the Colors page (on).
-- **Highlight Missable Achievements**: draws the status lock of locked missable and unobtainable achievements in red (on).
 - **Category completion badge**: which category rows show the completed badge in category mode: **All**, **First** (only the first category in your configured order), or **None** (All). See [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories).
 
 The **Rarity** section styles rarity badges and glows, including the score card badges.
