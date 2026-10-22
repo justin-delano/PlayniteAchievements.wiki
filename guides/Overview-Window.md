@@ -142,7 +142,10 @@ It opens a popup with the options that apply to that grid and **Save** and **Can
 Depending on the grid, the popup offers:
 
 - **Use Cover Images Instead of Icons** shows Playnite cover art on game rows.
-- **Show Rarity Glow on Unlocked Icons** and **Color Names by Rarity**.
+- **Show Rarity Glow on Unlocked Icons** and **Color Rarity Text by Rarity**.
+- **Name Color** on achievement grids colors achievement names by Rarity, by Trophy grade, or by Tag, which takes the color of the first tag in tag list order that has one; rows without a grade or a colored tag keep plain text (None).
+- **Tags** on achievement grids is a multi-select for the Tags column: Icons shows each tag's icon with its name as a tooltip, keeping the name for a tag without an icon, and Colors draws each tag in its tag color (Text, plain names).
+- **Status Color** on achievement grids colors the status icon: Missable and Unobtainable colors the lock of locked achievements with either tag in that tag's color, or red when the tag has no color, and All colors every locked achievement's lock with its first colored tag and every unlocked check mark with its first colored tag other than Missable and Unobtainable (Missable and Unobtainable).
 - **Game metadata** toggles for the Platform, Playtime and Region line under game names.
 - **Show Name Above Progress Bar** and **Show Rarity Badges Below Progress Bar** for the Progress cell of game rows.
 - **Show Completion Glow** behind the art of completed games and categories.
