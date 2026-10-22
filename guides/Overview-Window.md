@@ -147,7 +147,7 @@ Depending on the grid, the popup offers:
 - **Show Name Above Progress Bar** and **Show Rarity Badges Below Progress Bar** for the Progress cell of game rows.
 - **Show Completion Glow** behind the art of completed games and categories.
 - **Show Completion Frame** on game grids with a Cover column draws a frame in the completed-game gradient along the edge of the cover of each game that shows a completion badge, with that badge, or the platinum trophy, between laurel branches along the bottom of the cover (off).
-- **Show Column Headers**, and **Show Control Bar** except on Showcase grid widgets, whose bar items are chosen in the widget's settings (see [Showcase and Pin Collections](https://github.com/justin-delano/PlayniteAchievements/wiki/Showcase-And-Pin-Collections)).
+- **Show Column Headers**, and **Show Control Bar** except on Showcase grid widgets, whose bar and its items are turned on in the widget's settings (see [Showcase and Pin Collections](https://github.com/justin-delano/PlayniteAchievements/wiki/Showcase-And-Pin-Collections)).
 - **Start in Category Mode** for single-game achievement grids.
 - **Date display**: Date and time, Date only, or Relative (Today, Yesterday, This Week, This Month, This Year, or a year count); sorting always uses the underlying date.
 - **Row Height**, **Max Rows** and **Max height**.
