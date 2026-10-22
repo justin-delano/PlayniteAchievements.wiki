@@ -150,11 +150,15 @@ Depending on the grid, the popup offers:
 - **Show Name Above Progress Bar** and **Show Rarity Badges Below Progress Bar** for the Progress cell of game rows.
 - **Show Completion Glow** behind the art of completed games and categories.
 - **Show Completion Frame** on game grids with a Cover column draws a frame in the completed-game gradient along the edge of the cover of each game that shows a completion badge, with that badge, or the platinum trophy, between laurel branches along the bottom of the cover (off).
-- **Show Column Headers**, and **Show Control Bar** except on Showcase grid widgets, whose bar and its items are turned on in the widget's settings (see [Showcase and Pin Collections](https://github.com/justin-delano/PlayniteAchievements/wiki/Showcase-And-Pin-Collections)).
+- **Show Column Headers**, and **Show Control Bar** with a checkbox under it for each item in the grid's control bar (on), except on Showcase grid widgets, whose bar and its items are turned on in the widget's settings (see [Showcase and Pin Collections](https://github.com/justin-delano/PlayniteAchievements/wiki/Showcase-And-Pin-Collections)).
 - **Start in Category Mode** for single-game achievement grids.
 - **Date display**: Date and time, Date only, or Relative (Today, Yesterday, This Week, This Month, This Year, or a year count); sorting always uses the underlying date.
 - **Row Height**, **Max Rows** and **Max height**.
 - **Sort By** and a sort direction.
+
+Unchecking a control bar item leaves it out of that grid's bar and clears its filter, so **Unlocked**, **Locked** and **Hidden** turn back on and **Favorites** turns back off.
+The item checkboxes are greyed out while **Show Control Bar** is off, and a bar with every item unchecked does not show.
+Hiding the **Category** dropdown also separates the category mode button from it, and hiding the search box also hides the category search in category mode.
 
 **Reset Display Settings** on the Display tab's General page returns every grid's options and column layout to the defaults.
 
