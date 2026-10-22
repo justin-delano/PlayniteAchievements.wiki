@@ -70,23 +70,25 @@ The pie updates when you tag achievements or rename or recolor a tag.
 
 ### Control bars
 
-A widget's settings dialog has a **Show Control Bar** switch (off) heading one row per bar item: a checkbox named for the item (on), which shows the item in the widget's bar, beside that item's filter.
+A widget's settings dialog has a **Show Control Bar** switch (off) heading one row per bar item: the item's name, a checkbox (on) that shows the item in the widget's bar, the item's filter across the rest of the row, and a clear button (×) that resets that item's filter alone.
 With the switch off the widget has no bar at all, including the time window picker and split menu, and the item checkboxes are greyed out while the filters beside them stay editable; with it on, the bar shows every item whose checkbox is checked.
-Grid and Mosaic widgets offer **Search Achievements** or **Search Games**, **Platform**, **Game** and, for game sources, **Progress** and **Activity**.
-**Game** is a searchable list of games by name; on a widget limited to a pin collection it lists only the collection's games, or the games of an achievement collection's pins.
-For achievement sources they also offer **Tags**, **Unlocked**, an unlock date range dropdown that works like the one on the Overview's [Achievements grid](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window), **Rarity**, and **Trophy** when your library has trophies.
+Grid and Mosaic widgets offer **Search Achievements** or **Search Games**, **Platform**, **Game**, **Tags** and, for game sources, **Progress** and **Activity**.
+**Game** is a searchable list of games by name; on a widget limited to a pin collection it lists only the collection's games, or the games of an achievement collection's pins, and choosing a collection, in the widget or its settings, unpicks the games outside it at once.
+Picking platforms in a bar's **Platform** limits its **Game** list to those platforms' games and unpicks games on other platforms.
+For achievement sources they also offer **Unlocked**, an unlock date range dropdown that works like the one on the Overview's [Achievements grid](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window), **Rarity**, and **Trophy** when your library has trophies.
 While a Mosaic's or Achievements Grid's **Unlock next** is on, the **Unlocked** range does not apply and its item is hidden from the bar, and the chosen range applies again once Unlock next is off.
-**Tags** keeps achievements carrying any picked tag; it offers the global tags while no game is picked, a picked game's tags including its own tags, and with several games picked only the tags they all share.
+**Tags** keeps achievements carrying any picked tag, or on a game source the games with any achievement, locked or unlocked, carrying one; in every bar it offers the global tags while no game is picked, a picked game's tags including its own tags, and with several games picked only the tags they all share.
 **Rarity** keeps achievements of any picked tier, and its **Capstone** option narrows the picked tiers to capstones, or with no tier picked keeps every capstone.
 **Rarity** and **Trophy** show each option's badge before its label, and once options are picked the bar shows their badges, comma separated, in place of their names, which appear on hover.
 The Screenshot Slideshow offers the same achievement items, which keep the captures of the achievements they keep, plus **Show**, which picks one capture style (Clean, Notification or Framed) at a time; with none picked, every style plays.
 Pie Chart widgets, on the Showcase and on the start page, offer **Platform**, **Game** and **Progress** (Complete or In Progress), and a Tag distribution pie also offers **Tags**.
 These filters narrow the games the pie's totals are counted from in every pie type, so a Provider distribution filtered to Steam shows only the Steam slice and the Locked or Incomplete slice.
-Timeline widgets offer **Range**, the time window picker with the bar width, and **Split by**, and Activity Calendar widgets offer **Range**; their values are the widget's time window and split options, so these rows have only a checkbox.
+Timeline widgets offer **Range**, the time window picker with the bar width, and **Split by**, and Activity Calendar widgets offer **Range**; their values are the widget's time window and split options, so these rows have only the name and checkbox.
 The **Split by** item is a layers button below the chart that opens a menu of Platform, Rarity and Trophy with the current split checked; picking the checked entry again stops splitting, the button shows pressed while the bars are split, and on a Completions timeline only Platform is available.
-After those rows, Timeline widgets offer **Platform**, **Game**, **Rarity** and **Trophy**: Platform and Game narrow the bars to the unlocks of the games they keep, or on a Completions timeline to those games' completions, and Rarity and Trophy narrow which unlocks the bars count and do not apply to a Completions timeline.
-Activity Calendar widgets offer **Platform**, **Game** and **Progress** (Complete or In Progress), which narrow the days to the unlocks of the games they keep.
-A points Score Card offers **Platform**, **Game** and **Progress** (Complete or In Progress), which narrow the games its points are counted from.
+After those rows, Timeline widgets offer **Platform**, **Game**, **Tags**, **Rarity** and **Trophy**: Platform and Game narrow the bars to the unlocks of the games they keep, or on a Completions timeline to those games' completions, and Tags, Rarity and Trophy narrow which unlocks the bars count.
+On a Completions timeline, Rarity and Trophy do not apply and Tags keeps the completed games that have an achievement carrying a picked tag.
+Activity Calendar widgets offer **Platform**, **Game**, **Tags** and **Progress** (Complete or In Progress), which narrow the days to the unlocks of the games they keep, and with tags picked the days fill with tagged unlocks only.
+A points Score Card offers **Platform**, **Game** and **Progress** (Complete or In Progress), which narrow the games its points are counted from; its Platform and Game lists hold only the card's own platforms' games, so a Gamerscore card lists Xbox and Xenia games and a PlayStation Points card PSN, RPCS3, ShadPS4 and Vita3K games.
 A filter set in the dialog is the same filter as the one in the widget's bar, so it applies to the widget at once, whether or not the bar shows, and **Cancel** does not undo it, while the switch and checkboxes are saved with **Save** like the other options.
 The bar filters the whole source before the widget's count applies.
 Every widget's control bar sits above its content, except the time window picker and split menu, which sit below the chart or calendar.
