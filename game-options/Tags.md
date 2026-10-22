@@ -9,7 +9,7 @@ What tags are and where achievements are tagged is described on [Categories](htt
 
 ## Editing the game's tags
 
-The game's tag list has the same rows, **Add** button and behaviour as the global list on [Metadata](https://github.com/justin-delano/PlayniteAchievements/wiki/Metadata#tags): drag handle, icon slot, name box, color, and Remove, with every edit saved at once.
+The game's tag list has the same rows, **Add** button and behaviour as the global list on [Metadata](https://github.com/justin-delano/PlayniteAchievements/wiki/Metadata#tags): drag handle, icon slot, name box, color, the show/hide eye, and Remove, with every edit saved at once.
 A game's tags come after the global tags in tag menus.
 Each row also has Make Global, which moves the tag into the global list; achievements carrying it keep it.
 
@@ -17,6 +17,6 @@ Each row also has Make Global, which moves the tag into the global list; achieve
 
 A tag that the platform or a metadata source puts on the game's achievements, and that neither list defines, is listed after the game's own tags as a fetched tag, named from the source's tag.
 A fetched tag shows a lock instead of Remove, because the game's data puts it back on every refresh.
-Renaming it, recoloring it or giving it an icon saves it as one of the game's own tags, and Make Global moves it into the global list.
+Renaming it, recoloring it, hiding it or giving it an icon saves it as one of the game's own tags, and Make Global moves it into the global list.
 Removing a saved fetched tag returns it to a fetched tag.
 To take a tag off an achievement, edit the achievement's Tags cell on the [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor) tab.
