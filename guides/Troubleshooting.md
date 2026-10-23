@@ -71,7 +71,7 @@ Open [Battle.net settings](https://github.com/justin-delano/PlayniteAchievements
 ### TrueGaming tags or categories are missing for some or all of a game's achievements
 
 - TrueGaming finds a game by a page slug built from its name, so a game whose name differs from the site's title can go unfound; paste the page slug or URL into the TrueGaming link box under Metadata links on the game's [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview#metadata-links) tab.
-- The TrueGaming sites are English only and pair achievements by English title, so achievements with other names stay unmatched; use Edit beside the match count on the same row to pair them by hand.
+- TrueGaming pairs achievements by title, and with a plugin language other than English it also compares Steam, GOG, Ubisoft, EA, Meta Quest, RPCS3, ShadPS4 and Vita3K games by their English titles; use Edit beside the match count on the same row to pair what stays unmatched by hand.
 
 ### An RPCS3 game shows no trophies
 
