@@ -35,7 +35,7 @@ How the categories, types and tags from these sources are assigned is described 
 Sources are read each time a game refreshes.
 When a source cannot be reached, or returns nothing for a page it had already matched, the fields it supplies keep their values from the last refresh instead of reverting to the platform's own.
 A game the source has no page or no match for keeps the platform's own data in those fields.
-With a plugin language other than English, achievements a source leaves unmatched are compared once more by their English titles, on Steam, GOG, Ubisoft, EA, Meta Quest, RPCS3, ShadPS4 and Vita3K games; the English titles are only compared, never shown.
+With a plugin language other than English, achievements a source leaves unmatched are compared once more by their English titles, on every platform except Xenia, whose saves hold one language; the English titles are only compared, never shown.
 
 ## Tags
 
