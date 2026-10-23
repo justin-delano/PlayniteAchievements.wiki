@@ -29,12 +29,13 @@ The Exophase sources read public pages and need no sign-in.
 SteamHunters supplies its groups as categories, and Multiplayer and Unobtainable as tags.
 TrueGaming reads TrueAchievements for Xbox and Xenia games, TrueTrophies for PSN, RPCS3, ShadPS4 and Vita3K games, and TrueSteamAchievements for every other platform, without a sign-in.
 It turns each site flag on an achievement into a tag and each DLC pack into a DLC category with the pack's art.
-The TrueGaming sites are English only, so their achievements are matched to the game's by English title; pair the rest by hand from the game's [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview#metadata-links) tab.
+TrueGaming matches the sites' achievements to the game's by title; pair any it misses by hand from the game's [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview#metadata-links) tab.
 How the categories, types and tags from these sources are assigned is described on [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories).
 
 Sources are read each time a game refreshes.
 When a source cannot be reached, or returns nothing for a page it had already matched, the fields it supplies keep their values from the last refresh instead of reverting to the platform's own.
 A game the source has no page or no match for keeps the platform's own data in those fields.
+With a plugin language other than English, achievements a source leaves unmatched are compared once more by their English titles, on Steam, GOG, Ubisoft, EA, Meta Quest, RPCS3, ShadPS4 and Vita3K games; the English titles are only compared, never shown.
 
 ## Tags
 
