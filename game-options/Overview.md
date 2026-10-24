@@ -38,7 +38,7 @@ Edit, shown when some achievements are unmatched or you have paired some, opens 
 What the link box takes:
 
 - PlayStation, Xbox and Exophase: an Exophase game slug or exophase.com game URL; for Exophase it is the game's own platform's page, and an RPCS3 collection holds one page per trophy set, separated by commas.
-- SteamHunters: a Steam App ID.
+- SteamHunters: a Steam App ID; a Steam game shows its own App ID here, an ID you enter replaces it, and clearing the box turns SteamHunters off for the game.
 - TrueGaming: a page slug from the game's name, such as `Fallout-4`, or a full page URL from TrueAchievements, TrueTrophies or TrueSteamAchievements, which may be a different site from the platform's.
 
 ## Game exclusion
