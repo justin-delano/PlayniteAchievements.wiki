@@ -64,8 +64,9 @@ Game-specific shortcuts act on the running game first, then the selected game.
 - **Apply & Sync**: saves tag changes and runs a sync now.
 - **Remove All Tags**: removes the plugin's tags from your games and restores the completion statuses it set.
 
-An **Advanced** expander holds the **Tag Configuration** table, where each of the eight tags can be enabled and renamed.
-See [Tag Sync](https://github.com/justin-delano/PlayniteAchievements/wiki/Tag-Sync) for the tag list and how default names follow Playnite's language.
+Below the buttons, the **Status** grid and the **Customization** grid list every tag with a box to turn it on and a box to rename it; the Customization grid's columns are Platform, Metadata, Custom and No, and it scrolls sideways when the window is narrow.
+The status tags start on and the customization tags start off.
+See [Tag Sync](https://github.com/justin-delano/PlayniteAchievements/wiki/Tag-Sync) for what each tag means and how default names follow Playnite's language.
 
 ## Maintenance page
 
