@@ -15,7 +15,7 @@ The defaults below are the Default row's.
 
 - **Icons**: **Off**, or **PlayStation**, **Xbox** or **Exophase**, whose icons replace the platform's (Off; the EA and Ubisoft rows follow Exophase, since EA achievements come without icons and Ubisoft's without locked ones).
 - **Categories**: **Off**, or one source whose categories replace the platform's: **PlayStation**, **Xbox**, **SteamHunters** or **TrueGaming**; the source also sets category types and supplies DLC category art (SteamHunters, which the Steam row also sets for itself).
-- **Tags**: **Off**, or **SteamHunters** or **TrueGaming**, whose tags replace the platform's on each achievement; it is chosen separately from Categories (TrueGaming).
+- **Tags**: **Off**, or **SteamHunters** or **TrueGaming**, whose tags replace the platform's on each achievement, except the platform's Unobtainable, which stays; it is chosen separately from Categories (TrueGaming).
 - **Rarity**: **Off**, or **Exophase**, whose share of players who unlocked an achievement replaces the platform's rarity wherever Exophase has one; offered only on the Xbox, Xenia, EA, Ubisoft, RPCS3, ShadPS4 and Vita3K rows (Exophase).
 - **Auto Capstone**: **Off**, or **PlayStation**, which gives auto capstones the art of the matching PlayStation platinum trophy where one exists (PlayStation).
 - **Trophy**: **Off**, or **PlayStation**, which gives achievements without a trophy type of their own the platinum, gold, silver or bronze type of the matching PlayStation trophy; the Exophase row shows a dash (PlayStation).
@@ -27,12 +27,13 @@ All three find a game's page the same way: first by the page addresses its names
 The Exophase sources read public pages and need no sign-in.
 
 SteamHunters supplies its groups as categories, and Multiplayer and Unobtainable as tags.
+A Steam game uses SteamHunters' page for its own App ID without being matched, needs no Steam sign-in for it, and keeps Steam's own achievement sets in any field SteamHunters is not chosen for.
 TrueGaming reads TrueAchievements for Xbox and Xenia games, TrueTrophies for PSN, RPCS3, ShadPS4 and Vita3K games, and TrueSteamAchievements for every other platform, without a sign-in.
 It turns each site flag on an achievement into a tag and each DLC pack into a DLC category with the pack's art.
 TrueGaming matches the sites' achievements to the game's by title; pair any it misses by hand from the game's [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview#metadata-links) tab.
 How the categories, types and tags from these sources are assigned is described on [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories).
 
-Sources are read each time a game refreshes.
+Sources are read each time a game refreshes, except for refreshes made while a game is being played and Steam refreshes that fall back to the local stats files; those ask no source, and the game keeps what its last refresh saved.
 When a source cannot be reached, or returns nothing for a page it had already matched, the fields it supplies keep their values from the last refresh instead of reverting to the platform's own.
 A game the source has no page or no match for keeps the platform's own data in those fields.
 With a plugin language other than English, achievements a source leaves unmatched are compared once more by their English titles, on every platform except Xenia, whose saves hold one language; the English titles are only compared, never shown.
