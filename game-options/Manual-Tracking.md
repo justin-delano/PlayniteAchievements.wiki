@@ -17,7 +17,7 @@ Require Exophase Authentication in the same settings decides whether Exophase li
 The Manual Tracking button in the [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor) tab's header opens the wizard in its own window, and the same button relinks a linked game.
 
 - Manual Source chooses Steam or Exophase.
-- The search box and results list find the source game to link.
+- The search box and results list find the source game to link, and a pasted page link or ID finds it directly (see [Game search](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview#game-search)).
 - Next saves the link and fetches the source's achievements.
 - Cancel abandons the search or the running fetch.
 
