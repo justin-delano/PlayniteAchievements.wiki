@@ -27,7 +27,7 @@ Platform, Metadata and Custom can all apply to one game; No applies only when no
 | Row | Platform | Metadata | Custom | No |
 |---|---|---|---|---|
 | Customized | | | Customized | Not Customized |
-| Icons | | Metadata Icons | Custom Icons | |
+| Icons | Platform Icons | Metadata Icons | Custom Icons | No Icons |
 | Trophies | Platform Trophies | Metadata Trophies | Custom Trophies | No Trophies |
 | Points | Platform Points | Metadata Points | Custom Points | No Points |
 | Categories | Platform Categories | Metadata Categories | Custom Categories | No Categories |
