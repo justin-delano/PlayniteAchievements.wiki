@@ -14,12 +14,15 @@ Three buttons sit beside it:
 
 Platform Override forces the game to one achievement platform instead of automatic matching.
 Pick the platform from the dropdown, supply a value when the platform needs one, and press Apply; Clear removes the override.
-A status line shows the current override.
 An override assigns the game to that platform exclusively, so no other platform services it.
 
-What the value box asks for depends on the platform:
+Steam, Exophase and RetroAchievements show the overridden game's name, with its stored ID on hover, and a Select button (magnifier) that opens the [game search](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview#game-search); picking a game applies the override at once.
+RetroAchievements offers Select only with an API key set in [RetroAchievements settings](https://github.com/justin-delano/PlayniteAchievements/wiki/RetroAchievements) and for a game on a platform RetroAchievements has a console for; otherwise it takes a Game ID in the value box.
+Exophase keeps Apply as well, which with no game picked matches the game by name.
 
-- An ID or slug: Steam App ID, RetroAchievements Game ID, Epic Game ID, GOG Product ID, PSN NP Communication ID, Xbox Title ID, EA Offer ID, Ubisoft Product ID, Game Jolt Game ID, ShadPS4 Match ID, RPCS3 NP Communication ID, Vita3K Title ID or NP Communication ID, Xenia Title ID, and Exophase Game ID or Slug, which may be left empty to match by name.
+What the value box asks for on the other platforms:
+
+- An ID: Epic Game ID, GOG Product ID, PSN NP Communication ID, Xbox Title ID, EA Offer ID, Ubisoft Product ID, Game Jolt Game ID, ShadPS4 Match ID, RPCS3 NP Communication ID, Vita3K Title ID or NP Communication ID, and Xenia Title ID.
 - A folder: Minecraft takes a Minecraft folder, a launcher instance folder, a launcher folder whose instances are all read, or a single world folder, and accepts Playnite path variables.
 - A fixed choice: HoYoverse and Battle.net offer a picker of their supported games.
 - No value: FFXIV, Guild Wars 2, Hypixel and Riot take only the platform itself.
@@ -28,18 +31,38 @@ What the value box asks for depends on the platform:
 
 Metadata links sets which sources fill in this game's data and which game page each source uses (see [Metadata](https://github.com/justin-delano/PlayniteAchievements/wiki/Metadata)).
 It starts with the game's own row of the Metadata Sources grid, without the Platform and Rarity columns, where **Default** follows the game's platform row and **Off** turns a column's source off for this game; press Refresh to apply changed choices.
-Below it is one row per source that one of the game's choices uses, or whose link you entered yourself, and changing a choice adds or removes rows at once.
+Below it is one row per choice in that grid, once a refresh has reached the source for this game, and a link you set keeps its row even after its choice changes.
 PlayStation on a PSN, RPCS3, ShadPS4 or Vita3K game and Xbox on an Xbox or Xenia game have no row, since that data is the platform's own.
 A game on a platform no source has (RetroAchievements, Battle.net, Game Jolt, Riot Games, Final Fantasy XIV, Minecraft, Guild Wars 2, Hypixel or HoYoverse) has no Metadata links section.
-Each row has a link box, Apply, which pins the page and refreshes the game, and Reset, shown for a link you entered, which lets matching find the page again and refreshes the game.
-Under the box is what the source supplies to this game, and beside it how many of the game's achievements it matched at the last refresh.
-Edit, shown when some achievements are unmatched or you have paired some, opens a window for pairing the source's achievements with the game's by hand.
 
-What the link box takes:
+Each row names the source and the linked game's title, or each game's for a link that names several, with the stored IDs on hover; under the title is what the source supplies to this game.
+To its right, in order:
 
-- PlayStation, Xbox and Exophase: an Exophase game slug or exophase.com game URL; for Exophase it is the game's own platform's page, and an RPCS3 collection holds one page per trophy set, separated by commas.
-- SteamHunters: a Steam App ID; a Steam game shows its own App ID here, an ID you enter replaces it, and clearing the box turns SteamHunters off for the game.
-- TrueGaming: a page slug from the game's name, such as `Fallout-4`, or a full page URL from TrueAchievements, TrueTrophies or TrueSteamAchievements, which may be a different site from the platform's.
+- Select (magnifier) opens the [game search](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview#game-search), and the games picked become the source's link for this game, which is then refreshed.
+- Reset (undo arrow) drops the stored link, whether you picked it or matching found it, so the game is matched again and refreshed; it is disabled when nothing is stored.
+- The match count shows how many of the game's achievements the source matched at the last refresh.
+- Edit (pencil), shown when the source has a match list from the last refresh, opens a window for pairing the source's achievements with the game's by hand.
+- The page button opens the page the link uses, or a menu of pages when there are several.
+
+A choice served by another source, such as Xbox points read from TrueAchievements or PlayStation trophy ranks from TrueTrophies, has a read-only row that reads Uses TrueGaming and lists those fields; the serving source's own row holds the link.
+A Steam game's SteamHunters row shows the game's own App ID until you pick another game.
+PlayStation, Xbox and Exophase search Exophase, with Exophase limited to the game's own platform, and an RPCS3 collection links one page per trophy set.
+TrueGaming searches TrueAchievements, TrueTrophies and TrueSteamAchievements, and the page picked may be on a different site from the platform's.
+
+## Game search
+
+The game search window opens from Select on a metadata link or a platform override, and the [manual tracking](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual-Tracking) wizard uses the same search.
+It opens with the game's name searched, and the currently linked game is listed first and selected.
+Results show each game's icon, name and, when the source lists them, platforms, best match first.
+Typing a page link or ID into the search box, or into the Page link or ID field at the bottom and pressing Add, puts that game at the top of the results; Add is enabled once the text is recognized.
+A metadata link can name several games, such as the parts of a collection, so its results carry checkboxes and the picked games show as removable chips above them; Apply stores them all.
+
+Links and IDs each source recognizes:
+
+- Steam and SteamHunters: a Steam store, Steam community or SteamDB app page, or an App ID.
+- Exophase, PlayStation and Xbox: an Exophase game page, or a slug ending in its platform, such as `hades-steam`.
+- TrueGaming: a TrueAchievements, TrueTrophies or TrueSteamAchievements game page.
+- RetroAchievements: a RetroAchievements game page or Game ID.
 
 ## Game exclusion
 
