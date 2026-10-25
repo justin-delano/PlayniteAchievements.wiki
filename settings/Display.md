@@ -16,7 +16,7 @@ The **Alignment** section sets the defaults grids start from.
 
 The **Formatting** section covers dates, playtime, and progress bars.
 
-- **Unlock date format**: **Date and time**, **Date only**, or **Relative**, which shows Today, Yesterday, This Week, This Month, This Year, or a year count; sorting always uses the underlying date (Date and time).
+- **Unlock date format**: **Date and time**, **Date only**, or **Relative**, which shows Today, Yesterday, or how many days, weeks, months or years ago; sorting always uses the underlying date (Date and time).
 - **Playtime format**: Hours and minutes, or Hours only (Hours and minutes).
 - **Color Completed Progress Bars**: fills the progress bars of fully completed games with the completed game badge colors from the Colors page (on).
 - **Category completion badge**: which category rows show the completed badge in category mode: **All**, **First** (only the first category in your configured order), or **None** (All). See [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories).
