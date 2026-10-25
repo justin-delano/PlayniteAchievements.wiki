@@ -15,6 +15,7 @@ A duplicated page is independent of its source, except that widgets keep pointin
 
 The pencil button in the header switches the page into layout editing, and the eye button switches back.
 While editing, select a block to assign a widget to it, split it or merge it with a neighbour, drag widgets to move or swap them, and open a widget's settings or delete it.
+Right-click a row's or column's edge strip to insert or delete rows and columns; a page can have any number of them, as long as each stays at least 12 px wide or tall, and drags and typed sizes stop at that size too.
 
 **Export page** is a submenu: **To file...** writes the page to a `.pashowcase` file holding the layout, each widget's settings including which control bar items it shows and their search and filter choices, any profile card background image and each Image widget's picture, while pin collections, **Game** filter picks, and a profile card's name, subtitle, avatar and links are left out; **Share to Workshop** opens the share dialog for the page (see [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop)).
 **Import page** is a submenu: **From file...** adds the file's page after the current one and points widgets limited to a pin collection at your Default collections; **From Workshop...** opens the Workshop's showcase pages, which install as a new page linked to the Workshop item.
