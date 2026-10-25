@@ -41,7 +41,7 @@ Platform, Metadata and Custom can all apply to one game; No applies only when no
 | Manual Tracking | | | Manual Tracking | |
 
 - **Customized** covers any per-game custom data, including notification, sound and capture overrides.
-- **Categories**: an achievement filed under Default counts as having no category, whoever filed it there.
+- **Categories**: an achievement filed under Default counts as having no category, whoever filed it there, and a game whose achievements all share one category, such as a SteamHunters page with no groups, has no categories.
 - **Capstones**: a PlayStation platinum is the platform's, a platinum's art borrowed for an auto capstone is metadata, and a capstone you chose or an auto capstone is custom.
 - **Order**: Platform Order means you have not reordered the game's achievements.
 - **Source Override**: you changed where the game's achievements come from, such as a platform override, an ID or slug you entered, or a metadata link you set.
