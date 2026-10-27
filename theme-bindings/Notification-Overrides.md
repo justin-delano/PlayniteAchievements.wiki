@@ -119,7 +119,7 @@ Completion:
 | `CompletedBrush`, `CompletedTitleBrush`, `FrameCompletedTitleBrush` | `Brush` | Completion colors. |
 | `CompletedGlowEffect`, `FrameCompletedGlowEffect`, `CompletedGlowStartEffect`, `FrameCompletedGlowStartEffect`, `CompletedEdgeEffect`, `FrameCompletedEdgeEffect` | `Effect` | Completion glow and edge effects. |
 | `CompletedBadgeImage`, `ToastCompletedBadgeSource`, `FrameCompletedBadgeImage` | `ImageSource`, `object`, `ImageSource` | Completed-game badge art. |
-| `CompletionHeaderText`, `FriendCompletionHeaderText` | `string` | Completion header texts for the toast surface. |
+| `CompletionHeaderText`, `FriendCompletionHeaderText`, `CompletionTitleText` | `string` | Completion header texts and the completion title, with the game name filled in, for the toast surface. |
 
 Set base values with `Style` setters and completion overrides in a `DataTrigger` on `IsGameCompleted`, because a local attribute value outranks every trigger.
 
@@ -143,7 +143,7 @@ Text lines:
 
 Every `ToastLineDescriptor` exposes `Parent`, `RowIndex`, `FontSize`, `FontFamily`, `FontWeight`, `FontStyle`, `TextDecorations`, `TextShadow`, `LeftIndent`, `VerticalPadding`, `LeftIndentMargin`, `LineVisibility`, `IsBottomLine`, and `DescenderSlack`.
 The header line adds `ShowHeader`, `ShowUnlockTime`, `ShowDateSeparator`, `ShowFriendAvatar`, `HeaderText`, `CompletionHeaderText`, and `FriendCompletionHeaderText`, resolved for its own surface.
-The title line adds `ShowName`, `TitleBrush`, `CompletedTitleBrush`, `ShowInlineBadge`, `InlineBadgeSource`, and `InlineBadgeSize`.
+The title line adds `ShowName`, `TitleBrush`, `CompletedTitleBrush`, `CompletionTitleText`, `ShowInlineBadge`, `InlineBadgeSource`, and `InlineBadgeSize`.
 The description line adds `ShowDescription`, `MaxLines`, `LineBoxHeight`, and `MaxTextHeight`.
 The game/category line adds `ShowGameName`, `ShowCategory`, `ShowSeparator`, `GameCategoryText`, `HasGameCategoryContent`, `ShowInlineBadge`, `InlineBadgeSource`, and `InlineBadgeSize`.
 The progress line adds `ShowProgress`, `ProgressText`, `ProgressFraction`, `PreviousProgressFraction`, `BarBrush`, `TrackBrush`, `BarHeight`, and `BarCornerRadius`.
