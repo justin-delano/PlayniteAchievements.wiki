@@ -8,6 +8,7 @@ The **Notifications** card holds the master switches.
 
 - **Enable notifications**: master switch for every plugin notification (on).
 - **Show my unlock notifications**: a notification when you unlock an achievement (on).
+- **Skip the 100% notification when a capstone completes the game**: when a platinum or other main-game capstone is the unlock that reaches 100%, its own notification stands in for the separate 100% one, for you and for friends; a DLC capstone finishing the game still gets the 100% notification (on).
 - **Show friend unlock notifications**: a notification when a tracked friend unlocks an achievement (on; shown only while friends features are on).
 - **Show achievement progress notifications**: a notification when a still-locked achievement's progress advances while its game is running (on).
   - **Notify every (%)**: how far an achievement must progress between notifications; 10 notifies at 10%, 20%, 30% and so on, and 0 notifies on every update (0).
