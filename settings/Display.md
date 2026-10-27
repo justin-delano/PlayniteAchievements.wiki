@@ -14,11 +14,12 @@ The **Alignment** section sets the defaults grids start from.
 - **Cell Alignment**: Left, Center, or Right (Left).
 - **Cell Vertical Alignment**: Top, Center, or Bottom (Center).
 
-The **Formatting** section covers dates, playtime, and progress bars.
+The **Formatting** section covers dates, playtime, progress bars, and categories.
 
 - **Unlock date format**: **Date and time**, **Date only**, or **Relative**, which shows Today, Yesterday, or how many days, weeks, months or years ago; sorting always uses the underlying date (Date and time).
 - **Playtime format**: Hours and minutes, or Hours only (Hours and minutes).
 - **Color Completed Progress Bars**: fills the progress bars of fully completed games with the completed game badge colors from the Colors page (on).
+- **Category column**: which part of a nested category the grids' Category column shows: **Subcategory** (the deepest level), **Top level**, or **Full path**; hovering a cell shows the full path (Subcategory).
 - **Category completion badge**: which category rows show the completed badge in category mode: **All**, **First** (only the first category in your configured order), or **None** (All). See [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories).
 
 The **Rarity** section styles rarity badges and glows, including the score card badges.
