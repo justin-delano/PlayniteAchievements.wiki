@@ -120,7 +120,7 @@ The editor cards below are stored per surface and save automatically.
 - **Badge images**: **Common**, **Uncommon**, **Rare**, **Ultra Rare**, and **Completed** slots that replace the built-in badge art; each accepts **Browse**, a dropped image file or link, or **Paste** (or Ctrl+V) of a copied image file, link or screenshot, in PNG, JPG, GIF, BMP, TIFF, or WebP. WebP needs the Windows WebP Image Extension.
 - **Background image**: Notification tab only, an image behind the notification; animated GIF and WebP play, and **Fit card to image** sets the card size to match.
 - **Blurred background**: Notification tab only, shows the game behind the card blurred and tinted with the theme's surface color, in place of the theme surface or background image; **Strength** sets how blurry the game looks and **Opacity** how strongly the tint covers it, both from 0 to 100, and saved screenshots and clips show the same blur (off; Strength 50, Opacity 50).
-- **Header text**: the wording for **Achievement unlocked**, **Friend unlocked**, **100% Completion**, **Friend completed the game**, and **Achievement Progress**; a blank field uses the localized default, `{0}` in the friend rows is the friend's name, and edits commit with **Apply**.
+- **Header text**: the wording for **Achievement unlocked**, **Friend unlocked**, **100% Completion**, the **Game Complete!** title, **Friend completed the game**, and **Achievement Progress**; a blank field uses the localized default, `{0}` in the friend rows is the friend's name and in the **Game Complete!** row the game's name, and edits commit with **Apply**.
 
 ### Sounds tab
 
