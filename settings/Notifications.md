@@ -10,6 +10,9 @@ The **Notifications** card holds the master switches.
 - **Show my unlock notifications**: a notification when you unlock an achievement (on).
 - **Show friend unlock notifications**: a notification when a tracked friend unlocks an achievement (on; shown only while friends features are on).
 - **Show achievement progress notifications**: a notification when a still-locked achievement's progress advances while its game is running (on).
+  - **Notify every (%)**: how far an achievement must progress between notifications; 10 notifies at 10%, 20%, 30% and so on, and 0 notifies on every update (0).
+
+A game's own Notifications tab in Manage Achievements shows **Set this game's notification behavior separately**, which gives that game its own copy of these switches, the progress interval, and the delay.
 
 Progress notifications come only from platforms that report per-achievement progress, such as Steam's stat-tracked achievements.
 They are quiet: no sound, vibration, screenshot, or clip.
