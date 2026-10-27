@@ -36,6 +36,8 @@ PlayStation on a PSN, RPCS3, ShadPS4 or Vita3K game and Xbox on an Xbox or Xenia
 A game on a platform no source has (RetroAchievements, Battle.net, Game Jolt, Riot Games, Final Fantasy XIV, Minecraft, Guild Wars 2, Hypixel or HoYoverse) has no Metadata links section.
 
 Each row names the source and the linked game's title, or each game's for a link that names several, with the stored IDs on hover; under the title is what the source supplies to this game.
+A title is followed by its console, such as BioShock (PS4), when the linked page names one.
+When a link names several games and the source supplies categories, each game's achievements go in a category of their own, named after that game.
 To its right, in order:
 
 - Select (magnifier) opens the [game search](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview#game-search), and the games picked become the source's link for this game, which is then refreshed.
@@ -44,7 +46,9 @@ To its right, in order:
 - Edit (pencil), shown when the source has a match list from the last refresh, opens a window for pairing the source's achievements with the game's by hand.
 - The page button opens the page the link uses, or a menu of pages when there are several.
 
-A choice served by another source, such as Xbox points read from TrueAchievements or PlayStation trophy ranks from TrueTrophies, has a read-only row that reads Uses TrueGaming and lists those fields; the serving source's own row holds the link.
+A choice served by another source, such as Xbox points read from TrueAchievements or PlayStation trophy ranks from TrueTrophies, has a row that shows the page those fields are read from, the fields, and Uses TrueGaming.
+Select on that row picks a different page for that choice alone, such as `BioShock-Xbox-One` in place of the original `BioShock` list, by searching TrueAchievements or by pasting the page's address; the TrueGaming row and its link are unchanged.
+Reset returns the choice to the page the TrueGaming link leads to.
 A Steam game's SteamHunters row shows the game's own App ID until you pick another game.
 PlayStation, Xbox and Exophase search Exophase, with Exophase limited to the game's own platform, and an RPCS3 collection links one page per trophy set.
 TrueGaming searches TrueAchievements, TrueTrophies and TrueSteamAchievements, and the page picked may be on a different site from the platform's.
