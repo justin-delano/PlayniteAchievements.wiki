@@ -169,6 +169,7 @@ Right-clicking a column header opens a menu that names the column and lists the 
 Under the name, an editable box shows the column's width in pixels; type a number and press Enter, and the neighbouring column absorbs the difference.
 The lock button beside it protects the column from drags: its resize grippers disappear and no other column can take its space, while it still scales with the grid.
 At least one visible column stays unlocked, so the last unlocked column's lock button is disabled.
+The eye button in the row below hides the column's header text for that grid only; the header keeps its size and sort arrow, and clicking it still sorts.
 While a column boundary is dragged, a pixel label appears above each of the two columns sharing it.
 
 ## Compare
