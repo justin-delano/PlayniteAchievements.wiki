@@ -80,6 +80,8 @@ Beside the sub-tabs sit the sample dropdown, the platform dropdown, the **Plugin
 The sample dropdown picks the example the preview and test buttons use: one per rarity tier, **Capstone Completion**, **100% Completion**, and, on the Notification tab only, **Friend Unlock** and **Achievement Progress**.
 The platform dropdown chooses the scope: leave it on **Default** to edit the appearance every platform inherits, or pick a platform.
 **Plugin** and **Theme** fire the example on screen with the plugin's template or the active theme's; **Theme** is disabled when the theme ships no template for that surface.
+On the Notification tab, the image button after the test buttons shows the preview over game art: the game's background in a game's own tab, otherwise the most recently played game's.
+It is a preview aid only and is not saved, and it turns on whenever **Blurred background** is turned on.
 
 A column beside the live preview holds the scope toggles.
 
@@ -117,6 +119,7 @@ The editor cards below are stored per surface and save automatically.
 - **Text lines**: drag to reorder the lines, each with its own size and font, and a shared **Font family**; the Notification tab has an extra **Progress** line for progress notifications. **Text shadow** and **Image shadow** below each have **Opacity** and **Offset**.
 - **Badge images**: **Common**, **Uncommon**, **Rare**, **Ultra Rare**, and **Completed** slots that replace the built-in badge art; each accepts **Browse**, a dropped image file or link, or **Paste** (or Ctrl+V) of a copied image file, link or screenshot, in PNG, JPG, GIF, BMP, TIFF, or WebP. WebP needs the Windows WebP Image Extension.
 - **Background image**: Notification tab only, an image behind the notification; animated GIF and WebP play, and **Fit card to image** sets the card size to match.
+- **Blurred background**: Notification tab only, shows the game behind the card blurred and tinted with the theme's surface color, in place of the theme surface or background image; **Strength** sets how blurry the game looks and **Opacity** how strongly the tint covers it, both from 0 to 100, and saved screenshots and clips show the same blur (off; Strength 50, Opacity 50).
 - **Header text**: the wording for **Achievement unlocked**, **Friend unlocked**, **100% Completion**, **Friend completed the game**, and **Achievement Progress**; a blank field uses the localized default, `{0}` in the friend rows is the friend's name, and edits commit with **Apply**.
 
 ### Sounds tab
