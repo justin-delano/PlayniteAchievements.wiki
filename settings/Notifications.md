@@ -76,11 +76,11 @@ The Styles page customizes how the unlock notification and the framed unlock scr
 A pinned preview band stays on top while the editor cards scroll below it.
 
 The preview band has **Notification**, **Frame**, and **Sounds** sub-tabs; everything else on the page switches with the sub-tab.
-Beside the sub-tabs sit the sample dropdown, the platform dropdown, the **Plugin** and **Theme** test buttons, and the circular-arrow **Reset to default** button; the Sounds tab shows only the platform dropdown.
-The sample dropdown picks the example the preview and test buttons use: one per rarity tier, **Capstone Completion**, **100% Completion**, and, on the Notification tab only, **Friend Unlock** and **Achievement Progress**.
+Beside the sub-tabs sit the sample dropdown, the platform dropdown, the **Test** button, and the circular-arrow **Reset to default** button; the Sounds tab shows only the platform dropdown.
+The sample dropdown picks the example the preview and **Test** use: one per rarity tier, **Capstone Completion**, **100% Completion**, and, on the Notification tab only, **Friend Unlock** and **Achievement Progress**.
 The platform dropdown chooses the scope: leave it on **Default** to edit the appearance every platform inherits, or pick a platform.
-**Plugin** and **Theme** fire the example on screen with the plugin's template or the active theme's; **Theme** is disabled when the theme ships no template for that surface.
-On the Notification tab, the image button after the test buttons shows the preview over game art: the game's background in a game's own tab, otherwise the most recently played game's.
+**Test** fires the example on screen with the design the sub-tab's **Use my theme's template when available** checkbox picks.
+On the Notification tab, the image button after **Test** shows the preview over game art: the game's background in a game's own tab, otherwise the most recently played game's.
 It is a preview aid only and is not saved, and it turns on whenever **Blurred background** is turned on.
 
 A column beside the live preview holds the scope toggles.
