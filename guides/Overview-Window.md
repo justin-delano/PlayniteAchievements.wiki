@@ -30,6 +30,9 @@ Right-clicking a card and choosing **Widget settings** opens that card's setting
 - **Type**: Collection, Prestige or one of the points cards below (Collection for the first card, Prestige for the second).
 - **Badge Position**: puts the rank badge or platform icon on the Left or Right (Left).
 - **Show Total Points**: shows the points earned out of the total, or the points earned alone, while the bar fills by earned out of total either way (on); shown only for points cards.
+- **Show Rarity Badges Below Progress Bar**: shows the unlocks per rarity tier of the card's platform games under the bar (off); shown only for points cards.
+- **Icon for one game**: replaces the platform icon with the game's Cover or Game icon while the card's filters keep one game (Platform icon); shown only for points cards.
+- **Platform**, **Game** and **Progress**: narrow the games a points card counts its points from, listing only the card's own platforms' games (all games); shown only for points cards.
 - **Use Custom Rarity Colors**: draws the card in the **Badge colors** set on the Display tab instead of the shipped colors (off); shown only for Collection and Prestige.
 
 Clicking the Collection or Prestige card opens the **Score System** dialog, which explains how each score is earned and how levels and tiers advance.
