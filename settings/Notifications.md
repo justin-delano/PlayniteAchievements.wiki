@@ -76,7 +76,7 @@ The Styles page customizes how the unlock notification and the framed unlock scr
 A pinned preview band stays on top while the editor cards scroll below it.
 
 The preview band has **Notification**, **Frame**, and **Sounds** sub-tabs; everything else on the page switches with the sub-tab.
-Beside the sub-tabs sit the sample dropdown, the platform dropdown, the **Test** button, and the circular-arrow **Reset to default** button; the Sounds tab shows only the platform dropdown.
+Beside the sub-tabs sit the sample dropdown, the platform dropdown, the **Test** button, and the **Reset to default** button; the Sounds tab shows only the platform dropdown.
 The sample dropdown picks the example the preview and **Test** use: one per rarity tier, **Capstone Completion**, **100% Completion**, and, on the Notification tab only, **Friend Unlock** and **Achievement Progress**.
 The platform dropdown chooses the scope: leave it on **Default** to edit the appearance every platform inherits, or pick a platform.
 **Test** fires the example on screen with the design the sub-tab's **Use my theme's template when available** checkbox picks.
@@ -86,8 +86,8 @@ It is a preview aid only and is not saved, and it turns on whenever **Blurred ba
 A column beside the live preview holds the scope toggles.
 
 - **Style "..." notifications separately** for a platform: shown for a picked platform and named after it; gives it its own copy of the style. Unchecking deletes that copy and its images after confirmation (off).
-- **Style "..." notifications separately**: shown when the sample is a special kind (Capstone, Completion, Friend, or Progress); gives that kind its own copy of the shared style, images included. Later changes to the shared style do not reach that copy, while custom templates still come from the shared style. The circular-arrow **Reset to shared style** button beside it discards the copy after confirmation (off).
 - **Use my theme's template when available**: one checkbox per surface; when on, a theme that ships its own notification or frame template styles that surface. At platform scope it applies to all platforms; only in a game's own tab is it per game (on).
+- **Style "..." notifications separately**: shown when the sample is a special kind (Capstone, Completion, Friend, or Progress); gives that kind its own copy of the shared style, images included. Later changes to the shared style do not reach that copy, while custom templates still come from the shared style. The **Reset to shared style** button beside it discards the copy after confirmation (off).
 
 A game's own Notifications tab in Manage Achievements shows **Style this game's notifications separately** in place of the platform controls; see [Notification Overrides](https://github.com/justin-delano/PlayniteAchievements/wiki/Notification-Overrides).
 
