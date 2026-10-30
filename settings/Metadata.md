@@ -3,7 +3,9 @@ Its page list on the left has three pages: Sources, Tags, and Auto Capstone.
 
 ## Sources
 
-The Sources page is one grid that fills the page, with a **Default** row followed by one row per platform.
+- **Console version**: **Newest** or **Oldest**, which picks whose list the PlayStation and Xbox sources take when a game is on several consoles of that family; PS Vita comes last either way, and changing it looks for automatically matched pages again on the next refresh, leaving pages you set yourself (Newest).
+
+Below it, the Sources page is one grid that fills the rest of the page, with a **Default** row followed by one row per platform.
 Every platform row offers the same choices in each column: **Default**, which follows the Default row and shows the name of the source it stands for, **Off**, which keeps the platform's own data, and the sources listed below.
 A dash marks a column that does not apply to the platform.
 The RetroAchievements, Battle.net, Game Jolt, Riot Games, Final Fantasy XIV, Minecraft, Guild Wars 2, Hypixel and HoYoverse rows show a dash in every column, since no source has their games.
@@ -21,7 +23,7 @@ The defaults below are the Default row's.
 - **Trophy**: **Off**, or **PlayStation**, which gives achievements without a trophy type of their own the platinum, gold, silver or bronze type of the matching PlayStation trophy; the Exophase row shows a dash (PlayStation).
 - **Points**: **Off**, or **Xbox**, which gives achievements without points of their own the points of the matching Xbox achievement; the Epic Games and Exophase rows show a dash (Xbox).
 
-PlayStation and Xbox read that platform's Exophase page for a game another platform services, found by the game's name, and take the PS5 or Xbox Series version when the page links one.
+PlayStation and Xbox read that platform's Exophase page for a game another platform services, found by the game's name, and take the version on the console **Console version** prefers when the page links one.
 Exophase reads the game's own platform's Exophase page, which exists for Xbox, Xenia, EA, Ubisoft, RPCS3, ShadPS4 and Vita3K games.
 All three find a game's page the same way: first by the page addresses its names make, then by an Exophase search, trying the platform's own title for the game before its Playnite name and preferring its region where the platform knows one, so a game renamed in Playnite still matches; an RPCS3 collection gets one page per trophy set, found by that set's title.
 The Exophase sources read public pages and need no sign-in.
