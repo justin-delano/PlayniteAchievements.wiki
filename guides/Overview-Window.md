@@ -115,7 +115,8 @@ It accepts four widget kinds, Pie Chart, Timeline, Overall Statistics and Activi
 A pie's own control bar, when shown, narrows what it counts further than the Overview's filters do.
 
 Every widget follows the Games grid's search, **Platform**, **Progress** and **Activity** filters and the Achievements grid's date range, **Rarity**, **Trophy** and **Tags** filters, except the filter it sets itself.
-The Platform and Completions pies count whole games, so the achievement filters only choose which games they count; the Rarity, Trophy and Tag pies, the Timeline, the Activity Calendar and Overall Statistics count only the matching unlocks.
+The Completions pie and a Platform pie showing Completed games count whole games, so the **Rarity**, **Trophy** and **Tags** filters only choose which games they count; the other pies, the Timeline, the Activity Calendar and Overall Statistics count only the matching unlocks.
+While the date range is set, those game-counting pies show only the completions finished inside it, with no Incomplete slice and no center percentage: a game with capstones counts each capstone unlocked in the range, and a game without counts once if it reached completion in the range.
 The Platform pie keeps every platform and highlights the selected ones, the Completions pie keeps both sides and highlights the selected one, and the Rarity and Trophy pies highlight the selected tiers or grades.
 Selecting a game narrows the Timeline, the Activity Calendar and Overall Statistics to that game, the Rarity and Trophy pies too when the game has rarity or trophy data, and a Tag pie, which then offers that game's tags.
 A widget's title, in small text over its top-left corner, names the game it is narrowed to, otherwise the platforms selected in the **Platform** filter, and is blank when neither applies.
