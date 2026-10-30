@@ -65,6 +65,7 @@ Its control bar has a search box and **Platform**, **Progress** (Complete, In Pr
 While the Achievements grid's date range, **Rarity**, **Trophy** or **Tags** filter is set, the Games grid keeps only games with at least one matching unlock.
 Pressing Enter in the search box applies the search and leaves the box.
 Selecting a game shows its achievements in the Selected Game grid on the right.
+The **Date Added**, **Release Date** and **Locked** columns, off by default, show when the game entered your Playnite library, its release date and how many of its achievements are still locked, and **Sort By** in Display Settings can order the grid by any of them or by Playtime.
 
 Right-clicking a game row offers:
 
