@@ -21,6 +21,7 @@ The **Formatting** section covers dates, playtime, progress bars, and categories
 - **Color Completed Progress Bars**: fills the progress bars of fully completed games with the completed game badge colors from the Colors page (on).
 - **Category column**: which part of a nested category the grids' Category column shows: **Subcategory** (the deepest level), **Top level**, or **Full path**; hovering a cell shows the full path (Subcategory).
 - **Category completion badge**: which category rows show the completed badge in category mode: **All**, **First** (only the first category in your configured order), or **None** (All). See [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories).
+- **Image scaling in columns**: how achievement icons, category art and game art size in resizable grid columns, the Overview game list and the Manage Achievements editor: **Stretch to fill** grows art to fill the cell, and **Up to own size** stops at the image's own pixel size; both shrink art to fit a narrower column (Stretch to fill).
 
 The **Rarity** section styles rarity badges and glows, including the score card badges.
 
