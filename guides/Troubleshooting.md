@@ -161,6 +161,12 @@ Game audio only needs Windows 10 20H1 or newer; on older builds, or when per-pro
 - A row's **Theme** button plays what the theme ships for that tier and is disabled when neither the desktop nor the fullscreen theme provides one; theme `.ogg` files are skipped, so use `.wav`, `.mp3` or `.flac`.
 - Progress notifications play nothing.
 
+### Unlock sounds are quiet even at 100% volume
+
+Windows gives unlock sounds their own Volume Mixer row, named **Playnite Achievements**, separate from Playnite's.
+Press a tier's **Test** button, then open the Volume Mixer (run `sndvol`, or Settings > System > Sound > Volume mixer) and raise that row; Windows keeps the level for later sounds.
+At 100% the plugin plays a file at its own level, so a quietly mastered file stays quiet; pick a louder file for that tier.
+
 ### Clips have game sound but no unlock chime, or two chimes
 
 - The live chime is left out of the recording and a copy is placed on the composited notification in the clip, so there is normally exactly one chime; on Windows older than 10 20H1 the live chime is recorded instead and no copy is added.
