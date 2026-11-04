@@ -81,15 +81,17 @@ Right-clicking a game row offers:
 While no game is selected, the right side shows the Achievements grid, which lists your unlocks across all games, newest first unless **Sort By** in its Display Settings chooses another order.
 It lists only unlocks from games the Games grid currently shows, so the Games grid's search and filters narrow it too.
 Its control bar has a search box, a date range dropdown, and **Rarity**, **Trophy** and **Tags** filters; the Trophy filter appears only when some unlock has a trophy grade.
+**Rarity** lists the four tiers and **Capstone**; choosing Capstone keeps only the capstone unlocks among the chosen tiers, or every capstone unlock when no tier is chosen.
 The date range dropdown reads **All Time** until a range is set, and opens a popup with **From** and **To** date pickers.
 Either date alone makes a one-way range, shown as **Since** or **Until** the date; each date has its own × button to clear it, and **Clear** removes both.
-**Rarity** and **Trophy** keep the unlocks of the chosen tiers or grades, and **Tags** lists the global tags and keeps the unlocks carrying any chosen tag. All three show each option's badge (a tag's badge is its icon) and, once options are chosen, show their badges comma separated in place of their names, unless a chosen tag has no icon.
+**Rarity** and **Trophy** keep the unlocks of the chosen tiers, Capstone or grades, and **Tags** lists the global tags and keeps the unlocks carrying any chosen tag. All three show each option's badge (a tag's badge is its icon) and, once options are chosen, show their badges comma separated in place of their names, unless a chosen tag has no icon.
 Its rows offer the achievement row menu described below.
 
 ## Selected Game grid
 
 The Selected Game grid shows the achievements of the game selected in the Games grid.
-Its control bar has a search box, **Tags** and **Category** dropdowns, a **Compare** dropdown when a friend has data for the game, **Unlocked**, **Locked** and **Hidden** toggles, and a category mode toggle.
+Its control bar has a search box, **Tags**, **Category**, **Rarity** and **Trophy** dropdowns, a **Compare** dropdown when a friend has data for the game, **Unlocked**, **Locked** and **Hidden** toggles, and a category mode toggle.
+**Rarity** and **Trophy** work as in the Achievements grid; the Trophy dropdown appears only when the game has trophy grades.
 **Tags** lists the category types and achievement tags the game's achievements carry, tags with their icons (see [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories)), and the **Tags** column shows each achievement's tags.
 The **Tags** column sorts by how many tags each achievement has, and hovering a cell lists its tags by name.
 Category mode groups the rows under category rows in the game's category order; the C hotkey toggles it as well.
