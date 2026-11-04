@@ -17,7 +17,7 @@ Start here if you just installed the plugin.
 - [Showcase and Pin Collections](https://github.com/justin-delano/PlayniteAchievements/wiki/Showcase-And-Pin-Collections): build showcase pages and start page widgets.
 - [Captures](https://github.com/justin-delano/PlayniteAchievements/wiki/Captures): unlock screenshots and clips.
 - [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop): community color sets, notifications, frames, sounds, bundles, showcase pages, and game data.
-- [Tag Sync](https://github.com/justin-delano/PlayniteAchievements/wiki/Tag-Sync): Playnite tags and completion status from achievement state.
+- [Tag Sync](https://github.com/justin-delano/PlayniteAchievements/wiki/Tag-Sync): Playnite tags, features and completion status from achievement state.
 - [Manage Achievements](https://github.com/justin-delano/PlayniteAchievements/wiki/Manage-Achievements): per-game fixes, custom achievements, categories, and capstones.
 
 ## Settings by area
