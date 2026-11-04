@@ -52,7 +52,7 @@ Every row is on by default under the **Enable achievement hotkeys** master switc
 
 Game hotkeys act on the running game first, then on the game selected in the library.
 The category shortcut works while the active window shows an achievement grid with a category toggle, and applies to that whole window.
-Retrigger re-fires the full notification flow, including the screenshot and clip, and saves the captures to the game's capture folder; with **Write retriggers to a test folder** on, it also works with no game running, using the most recent unlock in your library.
+Retrigger re-fires the full notification flow, including the screenshot and clip regardless of the rarity thresholds, and saves the captures to the game's capture folder; with **Write retriggers to a test folder** on, it also works with no game running, using the most recent unlock in your library.
 **Enable global hotkeys** is off by default; with it on, function keys and shortcuts with modifiers work outside Playnite, while plain letters and digits only work while Playnite is focused.
 The Workshop shortcut works only while Playnite is focused, even with global hotkeys on.
 
