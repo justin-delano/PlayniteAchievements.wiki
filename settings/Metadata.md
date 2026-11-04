@@ -72,3 +72,10 @@ Saving a template also updates existing auto capstones whose title or descriptio
 - **Game** > **Description**: the description of a whole-game auto capstone (`Obtain every base game achievement.`).
 - **Category** > **Name**: the title of a category auto capstone (`{0}: {1}`).
 - **Category** > **Description**: the description of a category auto capstone (`Obtain every achievement in {1}.`).
+
+Each group also has **Tags**, a multiselect of the global tag list (see [Tags](https://github.com/justin-delano/PlayniteAchievements/wiki/Metadata#tags), including hidden tags) that every auto capstone of that kind carries besides the tags of the achievements it stands for.
+
+- **Game** > **Tags**: the tags every whole-game auto capstone carries (none).
+- **Category** > **Tags**: the tags every category auto capstone carries (none).
+
+Saving a changed tag list updates existing auto capstones; a tag you set on a capstone yourself still takes precedence, and a tag removed from the global list no longer applies.
