@@ -94,7 +94,9 @@ Its control bar has a search box, **Tags** and **Category** dropdowns, a **Compa
 The **Tags** column sorts by how many tags each achievement has, and hovering a cell lists its tags by name.
 Category mode groups the rows under category rows in the game's category order; the C hotkey toggles it as well.
 The **Type** column, off by default in both the achievement rows and the category rows, shows the category type (Base, DLC, Update or Subset) and sorts in that order.
-Right-clicking a category row offers **Manage Categories**, which opens the game's [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories) tab.
+Right-clicking a category row offers **Rename**, **Make subcategory of** (a submenu listing the game's categories as a tree), **Make top level**, **Merge into** (a submenu that includes Default), **Duplicate** and **Delete**, then **Manage Categories**, which opens the game's [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories) tab, and **Display Settings...**.
+Rename asks for a new name and refuses one containing `::`; Delete asks for confirmation when the category or its subcategories hold achievements, which move back to Default.
+The Default row offers only **Manage Categories** and **Display Settings...**, and the friend grids on [Friends Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Friends-Overview) offer no category edit actions.
 
 Right-clicking an achievement row offers:
 
