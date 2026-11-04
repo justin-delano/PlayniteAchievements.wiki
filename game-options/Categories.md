@@ -22,6 +22,9 @@ Above the list:
 - Reset is a dropdown with Order, Name and Category Art, each clearing only that aspect of your changes; Order also returns every category to the parent its provider gave it.
 - Open Icons Folder opens the folder that holds category art.
 
+A filter row between the buttons and the list narrows it: the search box matches a category's name, its path and its provider name, Category keeps the ticked categories with their subcategories, and Type keeps the ticked types, with None for categories that have no type; several categories or types can be ticked at once.
+While a filter is active, rows cannot be dragged and the arrow buttons are disabled; Add and Duplicate clear the filters so the new row is visible.
+
 On each row:
 
 - Drag the row to reorder it, or drop it onto the middle of another row to make it a subcategory; two arrow buttons nest the row under the one above or move it out one level.
@@ -80,7 +83,10 @@ Some platforms set types and tags automatically, and you can change any of them:
 
 ## Category rows in grids
 
-Achievement grids have a category mode, toggled from the control bar or with the C hotkey, in which the list shows one row per category with its progress and clicking a row drills into its achievements under a breadcrumb that leads back.
+Achievement grids have a category mode, toggled from the control bar or with the C hotkey, in which the list shows one row per category with its progress and clicking a row drills into its achievements under a header that reads the game name followed by the path to the category.
+Clicking the game name returns to the category list; the path segments are labels only.
+When the header is too narrow for the whole path, the levels nearest the current category are kept and a … segment stands for the dropped ones, listing them on hover.
 An expanded category row counts only the achievements directly in it, while a collapsed row absorbs its whole subtree, and drilling in opens exactly what the row counted.
+Right-clicking a category row offers the row actions of the Categories tab plus Rename, as described on the [Overview window](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window#selected-game-grid) page.
 Each grid's Display Settings menu has a Start in Category Mode option.
 See [Overview window](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window) for the grids themselves.
