@@ -54,7 +54,7 @@ Game-specific shortcuts act on the running game first, then the selected game.
 - **Open Plugin Settings** (`Ctrl+Alt+P`).
 - **Workshop**: opens the Workshop tab of these settings in its own window, or switches an open settings window to that tab; a second press brings that window to the front, or closes it when it is already in front; it works only while Playnite is focused, even with global hotkeys on (`Ctrl+Alt+W`).
 - **Group achievements by category**: flips category mode in the active window's achievement grid when that grid has a category toggle (`C`).
-- **Retrigger notification**: re-fires the full notification flow, including the screenshot and the clip when those are enabled, for the running game's most recently earned achievement, and saves the captures to that game's capture folder (`Ctrl+Alt+T`). It ignores the notification and capture delays, and it does nothing while no game is running unless the option below is on.
+- **Retrigger notification**: re-fires the full notification flow, including the screenshot and the clip when those are enabled, for the running game's most recently earned achievement, and saves the captures to that game's capture folder (`Ctrl+Alt+T`). It ignores the notification and capture delays and the capture rarity thresholds, and it does nothing while no game is running unless the option below is on.
 - **Write retriggers to a test folder**: sends retriggered captures to a shared `Test` folder that the captures gallery never shows, and lets the retrigger shortcut fire for your most recent unlock across the whole library while no game is running (off).
 
 ## Tag Sync page
