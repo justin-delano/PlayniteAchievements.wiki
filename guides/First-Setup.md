@@ -34,7 +34,7 @@ Once setup is finished and data exists, the sidebar item shows the [Overview win
 
 - Right-click a game in Playnite for **View Achievements**, **Manage Achievements** and **Refresh Game**; [Menus and Hotkeys](https://github.com/justin-delano/PlayniteAchievements/wiki/Menus-And-Hotkeys) lists every entry point.
 - [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display) settings change how grids and badges look.
-- [Tag Sync](https://github.com/justin-delano/PlayniteAchievements/wiki/Tag-Sync) adds Playnite tags that follow achievement state.
+- [Tag Sync](https://github.com/justin-delano/PlayniteAchievements/wiki/Tag-Sync) adds Playnite tags and features that follow achievement state.
 - Per-game changes, custom achievements and manual tracking live in [Manage Achievements](https://github.com/justin-delano/PlayniteAchievements/wiki/Manage-Achievements).
 
 **Reset Landing Page** on the General tab's Maintenance page brings the landing page back the next time the Overview opens.
