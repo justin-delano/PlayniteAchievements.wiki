@@ -7,7 +7,7 @@ Settings are documented separately under [Settings](https://github.com/justin-de
 - [View Achievements Window](https://github.com/justin-delano/PlayniteAchievements/wiki/View-Achievements-Window): one game's achievements.
 - [Friends Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Friends-Overview): friend lists, friend game lists, and comparisons.
 - [Refreshing](https://github.com/justin-delano/PlayniteAchievements/wiki/Refreshing): refresh modes, Custom Refresh, friend refreshes, and the progress window.
-- [Tag Sync](https://github.com/justin-delano/PlayniteAchievements/wiki/Tag-Sync): Playnite tags and completion status.
+- [Tag Sync](https://github.com/justin-delano/PlayniteAchievements/wiki/Tag-Sync): Playnite tags, features and completion status.
 - [Showcase and Pin Collections](https://github.com/justin-delano/PlayniteAchievements/wiki/Showcase-And-Pin-Collections): showcase pages, widgets, and pins.
 - [Captures](https://github.com/justin-delano/PlayniteAchievements/wiki/Captures): the Captures column and the gallery viewer.
 - [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop): browse, install, and share community color sets, styles, sounds, bundles, showcase pages, and game data.
