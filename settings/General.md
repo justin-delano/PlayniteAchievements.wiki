@@ -1,5 +1,5 @@
-The General tab holds plugin-wide behavior: language, the friends features switch, background and in-game refreshes, hotkeys, Playnite tag sync, and maintenance tools; every user passes through it at least once.
-It has five pages: General, Sync & Updates, Hotkeys, Tag Sync, and Maintenance.
+The General tab holds plugin-wide behavior: language, the friends features switch, background and in-game refreshes, hotkeys, Playnite tag and feature sync, and maintenance tools; every user passes through it at least once.
+It has five pages: General, Sync & Updates, Hotkeys, Playnite Library, and Maintenance.
 Auto capstones are set on the [Metadata](https://github.com/justin-delano/PlayniteAchievements/wiki/Metadata) tab.
 
 ## General page
@@ -57,16 +57,23 @@ Game-specific shortcuts act on the running game first, then the selected game.
 - **Retrigger notification**: re-fires the full notification flow, including the screenshot and the clip when those are enabled, for the running game's most recently earned achievement, and saves the captures to that game's capture folder (`Ctrl+Alt+T`). It ignores the notification and capture delays and the capture rarity thresholds, and it does nothing while no game is running unless the option below is on.
 - **Write retriggers to a test folder**: sends retriggered captures to a shared `Test` folder that the captures gallery never shows, and lets the retrigger shortcut fire for your most recent unlock across the whole library while no game is running (off).
 
-## Tag Sync page
+## Playnite Library page
 
-- **Enable Tag Sync**: tags games in Playnite by achievement status; every other row on the page is hidden until this is on (off).
-- **Set Completion Status for Completed Games**: gives games you have completed the chosen Playnite completion status and restores the status they had before once they are no longer completed or this option is turned off (off). A completion status combo appears beside it while it is checked; Default uses the status named Completed.
-- **Apply & Sync**: saves tag changes and runs a sync now.
-- **Remove All Tags**: removes the plugin's tags from your games and restores the completion statuses it set.
+The page has three independent sections: Tag Sync, Feature Sync, and Completion Status.
 
-Below the buttons, the **Status** grid and the **Customization** grid list every tag with a box to turn it on and a box to rename it; the Customization grid's columns are Platform, Metadata, Custom and No, and it scrolls sideways when the window is narrow.
+- **Enable Tag Sync**: tags games in Playnite by achievement status; the rest of the Tag Sync section is hidden until this is on (off).
+- **Apply & Sync**: saves pending tag and feature name edits and re-syncs tags, features and completion status now.
+- **Remove All Tags**: removes the plugin's tags from your games and deletes them; features and completion statuses are left alone.
+- **Enable Feature Sync**: marks games with Playnite features by the kind of achievements they have; the rest of the Feature Sync section is hidden until this is on (off).
+- **Apply & Sync**: the same action as the Tag Sync section's button.
+- **Remove All Features**: removes the plugin's features from your games and deletes them; tags and completion statuses are left alone.
+- **Set Completion Status for Completed Games**: gives games you have completed the chosen Playnite completion status and restores the status they had before once they are no longer completed or this option is turned off; it does not need tag sync or feature sync (off).
+- **Completion Status**: the status to apply, shown beneath the option while it is on; Default uses the status named Completed (Default).
+
+Below the Tag Sync buttons, the **Status** grid and the **Customization** grid list every tag with a box to turn it on and a box to rename it; the Status grid's Achievements row holds Platform Achievements, Custom Achievements, Manual Achievements and No Achievements, the Customization grid's columns are Platform, Metadata, Custom and No, and both grids scroll sideways when the window is narrow.
 The status tags start on and the customization tags start off.
-See [Tag Sync](https://github.com/justin-delano/PlayniteAchievements/wiki/Tag-Sync) for what each tag means and how default names follow Playnite's language.
+Below the Feature Sync buttons, a **Status** grid has one row, Achievements, with the Platform Achievements, Custom Achievements and Manual Achievements features, each with a box to turn it on and a box to rename it; all three start on.
+See [Tag Sync](https://github.com/justin-delano/PlayniteAchievements/wiki/Tag-Sync) for what each tag and feature means and how default names follow Playnite's language.
 
 ## Maintenance page
 
