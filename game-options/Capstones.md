@@ -21,7 +21,7 @@ Achievement row menus in the achievement views carry the same Capstone entry, la
 The Auto Capstone button in the Editor header points a capstone at the game's platinum trophy, or authors one that stands for the base game's achievements when the game has no platinum.
 When the game's achievements sit in more than one category, Auto Capstone asks whether the capstone should stand for Base, the whole base game, or for one category; a capstone for one category is always an authored achievement.
 An authored auto capstone derives its rarity, unlock state and unlock time from the achievements it stands for, so a game that is already finished gets a capstone that is already unlocked.
-It also carries every tag on those achievements, updated on each refresh; tags you set on the capstone itself take precedence.
+It also carries every tag on those achievements and the tags chosen for its kind under **Tags** on [Metadata](https://github.com/justin-delano/PlayniteAchievements/wiki/Metadata#auto-capstone), updated on each refresh and when the settings are saved; tags you set on the capstone itself take precedence.
 An authored auto capstone is placed first in the achievement order, ahead of the rest of its category when it stands for one.
 It also takes the type of the achievements it stands for, such as Base or DLC, so it sits with them wherever achievements are filtered by type.
 A whole-game auto capstone is filed in the first category the base game sits in, and stays in the default category when that comes first.
