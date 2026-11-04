@@ -1,12 +1,19 @@
-This page explains Tag Sync, which keeps Playnite tags in step with achievement state and with what you have customized, for anyone who filters their library by tags.
+This page explains the Playnite Library settings page, which keeps Playnite tags, features and completion status in step with achievement state and with what you have customized, for anyone who filters their library.
 
 ## Status tags
 
 | Row | Tags |
 |---|---|
-| Achievements | Has Achievements, No Achievements |
+| Achievements | Platform Achievements, Custom Achievements, Manual Achievements, No Achievements |
 | Progress | In Progress, Completed |
 | Excluded | Excluded, Excluded from Summaries |
+
+The Achievements row says what kind of achievements a game has, and a game can carry more than one of the first three.
+
+- **Platform Achievements**: the game has achievements its platform supplied, a manually tracked list included.
+- **Custom Achievements**: the game has achievements you created, an auto capstone aside.
+- **Manual Achievements**: the game's achievement list is tracked through a manual link set on the Manage Achievements [Manual Tracking](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual-Tracking) tab, so a manually linked game gets Platform Achievements as well.
+- **No Achievements**: none of the other three applies.
 
 Excluded and Excluded from Summaries follow the Game Exclusion dropdown on the Manage Achievements [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview) tab, the game menu's Maintenance submenu, and saved-filter exclusions set on the General tab's Sync & Updates page.
 Hidden Playnite games are not tagged as excluded.
@@ -50,34 +57,52 @@ Platform, Metadata and Custom can all apply to one game; No applies only when no
 Platform and Metadata are recorded each time a game refreshes, so a game shows them only after its first refresh with these tags available; until then it gets only Custom and No.
 A game made only of achievements you created has no platform or metadata data and needs no refresh.
 
+## Feature sync
+
+Feature sync marks games with Playnite features by the kind of achievements they have, using the same three kinds as the Achievements tag row: Platform Achievements, Custom Achievements and Manual Achievements.
+There is no No Achievements feature.
+The Feature Sync section's **Status** grid has one row, Achievements, with a box to turn each feature on and a box to rename it; all three start turned on.
+Features appear under Features in Playnite's library and in the filter panel.
+Default feature names take the form `[PA] Name` and follow Playnite's display language until you rename them.
+A feature you turn off is removed from your games and deleted from Playnite's feature list on the next sync; turning it back on recreates it.
+Only the plugin's own features are deleted, so a feature of yours that shares a name with one is kept, except that a feature of yours whose name exactly matches a default name, such as `[PA] Platform Achievements`, is adopted as the plugin's.
+
+## Completion status
+
+**Set Completion Status for Completed Games** gives completed games a Playnite completion status, and it works on its own without tag sync or feature sync.
+A **Completion Status** picker appears under it while it is on, and leaving it on **Default** uses the status named `Completed`.
+Completion status does not depend on the Completed tag.
+The plugin remembers the completion status a game had before it set one, and restores it when the game is no longer completed or the option is turned off; turning tag sync off leaves completion statuses as they are.
+A completion status you change yourself in Playnite is left alone, and games excluded from refreshes keep whatever status they have.
+
 ## Setup
 
-1. Open the Tag Sync page on the General tab (see [General](https://github.com/justin-delano/PlayniteAchievements/wiki/General)).
-2. Turn on **Enable Tag Sync**; the rest of the page appears.
-3. In the **Status** and **Customization** grids, tick the tags you want and rename any of them.
-4. Turn on **Set Completion Status for Completed Games** to also give completed games a Playnite completion status; a **Completion Status** picker appears under it, and leaving it on **Default** uses the status named `Completed`.
-5. Click **Apply & Sync** after changing which tags are on or what they are called.
+1. Open the Playnite Library page on the General tab (see [General](https://github.com/justin-delano/PlayniteAchievements/wiki/General)).
+2. In the Tag Sync section, turn on **Enable Tag Sync**; the buttons and the **Status** and **Customization** grids appear, where you tick the tags you want and rename any of them.
+3. In the Feature Sync section, turn on **Enable Feature Sync**; the buttons and its **Status** grid appear, where you tick the features you want and rename any of them.
+4. In the Completion Status section, turn on **Set Completion Status for Completed Games** and pick a status.
+5. Click **Apply & Sync** after changing which tags or features are on or what they are called.
 
-Default names take the form `[PA] Name` and follow Playnite's display language until you rename them.
+The three sections are independent, so any one can be used without the others.
+Default tag names take the form `[PA] Name` and follow Playnite's display language until you rename them.
 A tag you turn off is removed from your games and deleted from Playnite's tag list on the next sync; turning it back on recreates it.
+Only the plugin's own tags are deleted, so a tag of yours that shares a name with one is kept, except that a tag of yours whose name exactly matches a default name is adopted as the plugin's.
 
 ## What updates on its own
 
-- Turning Tag Sync on runs a full sync, and turning it off removes the plugin's tags and restores the completion statuses it set; only the plugin's own tags are deleted, so a tag of yours that shares a name with one is kept.
-- Game refreshes keep tags current.
+- Turning Tag Sync or Feature Sync on runs a full sync; turning one off removes only that section's tags or features from your games and leaves the other section and completion statuses alone.
+- Game refreshes keep tags and features current.
 - Newly added games are tagged once Playnite's library update, including its metadata download, finishes; games added with **Add Game** are picked up on the next library update or when refreshed.
-- Per-game changes such as exclusions, capstones, overrides and notes update tags straight away.
+- Per-game changes such as exclusions, capstones, overrides, notes and manual links update tags and features straight away.
 - Changing the completion-status option re-syncs completed games, including ones that were already complete, and picking a different status moves the games the plugin set to it.
 
 ## Buttons
 
-- **Apply & Sync** saves pending tag name edits, re-tags the library and cleans up old tag names.
-- **Remove All Tags** removes the plugin's tags from all games now and restores the completion statuses it set; it does not disable Tag Sync, so later refreshes add them back.
+- **Apply & Sync**, in either the Tag Sync or the Feature Sync section, saves pending name edits, re-syncs tags, features and completion status together in one pass, and cleans up old names.
+- **Remove All Tags** removes the plugin's tags from all games now and deletes them; it leaves features and completion statuses alone and does not disable Tag Sync, so later refreshes add the tags back.
+- **Remove All Features** removes the plugin's features from all games now and deletes them; it leaves tags and completion statuses alone and does not disable Feature Sync, so later refreshes add the features back.
 
 ## Good to know
 
-- Tags reflect only the achievement data the plugin already has.
+- Tags and features reflect only the achievement data the plugin already has.
 - Changing a choice on the Metadata tab moves a game's Metadata tags at its next refresh.
-- Completion status does not depend on the Completed tag.
-- The plugin remembers the completion status a game had before it set one, and restores it when the game is no longer completed or **Set Completion Status for Completed Games** is turned off.
-- A completion status you change yourself in Playnite is left alone, and games excluded from refreshes keep whatever status they have.
