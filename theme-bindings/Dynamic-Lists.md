@@ -218,7 +218,7 @@ Goals are always pinned first in `DynamicAchievements` and `DynamicLibraryAchiev
 
 Provider option collections are data-driven from the keys present in the library, so bind to them rather than hardcoding a provider list.
 Any string is accepted as a provider key; it is matched case-insensitively against the known keys and otherwise used as written.
-Grouping uses each item's effective provider key, so Exophase-managed platform data and manual links that resolve to a platform appear under that platform, and manual games without a platform stay under `Manual`.
+Grouping uses each item's effective provider key, so Exophase-managed platform data and linked definitions that resolve to a platform appear under that platform, and custom-tracked games without a platform appear under `Custom` with games made only of custom achievements.
 
 ## One state per list
 
