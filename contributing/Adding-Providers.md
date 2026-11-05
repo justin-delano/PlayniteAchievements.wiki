@@ -1,4 +1,4 @@
-This page is for contributors implementing a new `IDataProvider` (an automatic scraper or API fetcher) or a new `IManualSource` (a searchable source for manual linking).
+This page is for contributors implementing a new `IDataProvider` (an automatic scraper or API fetcher) or a new `IManualSource` (a searchable source for linked definitions).
 
 ## Adding a data provider
 
@@ -55,9 +55,9 @@ This page is for contributors implementing a new `IDataProvider` (an automatic s
 
    Add tests under `tests/PlayniteAchievements.Tests` and link every source file they need with a `Compile Include ... Link` entry, as described in [Getting Started](https://github.com/justin-delano/PlayniteAchievements/wiki/Getting-Started).
 
-## Adding a manual source
+## Adding a definitions source
 
-`IManualSource` represents a source you can search on demand from the Manual Tracking UI.
+`IManualSource` represents a source you can search on demand from the Link Definitions window, whose achievement list a custom-tracked game links to.
 
 1. Implement the source
 
