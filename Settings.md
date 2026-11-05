@@ -44,9 +44,9 @@ Emulators & Retro:
 - [Vita3K](https://github.com/justin-delano/PlayniteAchievements/wiki/Vita3K)
 - [Xenia](https://github.com/justin-delano/PlayniteAchievements/wiki/Xenia)
 
-Manual & Aggregators:
+Custom & Aggregators:
 
-- [Manual](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual)
+- [Custom](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom)
 - [Exophase](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase)
 - [HoYoverse](https://github.com/justin-delano/PlayniteAchievements/wiki/Hoyoverse)
 
