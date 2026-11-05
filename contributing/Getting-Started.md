@@ -61,6 +61,6 @@ Reuse an existing `LOCPlayAch_*` key before adding a new one, and never edit tra
 
 1. Fork the repository and clone your fork.
 2. Branch off `dev` with a name of the form `<issue-number>-<short-description>`, for example `git checkout dev && git checkout -b 42-add-xbox-provider`.
-3. Make your changes; for a new provider or manual source, see [Adding Providers](https://github.com/justin-delano/PlayniteAchievements/wiki/Adding-Providers).
+3. Make your changes; for a new provider or definitions source, see [Adding Providers](https://github.com/justin-delano/PlayniteAchievements/wiki/Adding-Providers).
 4. Commit with conventional messages that reference the issue, for example `feat: add Xbox provider (#42)`.
 5. Open a pull request against `dev` whose body includes `closes #42` so the issue closes on merge.
