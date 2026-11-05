@@ -8,11 +8,11 @@ The first refresh of each game records its state without notifications.
 
 ## Manual links
 
-The one import is of manual links for Steam and Exophase.
-Open [Manual settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual) and use the **Legacy Manual Import** card: the **Legacy folder** defaults to SuccessStory's folder under Playnite's `ExtensionsData`, and **Import Legacy Manual Links** reads its manual entries.
-The import is add-only and never overwrites an existing manual link or cached platform data.
+The one import is of SuccessStory's manual links for Steam and Exophase, which become custom tracking with linked definitions.
+Open [Custom settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom) and use the **Legacy Import** card: the **Legacy folder** defaults to SuccessStory's folder under Playnite's `ExtensionsData`, and **Import Legacy Links** reads its manual entries.
+The import is add-only and never overwrites existing linked definitions or cached platform data.
 The summary reports scanned, imported, skipped and parse-failed counts.
-An entry is skipped when it is not a manual entry, the game is ignored or missing from your library, the file name is invalid, a link already exists, the game already has cached platform data, the source is unsupported, or the source ID cannot be resolved.
+An entry is skipped when it is not a manual entry, the game is ignored or missing from your library, the file name is invalid, the game already has linked definitions, the game already has cached platform data, the source is unsupported, or the source ID cannot be resolved.
 Fix the blocking condition and run the import again if the skipped entries matter.
 
 ## Themes
