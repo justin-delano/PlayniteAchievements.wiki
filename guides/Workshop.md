@@ -168,7 +168,7 @@ Every submission carries a preview image the plugin draws from the package itsel
 For game data the preview is the achievement grid of the achievements the package changes, as your game shows them with the package applied, without your unlock status.
 A published item's preview changes when you share an update of it with **Update my earlier submission**.
 
-Game data is stripped of personal progress (unlock times, manual-link unlocks, and goals) before it is uploaded.
+Game data is stripped of personal progress (unlock times, custom-tracking unlocks, linked file paths, and goals) before it is uploaded.
 Submissions upload directly from Playnite without an account; a workflow validates the package, creates its release and merges it, and the item appears in the Workshop once the index rebuilds, usually within a couple of minutes.
 Your submissions are tied to the **Submitter key** shown on the Workshop tab's Account page, so later updates to an item have to come from an install that holds the same key; copy it there to carry the identity to another Playnite install (see [Workshop Settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop-Settings)).
 The repository also has a submission issue form for sharing by hand.
