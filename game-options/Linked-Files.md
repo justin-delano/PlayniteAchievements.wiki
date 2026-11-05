@@ -1,0 +1,94 @@
+This page covers linked files, where a file on this PC supplies unlock status for a game's achievements; read it to read a checklist, spreadsheet or save file into the plugin instead of ticking unlocks by hand.
+
+## Which games offer it
+
+A linked file is offered only for [custom-tracked](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom-Tracking) games and for games with custom achievements.
+It never overrides a platform provider's own data.
+To use one for a platform game, switch the game to custom tracking with that platform's definitions first.
+
+## Opening the window
+
+The **Link File** button in the [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor) tab's header opens the linked file window.
+Once a file is linked, the header button shows the file name and its state, and opens the same window.
+The state reads Read and the time of the last read, Not read yet, File not found, Mapping only, no file attached, or the problem that stopped the last read.
+The [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview) tab shows a Linked file line with the same summary and a **Mapping** link, or **Attach file** while no file is attached.
+
+## File and format
+
+- **File**: the path to the file, with **Browse** to pick it.
+- **Format**: Delimited text, JSON, TOML, Excel workbook, XML or INI; picking a file chooses the format from its extension.
+
+The options under them follow the format.
+
+- Delimited text: **Delimiter** is Automatic, comma, semicolon, Tab, pipe, or any character you type; **First row is a header** names the columns from the first row.
+- Excel workbook: **Sheet** picks the sheet, and **First row is a header** works as for delimited text. Cell values are read as last saved, so formulas are not recalculated, and date-formatted cells read as dates.
+- JSON and TOML: **Rows path** is a dotted path to the rows, such as `data.achievements`; `[*]` after a name takes every item of a list, and an empty path uses the whole file. An array of objects gives one row per object, with nested fields as dotted column names. An object keyed by achievement id gives one row per entry, with the key in a `$key` column. Plain values land in `$value`.
+- XML: **Row element path** names the elements from the root down to the element that is one row, such as `achievements.achievement`; an empty path uses the root's children. Attributes appear as `@name` columns, child elements by their name, and element text as `$text` or `$value`.
+- INI: each section is one row, with the section name in `$section`. **Each key is one achievement** gives one row per key instead, with `$section`, `$key` and `$value` columns, and is used automatically when the file has no sections.
+
+## Saved mappings
+
+A mapping is which column feeds which field, plus the match and parse settings below.
+The **Saved mappings** row has Load, Save As, Rename and Delete buttons for reusing a setup across games.
+The game always keeps its own copy of its mapping, so editing or deleting a saved mapping never changes a game.
+
+## Preview and columns
+
+The preview shows the first 50 rows of the file, and the refresh button beside it reads the file again.
+Each column header has a dropdown that chooses the field the column feeds: Ignore, API Name, Name, Description, Unlocked, Unlock Time, Progress, Progress Total, Hidden, Unlocked Icon, Locked Icon or Points.
+A field can be fed by one column only.
+
+## Matching rows
+
+**Match rows by** offers API Name, Name and Row order, tried in that order for each row.
+
+- API Name: compares the API Name column with each achievement's API name, ignoring case; a custom achievement answers to its id with or without the `custom:` prefix.
+- Name: compares names ignoring case, accents and punctuation; a name shared by two achievements matches neither.
+- Row order: pairs row 1 with achievement 1 in the game's order, and applies only when no other key matched and the file has no more rows than the game has achievements.
+
+A row that could match more than one achievement stays unmatched and is listed in the results.
+
+## Reading values
+
+- **A row means unlocked**: every matched row counts as unlocked, for files that list only earned achievements; available when no column is mapped to Unlocked or Unlock Time.
+- **Create achievements for unmatched rows**: rows that match no achievement become new custom achievements, with the id taken from the API Name column or else made from the Name.
+- **Time format**: Automatic, Unix seconds, Unix milliseconds, Windows file time, ISO 8601, or Custom, which takes a .NET date format string. Automatic reads a whole number as Unix seconds, Unix milliseconds or Windows file time by its size, and a text date as ISO or in the system's date format; 0 means no time.
+- **Times are local**: times without a time zone are read as local time, and with it off as UTC (on).
+- **Values meaning unlocked**: extra words, separated by commas, that mean unlocked; true, yes, 1, unlocked, earned and achieved always count, and any number other than 0 counts as unlocked.
+
+## Results
+
+A results line counts Matched, Unlocks, Relocks, Created, Rows without an achievement, Achievements without a row and Errors.
+Expanders under it list the rows without an achievement and the achievements without a row.
+The preview and the results write nothing to the game.
+
+## Buttons
+
+- **Apply** reads the file into the game now.
+- **Unlink File** removes the file and the mapping from the game after a confirmation; saved mappings and the unlocks already recorded are kept.
+- **Close** closes the window.
+
+Settings are stored as you enter them, so Close never discards anything.
+
+## What the file decides
+
+The file wins for the rows it contains, including locking an achievement it lists as locked, and achievements with no row keep their state.
+Name, Description, Hidden, icon and Points columns apply to custom achievements only, and linked definitions keep their source's values.
+A row with an unlock but no time keeps the time already recorded, or uses the current time.
+A time in the future is an error, and that row is skipped.
+Unlock state edited in the Editor is replaced by the next read.
+
+## When it is read
+
+- On every [refresh](https://github.com/justin-delano/PlayniteAchievements/wiki/Refreshing) that includes the game: a library-wide refresh reads every linked game, and a refresh of named games reads those.
+- When the game stops.
+- While the game runs, the file is watched and new unlocks show notifications and captures like any platform's; this follows **Monitor Achievements While a Game Is Running** on the General tab's Sync & Updates page.
+
+While the game runs only unlocks are picked up, and locks are applied when the game stops.
+A missing, empty, half-written or unreadable file changes nothing.
+
+## Packages
+
+A `.pa` export carries the game's mapping but never the file path or the read state.
+Importing a package with a mapping offers to attach a file, and the Overview line shows **Attach file** until one is attached.
+Importing a package without a mapping keeps the game's own link.
