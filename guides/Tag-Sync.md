@@ -4,15 +4,15 @@ This page explains the Playnite Library settings page, which keeps Playnite tags
 
 | Row | Tags |
 |---|---|
-| Achievements | Platform Achievements, Custom Achievements, Manual Achievements, No Achievements |
+| Achievements | Platform Achievements, Custom Achievements, Custom Tracking, No Achievements |
 | Progress | In Progress, Completed |
 | Excluded | Excluded, Excluded from Summaries |
 
 The Achievements row says what kind of achievements a game has, and a game can carry more than one of the first three.
 
-- **Platform Achievements**: the game has achievements its platform supplied, a manually tracked list included.
+- **Platform Achievements**: the game has achievements its platform supplied, linked definitions included.
 - **Custom Achievements**: the game has achievements you created, an auto capstone aside.
-- **Manual Achievements**: the game's achievement list is tracked through a manual link set on the Manage Achievements [Manual Tracking](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual-Tracking) tab, so a manually linked game gets Platform Achievements as well.
+- **Custom Tracking**: the game's achievement list comes from linked definitions set in the Manage Achievements Editor (see [Custom Tracking](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom-Tracking)), so such a game gets Platform Achievements as well.
 - **No Achievements**: none of the other three applies.
 
 Excluded and Excluded from Summaries follow the Game Exclusion dropdown on the Manage Achievements [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview) tab, the game menu's Maintenance submenu, and saved-filter exclusions set on the General tab's Sync & Updates page.
@@ -45,21 +45,21 @@ Platform, Metadata and Custom can all apply to one game; No applies only when no
 | Notes | | | Custom Notes | No Notes |
 | Notifications | | | Custom Notifications | |
 | Source | | | Source Override | |
-| Manual Tracking | | | Manual Tracking | |
+| Custom Tracking | | | Linked Source | |
 
 - **Customized** covers any per-game custom data, including notification, sound and capture overrides.
 - **Categories**: an achievement filed under Default counts as having no category, whoever filed it there, and a game whose achievements all share one category, such as a SteamHunters page with no groups, has no categories.
 - **Capstones**: a PlayStation platinum is the platform's, a platinum's art borrowed for an auto capstone is metadata, and a capstone you chose or an auto capstone is custom.
 - **Order**: Platform Order means you have not reordered the game's achievements.
 - **Source Override**: you changed where the game's achievements come from, such as a platform override, an ID or slug you entered, or a metadata link you set.
-- **Manual Tracking**: the game is tracked manually, has achievements you created, or uses a custom provider.
+- **Linked Source**: the game has linked definitions or a [linked file](https://github.com/justin-delano/PlayniteAchievements/wiki/Linked-Files), has achievements you created, or uses a custom platform.
 
 Platform and Metadata are recorded each time a game refreshes, so a game shows them only after its first refresh with these tags available; until then it gets only Custom and No.
 A game made only of achievements you created has no platform or metadata data and needs no refresh.
 
 ## Feature sync
 
-Feature sync marks games with Playnite features by the kind of achievements they have, using the same three kinds as the Achievements tag row: Platform Achievements, Custom Achievements and Manual Achievements.
+Feature sync marks games with Playnite features by the kind of achievements they have, using the same three kinds as the Achievements tag row: Platform Achievements, Custom Achievements and Custom Tracking.
 There is no No Achievements feature.
 The Feature Sync section's **Status** grid has one row, Achievements, with a box to turn each feature on and a box to rename it; all three start turned on.
 Features appear under Features in Playnite's library and in the filter panel.
@@ -87,13 +87,14 @@ The three sections are independent, so any one can be used without the others.
 Default tag names take the form `[PA] Name` and follow Playnite's display language until you rename them.
 A tag you turn off is removed from your games and deleted from Playnite's tag list on the next sync; turning it back on recreates it.
 Only the plugin's own tags are deleted, so a tag of yours that shares a name with one is kept, except that a tag of yours whose name exactly matches a default name is adopted as the plugin's.
+A tag or feature still named `[PA] Manual Achievements` or `[PA] Manual Tracking` counts as a default name and takes `[PA] Custom Tracking` or `[PA] Linked Source` on the next sync; a name you chose is left alone.
 
 ## What updates on its own
 
 - Turning Tag Sync or Feature Sync on runs a full sync; turning one off removes only that section's tags or features from your games and leaves the other section and completion statuses alone.
 - Game refreshes keep tags and features current.
 - Newly added games are tagged once Playnite's library update, including its metadata download, finishes; games added with **Add Game** are picked up on the next library update or when refreshed.
-- Per-game changes such as exclusions, capstones, overrides, notes and manual links update tags and features straight away.
+- Per-game changes such as exclusions, capstones, overrides, notes, linked definitions and linked files update tags and features straight away.
 - Changing the completion-status option re-syncs completed games, including ones that were already complete, and picking a different status moves the games the plugin set to it.
 
 ## Buttons
