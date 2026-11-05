@@ -62,6 +62,7 @@ Completing Master I earns a Mastery and starts the ranks again from Bronze V whi
 
 The Games grid on the left lists every game with achievement data.
 Its control bar has a search box and **Platform**, **Progress** (Complete, In Progress, No Progress) and **Activity** (Played, Unplayed) filters.
+The **Platform** filter's Custom entry holds games made only of custom achievements together with [custom-tracked](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom-Tracking) games whose linked definitions name no platform.
 While the Achievements grid's date range, **Rarity**, **Trophy** or **Tags** filter is set, the Games grid keeps only games with at least one matching unlock.
 Pressing Enter in the search box applies the search and leaves the box.
 Selecting a game shows its achievements in the Selected Game grid on the right.
@@ -104,7 +105,7 @@ Right-clicking an achievement row offers:
 
 - **View Captures**, disabled when the achievement has no captures.
 - **Pin to Showcase**.
-- **Unlocked**, only on a locked achievement whose unlock state you own: one you authored in the Editor, or any achievement of a manually tracked game.
+- **Unlocked**, only on a locked achievement whose unlock state you own: one you authored in the Editor, or any achievement of a custom-tracked game.
 - **Set as Goal**, which marks the achievement as a goal (see [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor)).
 - **Set Capstone**, which adds, replaces or removes a capstone (see [Capstones](https://github.com/justin-delano/PlayniteAchievements/wiki/Capstones)).
 - **Categories**, with **Tags**, **Set Label...** and **Clear**.
