@@ -64,11 +64,11 @@ The preview and the results write nothing to the game.
 
 ## Buttons
 
-- **Apply** reads the file into the game now.
+- **Apply** saves the link, reads the file into the game and closes the window.
 - **Unlink File** removes the file and the mapping from the game after a confirmation; saved mappings and the unlocks already recorded are kept.
-- **Close** closes the window.
+- **Cancel** closes the window and leaves the game as it was.
 
-Settings are stored as you enter them, so Close never discards anything.
+Nothing in the window is saved to the game until Apply. Saved mappings are saved to their list as soon as you save them.
 
 ## What the file decides
 
