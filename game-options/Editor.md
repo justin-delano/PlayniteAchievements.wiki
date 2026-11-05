@@ -2,9 +2,10 @@ This page covers the Editor tab of the Manage Achievements window, where every a
 
 ## The header
 
-The heading names where the achievements come from: the manual link, the custom platform, or the provider.
-For a game that can be manually tracked, a Manual Tracking button opens the link wizard in its own window, and the same button relinks a linked game (see [Manual Tracking](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual-Tracking)).
-A linked game also carries Unlink Manual Tracking and a Platform dropdown that chooses which platform the game displays as.
+The heading names where the achievements come from: the linked definitions, the custom platform, or the provider.
+For a game that can be custom tracked, a Link Definitions button opens the link window, and the same button relinks a linked game (see [Custom Tracking](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom-Tracking)).
+A linked game also carries Unlink Definitions and a Platform dropdown that chooses which platform the game displays as.
+For a custom-tracked game or a game with custom achievements, a Link File button opens the [linked file](https://github.com/justin-delano/PlayniteAchievements/wiki/Linked-Files) window; once a file is linked, the button shows the file name and its state and opens the same window.
 A game whose achievements are all your own carries a custom platform picker with Add and Edit; a custom platform has a name, a color and an SVG icon, and editing it changes every game that uses it.
 
 The buttons on the right act on the tab or on the current selection; Undo, Redo, Add, Duplicate, Revert, Delete, Import and Export are icons that name themselves on hover:
@@ -41,9 +42,10 @@ Columns can be resized, reordered and hidden through the menu on any column head
 
 - Drag handle: drag it to move the row; a bar down its left edge marks a row you have customized, and the tooltip names the facets.
 - Status: the unlocked, capstone and goal glyphs the other achievement grids use.
-- Unlocked: editable only on an achievement you authored or on a manually tracked game.
+- Unlocked: editable only on an achievement you authored or on a custom-tracked game; with a linked file, the next read replaces the rows the file contains.
 - Icon: the achievement's art, and a drop target for an unlocked icon.
 - Achievement Name and Description: editable text; Enter commits and Shift+Enter starts a new line, and text dropped on a cell replaces that achievement's name or description; emptying a provider achievement's description removes it rather than restoring the provider's text.
+- API Name, hidden until turned on from the column menu: an authored achievement's id, which is editable, accepts and drops a `custom:` prefix, and keeps every customization attached when renamed; a platform or linked-definitions achievement shows its source's key read-only; it is masked like the description on a hidden achievement.
 - Unlock Time: a date and time, available only on an unlocked achievement.
 - Hidden, Goal, Capstone: per-achievement flags.
 - Rarity: editable only on an authored achievement, which starts at Common; a provider achievement derives it from the provider's percentages.
@@ -58,7 +60,7 @@ Right-clicking a row opens a menu built from the whole selection with Capstone (
 
 Select several rows and the details pane on the right edits all of them, as does any cell you edit in the grid.
 A blank tick or an empty field means the selected rows differ; setting it applies that value to every selected row.
-The details pane can be collapsed with the chevron in its header, and it carries the same fields as the columns plus the icon overrides and the API name.
+The details pane can be collapsed with the chevron in its header, and it carries the same fields as the columns plus the icon overrides and the API name of both authored and provider achievements.
 
 ## Order and goals
 
@@ -127,7 +129,7 @@ Its columns, in order, are ID, Title, Description, Points, Trophy Type, Hidden, 
 Import > **From file...** applies an edited spreadsheet to the rows it names.
 A blank cell or a missing column leaves that field unchanged, and achievements missing from the file are never deleted.
 An ID that matches no achievement adds an authored achievement, and that row needs a Title.
-On a provider achievement only the fields the editor allows are applied: title, description, points, trophy type, hidden, category, icons, and the unlock time of an achievement that is already unlocked, plus unlock state on a manually tracked game.
+On a provider achievement only the fields the editor allows are applied: title, description, points, trophy type, hidden, category, icons, and the unlock time of an achievement that is already unlocked, plus unlock state on a custom-tracked game.
 An icon is fetched and stored when the import applies it, as when you set one in the details pane; art identical to the provider's own icon is not kept as a customization, and an icon that fails to download is reported in the status line.
 Other values, such as a provider achievement's rarity or progress, are skipped and counted in the import summary, which also lists created categories and any columns it did not recognize.
 Any bad value rejects the whole import and nothing changes; examples are an unknown trophy type, a rarity outside 0 to 100, an unlock time in the future, an Unlock Time with Unlocked set to false, progress above its total, an icon file that does not exist, or a repeated ID.
