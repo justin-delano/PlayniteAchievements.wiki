@@ -2,11 +2,12 @@ This page covers the Overview tab of the Manage Achievements window, where a gam
 
 ## Status and actions
 
-The header names the game and shows chips for Platform and Library Source, the Last Updated (Local) time, a Source page link when the platform has a web page for the game, and a Manual Tracking line when the game is manually linked.
+The header names the game and shows chips for Platform and Library Source, the Last Updated (Local) time, a Source page link when the platform has a web page for the game, and a Custom Tracking line naming the linked definitions when the game is [custom tracked](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom-Tracking).
+A game with a [linked file](https://github.com/justin-delano/PlayniteAchievements/wiki/Linked-Files) also shows a Linked file line with the file's state and a **Mapping** link to the linked file window, or **Attach file** while the game has a mapping but no file.
 
 Three buttons sit beside it:
 
-- Clear removes the game's cached achievements and icons, and with them any manual link and stored unlock times; customization is kept, but the game is unlinked from its Workshop game data.
+- Clear removes the game's cached achievements and icons, and with them any linked definitions, linked file and stored unlock times; customization is kept, but the game is unlinked from its Workshop game data.
 - Refresh refreshes only this game.
 - View Achievements opens the game in the View Achievements window.
 
@@ -55,7 +56,7 @@ TrueGaming searches TrueAchievements, TrueTrophies and TrueSteamAchievements, an
 
 ## Game search
 
-The game search window opens from Select on a metadata link or a platform override, and the [manual tracking](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual-Tracking) wizard uses the same search.
+The game search window opens from Select on a metadata link or a platform override, and the [Link Definitions](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom-Tracking) window uses the same search.
 It opens with the game's name searched, and the currently linked game is listed first and selected.
 Results show each game's icon, name and, when the source lists them, platforms, best match first.
 Typing a page link or ID into the search box, or into the Page link or ID field at the bottom and pressing Add, puts that game at the top of the results; Add is enabled once the text is recognized.
@@ -92,7 +93,7 @@ Playnite Game ID shows the game's identifier in the Playnite database.
 
 ## Custom data
 
-Everything you customize about a game is its custom data: achievement edits, authored achievements, order, categories, filters, goals, capstones, notes, icon overrides, the manual link, the platform override, the notification appearance and the game's own sound pack.
+Everything you customize about a game is its custom data: achievement edits, authored achievements, order, categories, filters, goals, capstones, notes, icon overrides, the linked definitions, the linked file mapping, the platform override, the notification appearance and the game's own sound pack.
 Custom data survives Clear and cache clears, and is removed by Clear Custom Data or by removing the game from the Playnite library.
 A game removed while the plugin was not running can leave a row behind with no game; Maintenance > Clear Data on that row's right-click menu deletes both its achievements and its custom data.
 
@@ -113,6 +114,7 @@ Its icon buttons act on that link.
 Refresh and summary exclusions are not part of the package and are not changed by import.
 The game's own sound pack is not part of the package either; share it from the Sounds tab of the game's Notifications tab instead.
 Your own progress is not part of the package either: unlock states, unlock times, progress counts and goals stay out of an export, and progress totals travel.
-Importing a `.pa` package never changes unlock state, unlock times, progress or goals, so updated achievements keep their unlocks, a whole-game import keeps the game's goals, and manual-tracking unlocks survive when the package links the same source game.
+Importing a `.pa` package never changes unlock state, unlock times, progress or goals, so updated achievements keep their unlocks, a whole-game import keeps the game's goals, and custom-tracking unlocks survive when the package links the same source game.
+A package carries the game's linked file mapping but never the file path; importing one with a mapping offers to attach a file, and importing one without a mapping keeps the game's own linked file.
 A spreadsheet imported on the Editor tab can set unlock state, unlock times and progress where the editor allows it (see [Spreadsheet import and export](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor#spreadsheet-import-and-export)).
 Chips under the card list what the game has customized, with counts that include the fields your custom achievements carry, or read Not Customized when there is nothing.
