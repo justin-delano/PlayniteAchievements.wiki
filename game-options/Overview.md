@@ -7,7 +7,7 @@ A game with a [linked file](https://github.com/justin-delano/PlayniteAchievement
 
 Three buttons sit beside it:
 
-- Clear removes the game's cached achievements and icons, and with them any linked definitions, linked file and stored unlock times; customization is kept, but the game is unlinked from its Workshop game data.
+- Clear removes the game's cached achievements and icons, and with them any linked definitions and stored unlock times; customization is kept, but the game is unlinked from its Workshop game data.
 - Refresh refreshes only this game.
 - View Achievements opens the game in the View Achievements window.
 
