@@ -70,9 +70,9 @@ The page has three independent sections: Tag Sync, Feature Sync, and Completion 
 - **Set Completion Status for Completed Games**: gives games you have completed the chosen Playnite completion status and restores the status they had before once they are no longer completed or this option is turned off; it does not need tag sync or feature sync (off).
 - **Completion Status**: the status to apply, shown beneath the option while it is on; Default uses the status named Completed (Default).
 
-Below the Tag Sync buttons, the **Status** grid and the **Customization** grid list every tag with a box to turn it on and a box to rename it; the Status grid's Achievements row holds Platform Achievements, Custom Achievements, Manual Achievements and No Achievements, the Customization grid's columns are Platform, Metadata, Custom and No, and both grids scroll sideways when the window is narrow.
+Below the Tag Sync buttons, the **Status** grid and the **Customization** grid list every tag with a box to turn it on and a box to rename it; the Status grid's Achievements row holds Platform Achievements, Custom Achievements, Custom Tracking and No Achievements, the Customization grid's columns are Platform, Metadata, Custom and No, and both grids scroll sideways when the window is narrow.
 The status tags start on and the customization tags start off.
-Below the Feature Sync buttons, a **Status** grid has one row, Achievements, with the Platform Achievements, Custom Achievements and Manual Achievements features, each with a box to turn it on and a box to rename it; all three start on.
+Below the Feature Sync buttons, a **Status** grid has one row, Achievements, with the Platform Achievements, Custom Achievements and Custom Tracking features, each with a box to turn it on and a box to rename it; all three start on.
 See [Tag Sync](https://github.com/justin-delano/PlayniteAchievements/wiki/Tag-Sync) for what each tag and feature means and how default names follow Playnite's language.
 
 ## Maintenance page
