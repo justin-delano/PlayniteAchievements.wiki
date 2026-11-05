@@ -45,7 +45,7 @@
 - [ShadPS4](https://github.com/justin-delano/PlayniteAchievements/wiki/ShadPS4)
 - [Vita3K](https://github.com/justin-delano/PlayniteAchievements/wiki/Vita3K)
 - [Xenia](https://github.com/justin-delano/PlayniteAchievements/wiki/Xenia)
-- [Manual](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual)
+- [Custom](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom)
 - [Exophase](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase)
 - [HoYoverse](https://github.com/justin-delano/PlayniteAchievements/wiki/Hoyoverse)
 - [Final Fantasy XIV](https://github.com/justin-delano/PlayniteAchievements/wiki/Ffxiv)
@@ -61,7 +61,8 @@
 - [Categories Tab](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories)
 - [Tags Tab](https://github.com/justin-delano/PlayniteAchievements/wiki/Tags)
 - [Capstones](https://github.com/justin-delano/PlayniteAchievements/wiki/Capstones)
-- [Manual Tracking](https://github.com/justin-delano/PlayniteAchievements/wiki/Manual-Tracking)
+- [Custom Tracking](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom-Tracking)
+- [Linked Files](https://github.com/justin-delano/PlayniteAchievements/wiki/Linked-Files)
 
 ## Theme authors
 
