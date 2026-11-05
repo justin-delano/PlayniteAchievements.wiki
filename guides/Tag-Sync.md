@@ -43,6 +43,7 @@ Platform, Metadata and Custom can all apply to one game; No applies only when no
 | Order | Platform Order | | Custom Order | |
 | Goals | | | Custom Goals | No Goals |
 | Notes | | | Custom Notes | No Notes |
+| Filters | | | Filtered Achievements | No Filtered Achievements |
 | Notifications | | | Custom Notifications | |
 | Source | | | Source Override | |
 | Custom Tracking | | | Linked Source | |
@@ -51,6 +52,7 @@ Platform, Metadata and Custom can all apply to one game; No applies only when no
 - **Categories**: an achievement filed under Default counts as having no category, whoever filed it there, and a game whose achievements all share one category, such as a SteamHunters page with no groups, has no categories.
 - **Capstones**: a PlayStation platinum is the platform's, a platinum's art borrowed for an auto capstone is metadata, and a capstone you chose or an auto capstone is custom.
 - **Order**: Platform Order means you have not reordered the game's achievements.
+- **Filtered Achievements**: at least one of the game's achievements is set to **Filter** or **Filter from Summaries**.
 - **Source Override**: you changed where the game's achievements come from, such as a platform override, an ID or slug you entered, or a metadata link you set.
 - **Linked Source**: the game has linked definitions or a [linked file](https://github.com/justin-delano/PlayniteAchievements/wiki/Linked-Files), has achievements you created, or uses a custom platform.
 
