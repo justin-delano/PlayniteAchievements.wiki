@@ -58,8 +58,8 @@ Each game collection holds `GameAchievementSummary` items.
 | `GameSummariesAsc` | All tracked games with achievements, oldest unlock first. |
 | `CompletedGamesDesc` | Completed games, newest unlock first. |
 | `CompletedGamesAsc` | Completed games, oldest unlock first. |
-| `SteamGames`, `GOGGames`, `EpicGames`, `BattleNetGames`, `EAGames`, `XboxGames`, `PSNGames`, `RetroAchievementsGames`, `AppleGames`, `GooglePlayGames`, `HoyoverseGames`, `UbisoftGames`, `RPCS3Games`, `XeniaGames`, `ShadPS4Games`, `GameJoltGames`, `RiotGames`, `FFXIVGames` | Games grouped by their effective `ProviderKey`, so Exophase-managed platform data and manual links that resolve to a platform appear under that platform. |
-| `ManualGames` | Manually tracked games whose link does not resolve to a platform. |
+| `SteamGames`, `GOGGames`, `EpicGames`, `BattleNetGames`, `EAGames`, `XboxGames`, `PSNGames`, `RetroAchievementsGames`, `AppleGames`, `GooglePlayGames`, `HoyoverseGames`, `UbisoftGames`, `RPCS3Games`, `XeniaGames`, `ShadPS4Games`, `GameJoltGames`, `RiotGames`, `FFXIVGames` | Games grouped by their effective `ProviderKey`, so Exophase-managed platform data and linked definitions that resolve to a platform appear under that platform. |
+| `ManualGames` | Custom-tracked games whose linked definitions do not resolve to a platform. |
 
 Each achievement list holds `AchievementDetail` items.
 
