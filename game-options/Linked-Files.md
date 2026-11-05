@@ -86,6 +86,7 @@ Unlock state edited in the Editor is replaced by the next read.
 
 While the game runs only unlocks are picked up, and locks are applied when the game stops.
 A missing, empty, half-written or unreadable file changes nothing.
+A file does not have to exist when you link it or start the game: a program that writes it only at the first unlock is watched from the start, and that first unlock is announced. Link it with a complete mapping, for example a saved one.
 
 ## Packages
 
