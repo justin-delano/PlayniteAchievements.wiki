@@ -9,6 +9,12 @@ A refresh never removes an unlock already recorded, even when the platform repor
 To start a game over from the platform's current state, use **Clear Data** in the game menu's Maintenance submenu or **Clear** on the Manage Achievements [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview) tab.
 Games excluded from refreshes, through the Overview tab's Game Exclusion dropdown, the game menu, or a saved Playnite filter selected on the General tab's Sync & Updates page, are skipped by the bulk modes.
 
+## Linked files
+
+A refresh reads the [linked files](https://github.com/justin-delano/PlayniteAchievements/wiki/Linked-Files) of the games it covers once its platform work is done: a library-wide refresh reads every linked game, and a refresh of named games reads those.
+A linked file is also read when its game stops.
+A linked file decides the rows it contains, so unlike a platform it can lock an achievement it lists as locked.
+
 ## Quick modes
 
 | Mode | Targets |
