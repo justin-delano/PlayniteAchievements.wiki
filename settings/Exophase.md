@@ -13,7 +13,7 @@ The Enable this platform switch at the top of the page turns Exophase on or off.
 - **Check** re-tests the stored session and updates the status card.
 - **Sign out** clears the stored session.
 
-Refreshes of Exophase-managed games and Exophase manual links both need a valid sign-in.
+Refreshes of Exophase-managed games need a valid sign-in, and so do definitions linked from Exophase while Require Exophase Authentication is on in [Custom](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom) settings.
 
 ## Settings
 
