@@ -2,7 +2,8 @@ This page covers linked files, where a file on this PC supplies unlock status fo
 
 ## Which games offer it
 
-A linked file is offered only for [custom-tracked](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom-Tracking) games and for games with custom achievements.
+A linked file is offered for [custom-tracked](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom-Tracking) games, for games with custom achievements, and for games with no achievements yet.
+On a game with no achievements, **Create achievements for unmatched rows** starts on, so Apply turns the file's rows into custom achievements.
 It never overrides a platform provider's own data.
 To use one for a platform game, switch the game to custom tracking with that platform's definitions first.
 
@@ -34,7 +35,7 @@ The game always keeps its own copy of its mapping, so editing or deleting a save
 
 ## Preview and columns
 
-The preview shows the first 50 rows of the file, and the refresh button beside it reads the file again.
+The preview shows every row of the file, and the refresh button beside it reads the file again.
 Each column header has a dropdown that chooses the field the column feeds: Ignore, API Name, Name, Description, Unlocked, Unlock Time, Progress, Progress Total, Hidden, Unlocked Icon, Locked Icon, Points, Trophy, Rarity or Category.
 A field can be fed by one column only.
 A newly chosen file starts with each column mapped from its header name, or from what its cells hold when the header names nothing known; the guess can be changed like any other mapping.
@@ -48,6 +49,12 @@ A newly chosen file starts with each column mapped from its header name, or from
 - Row order: pairs row 1 with achievement 1 in the game's order, and applies only when no other key matched and the file has no more rows than the game has achievements.
 
 A row that could match more than one achievement stays unmatched and is listed in the results.
+
+The Achievement cell of each preview row is a dropdown that pairs the row by hand, with a search box over the game's achievements; each achievement shows the row it pairs with now.
+A row paired by hand shows in bold, comes before every other way of matching, and keeps its achievement from matching any other row.
+**None** leaves the row out, so it is neither matched nor created as a new achievement, and **Automatic** returns the row to matching.
+A hand pairing follows the row's API Name cell, or its Name cell, so it holds when the file's order changes; with neither column mapped it follows the row's position.
+Hand pairings are saved with the game's link on Apply and are not part of saved mappings, and pairings for rows the file no longer has are dropped.
 
 ## Reading values
 
