@@ -35,8 +35,9 @@ The game always keeps its own copy of its mapping, so editing or deleting a save
 ## Preview and columns
 
 The preview shows the first 50 rows of the file, and the refresh button beside it reads the file again.
-Each column header has a dropdown that chooses the field the column feeds: Ignore, API Name, Name, Description, Unlocked, Unlock Time, Progress, Progress Total, Hidden, Unlocked Icon, Locked Icon or Points.
+Each column header has a dropdown that chooses the field the column feeds: Ignore, API Name, Name, Description, Unlocked, Unlock Time, Progress, Progress Total, Hidden, Unlocked Icon, Locked Icon, Points, Trophy, Rarity or Category.
 A field can be fed by one column only.
+A newly chosen file starts with each column mapped from its header name, or from what its cells hold when the header names nothing known; the guess can be changed like any other mapping.
 
 ## Matching rows
 
@@ -73,7 +74,8 @@ Nothing in the window is saved to the game until Apply. Saved mappings are saved
 ## What the file decides
 
 The file wins for the rows it contains, including locking an achievement it lists as locked, and achievements with no row keep their state.
-Name, Description, Hidden, icon and Points columns apply to custom achievements only, and linked definitions keep their source's values.
+Name, Description, Hidden, icon, Points, Trophy, Rarity and Category columns apply to custom achievements only, and linked definitions keep their source's values.
+A Progress column needs no Progress Total column: the count is recorded and combines with a total set in the Editor or by the achievement's source.
 A row with an unlock but no time keeps the time already recorded, or uses the current time.
 A time in the future is an error, and that row is skipped.
 Unlock state edited in the Editor is replaced by the next read.
