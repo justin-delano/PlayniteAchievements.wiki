@@ -50,11 +50,11 @@ A newly chosen file starts with each column mapped from its header name, or from
 
 A row that could match more than one achievement stays unmatched and is listed in the results.
 
-The edit button beside the results line opens the achievement matches window, the same one the Overview uses for metadata matches: one row per achievement, each with a searchable dropdown of the file's rows, and **Unmatched only** to list just the achievements without a row.
-An achievement paired by hand comes before every other way of matching, and its row matches no other achievement.
-**None** gives the achievement no row, and **Automatic** returns it to matching.
+The Achievement cell of each preview row is a dropdown that pairs the row by hand, with a search box over the game's achievements; each achievement shows the row it pairs with now.
+A row paired by hand shows in bold, comes before every other way of matching, and keeps its achievement from matching any other row.
+**None** leaves the row out, so it is neither matched nor created as a new achievement, and **Automatic** returns the row to matching.
 A hand pairing follows the row's API Name cell, or its Name cell, so it holds when the file's order changes; with neither column mapped it follows the row's position.
-Hand pairings are saved with the game's link on Apply and are not part of saved mappings, and pairings naming rows the file no longer has are dropped.
+Hand pairings are saved with the game's link on Apply and are not part of saved mappings, and pairings for rows the file no longer has are dropped.
 
 ## Reading values
 
