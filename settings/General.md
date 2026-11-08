@@ -82,7 +82,11 @@ The **Cached Achievement Data** card has two **Clear** buttons.
 - **Clear cached achievement data**: deletes cached achievement data so the next refresh rebuilds it; icon files are untouched.
 - **Remove discovered unowned friend games**: deletes unowned friend games and their cached images; owned and shared friend data is kept.
 
-The **Achievement Icon Cache** card has two **Clear** buttons.
+The **Achievement Icon Cache** card holds the icon cache folder and two **Clear** buttons.
+
+- **Icon cache folder**: where cached icons are kept; **...** moves every icon into an empty folder you pick and **Reset** moves them back (icon_cache in the plugin data folder).
+- A move on the same drive is a single rename; to another drive it goes file by file under a progress bar, refreshes wait until it finishes, and a move that stops part way finishes the next time Playnite starts.
+- If the folder is missing at startup, for example an unplugged drive, a notification says so and no icons are saved until it is back and Playnite restarts.
 
 - **Clear every cached icon file**: missing icons download again on the next refresh.
 - **Clear only separate locked icons**: the next refresh restores them.
