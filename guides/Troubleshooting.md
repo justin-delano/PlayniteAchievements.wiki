@@ -30,6 +30,12 @@ Resetting stats on the platform does not lock achievements here either; use **Cl
 - Use **Compress Cached Images** on the Maintenance page in [General settings](https://github.com/justin-delano/PlayniteAchievements/wiki/General); each button scans first and reports the current and estimated size before writing.
 - Files at or below the selected size, animated images, formats that cannot be written back and files that would not shrink are skipped, so a group can report nothing to compress.
 - Compression is one-way; **Clear All Icon Cache** followed by a refresh restores full-size icons, except custom icons, which must be re-selected by hand.
+- To keep the icons on another drive instead, use **Icon cache folder** on the same page; it moves the existing icons with it.
+
+### Icons stopped saving and a notification says the icon cache folder is not available
+
+- The icon cache folder chosen in [General settings](https://github.com/justin-delano/PlayniteAchievements/wiki/General) was missing when Playnite started, usually because its drive was not connected.
+- Connect the drive and restart Playnite, or use **Reset** on the Maintenance page to move the cache back to the plugin data folder.
 
 ### A linked file shows File not found or rows do not match
 
