@@ -10,7 +10,7 @@ This page covers custom tracking, where you track a game's achievements yourself
 ## What custom tracking does
 
 Linking definitions connects a Playnite game to a source game on Steam or Exophase, lists that source's achievements against the game, and lets you keep your own unlock state and unlock times for them.
-The linked definitions, your unlocks and the chosen display platform are part of the game's custom data and survive cache clears.
+The linked definitions, your unlocks and the chosen display platform are part of the game's custom data and survive Clear Platform Data and Clear Metadata.
 
 ## Which games offer it
 
