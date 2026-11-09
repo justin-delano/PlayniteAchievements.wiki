@@ -53,7 +53,7 @@ Platform, Metadata and Custom can all apply to one game; No applies only when no
 - **Capstones**: a PlayStation platinum is the platform's, a platinum's art borrowed for an auto capstone is metadata, and a capstone you chose or an auto capstone is custom.
 - **Order**: Platform Order means you have not reordered the game's achievements.
 - **Filtered Achievements**: at least one of the game's achievements is set to **Filter** or **Filter from Summaries**.
-- **Source Override**: you changed where the game's achievements come from, such as a platform override, an ID or slug you entered, or a metadata link you set.
+- **Source Override**: you changed where the game's achievements come from, such as a platform override, an ID or slug you entered, a metadata link or metadata choice you set, or metadata turned off for the game.
 - **Linked Source**: the game has linked definitions or a [linked file](https://github.com/justin-delano/PlayniteAchievements/wiki/Linked-Files), has achievements you created, or uses a custom platform.
 
 Platform and Metadata are recorded each time a game refreshes, so a game shows them only after its first refresh with these tags available; until then it gets only Custom and No.
