@@ -74,7 +74,7 @@ Right-clicking a game row offers:
 - **Manage Achievements**, which opens the [Manage Achievements](https://github.com/justin-delano/PlayniteAchievements/wiki/Manage-Achievements) window for the game.
 - **View Captures**, disabled when the game has no captures (see [Captures](https://github.com/justin-delano/PlayniteAchievements/wiki/Captures)).
 - **Pin to Showcase**, which adds the game to a pin collection (see [Showcase and Pin Collections](https://github.com/justin-delano/PlayniteAchievements/wiki/Showcase-And-Pin-Collections)).
-- A **Maintenance** submenu with **Clear Data** and the same exclusion toggles as the Playnite game menu (see [Menus and Hotkeys](https://github.com/justin-delano/PlayniteAchievements/wiki/Menus-And-Hotkeys)).
+- A **Maintenance** submenu with the same clears and exclusion toggles as the Playnite game menu (see [Menus and Hotkeys](https://github.com/justin-delano/PlayniteAchievements/wiki/Menus-And-Hotkeys)).
 - **Display Settings...**, described below.
 
 ## Achievements grid
