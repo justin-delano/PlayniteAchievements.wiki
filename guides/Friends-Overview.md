@@ -29,6 +29,7 @@ Selecting a game scopes the friend list to that game.
 
 Right-clicking a game offers a refresh and the mapping actions **Map to Playnite Game**, **Change Playnite Mapping** and **Clear Playnite Mapping**, which tie a friend's game to a game in your library when the two are not matched on their own.
 A Playnite game on a different platform than the friend's game is refused.
+A game in your library also gets the Maintenance submenu of the Playnite game menu (see [Menus and Hotkeys](https://github.com/justin-delano/PlayniteAchievements/wiki/Menus-And-Hotkeys)), and an unowned game gets **Clear Platform Data**, which deletes that game's cached data for every friend after a confirmation.
 
 ### Selection titles
 
