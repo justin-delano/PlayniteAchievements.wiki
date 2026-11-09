@@ -77,9 +77,13 @@ See [Tag Sync](https://github.com/justin-delano/PlayniteAchievements/wiki/Tag-Sy
 
 ## Maintenance page
 
-The **Cached Achievement Data** card has two **Clear** buttons.
+The **Achievement Data** card has five **Clear** buttons, each asking for confirmation first.
+The first four run the clears of a game's Maintenance menu on every game at once; what each removes is described on the [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview#status-and-actions) tab page.
 
-- **Clear cached achievement data**: deletes cached achievement data so the next refresh rebuilds it; icon files are untouched.
+- **Clear Platform Data**: removes every game's achievements, unlocks and metadata until the next refresh downloads them again, keeping your changes.
+- **Clear Metadata**: removes every value taken from metadata sources and refreshes the games that had any, so their sources are searched again.
+- **Clear Custom Data**: removes your changes to every game.
+- **Clear All Data**: removes platform data and custom data for every game.
 - **Remove discovered unowned friend games**: deletes unowned friend games and their cached images; owned and shared friend data is kept.
 
 The **Achievement Icon Cache** card holds the icon cache folder and two **Clear** buttons.
