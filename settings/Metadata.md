@@ -11,17 +11,17 @@ A dash marks a column that does not apply to the platform.
 The RetroAchievements, Battle.net, Game Jolt, Riot Games, Final Fantasy XIV, Minecraft, Guild Wars 2, Hypixel and HoYoverse rows show a dash in every column, since no source has their games.
 Choosing PlayStation on a PSN, RPCS3, ShadPS4 or Vita3K row, or Xbox on an Xbox or Xenia row, changes nothing, since that is the platform's own data.
 Each choice is saved as soon as it is picked.
-A game can override its platform's choices, and fix a source that matched the wrong page, on its [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview#metadata-links) tab in Manage Achievements.
+A game can override its platform's choices, turn metadata off altogether, and fix a source that matched the wrong page, on its [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview#metadata-links) tab in Manage Achievements; changes you make to a game yourself always win over what a source supplies.
 
 The defaults below are the Default row's.
 
-- **Icons**: **Off**, or **PlayStation**, **Xbox** or **Exophase**, whose icons replace the platform's (Off; the EA and Ubisoft rows follow Exophase, since EA achievements come without icons and Ubisoft's without locked ones).
+- **Icons**: **Off**, or **PlayStation**, **Xbox** or **Exophase**, whose icons replace the platform's, and switching to Off shows the platform's own icons at once without downloading them again (Off; the EA and Ubisoft rows follow Exophase, since EA achievements come without icons and Ubisoft's without locked ones).
 - **Categories**: **Off**, or one source whose categories replace the platform's: **PlayStation**, **Xbox**, **SteamHunters** or **TrueGaming**; the source also sets category types and supplies DLC category art (SteamHunters, which the Steam row also sets for itself).
 - **Tags**: **Off**, or **SteamHunters** or **TrueGaming**, whose tags replace the platform's on each achievement, except the platform's Unobtainable, which stays; it is chosen separately from Categories (TrueGaming).
 - **Rarity**: **Off**, or **Exophase**, whose share of players who unlocked an achievement replaces the platform's rarity wherever Exophase has one; offered only on the Xbox, Xenia, EA, Ubisoft, RPCS3, ShadPS4 and Vita3K rows (Exophase).
 - **Auto Capstone**: **Off**, or **PlayStation**, which gives auto capstones the art of the matching PlayStation platinum trophy where one exists (PlayStation).
-- **Trophy**: **Off**, or **PlayStation**, which gives achievements without a trophy type of their own the platinum, gold, silver or bronze type of the matching PlayStation trophy; the Exophase row shows a dash (PlayStation).
-- **Points**: **Off**, or **Xbox**, which gives achievements without points of their own the points of the matching Xbox achievement; the Epic Games and Exophase rows show a dash (Xbox).
+- **Trophy**: **Off**, or **PlayStation**, which replaces each matched achievement's trophy type with the platinum, gold, silver or bronze type of the matching PlayStation trophy; the Exophase row shows a dash (PlayStation).
+- **Points**: **Off**, or **Xbox**, which replaces each matched achievement's points with the points of the matching Xbox achievement; the Epic Games and Exophase rows show a dash (Xbox).
 
 PlayStation and Xbox read that platform's Exophase page for a game another platform services, found by the game's name, and take the version on the console **Console version** prefers when the page links one.
 Exophase reads the game's own platform's Exophase page, which exists for Xbox, Xenia, EA, Ubisoft, RPCS3, ShadPS4 and Vita3K games.
