@@ -5,11 +5,19 @@ This page covers the Overview tab of the Manage Achievements window, where a gam
 The header names the game and shows chips for Platform and Library Source, the Last Updated (Local) time, a Source page link when the platform has a web page for the game, and a Custom Tracking line naming the linked definitions when the game is [custom tracked](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom-Tracking).
 A game with a [linked file](https://github.com/justin-delano/PlayniteAchievements/wiki/Linked-Files) also shows a Linked file line with the file's state and a **Mapping** link to the linked file window, or **Attach file** while the game has a mapping but no file.
 
-Three buttons sit beside it:
+Beside it, three buttons sit above **Export** and **Import**, which are described under [Custom data](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview#custom-data):
 
-- Clear removes the game's cached achievements and icons, and with them any linked definitions and stored unlock times; customization is kept, but the game is unlinked from its Workshop game data.
+- Clear opens a menu of four clears, each asking for confirmation first.
 - Refresh refreshes only this game.
 - View Achievements opens the game in the View Achievements window.
+
+A game's values come from three places, decided field by field: your custom data wins over metadata, and metadata wins over the platform's own values.
+The four clears each remove one of these, and the same four are on every Maintenance menu (see [Menus and Hotkeys](https://github.com/justin-delano/PlayniteAchievements/wiki/Menus-And-Hotkeys)):
+
+- **Clear Platform Data** removes the game's achievements, unlocks and metadata until the next refresh downloads them again; your changes are kept, and nothing is refreshed automatically.
+- **Clear Metadata** removes the values taken from metadata sources, shows the platform's own values and icons at once without downloading them again, and refreshes the game so its sources are searched again; metadata links you set are kept.
+- **Clear Custom Data** removes everything you changed for the game, including any chosen achievement list, and unlinks its Workshop game data; the game is refreshed only when its custom data chose where its achievements come from.
+- **Clear All Data** removes both platform data and custom data.
 
 ## Platform override
 
@@ -31,7 +39,10 @@ What the value box asks for on the other platforms:
 ## Metadata links
 
 Metadata links sets which sources fill in this game's data and which game page each source uses (see [Metadata](https://github.com/justin-delano/PlayniteAchievements/wiki/Metadata)).
-It starts with the game's own row of the Metadata Sources grid, without the Platform and Rarity columns, where **Default** follows the game's platform row and **Off** turns a column's source off for this game; press Refresh to apply changed choices.
+**Use metadata for this game** (on) comes first; unticked, the game takes nothing from any metadata source and shows the platform's own values, and the choices and links below are greyed out but kept for when it is ticked again.
+Changing it clears the game's metadata and refreshes the game, and it does the same as **Exclude from Metadata** and **Include in Metadata** on the game's Maintenance menu.
+The switch stays on this computer like the game's exclusions (see [Custom data](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview#custom-data)), and Clear Custom Data turns it back on.
+Below it is the game's own row of the Metadata Sources grid, without the Platform and Rarity columns, where **Default** follows the game's platform row and **Off** turns a column's source off for this game; press Refresh to apply changed choices.
 Below it is one row per choice in that grid, once a refresh has reached the source for this game, and a link you set keeps its row even after its choice changes.
 PlayStation on a PSN, RPCS3, ShadPS4 or Vita3K game and Xbox on an Xbox or Xenia game have no row, since that data is the platform's own.
 A game on a platform no source has (RetroAchievements, Battle.net, Game Jolt, Riot Games, Final Fantasy XIV, Minecraft, Guild Wars 2, Hypixel or HoYoverse) has no Metadata links section.
@@ -93,25 +104,24 @@ Playnite Game ID shows the game's identifier in the Playnite database.
 
 ## Custom data
 
-Everything you customize about a game is its custom data: achievement edits, authored achievements, order, categories, filters, goals, capstones, notes, icon overrides, the linked definitions, the linked file mapping, the platform override, the notification appearance and the game's own sound pack.
-Custom data survives Clear and cache clears, and is removed by Clear Custom Data or by removing the game from the Playnite library.
-A game removed while the plugin was not running can leave a row behind with no game; Maintenance > Clear Data on that row's right-click menu deletes both its achievements and its custom data.
+Everything you customize about a game is its custom data: achievement edits, authored achievements, order, categories, filters, goals, capstones, notes, icon overrides, the linked definitions, the linked file mapping, the platform override, the notification appearance, the game's own sound pack, its exclusions and its metadata switch.
+Custom data survives Clear Platform Data and Clear Metadata, and is removed by Clear Custom Data, Clear All Data, or removing the game from the Playnite library.
+A game removed while the plugin was not running can leave a row behind with no game; Maintenance > Clear All Data on that row's right-click menu deletes both its achievements and its custom data.
 
-The Custom Data card offers:
+The Export and Import buttons under the header move custom data in and out:
 
 - Export is a menu: **To file...** writes the whole game's custom data as a `.pa` package, including icon and category images, and **Share to Workshop** opens the share dialog for this game's data (see [Workshop](https://github.com/justin-delano/PlayniteAchievements/wiki/Workshop)).
 - Import is a menu: **From file...** reads a `.pa` package, where a whole-game package replaces the game's custom data and unlinks the game from its Workshop game data, and a custom-achievements package merges its achievements into the game; **From Workshop...** opens the Workshop filtered to this game's shared data.
   A whole-game package names the game it was exported from; when that is not the game you are on, a confirmation names both games before anything is replaced, because overrides keyed by another game's achievement ids would otherwise land unseen.
-- Clear Custom Data deletes every customization the game carries and unlinks its Workshop game data, after a confirmation.
 
-When the game's data was installed from the Workshop, a Workshop line on the card names the item and the version applied, with an **Edited** tag when you changed the data since and an **Update available** tag when the Workshop has a newer version.
+When the game's data was installed from the Workshop, a Workshop line on the Custom Data card names the item and the version applied, with an **Edited** tag when you changed the data since and an **Update available** tag when the Workshop has a newer version.
 Its icon buttons act on that link.
 
 - **Update**, shown while an update is available, downloads the newer version and merges it in, keeping the edits you made since it was applied.
 - **Reset** applies the package again as published after a confirmation, replacing the changes you made since; your unlock progress is kept.
 - **Unlink** keeps the game's data as it is and stops taking updates from the item.
 
-Refresh and summary exclusions are not part of the package and are not changed by import.
+Refresh and summary exclusions and the metadata switch are not part of the package or a Workshop share, and an import keeps the game's current settings.
 The game's own sound pack is not part of the package either; share it from the Sounds tab of the game's Notifications tab instead.
 Your own progress is not part of the package either: unlock states, unlock times, progress counts and goals stay out of an export, and progress totals travel.
 Importing a `.pa` package never changes unlock state, unlock times, progress or goals, so updated achievements keep their unlocks, a whole-game import keeps the game's goals, and custom-tracking unlocks survive when the package links the same source game.
