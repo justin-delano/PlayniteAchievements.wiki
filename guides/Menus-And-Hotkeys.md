@@ -10,13 +10,14 @@ With one game selected it holds:
 - **Refresh Game** refreshes that one game and is hidden while a refresh is running.
 - **Manage Achievements** opens the [Manage Achievements](https://github.com/justin-delano/PlayniteAchievements/wiki/Manage-Achievements) window.
 - **View Captures** opens the [captures gallery](https://github.com/justin-delano/PlayniteAchievements/wiki/Captures) and is shown only when the game has captures.
-- A **Maintenance** submenu with **Clear Data**, **Exclude from Summaries**, **Exclude from Refreshes** and **Exclude from Refreshes and Clear Data**.
+- A **Maintenance** submenu with **Clear Platform Data**, **Clear Metadata**, **Clear Custom Data** and **Clear All Data**, then **Exclude from Summaries**, **Exclude from Refreshes** and **Exclude from Metadata**.
 
-The exclusion items are toggles whose labels follow the game's state, so an excluded game shows **Include in Summaries**, **Include in Refreshes** and **Include in Refreshes and Refresh Selected Games** instead.
-Clear Data and the exclusion that clears data ask for confirmation first.
-The same exclusions are set from the Game Exclusion dropdown on the Manage Achievements [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview) tab.
+Each clear asks for confirmation first; what each removes is described on the Manage Achievements [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview#status-and-actions) tab page, which offers the same four under its Clear button.
+The exclusion items are toggles whose labels follow the game's state, so an excluded game shows **Include in Summaries**, **Include in Refreshes** or **Include in Metadata** instead.
+The summary and refresh exclusions are also set from the Game Exclusion dropdown on the Overview tab, and the metadata exclusion from its **Use metadata for this game** box.
 
-With several games selected the section holds **Refresh Selected Games** and the same **Maintenance** submenu acting on all of them.
+With several games selected the section holds **Refresh Selected Games** and the same **Maintenance** submenu acting on all of them; an exclusion item reads Include only when every selected game is excluded, and picking it sets all of them the same way.
+The right-click menu of a game row in the plugin's own windows carries the same Maintenance submenu.
 
 While a refresh is running, both versions of the menu instead begin with **[Refresh in Progress]**, a **View** item that opens the progress window, and a **Cancel** item.
 View is not offered while the fullscreen progress display is on screen.
