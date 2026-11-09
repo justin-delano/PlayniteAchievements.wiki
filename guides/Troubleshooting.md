@@ -11,8 +11,9 @@ This page collects answers to common problems, grouped by area, for anyone whose
 
 ### My data looks stale or wrong
 
-- Clear the game with **Clear** on the Manage Achievements Overview tab or **Clear Data** in the game menu, then refresh it.
-- Use **Clear Cache** on the Maintenance page in [General settings](https://github.com/justin-delano/PlayniteAchievements/wiki/General) if the problem is library-wide, and the icon cache buttons there if it is icon-only.
+- Use **Clear Platform Data** from the game's Maintenance menu or the Clear button on the Manage Achievements [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview#status-and-actions) tab, then refresh it.
+- If only values from a metadata source look wrong, use **Clear Metadata** instead, which refreshes the game by itself; to show the platform's own values for good, untick **Use metadata for this game** on the Overview tab.
+- Use the **Achievement Data** card on the Maintenance page in [General settings](https://github.com/justin-delano/PlayniteAchievements/wiki/General) if the problem is library-wide, and the icon cache buttons there if it is icon-only.
 - For RetroAchievements matching problems, rebuild the file scan cache from [RetroAchievements settings](https://github.com/justin-delano/PlayniteAchievements/wiki/RetroAchievements).
 
 ### I got no notifications the first time I refreshed a game
@@ -22,7 +23,7 @@ The first refresh of a game records the achievements you have already earned and
 ### A platform shows an achievement locked but the plugin keeps it unlocked
 
 A refresh never removes an unlock the plugin has already recorded, so an achievement that notified once does not notify again, and a platform that is briefly behind after offline play cannot undo your progress.
-Resetting stats on the platform does not lock achievements here either; use **Clear Data** on the game and refresh it to take the platform's word from scratch.
+Resetting stats on the platform does not lock achievements here either; use **Clear Platform Data** on the game and refresh it to take the platform's word from scratch.
 
 ### The plugin's cached images take up a lot of disk space
 
