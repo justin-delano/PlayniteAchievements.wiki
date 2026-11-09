@@ -141,4 +141,4 @@ A successful import is one step in the undo history.
 Revert clears your customization for the selected provider achievements so they show the provider's values again; authored achievements in the selection are left as they are, since nothing stands behind them, and Delete removes them.
 Reset All clears the whole game, authored achievements included, and reloads the provider's achievements.
 Both ask first, and both are one step in the undo history, so Undo takes either back.
-Every edit on this tab saves immediately and survives cache clears; Clear Custom Data on the [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview) tab removes all of it.
+Every edit on this tab saves immediately and survives Clear Platform Data and Clear Metadata; Clear Custom Data on the [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview) tab removes all of it.
