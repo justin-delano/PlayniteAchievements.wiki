@@ -10,7 +10,7 @@ This page describes the View Achievements window, which shows one game's achieve
 ## Summary row
 
 A single summary row at the top shows the game as a Games grid row: art, name, platform line, progress and badges.
-Right-clicking it offers **Refresh Game**, an **Open** submenu, **Manage Achievements**, **View Captures** (disabled when the game has no captures) and a **Maintenance** submenu with **Clear Data** and the exclusion toggles.
+Right-clicking it offers **Refresh Game**, an **Open** submenu, **Manage Achievements**, **View Captures** (disabled when the game has no captures) and a **Maintenance** submenu with the same clears and exclusion toggles as the Playnite game menu (see [Menus and Hotkeys](https://github.com/justin-delano/PlayniteAchievements/wiki/Menus-And-Hotkeys)).
 In the Open submenu, **Game** launches the game through Playnite and is disabled when it is not installed, and **Library** switches to the Playnite library and selects the game.
 
 ## Achievements grid
