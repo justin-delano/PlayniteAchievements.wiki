@@ -62,7 +62,7 @@ Completing Master I earns a Mastery and starts the ranks again from Bronze V whi
 
 The Games grid on the left lists every game with achievement data.
 Its control bar has a search box and **Platform**, **Progress** (Mythic, Platinum, Completed, In Progress, No Progress) and **Activity** (Played, Unplayed) filters.
-The finished choices sort each finished game under the badge it shows, so they follow the [Achievement styles](https://github.com/justin-delano/PlayniteAchievements/wiki/General#general-page): Mythic is offered only while Points is on, Platinum only while Trophy is, and they come in that order.
+The finished choices sort each finished game under the badge it shows, which the [Achievement styles](https://github.com/justin-delano/PlayniteAchievements/wiki/General#general-page) decide, and come in their order; a choice is offered only while some game shows that badge, so Mythic is missing while Rarity comes ahead of Points for every finished game.
 The **Platform** filter's Custom entry holds games made only of custom achievements together with [custom-tracked](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom-Tracking) games whose linked definitions name no platform.
 While the Achievements grid's date range, **Rarity**, **Trophy** or **Tags** filter is set, the Games grid keeps only games with at least one matching unlock.
 Pressing Enter in the search box applies the search and leaves the box.
