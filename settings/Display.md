@@ -61,9 +61,10 @@ Bundles, which carry colors together with sounds, a notification, and a frame, a
 ## Spoilers page
 
 This page, headed **Achievement Visibility**, chooses which details a locked or hidden achievement gives away, with a live preview above the settings.
-The **Reveal when** table has a **Hidden** and a **Locked** column and one row each for **Icon**, **Name**, **Description**, **Trophy**, and **Points**; a ticked box reveals that detail.
+The **Reveal when** table has a **Hidden** and a **Locked** column and one row each for **Icon**, **Name**, **Description**, **Trophy**, **Points**, and **Rarity**; a ticked box reveals that detail.
 A hidden achievement reads the Hidden column and a merely locked one reads the Locked column.
-By default Hidden Icon, Name, and Description are off, Hidden Trophy and Points are on, and every Locked box is on.
+By default Hidden Icon, Name, and Description are off, Hidden Trophy, Points, and Rarity are on, and every Locked box is on.
+A masked rarity shows a gray unknown-rarity badge (a trophy shape while **Use Trophies for Rarity** is on) and "?" for the percentage, drops rarity-based name and percent coloring, and its tooltip offers a click to reveal.
 Clicking an achievement's row reveals every masked field on that row for the rest of the session.
 
 - **Show (Hidden Achievement) Suffix**: appends a hidden marker to the title while the title itself stays masked (on).
