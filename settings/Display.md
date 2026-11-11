@@ -28,8 +28,6 @@ The **Rarity** section styles rarity badges and glows, including the score card 
 - **Use Uniform Rarity Badges**: one badge shape across all tiers (off).
 - **Use Trophies for Rarity**: trophy icons in place of rarity badges (off).
 - **Round Rarity Percentages**: whole percentages, with values under 1% shown as `<1%` (off).
-- **Progress bar details**: Rarity, Trophy and Points can each be enabled and dragged into priority order, and each game shows the first enabled one it has data for, with Points showing the earned points of the game's platform (Rarity only). That first detail also picks the game's completion badge: the platinum trophy when Trophy leads and the game's capstone is its platinum, the mythic star when Points leads and every point is earned, and the completed badge otherwise.
-- **Details per game**: how many of the enabled progress bar details a game shows side by side, taking the first ones it has data for and leaving out any that do not fit the column (1).
 - **Soft Glow Tiers**: a multi-select of the tiers that get the soft halo around the icon; Completed covers the glow on completed game and category art (Uncommon, Rare, Ultra Rare, Completed).
 - **Rotating Ray Tiers**: a multi-select of the tiers that get a slowly turning sunburst behind the icon; the two selections are independent, so a tier can have either effect, both, or neither (None).
 - **Hardcore Border on RetroAchievements Unlocks**: gives Hardcore RetroAchievements unlocks a metallic border instead of a glow (on).
