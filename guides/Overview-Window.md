@@ -61,7 +61,8 @@ Completing Master I earns a Mastery and starts the ranks again from Bronze V whi
 ## Games grid
 
 The Games grid on the left lists every game with achievement data.
-Its control bar has a search box and **Platform**, **Progress** (Complete, In Progress, No Progress) and **Activity** (Played, Unplayed) filters.
+Its control bar has a search box and **Platform**, **Progress** (Mythic, Platinum, Completed, In Progress, No Progress) and **Activity** (Played, Unplayed) filters.
+The finished choices sort each finished game under the badge it shows, so they follow the [Achievement styles](https://github.com/justin-delano/PlayniteAchievements/wiki/General#general-page): Mythic is offered only while Points is on, Platinum only while Trophy is, and they come in that order.
 The **Platform** filter's Custom entry holds games made only of custom achievements together with [custom-tracked](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom-Tracking) games whose linked definitions name no platform.
 While the Achievements grid's date range, **Rarity**, **Trophy** or **Tags** filter is set, the Games grid keeps only games with at least one matching unlock.
 Pressing Enter in the search box applies the search and leaves the box.
@@ -123,7 +124,7 @@ A pie's own control bar, when shown, narrows what it counts further than the Ove
 Every widget follows the Games grid's search, **Platform**, **Progress** and **Activity** filters and the Achievements grid's date range, **Rarity**, **Trophy** and **Tags** filters, except the filter it sets itself.
 The Completions pie and a Platform pie showing Completed games count whole games, so the **Rarity**, **Trophy** and **Tags** filters only choose which games they count; the other pies, the Timeline, the Activity Calendar and Overall Statistics count only the matching unlocks.
 While the date range is set, those game-counting pies show only the completions finished inside it, with no Incomplete slice and no center percentage: a game with capstones counts each capstone unlocked in the range, and a game without counts once if it reached completion in the range.
-The Platform pie keeps every platform and highlights the selected ones, the Completions pie keeps every slice and highlights the selected side, and the Rarity and Trophy pies highlight the selected tiers or grades.
+The Platform pie keeps every platform and highlights the selected ones, the Completions pie keeps every slice and highlights the picked **Progress** choices, and the Rarity and Trophy pies highlight the selected tiers or grades.
 Selecting a game narrows the Timeline, the Activity Calendar and Overall Statistics to that game, the Rarity and Trophy pies too when the game has rarity or trophy data, and a Tag pie, which then offers that game's tags.
 A widget's title, in small text over its top-left corner, names the game it is narrowed to, otherwise the platforms selected in the **Platform** filter, and is blank when neither applies.
 A linked Activity Calendar shows only the weeks its unlocks span.
@@ -131,7 +132,7 @@ A linked Activity Calendar shows only the weeks its unlocks span.
 Clicking in a widget filters the Overview:
 
 - A Platform pie slice toggles that platform in the **Platform** filter.
-- A Completions pie's Mythic, Platinum or Completed slice toggles complete in the **Progress** filter, its Incomplete slice toggles incomplete, and its In Progress or No Progress slice toggles just that one.
+- A Completions pie slice keeps only its own choice in the **Progress** filter on the first click, and later clicks toggle that choice.
 - A Rarity or Trophy pie slice toggles that tier or grade in the Achievements grid's **Rarity** or **Trophy** filter.
 - A Tag pie slice toggles that tag in the Achievements grid's **Tags** filter, and while a game is selected it picks or drops the tag in the Selected Game grid's **Tags** filter too.
 - A Locked slice clears that pie's filter.
