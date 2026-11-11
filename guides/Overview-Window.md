@@ -161,7 +161,7 @@ Depending on the grid, the popup offers:
 - **Show Name Above Progress Bar** and **Show Rarity Badges Below Progress Bar** for the Progress cell of game rows.
 - **Show Tree Only** on category grids hides category names and leaves only the tree lines in the name column, with the full path on hover; a category without tree lines, as in a flat, searched or sorted list, leaves the cell blank (off).
 - **Show Completion Glow** behind the art of completed games and categories.
-- **Show Completion Frame** on game grids with a Cover column draws a frame in the completed-game gradient along the edge of the cover of each game that shows a completion badge, with that badge, or the platinum trophy, between laurel branches along the bottom of the cover (off).
+- **Show Completion Frame** on game grids with a Cover column draws a frame in the completed-game gradient along the edge of the cover of each game that shows a completion badge, with that badge (the completed badge, the platinum trophy or the mythic star, as set by [Progress bar details](https://github.com/justin-delano/PlayniteAchievements/wiki/Display)) between laurel branches along the bottom of the cover (off).
 - **Show Column Headers**, and **Show Control Bar** with a checkbox under it for each item in the grid's control bar (on), except on Showcase grid widgets, whose bar and its items are turned on in the widget's settings (see [Showcase and Pin Collections](https://github.com/justin-delano/PlayniteAchievements/wiki/Showcase-And-Pin-Collections)).
 - **Start in Category Mode** for single-game achievement grids.
 - **Date display**: Date and time, Date only, or Relative (Today, Yesterday, or how many days, weeks, months or years ago); sorting always uses the underlying date.
