@@ -123,7 +123,7 @@ A pie's own control bar, when shown, narrows what it counts further than the Ove
 Every widget follows the Games grid's search, **Platform**, **Progress** and **Activity** filters and the Achievements grid's date range, **Rarity**, **Trophy** and **Tags** filters, except the filter it sets itself.
 The Completions pie and a Platform pie showing Completed games count whole games, so the **Rarity**, **Trophy** and **Tags** filters only choose which games they count; the other pies, the Timeline, the Activity Calendar and Overall Statistics count only the matching unlocks.
 While the date range is set, those game-counting pies show only the completions finished inside it, with no Incomplete slice and no center percentage: a game with capstones counts each capstone unlocked in the range, and a game without counts once if it reached completion in the range.
-The Platform pie keeps every platform and highlights the selected ones, the Completions pie keeps both sides and highlights the selected one, and the Rarity and Trophy pies highlight the selected tiers or grades.
+The Platform pie keeps every platform and highlights the selected ones, the Completions pie keeps every slice and highlights the selected side, and the Rarity and Trophy pies highlight the selected tiers or grades.
 Selecting a game narrows the Timeline, the Activity Calendar and Overall Statistics to that game, the Rarity and Trophy pies too when the game has rarity or trophy data, and a Tag pie, which then offers that game's tags.
 A widget's title, in small text over its top-left corner, names the game it is narrowed to, otherwise the platforms selected in the **Platform** filter, and is blank when neither applies.
 A linked Activity Calendar shows only the weeks its unlocks span.
@@ -131,7 +131,7 @@ A linked Activity Calendar shows only the weeks its unlocks span.
 Clicking in a widget filters the Overview:
 
 - A Platform pie slice toggles that platform in the **Platform** filter.
-- A Completions pie slice toggles complete or incomplete in the **Progress** filter.
+- A Completions pie's Mythic, Platinum or Completed slice toggles complete in the **Progress** filter, its Incomplete slice toggles incomplete, and its In Progress or No Progress slice toggles just that one.
 - A Rarity or Trophy pie slice toggles that tier or grade in the Achievements grid's **Rarity** or **Trophy** filter.
 - A Tag pie slice toggles that tag in the Achievements grid's **Tags** filter, and while a game is selected it picks or drops the tag in the Selected Game grid's **Tags** filter too.
 - A Locked slice clears that pie's filter.
