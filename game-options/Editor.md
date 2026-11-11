@@ -99,8 +99,8 @@ There is no save button; an override commits on focus loss, Enter, file selectio
 
 ## Revealing hidden achievements
 
-A locked hidden achievement's icon, name, description, trophy grade and points are masked as they are in the achievement grids.
-Click a masked cell to reveal it; the name and description cells and the column headers carry toggles for one facet or one column at a time, and the icon header steps every icon through the spoiler cover, the locked art and the unlocked art.
+A locked hidden achievement's icon, name, description, trophy grade, points and rarity are masked as they are in the achievement grids.
+Click a masked cell to reveal it; the name, description, trophy, points and rarity cells and their column headers carry toggles for one facet or one column at a time, and the icon header steps every icon through the spoiler cover, the locked art and the unlocked art.
 Revealing lasts for the session only, and the masking itself follows [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display).
 
 ## Custom achievements
