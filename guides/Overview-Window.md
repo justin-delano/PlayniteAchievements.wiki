@@ -67,7 +67,7 @@ The panel closes on a click outside it, on the button, or on Escape.
 
 **Sort By** is a dropdown of every sortable column the grid's column header menu lists, hidden columns included, joined to a button that flips between ascending and descending.
 Picking a column sorts the grid as clicking its header does, and clicking a header updates **Sort By**.
-Picking the checked column again, or clicking a header a third time, leaves the grid unsorted: the header arrow clears and the box reads **Sort By**.
+Picking the checked column again, or clicking a header a third time, returns the rows to the grid's starting sort with no column marked: the header arrow clears and the box reads **Sort By**.
 When the grid opens, **Sort By** shows the starting sort set in its Display Settings, and it hides while the grid is in category mode.
 
 Items unchecked in a grid's Display Settings are left out of its bar and its Filters panel, and the **Filters** button hides when no filter is left in the panel.
@@ -209,7 +209,7 @@ Picking the same friend again clears the comparison, and the choice resets when 
 
 ## Grid behaviours
 
-- Clicking a column header cycles ascending, descending and unsorted.
+- Clicking a column header cycles ascending, descending, then back to the starting sort.
 - Cells show tooltips: the description on name cells, counts on progress cells, the exact date on date cells, and the tier or rarity on badge cells.
 - Score, points and count cells that are zero render blank.
 - A game has rarity when its platform supplies unlock percentages or its own tiers, such as trophy grades or Gamerscore, or when one of its custom achievements sets a percent or tier; each refresh settles this again.
