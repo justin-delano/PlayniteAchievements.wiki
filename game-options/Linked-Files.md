@@ -51,7 +51,7 @@ A newly chosen file starts with each column mapped from its header name, or from
 A row that could match more than one achievement stays unmatched and is listed in the results.
 
 The Achievement cell of each preview row shows the paired achievement with its icon and is a dropdown that pairs the row by hand, with a search box over the game's achievements; each achievement shows the row it pairs with now.
-Locked and hidden achievements show here as they do in the achievement lists, following the hidden and locked display settings; a masked achievement is found by its API name, and the eye in the Achievement column header shows or masks them all.
+Locked and hidden achievements show here as they do in the achievement lists, following the hidden and locked display settings; a masked achievement is found by its API name, and the eye in the Achievement column header shows or masks them all; clicking a masked achievement in the unlinked list reveals that one.
 A row paired by hand shows in bold, comes before every other way of matching, and keeps its achievement from matching any other row.
 **None** leaves the row out, so it is neither matched nor created as a new achievement, and **Automatic** returns the row to matching.
 A hand pairing follows the row's API Name cell, or its Name cell, so it holds when the file's order changes; with neither column mapped it follows the row's position.
