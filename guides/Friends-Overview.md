@@ -11,7 +11,7 @@ The view stacks a friend list, a game list and, once both a friend and a game ar
 ### Friends grid
 
 The friend list shows each friend with avatar, name and counts.
-Its control bar has a search box and a **Platform** multi-select that filters by the friend's platform.
+Its control bar has a search box, a **Favorites** toggle that keeps only favorite friends, and **Sort By**, and its Filters panel holds a **Platform** multi-select that filters by the friend's platform; control bars work as described on [Overview window](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window#control-bars).
 Friends marked as favorites in Friends settings carry a star in a star column that collapses when no listed friend is a favorite.
 Selecting a friend scopes the Games grid to that friend.
 
@@ -24,7 +24,7 @@ Right-clicking a friend offers:
 ### Games grid
 
 The game list shows the games your friends have played, for all friends or for the selected friend.
-Its control bar has a search box, a **Platform** filter and an **Ownership** filter with **Owned** and **Unowned**.
+Its control bar has a search box and **Sort By**, and its Filters panel holds **Platform** and **Ownership**, with **Owned** and **Unowned**.
 Selecting a game scopes the friend list to that game.
 
 Right-clicking a game offers a refresh and the mapping actions **Map to Playnite Game**, **Change Playnite Mapping** and **Clear Playnite Mapping**, which tie a friend's game to a game in your library when the two are not matched on their own.
@@ -39,7 +39,7 @@ With both selected, the achievements section is headed with both names and a cle
 ### Pair view
 
 The pair view lists the selected friend's achievements in the selected game.
-Its control bar has **Rarity** and **Trophy** dropdowns, **Unlocked**, **Locked** and **Hidden** toggles, shown when the grid has rows in both states, and a **Compare** dropdown.
+Its control bar has **Unlocked**, **Locked** and **Hidden** toggles, shown when the grid has rows in both states, and **Sort By**, and its Filters panel holds **Rarity**, **Trophy** and **Compare**.
 **Rarity** lists the four tiers and **Capstone**, which keeps only the capstones among the chosen tiers or every capstone when no tier is chosen; **Trophy** appears only when the game has trophy grades.
 Compare lists the other friends with data for the game and, when the game is in your library with cached progress, you as the first entry, labelled with your platform username for that platform or **Me**.
 Picking an entry overlays their avatar and unlock date, or a dimmed Locked label, as a second row in each Unlocked cell under the selected friend's avatar; picking the same entry again clears it, and the choice resets when the selection changes.
@@ -51,5 +51,5 @@ Details of achievements you have not earned yourself stay masked on friend rows 
 **View Friends' Achievements** in the Playnite game menu opens a window for one game.
 A friends list pane titled with the game sits on the left.
 The summary row above the achievements shows all friends aggregated or, once a friend is selected, that friend, and its right-click menu matches the [View Achievements window](https://github.com/justin-delano/PlayniteAchievements/wiki/View-Achievements-Window) summary row without View Captures.
-When a friend is selected, the achievements grid offers a **Categories** toggle with a breadcrumb, shows **Avatar** and **Friend** columns, and carries the same Compare dropdown as the pair view; the header shows the friend's name with a clear button.
+When a friend is selected, the achievements grid offers a **Categories** toggle with a breadcrumb, shows **Avatar** and **Friend** columns, and carries the same Compare filter as the pair view; the header shows the friend's name with a clear button.
 Friend rows cannot be pinned to the Showcase and never show a Captures column.
