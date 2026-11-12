@@ -58,16 +58,31 @@ The **Type** picker always lists Gamerscore, Epic XP and RetroAchievements Point
 Collection and Prestige each climb 25 ranks from Bronze V through Silver, Gold and Platinum to Master I, with 10 levels per rank.
 Completing Master I earns a Mastery and starts the ranks again from Bronze V while the level and score keep counting.
 
+## Control bars
+
+Every grid in the plugin has a control bar above it holding, in order, the search box, the toggle buttons (category mode, **Unlocked**, **Locked** and **Hidden**, or the friend grids' **Favorites** and **Ownership**), **Sort By**, and a **Filters** button.
+**Filters** drops down a panel with one labeled row per dropdown filter of the grid, such as **Platform**, **Tags**, **Category**, **Rarity**, the date range or **Compare**, and a **Clear** button that clears every filter in the panel.
+The button reads **Filters**, or **Filters (n)** while n of those filters narrow the rows.
+The panel closes on a click outside it, on the button, or on Escape.
+
+**Sort By** is a dropdown of every sortable column the grid's column header menu lists, hidden columns included, joined to a button that flips between ascending and descending.
+Picking a column sorts the grid as clicking its header does, and clicking a header updates **Sort By**.
+Picking the checked column again, or clicking a header a third time, leaves the grid unsorted: the header arrow clears and the box reads **Sort By**.
+When the grid opens, **Sort By** shows the starting sort set in its Display Settings, and it hides while the grid is in category mode.
+
+Items unchecked in a grid's Display Settings are left out of its bar and its Filters panel, and the **Filters** button hides when no filter is left in the panel.
+
 ## Games grid
 
 The Games grid on the left lists every game with achievement data.
-Its control bar has a search box and **Platform**, **Progress** (Mythic, Platinum, Completed, In Progress, No Progress) and **Activity** (Played, Unplayed) filters.
+Its control bar has a search box and **Sort By**, and its Filters panel holds **Platform**, **Progress** (Mythic, Platinum, Completed, In Progress, No Progress) and **Activity** (Played, Unplayed).
+The grid keeps its **Progress** and **Activity** picks across Playnite restarts, while the Overview's other search, filter and sort choices start fresh each session.
 The finished choices sort each finished game under the badge it shows, which the [Achievement styles](https://github.com/justin-delano/PlayniteAchievements/wiki/General#general-page) decide, and come in their order; a choice is offered only while some game shows that badge, so Mythic is missing while Rarity comes ahead of Points for every finished game.
 The **Platform** filter's Custom entry holds games made only of custom achievements together with [custom-tracked](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom-Tracking) games whose linked definitions name no platform.
 While the Achievements grid's date range, **Rarity**, **Trophy** or **Tags** filter is set, the Games grid keeps only games with at least one matching unlock.
 Pressing Enter in the search box applies the search and leaves the box.
 Selecting a game shows its achievements in the Selected Game grid on the right.
-The **Date Added**, **Release Date** and **Locked** columns, off by default, show when the game entered your Playnite library, its release date and how many of its achievements are still locked, and **Sort By** in Display Settings can order the grid by any of them or by Playtime.
+The **Date Added**, **Release Date** and **Locked** columns, off by default, show when the game entered your Playnite library, its release date and how many of its achievements are still locked, and the grid can be sorted by any of them or by Playtime.
 
 Right-clicking a game row offers:
 
@@ -80,9 +95,9 @@ Right-clicking a game row offers:
 
 ## Achievements grid
 
-While no game is selected, the right side shows the Achievements grid, which lists your unlocks across all games, newest first unless **Sort By** in its Display Settings chooses another order.
+While no game is selected, the right side shows the Achievements grid, which lists your unlocks across all games, newest first unless its Display Settings set another starting sort.
 It lists only unlocks from games the Games grid currently shows, so the Games grid's search and filters narrow it too.
-Its control bar has a search box, a date range dropdown, and **Rarity**, **Trophy** and **Tags** filters; the Trophy filter appears only when some unlock has a trophy grade.
+Its control bar has a search box and **Sort By**, and its Filters panel holds a date range and **Rarity**, **Trophy** and **Tags**; the Trophy filter appears only when some unlock has a trophy grade.
 **Rarity** lists the four tiers and **Capstone**; choosing Capstone keeps only the capstone unlocks among the chosen tiers, or every capstone unlock when no tier is chosen.
 The date range dropdown reads **All Time** until a range is set, and opens a popup with **From** and **To** date pickers.
 Either date alone makes a one-way range, shown as **Since** or **Until** the date; each date has its own × button to clear it, and **Clear** removes both.
@@ -92,8 +107,8 @@ Its rows offer the achievement row menu described below.
 ## Selected Game grid
 
 The Selected Game grid shows the achievements of the game selected in the Games grid.
-Its control bar has a search box, **Tags**, **Category**, **Rarity** and **Trophy** dropdowns, a **Compare** dropdown when a friend has data for the game, **Unlocked**, **Locked** and **Hidden** toggles, and a category mode toggle.
-**Rarity** and **Trophy** work as in the Achievements grid; the Trophy dropdown appears only when the game has trophy grades.
+Its control bar has a search box, a category mode toggle, **Unlocked**, **Locked** and **Hidden** toggles and **Sort By**, and its Filters panel holds **Tags**, **Category**, **Rarity**, **Trophy**, and **Compare** when a friend has data for the game.
+**Rarity** and **Trophy** work as in the Achievements grid; the Trophy filter appears only when the game has trophy grades.
 **Tags** lists the category types and achievement tags the game's achievements carry, tags with their icons (see [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories)), and the **Tags** column shows each achievement's tags.
 The **Tags** column sorts by how many tags each achievement has, and hovering a cell lists its tags by name.
 Category mode groups the rows under category rows in the game's category order; the C hotkey toggles it as well.
@@ -121,7 +136,7 @@ By default it holds Completions, Platform, Rarity and Trophy pie charts followed
 It accepts four widget kinds, Pie Chart, Timeline, Overall Statistics and Activity Calendar, with the options described on [Showcase and Pin Collections](https://github.com/justin-delano/PlayniteAchievements/wiki/Showcase-And-Pin-Collections), except that no widget has a custom title.
 A pie's own control bar, when shown, narrows what it counts further than the Overview's filters do.
 
-Every widget follows the Games grid's search, **Platform**, **Progress** and **Activity** filters and the Achievements grid's date range, **Rarity**, **Trophy** and **Tags** filters, except the filter it sets itself.
+Every widget follows the Games grid's search, **Platform**, **Progress** and **Activity** filters and the Achievements grid's date range, **Rarity**, **Trophy** and **Tags** filters, except the filter it sets itself, and changes together with the grids when a filter is picked.
 The Completions pie and a Platform pie showing Completed games count whole games, so they ignore the **Rarity**, **Trophy** and **Tags** filters, which pick achievements rather than games; the other pies, the Timeline, the Activity Calendar and Overall Statistics count only the matching unlocks.
 While the date range is set, those game-counting pies show only the completions finished inside it, with no Incomplete slice and no center percentage: a game with capstones counts each capstone unlocked in the range, and a game without counts once if it reached completion in the range.
 The Platform pie keeps every platform and highlights the selected ones, the Completions pie keeps every slice and highlights the picked **Progress** choices, and the Rarity and Trophy pies highlight the selected tiers or grades.
@@ -163,15 +178,15 @@ Depending on the grid, the popup offers:
 - **Show Tree Only** on category grids hides category names and leaves only the tree lines in the name column, with the full path on hover; a category without tree lines, as in a flat, searched or sorted list, leaves the cell blank (off).
 - **Show Completion Glow** behind the art of completed games and categories.
 - **Show Completion Frame** on game grids with a Cover column draws a frame in the completed-game gradient along the edge of the cover of each game that shows a completion badge, with that badge (the completed badge, the platinum trophy or the mythic star, as set by [Progress bar details](https://github.com/justin-delano/PlayniteAchievements/wiki/Display)) between laurel branches along the bottom of the cover (off).
-- **Show Column Headers**, and **Show Control Bar** with a checkbox under it for each item in the grid's control bar (on), except on Showcase grid widgets, whose bar and its items are turned on in the widget's settings (see [Showcase and Pin Collections](https://github.com/justin-delano/PlayniteAchievements/wiki/Showcase-And-Pin-Collections)).
+- **Show Column Headers**, and **Show Control Bar** with a checkbox under it for each item in the grid's control bar and its Filters panel, **Sort By** included (on), except on Showcase grid widgets, whose bar and its items are turned on in the widget's settings (see [Showcase and Pin Collections](https://github.com/justin-delano/PlayniteAchievements/wiki/Showcase-And-Pin-Collections)).
 - **Start in Category Mode** for single-game achievement grids.
 - **Date display**: Date and time, Date only, or Relative (Today, Yesterday, or how many days, weeks, months or years ago); sorting always uses the underlying date.
 - **Row Height**, **Max Rows** and **Max height**.
-- **Sort By** and a sort direction.
+- **Sort By** and a sort direction, which set the grid's starting sort.
 
-Unchecking a control bar item leaves it out of that grid's bar and clears its filter, so **Unlocked**, **Locked** and **Hidden** turn back on and **Favorites** turns back off.
+Unchecking a control bar item leaves it out of that grid's bar or Filters panel and clears its filter, so **Unlocked**, **Locked** and **Hidden** turn back on and **Favorites** turns back off.
 The item checkboxes are greyed out while **Show Control Bar** is off, and a bar with every item unchecked does not show.
-Hiding the **Category** dropdown also separates the category mode button from it, and hiding the search box also hides the category search in category mode.
+Hiding the search box also hides the category search in category mode.
 
 **Reset Display Settings** on the Display tab's General page returns every grid's options and column layout to the defaults.
 
@@ -186,7 +201,7 @@ While a column boundary is dragged, a pixel label appears above each of the two 
 
 ## Compare
 
-The **Compare** dropdown appears in the control bar of a single-game achievement grid when friends features are on and at least one friend has cached data for the game.
+The **Compare** dropdown appears in the Filters panel of a single-game achievement grid when friends features are on and at least one friend has cached data for the game.
 It lists the friends with data for that game, with favorites starred and listed first.
 Picking a friend adds a second row to every Unlocked cell with the friend's avatar and unlock date, or a dimmed Locked label, while the top row shows your own avatar for the achievement's platform.
 Hovering the cell names both sides with their unlock times.
@@ -194,7 +209,7 @@ Picking the same friend again clears the comparison, and the choice resets when 
 
 ## Grid behaviours
 
-- Clicking a column header cycles ascending, descending and the default sort.
+- Clicking a column header cycles ascending, descending and unsorted.
 - Cells show tooltips: the description on name cells, counts on progress cells, the exact date on date cells, and the tier or rarity on badge cells.
 - Score, points and count cells that are zero render blank.
 - A game has rarity when its platform supplies unlock percentages or its own tiers, such as trophy grades or Gamerscore, or when one of its custom achievements sets a percent or tier; each refresh settles this again.
