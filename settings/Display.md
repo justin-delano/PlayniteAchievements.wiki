@@ -4,9 +4,10 @@ Per-grid options such as columns, row height, sort order, and cover images are s
 
 ## General page
 
-The **General** section has one setting.
+The **General** section controls where the plugin appears in Playnite's desktop window; both take effect after Playnite restarts.
 
-- **Show Top Menu Bar Button**: adds the desktop top-panel button that opens the Overview (on).
+- **Show Top Panel Button**: adds the top panel button that opens the Overview in a separate window (on).
+- **Show Sidebar Button**: adds the sidebar button that shows the Overview (on).
 
 The **Alignment** section sets the defaults grids start from.
 
