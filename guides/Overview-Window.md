@@ -60,8 +60,8 @@ Completing Master I earns a Mastery and starts the ranks again from Bronze V whi
 
 ## Control bars
 
-Every grid in the plugin has a control bar above it holding, in order, the search box, the toggle buttons (category mode, **Unlocked**, **Locked** and **Hidden**, or the friend grids' **Favorites** and **Ownership**), **Sort By**, and a **Filters** button.
-**Filters** drops down a panel with one labeled row per dropdown filter of the grid, such as **Platform**, **Tags**, **Category**, **Rarity**, the date range or **Compare**, and a **Clear** button that clears every filter in the panel.
+Every grid in the plugin has a control bar above it holding, in order, the search box, the toggle buttons (category mode, **Unlocked**, **Locked** and **Hidden**, or the friend grids' **Favorites**), **Sort By**, and a **Filters** button.
+**Filters** drops down a panel with one labeled row per dropdown filter of the grid, such as **Platform**, **Tags**, **Category**, **Rarity**, **Ownership**, the date range or **Compare**, and a **Clear** button that clears every filter in the panel.
 The button reads **Filters**, or **Filters (n)** while n of those filters narrow the rows.
 The panel closes on a click outside it, on the button, or on Escape.
 
