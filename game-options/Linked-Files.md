@@ -19,7 +19,7 @@ The [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overvi
 - **File**: the path to the file, with **Browse** to pick it.
 - **Format**: Delimited text, JSON, TOML, Excel workbook, XML or INI; picking a file chooses the format from its extension.
 
-The options under them follow the format.
+The side panel beside the preview holds the options of the chosen format, then the settings below, then the saved mappings.
 
 - Delimited text: **Delimiter** is Automatic, comma, semicolon, Tab, pipe, or any character you type; **First row is a header** names the columns from the first row.
 - Excel workbook: **Sheet** picks the sheet, and **First row is a header** works as for delimited text. Cell values are read as last saved, so formulas are not recalculated, and date-formatted cells read as dates.
@@ -30,7 +30,7 @@ The options under them follow the format.
 ## Saved mappings
 
 A mapping is which column feeds which field, plus the match and parse settings below.
-The **Saved mappings** row has Load, Save As, Rename and Delete buttons for reusing a setup across games.
+The **Presets** dropdown at the bottom of the side panel loads a saved mapping, and the button beside it saves, renames and deletes them, for reusing a setup across games.
 The game always keeps its own copy of its mapping, so editing or deleting a saved mapping never changes a game.
 
 ## Preview and columns
@@ -50,7 +50,8 @@ A newly chosen file starts with each column mapped from its header name, or from
 
 A row that could match more than one achievement stays unmatched and is listed in the results.
 
-The Achievement cell of each preview row is a dropdown that pairs the row by hand, with a search box over the game's achievements; each achievement shows the row it pairs with now.
+The Achievement cell of each preview row shows the paired achievement with its icon and is a dropdown that pairs the row by hand, with a search box over the game's achievements; each achievement shows the row it pairs with now.
+Locked and hidden achievements show here as they do in the achievement lists, following the hidden and locked display settings; a masked achievement is found by its API name.
 A row paired by hand shows in bold, comes before every other way of matching, and keeps its achievement from matching any other row.
 **None** leaves the row out, so it is neither matched nor created as a new achievement, and **Automatic** returns the row to matching.
 A hand pairing follows the row's API Name cell, or its Name cell, so it holds when the file's order changes; with neither column mapped it follows the row's position.
