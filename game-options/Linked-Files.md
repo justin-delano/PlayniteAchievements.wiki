@@ -10,9 +10,9 @@ To use one for a platform game, switch the game to custom tracking with that pla
 ## Opening the window
 
 The **Link File** button in the [Editor](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor) tab's header opens the linked file window.
-Once a file is linked, the header button shows the file name and its state, and opens the same window.
+Once a file is linked, the button reads **Edit Linked File** and opens the same window; its tooltip shows the file's path and state, and a warning icon marks a link that cannot be read.
 The state reads Read and the time of the last read, Not read yet, File not found, Mapping only, no file attached, or the problem that stopped the last read.
-The [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview) tab shows a Linked file line with the same summary and a **Mapping** link, or **Attach file** while no file is attached.
+The [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview) tab shows a Linked file line with the file name and state and a **Mapping** link, or **Attach file** while no file is attached.
 
 ## File and format
 
