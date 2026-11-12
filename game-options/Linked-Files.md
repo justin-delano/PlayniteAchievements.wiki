@@ -36,7 +36,7 @@ The game always keeps its own copy of its mapping, so editing or deleting a save
 ## Preview and columns
 
 The preview shows every row of the file; the refresh button beside **Browse** reads the file again.
-Each column header has a dropdown that chooses the field the column feeds: Ignore, API Name, Name, Description, Unlocked, Unlock Time, Progress, Progress Total, Hidden, Unlocked Icon, Locked Icon, Points, Trophy, Rarity or Category.
+Each column header shows the field the column feeds above the file's own column name, and clicking it opens a menu of fields: Ignore, API Name, Name, Description, Unlocked, Unlock Time, Progress, Progress Total, Hidden, Unlocked Icon, Locked Icon, Points, Trophy, Rarity or Category.
 A field can be fed by one column only.
 A newly chosen file starts with each column mapped from its header name, or from what its cells hold when the header names nothing known; the guess can be changed like any other mapping.
 
