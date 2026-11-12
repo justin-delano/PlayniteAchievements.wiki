@@ -30,7 +30,7 @@ On each row:
 - Drag the row to reorder it, or drop it onto the middle of another row to make it a subcategory; two arrow buttons nest the row under the one above or move it out one level.
 - The name box shows the provider's name dimmed until you edit it, and renames the category; names are case-sensitive, so DLC1 and dlc1 are two categories.
 - Category Art takes a URL, a file, a dropped image, or a copied image file, link or screenshot through Paste or Ctrl+V, with a clear button that returns to the provider's art when there is one; a category without art uses the game's cover or icon, per the Use Covers Instead of Icons for Missing Art display option.
-- Use for Games makes the category's art the game's image in game grids.
+- Replace Game Art makes the category's art the game's image in game grids.
 - Type is a menu that ticks Base, DLC, Update and Subset on and off, so types combine; None marks the category as having no type, and Reset hands the type back to the platform, which the cell shows dimmed and only when all the category's achievements agree on one.
 - Filters applies None, Summaries or All to every achievement directly in the category; subcategories keep their own scope, and the button is blank when the achievements differ.
 
