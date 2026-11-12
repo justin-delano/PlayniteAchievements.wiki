@@ -15,10 +15,10 @@ In the Open submenu, **Game** launches the game through Playnite and is disabled
 
 ## Achievements grid
 
-The grid lists the game's achievements with a control bar holding a search box, **Tags**, **Category**, **Rarity** and **Trophy** dropdowns, a **Compare** dropdown when a friend has data for the game, and **Unlocked**, **Locked** and **Hidden** toggles.
+The grid lists the game's achievements with a control bar holding a search box, a category toggle, **Unlocked**, **Locked** and **Hidden** toggles and **Sort By**, and a Filters panel holding **Tags**, **Category**, **Rarity**, **Trophy**, and **Compare** when a friend has data for the game.
 **Rarity** lists the four tiers and **Capstone**, which keeps only the capstones among the chosen tiers or every capstone when no tier is chosen; **Trophy** appears only when the game has trophy grades.
 A category toggle groups the achievements under category rows; while a category is opened, a path header above the grid names it and clicking the game name leads back out (see [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories#category-rows-in-grids)).
-The row menu, the Display Settings popup, the column header menu, Compare and the grid behaviours, including which games show rarity, work as described on the [Overview window](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window) page.
+The control bar, the row menu, the Display Settings popup, the column header menu, Compare and the grid behaviours, including which games show rarity, work as described on the [Overview window](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window) page.
 
 ## Category Grid
 
