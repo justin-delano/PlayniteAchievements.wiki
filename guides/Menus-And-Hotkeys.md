@@ -31,9 +31,9 @@ While a refresh is running, the section instead begins with **[Refresh in Progre
 
 ## Sidebar and top panel
 
-The **Playnite Achievements** sidebar item shows the Overview, or the first-time landing page until setup is finished (see [First Setup](https://github.com/justin-delano/PlayniteAchievements/wiki/First-Setup)).
-A top-panel button opens the Overview as a separate window.
-The button is on by default and controlled by **Show Top Menu Bar Button** on the [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display) tab's General page.
+The **Playnite Achievements** sidebar button shows the Overview, or the first-time landing page until setup is finished (see [First Setup](https://github.com/justin-delano/PlayniteAchievements/wiki/First-Setup)).
+A top panel button opens the Overview as a separate window.
+Both buttons are on by default and controlled by **Show Sidebar Button** and **Show Top Panel Button** on the [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display) tab's General page; changes take effect after Playnite restarts.
 
 ## Hotkeys
 
