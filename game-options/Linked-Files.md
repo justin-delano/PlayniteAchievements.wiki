@@ -67,7 +67,9 @@ Hand pairings are saved with the game's link on Apply and are not part of saved 
 ## Results
 
 A results line counts Matched, Unlocks, Relocks, Created, Rows without an achievement, Unlinked achievements and Errors.
-Hovering the line lists the unlinked achievements, the game's achievements that no row pairs with.
+An expandable list under it shows the unlinked achievements, the game's achievements that no row pairs with.
+A cell whose value cannot be read for its field shows in red, with the field it failed as in its tooltip, and its row is skipped.
+A progress total of 0 means the achievement has no progress.
 The preview and the results write nothing to the game.
 
 ## Buttons
