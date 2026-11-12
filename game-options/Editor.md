@@ -5,7 +5,7 @@ This page covers the Editor tab of the Manage Achievements window, where every a
 The heading names where the achievements come from: the linked definitions, the custom platform, or the provider.
 For a game that can be custom tracked, a Link Definitions button opens the link window, and the same button relinks a linked game (see [Custom Tracking](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom-Tracking)).
 A linked game also carries Unlink Definitions and a Platform dropdown that chooses which platform the game displays as.
-For a custom-tracked game or a game with custom achievements, a Link File button opens the [linked file](https://github.com/justin-delano/PlayniteAchievements/wiki/Linked-Files) window; once a file is linked, the button shows the file name and its state and opens the same window.
+For a custom-tracked game or a game with custom achievements, a Link File button opens the [linked file](https://github.com/justin-delano/PlayniteAchievements/wiki/Linked-Files) window; once a file is linked, the button reads Edit Linked File, shows the file and its state in its tooltip, and opens the same window.
 A game whose achievements are all your own carries a custom platform picker with Add and Edit; a custom platform has a name, a color and an SVG icon, and editing it changes every game that uses it.
 
 The buttons on the right act on the tab or on the current selection; Undo, Redo, Add, Duplicate, Revert, Delete, Import and Export are icons that name themselves on hover:
