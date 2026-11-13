@@ -29,7 +29,7 @@ Signing in from your normal browser does not help, because the plugin uses its o
 - **Redirect URI**: must match the client's redirect URI exactly (`http://127.0.0.1:55431/`).
 - **Region**, **Realm** and **Character** in the World of Warcraft section: the character whose achievements are read (empty).
 - **Combine achievements from every character on the account**: merges achievements across every character on the account instead of only the one named above (on).
-- **Use Data for Azeroth for WoW Rarity**: fills global rarity percentages from Data for Azeroth while the achievement data still comes from Blizzard (on).
+- **Use Data for Azeroth for WoW Rarity**: fills global rarity percentages for retail WoW and WoW Forever from Data for Azeroth while the achievement data still comes from Blizzard; WoW Classic has no rarity (on).
 
 ## Notes
 
