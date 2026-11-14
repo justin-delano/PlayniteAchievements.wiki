@@ -41,15 +41,35 @@ The override file may merge the plugin's `NotificationResources.xaml` for the `P
     </ResourceDictionary.MergedDictionaries>
 
     <DataTemplate x:Key="PlayAch.Template.AchievementToast" DataType="{x:Type vm:AchievementToastViewModel}">
-        <Border Background="{DynamicResource PlayAch.Brush.PopupSurface}" Padding="8">
-            <TextBlock Text="{Binding TitleText}" Foreground="{Binding TitleBrush}"/>
-        </Border>
+        <controls:ToastCard>
+            <TextBlock Text="{Binding TitleText}" Foreground="{Binding TitleBrush}" Margin="12"/>
+        </controls:ToastCard>
     </DataTemplate>
 </ResourceDictionary>
 ```
 
+The `controls` prefix is `xmlns:controls="clr-namespace:PlayniteAchievements.Views.Controls;assembly=PlayniteAchievements"`.
+
 The `AchievementToast` theme element renders whatever template this lookup resolves.
 The bundled templates honor every appearance setting; a theme template honors only the properties it binds.
+
+## The card
+
+`controls:ToastCard` is the notification card around a template's content: the rays around the card, its glow or shadow, its surface, and the user's background image or blurred background.
+Its size, glow, rays and background follow the notification appearance settings, so a template that wraps its content in it writes only the content.
+A notification built on `ToastCard` stays smooth while a running game keeps the GPU busy; a template with its own root element is shown as one piece and can stutter there while it rests on screen.
+
+| Property | Default | Meaning |
+| --- | --- | --- |
+| `Background` | `PlayAch.Brush.PopupSurface` | The card's surface where no background image or blur covers it. |
+| `BorderBrush`, `BorderThickness` | `PlayAch.Brush.PopupBorder`, `1` | The surface's border. |
+| `CornerRadius` | `8` | The corners of the surface, the background and the content clip. |
+| `Width`, `Height`, `Margin` | from the appearance settings | The card's size and the room around it for the glow and rays. |
+
+The card stays smooth only while the lowest thing it draws is fully opaque: an opaque `Background`, or a background image without transparent pixels.
+When a notification is not shown that way, the extension log has a line starting `[Toast] Hold layers: not split` with the reason.
+
+Content that animates directly over the background, such as a pulsing halo behind an icon, can be marked `helpers:ToastLayer.Role="Underlay"` (`xmlns:helpers="clr-namespace:PlayniteAchievements.Views.Helpers;assembly=PlayniteAchievements"`), provided nothing else of the content is drawn under it; its redraws then leave the rest of the content alone.
 
 Identity and text:
 
