@@ -27,7 +27,6 @@ The **Behavior** card sets timing, placement, rendering, and vibration.
 - **Notification delay (seconds)**: holds the whole notification, including its sound and captures, this long after the unlock; the Styles page's test buttons and the retrigger hotkey are never delayed (0).
 - **Concurrent notifications**: how many show at once (3).
 - **Position**: Bottom right, Bottom left, Bottom center, Top right, or Top left, with stacked notifications at Bottom center each centered; a style's own **Position** on the Styles page overrides it (Bottom right).
-- **Rendering**: **Performance** leaves a running game its full frame rate, so a notification can stutter while the game keeps the GPU busy; **Quality** gives notifications priority on the GPU while one is shown, which keeps them smooth at some cost to the game's frame rate (Performance).
 - **Vibrate controller on notification**: pulses connected controllers when a notification appears (off). Supported are XInput pads, DualSense, DualSense Edge, DualShock 4, and the Steam Controller over USB or Bluetooth.
 - **Vibration strength (%)** (50) and **Vibration duration (ms)** (650), with a **Test** button that pulses at the current values.
 
