@@ -35,6 +35,7 @@ The override file may merge the plugin's `NotificationResources.xaml` for the `P
 ```xml
 <ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:controls="clr-namespace:PlayniteAchievements.Views.Controls;assembly=PlayniteAchievements"
                     xmlns:vm="clr-namespace:PlayniteAchievements.ViewModels;assembly=PlayniteAchievements">
     <ResourceDictionary.MergedDictionaries>
         <ResourceDictionary Source="pack://application:,,,/PlayniteAchievements;component/Resources/NotificationResources.xaml"/>
@@ -47,8 +48,6 @@ The override file may merge the plugin's `NotificationResources.xaml` for the `P
     </DataTemplate>
 </ResourceDictionary>
 ```
-
-The `controls` prefix is `xmlns:controls="clr-namespace:PlayniteAchievements.Views.Controls;assembly=PlayniteAchievements"`.
 
 The `AchievementToast` theme element renders whatever template this lookup resolves.
 The bundled templates honor every appearance setting; a theme template honors only the properties it binds.
