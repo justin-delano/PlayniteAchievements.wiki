@@ -109,6 +109,7 @@ Its rows offer the achievement row menu described below.
 
 The Selected Game grid shows the achievements of the game selected in the Games grid.
 Its control bar has a search box, a category mode toggle, **Unlocked**, **Locked** and **Hidden** toggles and **Sort By**, and its Filters panel holds **Tags**, **Category**, **Rarity**, **Trophy**, and **Compare** when a friend has data for the game.
+The **Unlocked**, **Locked** and **Hidden** toggles are remembered across games and Playnite restarts, while the Filters panel picks clear when you select another game.
 **Rarity** and **Trophy** work as in the Achievements grid; the Trophy filter appears only when the game has trophy grades.
 **Tags** lists the category types and achievement tags the game's achievements carry, tags with their icons (see [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories)), and the **Tags** column shows each achievement's tags.
 The **Tags** column sorts by how many tags each achievement has, and hovering a cell lists its tags by name.
