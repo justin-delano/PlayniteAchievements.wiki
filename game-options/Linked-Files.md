@@ -3,7 +3,7 @@ This page covers linked files, where a file on this PC supplies unlock status fo
 ## Which games offer it
 
 A linked file is offered for [custom-tracked](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom-Tracking) games, for games with custom achievements, and for games with no achievements yet.
-On a game with no achievements, **Create achievements for unmatched rows** starts on, so Apply turns the file's rows into custom achievements.
+On a game with no achievements, **Add new achievements** starts on, so Apply turns the file's rows into custom achievements.
 It never overrides a platform provider's own data.
 To use one for a platform game, switch the game to custom tracking with that platform's definitions first.
 
@@ -17,15 +17,16 @@ The [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overvi
 ## File and format
 
 - **File**: the path to the file, with **Browse** to pick it.
-- **Format**: Delimited text, JSON, TOML, Excel workbook, XML or INI; picking a file chooses the format from its extension.
+- **Format**: Delimited text, JSON, TOML, Excel workbook, XML, INI or Binary save; picking a file chooses the format from its extension, or from its contents when the extension does not say.
 
 The side panel beside the preview holds the options of the chosen format, then the settings below, then the saved mappings.
 
-- Delimited text: **Delimiter** is Automatic, comma, semicolon, Tab, pipe, or any character you type; **First row is a header** names the columns from the first row.
+- Delimited text: **Delimiter** is Automatic, comma, semicolon, Tab, Space, pipe, or any character you type; **First row is a header** names the columns from the first row.
 - Excel workbook: **Sheet** picks the sheet, and **First row is a header** works as for delimited text. Cell values are read as last saved, so formulas are not recalculated, and date-formatted cells read as dates.
-- JSON and TOML: **Rows path** is a dotted path to the rows, such as `data.achievements`; `[*]` after a name takes every item of a list, and an empty path uses the whole file. An array of objects gives one row per object, with nested fields as dotted column names. An object keyed by achievement id gives one row per entry, with the key in a `$key` column. Plain values land in `$value`.
+- JSON and TOML: **Rows path** is a dotted path to the rows, such as `data.achievements`, typed or picked from the lists and objects the file offers; `[*]` after a name takes every item of a list, and an empty path uses the whole file. An array of objects gives one row per object, with nested fields as dotted column names. An object keyed by achievement id gives one row per entry, with the key in a `$key` column. Plain values land in `$value`.
 - XML: **Row element path** names the elements from the root down to the element that is one row, such as `achievements.achievement`; an empty path uses the root's children. Attributes appear as `@name` columns, child elements by their name, and element text as `$text` or `$value`.
-- INI: each section is one row, with the section name in `$section`. **Each key is one achievement** gives one row per key instead, with `$section`, `$key` and `$value` columns, and is used automatically when the file has no sections.
+- INI: the file's shape decides the rows, with no options. When the same keys repeat from section to section, as with one section per achievement, each section is one row, with its name in `$section` and its keys as columns. Otherwise each key is one row, with its name in `$key` and one column per section holding its value there; keys above the first section fill a `$value` column.
+- Binary save: a binary file is read by recognizing its record layout, with no options, and a file whose layout is not recognized cannot be read. Hex or base64 text is decoded first, and a text file of single digits, one per achievement in order, gives one row per digit. Value columns are named by their position in the record.
 
 ## Saved mappings
 
@@ -42,11 +43,11 @@ A newly chosen file starts with each column mapped from its header name, or from
 
 ## Matching rows
 
-**Match rows by** offers API Name, Name and Row order, tried in that order for each row.
+Rows are matched to achievements by the columns mapped to API Name and Name, API Name first, and by row order when neither is mapped.
 
 - API Name: compares the API Name column with each achievement's API name, ignoring case; a custom achievement answers to its id with or without the `custom:` prefix.
 - Name: compares names ignoring case, accents and punctuation; a name shared by two achievements matches neither.
-- Row order: pairs row 1 with achievement 1 in the game's order, and applies only when no other key matched and the file has no more rows than the game has achievements.
+- Row order: pairs row 1 with achievement 1 in the game's order, and applies only when the file has no more rows than the game has achievements.
 
 A row that could match more than one achievement stays unmatched and is listed in the results.
 
@@ -59,15 +60,15 @@ Hand pairings are saved with the game's link on Apply and are not part of saved 
 
 ## Reading values
 
-- **A row means unlocked**: every matched row counts as unlocked, for files that list only earned achievements; available when no column is mapped to Unlocked or Unlock Time.
-- **Create achievements for unmatched rows**: rows that match no achievement become new custom achievements, with the id taken from the API Name column or else made from the Name.
-- **Time format**: Automatic, Unix seconds, Unix milliseconds, Windows file time, ISO 8601, or Custom, which takes a .NET date format string. Automatic reads a whole number as Unix seconds, Unix milliseconds or Windows file time by its size, and a text date as ISO or in the system's date format; 0 means no time.
+- A mapping whose only mapped columns are API Name or Name counts every matched row as unlocked, for files that list only earned achievements.
+- **Add new achievements**: rows that match no achievement become new custom achievements, with the id taken from the API Name column or else made from the Name.
+- **Time format**, shown while a column is mapped to Unlock Time: Automatic, Unix seconds, Unix milliseconds, Windows file time, ISO 8601, or Custom, which takes a .NET date format string. Automatic reads a whole number as Unix seconds, Unix milliseconds or Windows file time by its size, and a text date as ISO or in the system's date format; 0 means no time.
 - **Times are local**: times without a time zone are read as local time, and with it off as UTC (on).
-- **Values meaning unlocked**: extra words, separated by commas, that mean unlocked; true, yes, 1, unlocked, earned and achieved always count, and any number other than 0 counts as unlocked.
+- **Values meaning unlocked**, shown while a column is mapped to Unlocked: the values, separated by commas, that mean unlocked, with any other value meaning locked; left empty, true, yes, 1, unlocked, earned and achieved count, and so does any number other than 0.
 
 ## Results
 
-A results line counts Matched, Unlocks, Relocks, Created, Rows without an achievement, Unlinked achievements and Errors.
+A results line counts the matched rows, then each of unlocked, relocked, new, unmatched, unlinked achievements and unreadable rows that is not zero.
 An expandable list under it shows the unlinked achievements, the game's achievements that no row pairs with.
 A cell whose value cannot be read for its field shows in red, with the field it failed as in its tooltip, and its row is skipped.
 A progress total of 0 means the achievement has no progress.
