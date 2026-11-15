@@ -52,4 +52,5 @@ Details of achievements you have not earned yourself stay masked on friend rows 
 A friends list pane titled with the game sits on the left.
 The summary row above the achievements shows all friends aggregated or, once a friend is selected, that friend, and its right-click menu matches the [View Achievements window](https://github.com/justin-delano/PlayniteAchievements/wiki/View-Achievements-Window) summary row without View Captures.
 When a friend is selected, the achievements grid offers a **Categories** toggle with a breadcrumb, shows **Avatar** and **Friend** columns, and carries the same Compare filter as the pair view; the header shows the friend's name with a clear button.
+Achievement grids with a **Friend** column sort by friend name from its header or from **Sort By**.
 Friend rows cannot be pinned to the Showcase and never show a Captures column.
