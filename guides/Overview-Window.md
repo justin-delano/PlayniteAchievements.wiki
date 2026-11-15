@@ -83,6 +83,7 @@ While the Achievements grid's date range, **Rarity**, **Trophy** or **Tags** fil
 Pressing Enter in the search box applies the search and leaves the box.
 Selecting a game shows its achievements in the Selected Game grid on the right.
 The **Date Added**, **Release Date** and **Locked** columns, off by default, show when the game entered your Playnite library, its release date and how many of its achievements are still locked, and the grid can be sorted by any of them or by Playtime.
+The **Last Unlock** column, offered on every game grid in the plugin, shows the date of the game's newest unlock, and game grids start sorted by it, newest first, unless their Display Settings set another starting sort.
 
 Right-clicking a game row offers:
 
@@ -171,13 +172,14 @@ Depending on the grid, the popup offers:
 - **Use Cover Images Instead of Icons** shows Playnite cover art on game rows.
 - **Show Rarity Glow on Unlocked Icons** and **Color Rarity Text by Rarity**.
 - **Name Color** on achievement grids colors achievement names by Rarity, by Trophy grade, or by Tag, which takes the color of the first tag in tag list order that has one; rows without a grade or a colored tag keep plain text (None).
+- **Detail Before Name** and **Detail Before Description** on achievement grids put a rarity, trophy or points badge in front of each achievement's name or description, showing the first of the [Achievement styles](https://github.com/justin-delano/PlayniteAchievements/wiki/General#general-page) the achievement has (off).
 - **Tags** on achievement grids is a multi-select for the Tags column: Icons shows each tag's icon with its name as a tooltip, keeping the name for a tag without an icon, and Colors draws each tag in its tag color; with neither, tags show as plain names (Icons).
 - **Status Color** on achievement grids colors the status icon: Missable and Unobtainable colors the lock of locked achievements with either tag in that tag's color, or red when the tag has no color, and All colors every locked achievement's lock with its first colored tag and every unlocked check mark with its first colored tag other than Missable and Unobtainable (Missable and Unobtainable).
 - **Game metadata** toggles for the line under game names: Platform, Playtime and Region (on), and Total, the game's total achievement count, Points, its total points, Collection Score and Prestige Score, its total Collection and Prestige score (off); category grids offer Total, Points, Collection Score and Prestige Score for the line under category names (off).
 - **Show Name Above Progress Bar** and **Show Rarity Badges Below Progress Bar** for the Progress cell of game rows.
 - **Show Tree Only** on category grids hides category names and leaves only the tree lines in the name column, with the full path on hover; a category without tree lines, as in a flat, searched or sorted list, leaves the cell blank (off).
 - **Show Completion Glow** behind the art of completed games and categories.
-- **Show Completion Frame** on game grids with a Cover column draws a frame in the completed-game gradient along the edge of the cover of each game that shows a completion badge, with that badge (the completed badge, the platinum trophy or the mythic star, as set by [Progress bar details](https://github.com/justin-delano/PlayniteAchievements/wiki/Display)) between laurel branches along the bottom of the cover (off).
+- **Show Completion Frame** on game grids with a Cover column draws a frame in the completed-game gradient along the edge of the cover of each game that shows a completion badge, with that badge (the completed badge, the platinum trophy or the mythic star, as set by the [Achievement styles](https://github.com/justin-delano/PlayniteAchievements/wiki/General#general-page)) between laurel branches along the bottom of the cover (off).
 - **Show Column Headers**, and **Show Control Bar** with a checkbox under it for each item in the grid's control bar and its Filters panel, **Sort By** included (on), except on Showcase grid widgets, whose bar and its items are turned on in the widget's settings (see [Showcase and Pin Collections](https://github.com/justin-delano/PlayniteAchievements/wiki/Showcase-And-Pin-Collections)).
 - **Start in Category Mode** for single-game achievement grids.
 - **Date display**: Date and time, Date only, or Relative (Today, Yesterday, or how many days, weeks, months or years ago); sorting always uses the underlying date.
