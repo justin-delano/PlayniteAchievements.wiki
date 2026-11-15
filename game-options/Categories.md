@@ -36,7 +36,7 @@ On each row:
 
 These platforms supply category art, and art you set on a row always takes precedence:
 
-- The Categories source chosen on the [Metadata](https://github.com/justin-delano/PlayniteAchievements/wiki/Metadata) tab: DLC art from the Steam store for SteamHunters, each DLC pack's art for TrueGaming, and each DLC's image for PlayStation and Xbox.
+- The Categories source chosen on the [Metadata](https://github.com/justin-delano/PlayniteAchievements/wiki/Metadata) tab: DLC art from the Steam store for SteamHunters, and each DLC's image for PlayStation and Xbox.
 - PSN: each game's own icon in a collection that bundles several trophy sets.
 - RPCS3: each sub-game's icon in a collection, and each DLC trophy group's icon.
 - ShadPS4: each trophy group's icon, with the trophy set icon for the base game.
@@ -73,7 +73,6 @@ Softcore and Hardcore record how a RetroAchievements achievement was earned; onl
 Some platforms set types and tags automatically, and you can change any of them:
 
 - SteamHunters, as a platform's Categories source, sets Base, DLC and Update from its groups; as its Tags source, it tags achievements in multiplayer groups Multiplayer and achievements SteamHunters reports as unobtainable Unobtainable (see [Metadata](https://github.com/justin-delano/PlayniteAchievements/wiki/Metadata)).
-- TrueGaming, as a Categories source, files base-game achievements under the game's name as Base and each DLC pack's under the pack's name as DLC.
 - TrueGaming, as a Tags source, turns each site flag into a tag: Single Player becomes Singleplayer, Main Storyline Progression, Story Completed Win Condition, Difficulty Specific Difficulty, and Collectable, Stackable, Missable and Unobtainable their built-in tags; Discontinued and Partly Discontinued also tag Unobtainable, and other flags, such as Cooperative, Versus, Buggy+ or Offline Mode, become fetched tags of their own name (see [Tags](https://github.com/justin-delano/PlayniteAchievements/wiki/Tags)).
 - PlayStation and Xbox, as a Categories source, file base-game achievements under the game's name as Base and DLC achievements under the DLC's name as DLC.
 - PSN, RPCS3, ShadPS4 and Vita3K set Base or DLC from trophy groups.
