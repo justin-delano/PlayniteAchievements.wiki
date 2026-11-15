@@ -84,9 +84,9 @@ Open [Battle.net settings](https://github.com/justin-delano/PlayniteAchievements
 - Use the managed-platform checkboxes in [Exophase settings](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase) when a whole platform should go through Exophase, and a per-game Exophase Platform Override on the Manage Achievements Overview tab only for edge cases.
 - A per-game Exophase override assigns the game to Exophase exclusively, so local unlock data (for example RPCS3 trophies) stays at 0%; if an emulator game shows the right trophy list but no unlocks, remove the override so the native provider can read local progress.
 
-### TrueGaming tags or categories are missing for some or all of a game's achievements
+### TrueGaming tags are missing for some or all of a game's achievements
 
-- TrueGaming finds a game by a page slug built from its name, so a game whose name differs from the site's title can go unfound; press Select on the TrueGaming row under Metadata links and pick the game, or paste its page URL, on the game's [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview#metadata-links) tab.
+- TrueGaming finds a game by its name, so a game whose name differs from the site's title can go unfound; press Select on the TrueGaming row under Metadata links and pick the game, or paste its page URL, on the game's [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview#metadata-links) tab.
 - TrueGaming pairs achievements by title, and with a plugin language other than English it also compares achievements by their English titles on every platform except Xenia; use Edit beside the match count on the same row to pair what stays unmatched by hand.
 
 ### An RPCS3 game shows no trophies
