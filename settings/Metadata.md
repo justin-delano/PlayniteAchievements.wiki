@@ -1,4 +1,4 @@
-The Metadata tab chooses where each platform's icons, categories, tags, rarity, auto capstone art, trophy types and points come from, holds the global tag list, and controls auto capstones; read it to fill in data a platform lacks or to set up tags.
+The Metadata tab chooses where each platform's icons, categories, tags, rarity, auto capstone art, trophy types, points, text and order come from, holds the global tag list, and controls auto capstones; read it to fill in data a platform lacks or to set up tags.
 Its page list on the left has three pages: Sources, Tags, and Auto Capstone.
 
 ## Sources
@@ -15,13 +15,15 @@ A game can override its platform's choices, turn metadata off altogether, and fi
 
 The defaults below are the Default row's.
 
-- **Icons**: **Off**, or **PlayStation**, **Xbox** or **Exophase**, whose icons replace the platform's, and switching to Off shows the platform's own icons at once without downloading them again (Off; the EA and Ubisoft rows follow Exophase, since EA achievements come without icons and Ubisoft's without locked ones).
-- **Categories**: **Off**, or one source whose categories replace the platform's: **PlayStation**, **Xbox**, **SteamHunters** or **TrueGaming**; the source also sets category types and supplies DLC category art (SteamHunters, which the Steam row also sets for itself).
+- **Icons**: **Off**, or **PlayStation** or **Xbox**, whose icons replace the platform's, and switching to Off shows the platform's own icons at once without downloading them again (Off; on the EA and Ubisoft rows Default takes the icons of the game's Exophase page, since EA achievements come without icons and Ubisoft's without locked ones).
+- **Categories**: **Off**, or one source whose categories replace the platform's: **PlayStation**, **Xbox** or **SteamHunters**; the source also sets category types and supplies DLC category art (SteamHunters, which the Steam row also sets for itself).
 - **Tags**: **Off**, or **SteamHunters** or **TrueGaming**, whose tags replace the platform's on each achievement, except the platform's Unobtainable, which stays; it is chosen separately from Categories (TrueGaming).
 - **Rarity**: **Off**, or **Exophase**, whose share of players who unlocked an achievement replaces the platform's rarity wherever Exophase has one; offered only on the Xbox, Xenia, EA, Ubisoft, RPCS3, ShadPS4 and Vita3K rows (Exophase).
 - **Auto Capstone**: **Off**, or **PlayStation**, which gives auto capstones the art of the matching PlayStation platinum trophy where one exists (PlayStation).
 - **Trophy**: **Off**, or **PlayStation**, which replaces each matched achievement's trophy type with the platinum, gold, silver or bronze type of the matching PlayStation trophy; the Exophase row shows a dash (PlayStation).
 - **Points**: **Off**, or **Xbox**, which replaces each matched achievement's points with the points of the matching Xbox achievement; the Epic Games and Exophase rows show a dash (Xbox).
+- **Text**: **Off**, or **PlayStation**, **Xbox** or **SteamHunters**, whose name and description replace each matched achievement's wherever the source has them in the plugin's language (Off).
+- **Order**: **Off**, or **PlayStation** or **Xbox**, whose list order becomes the game's achievement order before any custom order; achievements the source does not match follow the ordered ones in the platform's order (Off).
 
 PlayStation and Xbox read that platform's Exophase page for a game another platform services, found by the game's name, and take the version on the console **Console version** prefers when the page links one.
 Exophase reads the game's own platform's Exophase page, which exists for Xbox, Xenia, EA, Ubisoft, RPCS3, ShadPS4 and Vita3K games.
@@ -30,8 +32,8 @@ The Exophase sources read public pages and need no sign-in.
 
 SteamHunters supplies its groups as categories, and Multiplayer and Unobtainable as tags.
 A Steam game uses SteamHunters' page for its own App ID without being matched, needs no Steam sign-in for it, and keeps Steam's own achievement sets in any field SteamHunters is not chosen for.
-TrueGaming reads TrueAchievements for Xbox and Xenia games, TrueTrophies for PSN, RPCS3, ShadPS4 and Vita3K games, and TrueSteamAchievements for every other platform, without a sign-in.
-It turns each site flag on an achievement into a tag and each DLC pack into a DLC category with the pack's art.
+TrueGaming reads TrueAchievements, TrueTrophies and TrueSteamAchievements, in that order and for every platform, without a sign-in.
+It turns each site flag on an achievement into a tag, taking an achievement's flags from the first of those sites that lists it.
 TrueGaming matches the sites' achievements to the game's by title; pair any it misses by hand from the game's [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview#metadata-links) tab.
 How the categories, types and tags from these sources are assigned is described on [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories).
 
