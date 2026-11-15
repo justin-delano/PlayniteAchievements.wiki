@@ -21,7 +21,7 @@ A hidden achievement's progress is announced with its details masked according t
 
 Background refreshes notify only when a platform failed or needs re-authentication; this has no setting of its own beyond the master switch.
 
-The **Behavior** card sets timing, placement, rendering, and vibration.
+The **Behavior** card sets timing, placement, and vibration.
 
 - **Duration (seconds)**: how long a notification stays on screen (6).
 - **Notification delay (seconds)**: holds the whole notification, including its sound and captures, this long after the unlock; the Styles page's test buttons and the retrigger hotkey are never delayed (0).
