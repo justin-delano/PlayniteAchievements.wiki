@@ -58,9 +58,6 @@ To its right, in order:
 - Edit (pencil), shown when the source has a match list from the last refresh, opens a window for pairing the source's achievements with the game's by hand.
 - The page button opens the page the link uses, or a menu of pages when there are several.
 
-A choice served by another source, such as Xbox points read from TrueAchievements or PlayStation trophy ranks from TrueTrophies, has a row that shows the page those fields are read from, the fields, and Uses TrueGaming.
-Select on that row picks a different page for that choice alone, such as `BioShock-Xbox-One` in place of the original `BioShock` list, by searching TrueAchievements or by pasting the page's address; the TrueGaming row and its link are unchanged.
-Reset returns the choice to the page the TrueGaming link leads to.
 A Steam game's SteamHunters row shows the game's own App ID until you pick another game.
 PlayStation, Xbox and Exophase search Exophase, with Exophase limited to the game's own platform, and an RPCS3 collection links one page per trophy set.
 TrueGaming searches TrueAchievements, TrueTrophies and TrueSteamAchievements, and the page picked may be on a different site from the platform's.
