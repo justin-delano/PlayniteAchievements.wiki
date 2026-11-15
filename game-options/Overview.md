@@ -66,7 +66,7 @@ TrueGaming searches TrueAchievements, TrueTrophies and TrueSteamAchievements, an
 
 The game search window opens from Select on a metadata link or a platform override, and the [Link Definitions](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom-Tracking) window uses the same search.
 It opens with the game's name searched, and the currently linked game is listed first and selected.
-Results show each game's icon, name and, when the source lists them, platforms, best match first.
+Results show each game's icon, name and, when the source lists them, platforms, best match first; a Region column appears when a result names a regional release.
 Typing a page link or ID into the search box, or into the Page link or ID field at the bottom and pressing Add, puts that game at the top of the results; Add is enabled once the text is recognized.
 A metadata link can name several games, such as the parts of a collection, so its results carry checkboxes and the picked games show as removable chips above them; Apply stores them all.
 
