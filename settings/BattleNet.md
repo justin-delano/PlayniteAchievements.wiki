@@ -34,5 +34,6 @@ Signing in from your normal browser does not help, because the plugin uses its o
 ## Notes
 
 - While you are not signed in to Data for Azeroth, WoW achievements keep syncing; only the rarity percentages pause, and percentages already stored are kept.
+- An achievement Data for Azeroth does not list shows as 0%, since no player the site tracks has earned it.
 - The settings are account and character specific; update the character fields before refreshing a different character.
 - Exophase can take over Battle.net games when Battle.net is checked under Managed Platforms on the [Exophase](https://github.com/justin-delano/PlayniteAchievements/wiki/Exophase) page.
