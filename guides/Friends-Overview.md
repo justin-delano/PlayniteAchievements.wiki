@@ -40,6 +40,7 @@ With both selected, the achievements section is headed with both names and a cle
 
 The pair view lists the selected friend's achievements in the selected game.
 Its control bar has **Unlocked**, **Locked** and **Hidden** toggles, shown when the grid has rows in both states, and **Sort By**, and its Filters panel holds **Rarity**, **Trophy** and **Compare**.
+The toggles are remembered across selections and Playnite restarts.
 **Rarity** lists the four tiers and **Capstone**, which keeps only the capstones among the chosen tiers or every capstone when no tier is chosen; **Trophy** appears only when the game has trophy grades.
 Compare lists the other friends with data for the game and, when the game is in your library with cached progress, you as the first entry, labelled with your platform username for that platform or **Me**.
 Picking an entry overlays their avatar and unlock date, or a dimmed Locked label, as a second row in each Unlocked cell under the selected friend's avatar; picking the same entry again clears it, and the choice resets when the selection changes.
