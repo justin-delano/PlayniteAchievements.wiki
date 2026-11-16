@@ -86,6 +86,7 @@ Achievement grids have a category mode, toggled from the control bar or with the
 Clicking the game name returns to the category list; the path segments are labels only.
 When the header is too narrow for the whole path, the levels nearest the current category are kept and a … segment stands for the dropped ones, listing them on hover.
 An expanded category row counts only the achievements directly in it, while a collapsed row absorbs its whole subtree, and drilling in opens exactly what the row counted.
+**Expand All** and **Collapse All** on the control bar open or close every category with subcategories, and each grid remembers the last one used, so its category lists open collapsed after **Collapse All** and expanded after **Expand All**.
 Right-clicking a category row offers the row actions of the Categories tab plus Rename, as described on the [Overview window](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window#selected-game-grid) page.
 Each grid's Display Settings menu has a Start in Category Mode option.
 See [Overview window](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window) for the grids themselves.
