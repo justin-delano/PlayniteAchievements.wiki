@@ -28,7 +28,7 @@ The **Rarity** section styles rarity badges and glows, including the score card 
 
 - **Use Uniform Rarity Badges**: one badge shape across all tiers (off).
 - **Use Trophies for Rarity**: trophy icons in place of rarity badges (off).
-- **Round Rarity Percentages**: whole percentages, with values under 1% shown as `<1%` (off).
+- **Round Rarity Percentages**: whole percentages, with values above 0% and under 1% shown as `<1%` (off).
 - **Progress bar details per game**: how many of the [Achievement styles](https://github.com/justin-delano/PlayniteAchievements/wiki/General#general-page) a progress bar shows side by side, taking the first ones the game has data for and leaving out any that do not fit the column (1).
 - **Soft Glow Tiers**: a multi-select of the tiers that get the soft halo around the icon; Completed covers the glow on completed game and category art (Uncommon, Rare, Ultra Rare, Completed).
 - **Rotating Ray Tiers**: a multi-select of the tiers that get a slowly turning sunburst behind the icon; the two selections are independent, so a tier can have either effect, both, or neither (None).
