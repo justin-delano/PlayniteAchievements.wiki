@@ -213,7 +213,7 @@ It lists the friends with data for that game, with favorites starred and listed 
 Picking a friend adds a second row to every Unlocked cell with the friend's avatar and unlock date, or a dimmed Locked label, while the top row shows your own avatar for the achievement's platform.
 Hovering the cell names both sides with their unlock times.
 Picking the same friend again clears the comparison.
-Each grid remembers its own pick across games and Playnite restarts: on a game the remembered friend has no data for, Compare shows nothing selected, and the friend is selected again on the next game they have data for.
+Each grid remembers its own pick across games and Playnite restarts: on a game the remembered friend has no data for, Compare stays on the bar with that friend selected and no second row is drawn, and the comparison returns on the next game they have data for.
 On the Achievements grid, which spans your games, Compare lists every friend, and the second row appears on the unlocks of games that friend has an unlock in.
 
 ## Grid behaviours
