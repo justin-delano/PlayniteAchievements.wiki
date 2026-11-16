@@ -100,7 +100,7 @@ Right-clicking a game row offers:
 
 While no game is selected, the right side shows the Achievements grid, which lists your unlocks across all games, newest first unless its Display Settings set another starting sort.
 It lists only unlocks from games the Games grid currently shows, so the Games grid's search and filters narrow it too.
-Its control bar has a search box and **Sort By**, and its Filters panel holds a date range and **Rarity**, **Trophy** and **Tags**; the Trophy filter appears only when some unlock has a trophy grade.
+Its control bar has a search box, **Compare** when friends features are on and you have friends, and **Sort By**, and its Filters panel holds a date range and **Rarity**, **Trophy** and **Tags**; the Trophy filter appears only when some unlock has a trophy grade.
 **Rarity** lists the four tiers and **Capstone**; choosing Capstone keeps only the capstone unlocks among the chosen tiers, or every capstone unlock when no tier is chosen.
 The date range dropdown reads **All Time** until a range is set, and opens a popup with **From** and **To** date pickers.
 Either date alone makes a one-way range, shown as **Since** or **Until** the date; each date has its own × button to clear it, and **Clear** removes both.
@@ -212,7 +212,9 @@ The **Compare** dropdown appears on the control bar of a single-game achievement
 It lists the friends with data for that game, with favorites starred and listed first.
 Picking a friend adds a second row to every Unlocked cell with the friend's avatar and unlock date, or a dimmed Locked label, while the top row shows your own avatar for the achievement's platform.
 Hovering the cell names both sides with their unlock times.
-Picking the same friend again clears the comparison, and the choice resets when the selected game changes.
+Picking the same friend again clears the comparison.
+Each grid remembers its own pick across games and Playnite restarts: on a game the remembered friend has no data for, Compare shows nothing selected, and the friend is selected again on the next game they have data for.
+On the Achievements grid, which spans your games, Compare lists every friend, and the second row appears on the unlocks of games that friend has an unlock in.
 
 ## Grid behaviours
 
