@@ -43,7 +43,9 @@ Its control bar has **Compare**, **Unlocked**, **Locked** and **Hidden** toggles
 The toggles are remembered across selections and Playnite restarts.
 **Rarity** lists the four tiers and **Capstone**, which keeps only the capstones among the chosen tiers or every capstone when no tier is chosen; **Trophy** appears only when the game has trophy grades.
 Compare lists the other friends with data for the game and, when the game is in your library with cached progress, you as the first entry, labelled with your platform username for that platform or **Me**.
-Picking an entry overlays their avatar and unlock date, or a dimmed Locked label, as a second row in each Unlocked cell under the selected friend's avatar; picking the same entry again clears it, and the choice resets when the selection changes.
+Picking an entry overlays their avatar and unlock date, or a dimmed Locked label, as a second row in each Unlocked cell under the selected friend's avatar; picking the same entry again clears it.
+Compare is also on the achievements grid with only a friend selected, only a game selected, or nothing selected, where it lists the other friends (those with data for the game when one is selected) and you, and the second row sits under each row's own friend on the unlocks of games the compared side has data for.
+Each of the four views remembers its own pick across selections and Playnite restarts, and selects it again whenever that entry is on offer.
 Completion glow appears only in grids scoped to a single friend.
 Details of achievements you have not earned yourself stay masked on friend rows until **Show friend spoilers** is on (Display tab, Spoilers page).
 
@@ -53,5 +55,6 @@ Details of achievements you have not earned yourself stay masked on friend rows 
 A friends list pane titled with the game sits on the left.
 The summary row above the achievements shows all friends aggregated or, once a friend is selected, that friend, and its right-click menu matches the [View Achievements window](https://github.com/justin-delano/PlayniteAchievements/wiki/View-Achievements-Window) summary row without View Captures.
 When a friend is selected, the achievements grid offers a **Categories** toggle with a breadcrumb, shows **Avatar** and **Friend** columns, and carries the same Compare filter as the pair view; the header shows the friend's name with a clear button.
+With no friend selected, Compare lists every friend with data for the game and you, and the all-friends view and the selected-friend view each remember their own pick.
 Achievement grids with a **Friend** column sort by friend name from its header or from **Sort By**.
 Friend rows cannot be pinned to the Showcase and never show a Captures column.
