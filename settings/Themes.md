@@ -17,7 +17,7 @@ Element names and bindings are listed on [Theme Bindings](https://github.com/jus
 
 Only the three compact list pages carry extra options.
 
-- **Show Rarity Bar**: the rarity bar on each row (Compact List only; on).
+- **Show Rarity Bar**: the rarity bar on each icon, set separately for each of the three lists (on). The Compact Unlocked List setting also covers the `AchievementCompactLatest` element. In the legacy `Plugin*` counterparts it hides the percent text along with the bar.
 - **Show Rarity Glow on Unlocked Icons**: the rarity glow on unlocked icons (Compact List and Compact Unlocked List; on).
 - **Sort By** with a direction toggle: **Default**, **Unlock Time**, or **Rarity** (all three lists; Default).
 
