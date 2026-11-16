@@ -45,7 +45,7 @@ The toggles are remembered across selections and Playnite restarts.
 Compare lists the other friends with data for the game and, when the game is in your library with cached progress, you as the first entry, labelled with your platform username for that platform or **Me**.
 Picking an entry overlays their avatar and unlock date, or a dimmed Locked label, as a second row in each Unlocked cell under the selected friend's avatar; picking the same entry again clears it.
 Compare is also on the achievements grid with only a friend selected, only a game selected, or nothing selected, where it lists the other friends (those with data for the game when one is selected) and you, and the second row sits under each row's own friend on the unlocks of games the compared side has data for.
-Each of the four views remembers its own pick across selections and Playnite restarts, and selects it again whenever that entry is on offer.
+Each of the four views remembers its own pick across selections and Playnite restarts; where that entry is not on offer, Compare still shows it selected and draws no second row.
 Completion glow appears only in grids scoped to a single friend.
 Details of achievements you have not earned yourself stay masked on friend rows until **Show friend spoilers** is on (Display tab, Spoilers page).
 
