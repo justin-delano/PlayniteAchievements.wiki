@@ -1,4 +1,4 @@
-Theme migration updates an installed theme that was built for SuccessStory so it reads from this plugin instead, with a backup you can revert; read it if you use such a theme.
+Theme migration updates an installed theme that was built for SuccessStory so it reads from this plugin instead, or moves a theme built on this plugin's legacy controls to the modern ones, with a backup you can revert; read it if you use such a theme.
 
 ## Where it lives
 
@@ -7,7 +7,9 @@ All of them act on the same state.
 
 ## Which themes are listed
 
-The theme picker lists installed desktop and fullscreen themes whose files still reference SuccessStory or bind to `LegacyData.<Name>`, and that have no backup folder yet.
+The theme picker lists two kinds of installed theme, in both cases only when the theme has no backup folder yet.
+Desktop and fullscreen themes whose files reference SuccessStory and do not mention PlayniteAchievements are listed for all the modes they support.
+Desktop themes that already target this plugin and use its legacy controls (`PlayniteAchievements_Plugin<Name>`) or `LegacyData.<Name>` bindings are listed so that Full or Custom can modernize them.
 When none qualify the page reads "No themes found that need migrating."
 
 ## Modes
@@ -17,6 +19,8 @@ When none qualify the page reads "No themes found that need migrating."
 - **Custom**: an expander with a Legacy or Modern switch per control and **All Legacy** and **All Modern** buttons; while it is expanded the Limited and Full buttons are disabled, and **Custom Migration** applies the renames plus only the control swaps you selected. The `LegacyData` binding rewrite always runs in a Custom migration, whichever controls you pick.
 
 Fullscreen themes support Limited only; Full is refused, and the Custom expander closes when a fullscreen theme is selected.
+
+For a theme that already targets this plugin, Full and Custom apply only the control and `LegacyData` binding renames and leave any SuccessStory references in the theme as they are; Limited changes nothing and reports that the theme is already compatible.
 
 ## Backup and revert
 
