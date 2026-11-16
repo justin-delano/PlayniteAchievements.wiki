@@ -60,8 +60,8 @@ Completing Master I earns a Mastery and starts the ranks again from Bronze V whi
 
 ## Control bars
 
-Every grid in the plugin has a control bar above it holding, in order, the search box, the toggle buttons (category mode, **Unlocked**, **Locked** and **Hidden**, or the friend grids' **Favorites**), **Sort By**, and a **Filters** button.
-**Filters** drops down a panel with one labeled row per dropdown filter of the grid, such as **Platform**, **Tags**, **Category**, **Rarity**, **Ownership**, the date range or **Compare**, and a **Clear** button that clears every filter in the panel.
+Every grid in the plugin has a control bar above it holding the search box and then, by default in this order, **Expand All** and **Collapse All** (in a category list with nested categories), **Compare**, the toggle buttons (category mode, **Unlocked**, **Locked** and **Hidden**, or the friend grids' **Favorites**), **Sort By**, and a **Filters** button.
+**Filters** drops down a panel with one labeled row per dropdown filter of the grid, such as **Platform**, **Tags**, **Category**, **Rarity**, **Ownership** or the date range, and a **Clear** button that clears every filter in the panel.
 The button reads **Filters**, or **Filters (n)** while n of those filters narrow the rows.
 The panel closes on a click outside it, on the button, or on Escape.
 
@@ -71,6 +71,8 @@ Picking the checked column again, or clicking a header a third time, returns the
 When the grid opens, **Sort By** shows the starting sort set in its Display Settings, and it hides while the grid is in category mode.
 
 Items unchecked in a grid's Display Settings are left out of its bar and its Filters panel, and the **Filters** button hides when no filter is left in the panel.
+Unchecking **Filters** itself removes the button and shows the dropdown filters on the bar.
+The same Display Settings set the order of the items on the bar and of the rows in the Filters panel.
 
 ## Games grid
 
@@ -108,7 +110,7 @@ Its rows offer the achievement row menu described below.
 ## Selected Game grid
 
 The Selected Game grid shows the achievements of the game selected in the Games grid.
-Its control bar has a search box, a category mode toggle, **Unlocked**, **Locked** and **Hidden** toggles and **Sort By**, and its Filters panel holds **Tags**, **Category**, **Rarity**, **Trophy**, and **Compare** when a friend has data for the game.
+Its control bar has a search box, **Compare** when a friend has data for the game, a category mode toggle, **Unlocked**, **Locked** and **Hidden** toggles and **Sort By**, and its Filters panel holds **Tags**, **Category**, **Rarity** and **Trophy**.
 The **Unlocked**, **Locked** and **Hidden** toggles are remembered across games and Playnite restarts, while the Filters panel picks clear when you select another game.
 **Rarity** and **Trophy** work as in the Achievements grid; the Trophy filter appears only when the game has trophy grades.
 **Tags** lists the category types and achievement tags the game's achievements carry, tags with their icons (see [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories)), and the **Tags** column shows each achievement's tags.
@@ -181,13 +183,15 @@ Depending on the grid, the popup offers:
 - **Show Tree Only** on category grids hides category names and leaves only the tree lines in the name column, with the full path on hover; a category without tree lines, as in a flat, searched or sorted list, leaves the cell blank (off).
 - **Show Completion Glow** behind the art of completed games and categories.
 - **Show Completion Frame** on game grids with a Cover column draws a frame in the completed-game gradient along the edge of the cover of each game that shows a completion badge, with that badge (the completed badge, the platinum trophy or the mythic star, as set by the [Achievement styles](https://github.com/justin-delano/PlayniteAchievements/wiki/General#general-page)) between laurel branches along the bottom of the cover (off).
-- **Show Column Headers**, and **Show Control Bar** with a checkbox under it for each item in the grid's control bar and its Filters panel, **Sort By** included (on), except on Showcase grid widgets, whose bar and its items are turned on in the widget's settings (see [Showcase and Pin Collections](https://github.com/justin-delano/PlayniteAchievements/wiki/Showcase-And-Pin-Collections)).
+- **Show Column Headers**, and **Show Control Bar** with a row under it for each item in the grid's control bar and its Filters panel, **Sort By** and **Filters** included, holding a checkbox (on) and move earlier and move later buttons, except on Showcase grid widgets, whose bar and its items are turned on in the widget's settings (see [Showcase and Pin Collections](https://github.com/justin-delano/PlayniteAchievements/wiki/Showcase-And-Pin-Collections)).
 - **Start in Category Mode** for single-game achievement grids.
 - **Date display**: Date and time, Date only, or Relative (Today, Yesterday, or how many days, weeks, months or years ago); sorting always uses the underlying date.
 - **Row Height**, **Max Rows** and **Max height**.
 - **Sort By** and a sort direction, which set the grid's starting sort.
 
 Unchecking a control bar item leaves it out of that grid's bar or Filters panel and clears its filter, so **Unlocked**, **Locked** and **Hidden** turn back on and **Favorites** turns back off.
+Unchecking **Filters** shows the dropdown filters on the bar itself instead of in the panel.
+The move buttons shift an item one place among the items on the bar, or one row among the rows of the Filters panel; the search box keeps its place.
 The item checkboxes are greyed out while **Show Control Bar** is off, and a bar with every item unchecked does not show.
 Hiding the search box also hides the category search in category mode.
 
@@ -204,7 +208,7 @@ While a column boundary is dragged, a pixel label appears above each of the two 
 
 ## Compare
 
-The **Compare** dropdown appears in the Filters panel of a single-game achievement grid when friends features are on and at least one friend has cached data for the game.
+The **Compare** dropdown appears on the control bar of a single-game achievement grid, by default to the left of the toggle buttons, when friends features are on and at least one friend has cached data for the game.
 It lists the friends with data for that game, with favorites starred and listed first.
 Picking a friend adds a second row to every Unlocked cell with the friend's avatar and unlock date, or a dimmed Locked label, while the top row shows your own avatar for the achievement's platform.
 Hovering the cell names both sides with their unlock times.
