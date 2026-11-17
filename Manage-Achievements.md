@@ -42,4 +42,4 @@ Its Sounds tab has **Use separate sounds for "..."**, named after the game, whic
 
 - [Capstones](https://github.com/justin-delano/PlayniteAchievements/wiki/Capstones): the achievement that marks a category or the game as finished.
 - [Custom Tracking](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom-Tracking): linking a game to Steam or Exophase definitions and recording unlocks yourself.
-- [Linked Files](https://github.com/justin-delano/PlayniteAchievements/wiki/Linked-Files): reading unlock status for a custom-tracked game or custom achievements from a file on this PC.
+- [Linked Files](https://github.com/justin-delano/PlayniteAchievements/wiki/Linked-Files): reading unlock status for a game's achievements from a file on this PC.
