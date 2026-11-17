@@ -2,10 +2,10 @@ This page covers linked files, where a file on this PC supplies unlock status fo
 
 ## Which games offer it
 
-A linked file is offered for [custom-tracked](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom-Tracking) games, for games with custom achievements, and for games with no achievements yet.
+A linked file is offered for every game.
 On a game with no achievements, **Add new achievements** starts on, so Apply turns the file's rows into custom achievements.
-It never overrides a platform provider's own data.
-To use one for a platform game, switch the game to custom tracking with that platform's definitions first.
+On a game a platform tracks, the file adds unlocks on top of the platform's: an achievement the file lists as unlocked is unlocked, and the file never locks one.
+An unlock added this way stays through later refreshes of the platform.
 
 ## Opening the window
 
@@ -87,12 +87,15 @@ Nothing in the window is saved to the game until Apply. Saved mappings are saved
 
 ## What the file decides
 
-The file wins for the rows it contains, including locking an achievement it lists as locked, and achievements with no row keep their state.
-Name, Description, Hidden, icon, Points, Trophy, Rarity and Category columns apply to custom achievements only, and linked definitions keep their source's values.
+For custom achievements and [custom-tracked](https://github.com/justin-delano/PlayniteAchievements/wiki/Custom-Tracking) games, the file wins for the rows it contains, including locking an achievement it lists as locked.
+For a platform's achievements, a row can unlock an achievement and raise its progress, and a row listed as locked changes nothing.
+Achievements with no row keep their state.
+Name, Description, Hidden, icon, Points, Trophy, Rarity and Category columns apply to custom achievements only, and other achievements keep their source's values.
 A Progress column needs no Progress Total column: the count is recorded and combines with a total set in the Editor or by the achievement's source.
 A row with an unlock but no time keeps the time already recorded, or uses the current time.
 A time in the future is an error, and that row is skipped.
 Unlock state edited in the Editor is replaced by the next read.
+While a game with a linked file runs, the file is the game's source of live unlocks in place of the platform's own.
 
 ## When it is read
 
