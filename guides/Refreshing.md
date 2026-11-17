@@ -13,7 +13,7 @@ Games excluded from refreshes, through the Overview tab's Game Exclusion dropdow
 
 A refresh reads the [linked files](https://github.com/justin-delano/PlayniteAchievements/wiki/Linked-Files) of the games it covers once its platform work is done: a library-wide refresh reads every linked game, and a refresh of named games reads those.
 A linked file is also read when its game stops.
-A linked file decides the rows it contains, so unlike a platform it can lock an achievement it lists as locked.
+On custom achievements and custom-tracked games a linked file decides the rows it contains, so it can lock an achievement it lists as locked; on a platform's achievements it only adds unlocks.
 
 ## Quick modes
 
