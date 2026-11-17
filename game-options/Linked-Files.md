@@ -37,15 +37,17 @@ The game always keeps its own copy of its mapping, so editing or deleting a save
 ## Preview and columns
 
 The preview shows every row of the file; the refresh button beside **Browse** reads the file again.
-Each column header has a dropdown that chooses the field the column feeds: Ignore, API Name, Name, Description, Unlocked, Unlock Time, Progress, Progress Total, Hidden, Unlocked Icon, Locked Icon, Points, Trophy, Rarity or Category.
+Each column header has a dropdown that chooses the field the column feeds: Ignore, API Name, Order, Name, Description, Unlocked, Unlock Time, Progress, Progress Total, Hidden, Unlocked Icon, Locked Icon, Points, Trophy, Rarity or Category.
 A field can be fed by one column only.
 A newly chosen file starts with each column mapped from its header name, or from what its cells hold when the header names nothing known; the guess can be changed like any other mapping.
+A column of positions is guessed as Order only when no column is guessed as API Name or Name.
 
 ## Matching rows
 
-Rows are matched to achievements by the columns mapped to API Name and Name, API Name first, and by row order when neither is mapped.
+Rows are matched to achievements by the columns mapped to API Name, Order and Name, in that order, and by row order when none of them is mapped.
 
 - API Name: compares the API Name column with each achievement's API name, ignoring case; a custom achievement answers to its id with or without the `custom:` prefix.
+- Order: reads the Order column as the achievement's position in the game's order before any custom order, so the rows can be in any order and the file can list only some achievements; a position outside the game's achievements, or one that appears on more than one row, matches nothing.
 - Name: compares names ignoring case, accents and punctuation; a name shared by two achievements matches neither.
 - Row order: pairs row 1 with achievement 1 in the game's order, and applies only when the file has no more rows than the game has achievements.
 
@@ -55,13 +57,14 @@ The Achievement cell of each preview row shows the paired achievement with its i
 Locked and hidden achievements show here as they do in the achievement lists, following the hidden and locked display settings; a masked achievement is found by its API name, and the eye in the Achievement column header shows or masks them all; clicking a masked achievement in the unlinked list reveals that one.
 A row paired by hand shows in bold, comes before every other way of matching, and keeps its achievement from matching any other row.
 **None** leaves the row out, so it is neither matched nor created as a new achievement, and **Automatic** returns the row to matching.
-A hand pairing follows the row's API Name cell, or its Name cell, so it holds when the file's order changes; with neither column mapped it follows the row's position.
+A hand pairing follows the row's API Name cell, or its Order cell, or its Name cell, so it holds when the file's order changes; with none of those columns mapped it follows the row's position.
 Hand pairings are saved with the game's link on Apply and are not part of saved mappings, and pairings for rows the file no longer has are dropped.
 
 ## Reading values
 
-- A mapping whose only mapped columns are API Name or Name counts every matched row as unlocked, for files that list only earned achievements.
+- A mapping whose only mapped columns are API Name, Order or Name counts every matched row as unlocked, for files that list only earned achievements.
 - **Add new achievements**: rows that match no achievement become new custom achievements, with the id taken from the API Name column or else made from the Name.
+- **Order starts at 0**, shown while a column is mapped to Order: the file numbers the game's first achievement 0 instead of 1; a file with a 0 in the Order column is read this way without it (off).
 - **Time format**, shown while a column is mapped to Unlock Time: Automatic, Unix seconds, Unix milliseconds, Windows file time, ISO 8601, or Custom, which takes a .NET date format string. Automatic reads a whole number as Unix seconds, Unix milliseconds or Windows file time by its size, and a text date as ISO or in the system's date format; 0 means no time.
 - **Times are local**: times without a time zone are read as local time, and with it off as UTC (on).
 - **Values meaning unlocked**, shown while a column is mapped to Unlocked: the values, separated by commas, that mean unlocked, with any other value meaning locked; left empty, true, yes, 1, unlocked, earned and achieved count, and so does any number other than 0.
