@@ -209,11 +209,13 @@ While a column boundary is dragged, a pixel label appears above each of the two 
 ## Compare
 
 The **Compare** dropdown appears on the control bar of a single-game achievement grid, by default to the left of the toggle buttons, when friends features are on and you have friends.
-It lists every friend, those with data for the game first, with favorites starred and ahead of the rest in each group.
-Picking a friend adds a second row to every Unlocked cell with the friend's avatar and their unlock date, a dimmed Locked label, or a dimmed N/A when the friend has no data for the game, while the top row shows your own avatar for the achievement's platform.
+It lists every friend, favorites starred and first, then friends with data for the game, with friends who have no data for the game dimmed.
+Picking a friend adds a second row to every Unlocked cell with the friend's avatar and their unlock date, Unlocked when they have it with no date on record, a dimmed Locked label, or a dimmed N/A when the friend has no data for the game, while the top row shows your own avatar for the achievement's platform.
+A side with no avatar image shows a person icon, and your own side is named **Me** on a platform with no stored account name.
+The two avatars sit at the left of the cell, and the text beside them follows the column's alignment.
 Hovering the cell names both sides with their unlock times.
 Picking the same friend again clears the comparison.
-Each grid remembers its own pick across games and Playnite restarts.
+The Overview's Achievements grid and its selected game's grid share one pick, and the View Achievements window keeps its own; each is remembered across games and Playnite restarts.
 On the Achievements grid, which spans your games, the second row reads N/A on the unlocks of games the friend neither owns nor has an unlock in.
 
 ## Grid behaviours
