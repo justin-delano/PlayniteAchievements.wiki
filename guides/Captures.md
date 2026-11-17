@@ -26,5 +26,6 @@ A clip that cannot be played reports that Windows Media Player components may be
 Screenshots are saved under the screenshot folder as `<Game>\NNN_AchievementName_<suffix>.png`, where NNN is the achievement's position padded to at least three digits and the suffix is the variant's filename suffix (`clean`, `notification` or `framed` by default).
 Clips are saved under the recording folder, or the screenshot folder when the recording folder is blank, as `<Game>\NNN_AchievementName.mp4`.
 The gallery and the Captures column read the files directly rather than an index, so renaming files or changing a variant's suffix changes what is grouped and detected.
+When a file name is already taken, the new capture is saved with ` (2)`, ` (3)` and so on before the extension; the gallery lists every copy, while the Captures column and themes use the lowest-numbered one, so with **Also capture at the moment of unlock** on they show the unlock-time capture until that file is deleted.
 Only files whose names start with a three- to five-digit number and an underscore count as captures, so screenshots other tools save into the same game folders stay out of the gallery, the Captures column and the showcase slideshow.
 Retriggered captures go to a shared `Test` subfolder while **Write retriggers to a test folder** is on, and the gallery ignores that folder.
