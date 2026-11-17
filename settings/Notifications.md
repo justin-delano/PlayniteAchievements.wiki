@@ -35,6 +35,7 @@ Unlock sounds are set on the Styles page's Sounds tab.
 ## Captures page
 
 - **Capture delay (seconds)**: screenshots are taken, and clips anchored, this many seconds after the notification appears (0).
+- **Also capture at the moment of unlock**: saves every screenshot and clip twice, once as it would be with no capture delay and once after the delay, with the delayed files saved as duplicates ending in ` (2)`; available only while the capture delay is above 0 (off).
 
 The **Unlock screenshots** card saves images of each unlock.
 
