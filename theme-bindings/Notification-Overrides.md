@@ -96,6 +96,8 @@ Images:
 | `FriendAvatar`, `HasFriendAvatar` | `string`, `bool` | Friend avatar path. |
 | `ToastBadgeSource`, `ToastBackgroundRenderSource`, `ToastBackgroundImagePath`, `HasToastBackground` | `object`, `object`, `string`, `bool` | Toast badge and user background image sources. |
 
+To follow the user's achievement icon corner rounding, set `helpers:RoundedClip.Radius="{DynamicResource PlayAch.Radius.AchievementIcon}"` on the icon `Image`, and `CornerRadius="{DynamicResource PlayAch.CornerRadius.AchievementIcon}"` on a border drawn around it; both are 0 while the setting is off.
+
 Toast styling (each `Show*` flag follows the toast appearance settings):
 
 | Property | Type | Meaning |
