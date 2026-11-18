@@ -90,6 +90,7 @@ A completion status you change yourself in Playnite is left alone, and games exc
 The three sections are independent, so any one can be used without the others.
 Default tag names take the form `[PA] Name` and follow Playnite's display language until you rename them.
 A tag or feature name box left empty shows its default name faintly and uses that name, following Playnite's display language.
+Renaming one of the plugin's tags or features in Playnite, such as in Library Manager, also renames it in these settings.
 A tag you turn off is removed from your games and deleted from Playnite's tag list on the next sync; turning it back on recreates it.
 Only the plugin's own tags are deleted, so a tag of yours that shares a name with one is kept, except that a tag of yours whose name exactly matches a default name is adopted as the plugin's.
 A tag or feature still named `[PA] Manual Achievements` or `[PA] Custom Tracking` counts as a default name and takes `[PA] Manual Tracking` on the next sync; a name you chose is left alone.
