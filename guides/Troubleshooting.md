@@ -44,7 +44,7 @@ Resetting stats on the platform does not lock achievements here either; use **Cl
 - If the first row of the preview holds column names, turn on **First row is a header**, and turn it off if real rows are being used as names.
 - Map the column that holds achievement ids to API Name and the column that holds titles to Name.
 - Unlock times that read as errors or far-off dates need a different **Time format**.
-- For JSON, TOML or XML files with no rows or the wrong rows, check the **Rows path** or **Row element path**.
+- For JSON, TOML or XML files with no rows or the wrong rows, check the **Achievement list** or **Row element path**.
 - See [Linked Files](https://github.com/justin-delano/PlayniteAchievements/wiki/Linked-Files) for every option.
 
 ### Legacy import skipped some entries
