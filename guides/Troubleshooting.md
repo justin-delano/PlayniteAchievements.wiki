@@ -42,7 +42,7 @@ Resetting stats on the platform does not lock achievements here either; use **Cl
 
 - File not found means the file moved or was renamed; open the linked file window from the Editor header and use **Browse** to pick it again.
 - If the first row of the preview holds column names, turn on **First row is a header**, and turn it off if real rows are being used as names.
-- Map the column that holds achievement ids to API Name and the column that holds titles to Name.
+- Check the **Match rows by** dropdown: pick the column that holds achievement ids or titles, or pair one achievement with its row by hand on the Achievements tab, which switches to the way that pairs it.
 - Unlock times that read as errors or far-off dates need a different **Time format**.
 - For JSON, TOML or XML files with no rows or the wrong rows, check the **Achievement list** or **Row element path**.
 - See [Linked Files](https://github.com/justin-delano/PlayniteAchievements/wiki/Linked-Files) for every option.
