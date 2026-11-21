@@ -108,7 +108,7 @@ Toast styling (each `Show*` flag follows the toast appearance settings):
 | `ShowAccentStrip`, `ShowCountdownBar`, `CountdownBarBrush` | `bool`, `Brush` | Left accent spine and countdown bar. |
 | `ShowShineBorder`, `IconBorderBrush`, `RarityGlowEffect`, `AnimateRarityGlows`, `HasSoftGlowTier`, `ShowRayBurst`, `ShowCardRayBurst` | `bool`, `Brush`, `Effect` | Rarity glow visuals. |
 | `HasBorderGlow`, `BorderGlowEffect`, `ToastGlowMargin` | `bool`, `Effect`, `Thickness` | Card border glow and the margin reserved for it. |
-| `TitleBrush`, `AccentBrush`, `RarityBrush` | `Brush` | Rarity-colored brushes. |
+| `TitleBrush`, `AccentBrush`, `RarityBrush` | `Brush` | Rarity-colored brushes; for a capstone, `TitleBrush` and `AccentBrush` are the completed gradient. |
 | `ToastCardWidth`, `ToastCardHeight`, `ToastContentPadding` | `double`, `Thickness` | Card geometry. |
 | `ToastFontFamily`, `ToastHeaderFontSize`, `ToastTitleFontSize`, `ToastRarityFontSize` | `FontFamily`, `double` | Fonts. |
 | `ToastIconSize`, `ToastBadgeSize`, `ToastRightBadgeSize`, `ToastProviderIconSize` | `double` | Render sizes. |
@@ -137,7 +137,7 @@ Completion:
 | `IsCompletionAchievement` | `bool` | This unlock brought the game to 100%. |
 | `IsGameCompleted` | `bool` | This is the standalone game-completion notification; real unlocks report `false`. |
 | `UsesCompletionColors` | `bool` | The card is using the completion palette. |
-| `CompletedBrush`, `CompletedTitleBrush`, `FrameCompletedTitleBrush` | `Brush` | Completion colors. |
+| `CompletedBrush`, `CompletedTitleBrush`, `FrameCompletedTitleBrush` | `Brush` | The completed gradient, Completed Start to Completed End. |
 | `CompletedGlowEffect`, `FrameCompletedGlowEffect`, `CompletedGlowStartEffect`, `FrameCompletedGlowStartEffect`, `CompletedEdgeEffect`, `FrameCompletedEdgeEffect` | `Effect` | Completion glow and edge effects. |
 | `CompletedBadgeImage`, `ToastCompletedBadgeSource`, `FrameCompletedBadgeImage` | `ImageSource`, `object`, `ImageSource` | Completed-game badge art. |
 | `CompletionHeaderText`, `FriendCompletionHeaderText`, `CompletionTitleText` | `string` | Completion header texts and the completion title, with the game name filled in, for the toast surface. |
