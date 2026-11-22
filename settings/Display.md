@@ -24,10 +24,13 @@ The **Formatting** section covers dates, playtime, progress bars, and categories
 - **Category completion badge**: which category rows show the completed badge in category mode: **All**, **First** (only the first category in your configured order), or **None** (All). See [Categories](https://github.com/justin-delano/PlayniteAchievements/wiki/Categories).
 - **Image scaling in columns**: how achievement icons, category art and game art size in resizable grid columns, the Overview game list and the Manage Achievements editor: **Stretch to fill** grows art to fill the cell, and **Up to own size** stops at the image's own pixel size; both shrink art to fit a narrower column (Stretch to fill).
 - **Game art corner rounding**: rounds the corners of game covers, game icons and category art across the plugin (off).
+  - **Corner radius (px)**: how rounded game art is; each image caps it at half its shorter side, so a large value makes small art round (6).
 - **Achievement icon corner rounding**: rounds the corners of achievement icons in the grids, lists, Manage Achievements, Showcase, Legacy theme controls and notifications; the completed-game badge keeps its own shape (off).
-- **Corner radius (px)**: how rounded the corners are for whichever of the two above is on; each image caps it at half its shorter side, so a large value makes small art round (6).
+  - **Corner radius (px)**: how rounded achievement icons are, capped the same way (6).
 - **Layout corner rounding**: rounds the corners of text boxes, dropdowns, buttons, cards and menus across the plugin; off draws them square (on).
-- **Corner radius (px)**, below Layout corner rounding: the one radius every rounded layout surface uses; notifications and Workshop previews keep their own corners (4).
+  - **Corner radius (px)**: the one radius every rounded layout surface uses; notifications and Workshop previews keep their own corners (4).
+
+Each **Corner radius (px)** row is indented under its checkbox and shows while that checkbox is on.
 
 The **Rarity** section styles rarity badges and glows, including the score card badges.
 
