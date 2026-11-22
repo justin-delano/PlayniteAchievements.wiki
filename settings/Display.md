@@ -65,6 +65,9 @@ Bundles, which carry colors together with sounds, a notification, and a frame, a
 - **Badge colors**: a **Select** and **Reset** per rarity tier, per trophy grade, and for the **Completed game badge**, whose gradient start `#9C27B0` and gradient end `#2196F3` also color the completion glow and completed progress bars. Score cards set to **Use Custom Rarity Colors** take their badge, tier text and bar from their rank's tier color, and Master ranks from the completed game badge; other score cards keep the shipped colors.
 - **Platform colors**: a **Select** and **Reset** per platform, used for icons, charts, points score cards, and other platform visuals, plus **Reset All**.
 - **Advanced theme resources** (in the **Advanced** expander): each entry can **Follow Playnite**, be **Custom**, or be **Transparent**; the list includes the text font picker, which lists weight variants and previews each entry in its own face, and three editable text size entries.
+  **Input background** fills input fields and follows the theme's text box background.
+  **Panel background** fills cards, including the settings sections, which **Border** outlines; it follows the theme's panel or card background, and is transparent when the theme has neither.
+  **Window background** fills the plugin's own windows and their title bars; while it is transparent, those windows use **Popup background** instead.
 
 ## Spoilers page
 
