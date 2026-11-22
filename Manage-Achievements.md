@@ -21,6 +21,7 @@ The window has five tabs.
 
 Categories is hidden when the game has no cached achievements.
 Editor stays available even then, because custom achievements are authored there.
+The same editor over every game opens as the [Achievement Editor window](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor#achievement-editor-window).
 
 ## Left panel
 
