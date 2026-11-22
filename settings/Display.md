@@ -26,6 +26,8 @@ The **Formatting** section covers dates, playtime, progress bars, and categories
 - **Game art corner rounding**: rounds the corners of game covers, game icons and category art across the plugin (off).
 - **Achievement icon corner rounding**: rounds the corners of achievement icons in the grids, lists, Manage Achievements, Showcase, Legacy theme controls and notifications; the completed-game badge keeps its own shape (off).
 - **Corner radius (px)**: how rounded the corners are for whichever of the two above is on; each image caps it at half its shorter side, so a large value makes small art round (6).
+- **Layout corner rounding**: rounds the corners of text boxes, dropdowns, buttons, cards and menus across the plugin; off draws them square (on).
+- **Corner radius (px)**, below Layout corner rounding: the one radius every rounded layout surface uses; notifications and Workshop previews keep their own corners (4).
 
 The **Rarity** section styles rarity badges and glows, including the score card badges.
 
