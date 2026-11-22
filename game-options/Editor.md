@@ -1,4 +1,4 @@
-This page covers the Editor tab of the Manage Achievements window, where every achievement of one game is edited; read it to rename, re-icon, reorder, categorize, tag, filter, note or author achievements, or to set goals and capstones.
+This page covers the Editor tab of the Manage Achievements window, where every achievement of one game is edited, and the Achievement Editor window, which holds the same editor over every game; read it to rename, re-icon, reorder, categorize, tag, filter, note or author achievements, or to set goals and capstones.
 
 ## The header
 
@@ -142,3 +142,19 @@ Revert clears your customization for the selected provider achievements so they 
 Reset All clears the whole game, authored achievements included, and reloads the provider's achievements.
 Both ask first, and both are one step in the undo history, so Undo takes either back.
 Every edit on this tab saves immediately and survives Clear Platform Data and Clear Metadata; Clear Custom Data on the [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview) tab removes all of it.
+
+## Achievement Editor window
+
+The Achievement Editor window is this editor over the achievements of every game the plugin holds achievements for.
+Open it from **Achievement Editor** in the main menu or with Ctrl+Alt+E (see [Menus and hotkeys](https://github.com/justin-delano/PlayniteAchievements/wiki/Menus-And-Hotkeys)); opening it while it is open brings it to the front.
+It adds a Game filter before the other dropdowns and a Game column that shows each row's game icon, with the game's name in its tooltip.
+
+With one game ticked in the Game filter, the window is that game's editor, as on the tab.
+With no game or several ticked, the list holds the matching achievements of every game in the filter.
+Cell, details pane and row menu edits, Revert, and bulk edits apply to rows of any game, each written to its own game.
+Actions that need one game's whole list are unavailable across games: reordering, Add, Duplicate, Delete, editing an authored achievement's API name, Auto Capstone, Reset Custom Order, Reset All and Export CSV Template.
+Their buttons are disabled, and the status line says "Pick one game in the Game filter to change this." when one is attempted another way.
+Select All and Ctrl+A select every achievement the search and filters match across games, not only the rows on screen.
+
+Link Definitions and Link File are not shown in this window, and Import and the Custom Data and Share to Workshop exports are unavailable; use the Manage Achievements tab for those.
+Edits in this window save immediately, as they do on the tab.
