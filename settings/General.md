@@ -79,36 +79,42 @@ See [Tag Sync](https://github.com/justin-delano/PlayniteAchievements/wiki/Tag-Sy
 
 ## Maintenance page
 
-The **Achievement Data** card has five **Clear** buttons, each asking for confirmation first.
-The first four run the clears of a game's Maintenance menu on every game at once; what each removes is described on the [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview#status-and-actions) tab page.
+The page has four sections: Achievement Data, Achievement Icon Cache, Compress Cached Images, and Utilities.
+Every **Clear** button asks for confirmation first.
+
+The **Achievement Data** section clears data for every game; to clear one game, use its Maintenance menu.
+The first four rows run the clears of a game's Maintenance menu on every game at once; what each removes is described on the [Overview](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview#status-and-actions) tab page.
 
 - **Clear Platform Data**: removes every game's achievements, unlocks and metadata until the next refresh downloads them again, keeping your changes.
 - **Clear Metadata**: removes every value taken from metadata sources and refreshes the games that had any, so their sources are searched again.
 - **Clear Custom Data**: removes your changes to every game.
 - **Clear All Data**: removes platform data and custom data for every game.
-- **Remove discovered unowned friend games**: deletes unowned friend games and their cached images; owned and shared friend data is kept.
+- **Clear Unowned Friend Games**: removes discovered unowned friend games and their cached images; owned and shared friend data is kept.
 
-The **Achievement Icon Cache** card holds the icon cache folder and two **Clear** buttons.
+The **Achievement Icon Cache** section holds the icon cache folder and two clear rows; missing icons download again on the next refresh.
 
 - **Icon cache folder**: where cached icons are kept; **...** moves every icon into an empty folder you pick and **Reset** moves them back (icon_cache in the plugin data folder).
-- A move on the same drive is a single rename; to another drive it goes file by file under a progress bar, refreshes wait until it finishes, and a move that stops part way finishes the next time Playnite starts.
-- If the folder is missing at startup, for example an unplugged drive, a notification says so and no icons are saved until it is back and Playnite restarts.
+  A move on the same drive is a single rename; to another drive it goes file by file under a progress bar, refreshes wait until it finishes, and a move that stops part way finishes the next time Playnite starts.
+  If the folder is missing at startup, for example an unplugged drive, a notification says so and no icons are saved until it is back and Playnite restarts.
+- **Clear All Icons**: deletes every cached icon file.
+- **Clear Locked Icons**: deletes only the separate locked icons, which the next refresh restores.
 
-- **Clear every cached icon file**: missing icons download again on the next refresh.
-- **Clear only separate locked icons**: the next refresh restores them.
+The **Compress Cached Images** section downscales oversized cached images in place to reclaim disk space.
 
-The **Compress Cached Images** card downscales oversized cached images in place to reclaim disk space.
+- **Maximum Image Size**: the cap the next **Compress** button applies, 64, 128, 256, or 512 px (128; not saved between visits).
+- **Achievement Icons**: compresses cached achievement icons, normally the largest group.
+- **Category Art**: compresses the default category art that platforms supply.
+- **Friend Images**: compresses friend avatars and unowned game images.
+- **Your Own Images**: compresses the icons and category images you set yourself; a refresh cannot restore these, so compress them only if you can re-select the originals.
 
-- **Maximum image size**: the cap the next Compress button applies, 64, 128, 256, or 512 px (128; not saved between visits).
-- **Achievement icons**, **Category default art**, **Friend avatars and unowned game images**, **Custom icons**: each **Compress** button first scans its group and shows how many files exceed the cap, their size on disk, and the estimated size afterwards; nothing is written until you confirm, and both steps can be cancelled.
-- Files at or below the cap, animated images, formats the plugin cannot write back, and files that would not shrink are skipped.
-- Compression is one-way; clearing the icon cache and refreshing restores the original achievement icons, category art, and friend images.
-- Custom icons have no source to download again, so compress them only if you can re-select the originals yourself.
+Each **Compress** button first scans its group and shows how many files exceed the cap, their size on disk, and the estimated size afterwards; nothing is written until you confirm, and both steps can be cancelled.
+Files at or below the cap, animated images, formats the plugin cannot write back, and files that would not shrink are skipped.
+Compression cannot be undone; clearing the icon cache and refreshing restores the original achievement icons, category art, and friend images.
 
-The **Utilities** card has three buttons.
+The **Utilities** section has three rows.
 
-- **Reset Landing Page**: shows the first-time setup landing page again the next time the Overview opens.
-- **Export CSV**: exports the database tables to CSV for debugging.
-- **Open Folder**: opens the extension data folder, which holds the logs and cache.
+- **Show First-Time Setup Again**: **Reset Landing Page** shows the first-time setup landing page the next time the Overview opens.
+- **Export Database**: **Export CSV** exports the database tables to CSV for debugging.
+- **Open Data Folder**: **Open Folder** opens the extension data folder, which holds the logs and cache.
 
 See also [Display](https://github.com/justin-delano/PlayniteAchievements/wiki/Display), [Notifications](https://github.com/justin-delano/PlayniteAchievements/wiki/Notifications), and [Troubleshooting](https://github.com/justin-delano/PlayniteAchievements/wiki/Troubleshooting).
