@@ -14,6 +14,7 @@ The friend list shows each friend with avatar, name and counts.
 Its control bar has a search box, a **Favorites** toggle that keeps only favorite friends, and **Sort By**, and its Filters panel holds a **Platform** multi-select that filters by the friend's platform; control bars work as described on [Overview window](https://github.com/justin-delano/PlayniteAchievements/wiki/Overview-Window#control-bars).
 Friends marked as favorites in Friends settings carry a star in a star column that collapses when no listed friend is a favorite.
 Selecting a friend scopes the Games grid to that friend.
+The column menu also offers **Completed**, the number of the friend's games with every achievement unlocked, hidden until turned on.
 
 Right-clicking a friend offers:
 
@@ -26,6 +27,7 @@ Right-clicking a friend offers:
 The game list shows the games your friends have played, for all friends or for the selected friend.
 Its control bar has a search box and **Sort By**, and its Filters panel holds **Platform** and **Ownership**, with **Owned** and **Unowned**.
 Selecting a game scopes the friend list to that game.
+The column menu also offers **Friends**, how many friends have the game, and **Unlocks**, their unlocks in it with each achievement counted once, both hidden until turned on.
 
 Right-clicking a game offers a refresh and the mapping actions **Map to Playnite Game**, **Change Playnite Mapping** and **Clear Playnite Mapping**, which tie a friend's game to a game in your library when the two are not matched on their own.
 A Playnite game on a different platform than the friend's game is refused.
