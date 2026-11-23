@@ -29,6 +29,7 @@ Four dropdowns narrow the list further, and a dropdown with nothing ticked restr
 
 - Category lists the game's categories as a tree.
 - Tags lists the tags the game's achievements carry, plus the Softcore and Hardcore modes RetroAchievements records; a row matches when it carries any ticked tag.
+  None, listed first, matches the rows that carry no tag apart from Softcore and Hardcore.
 - Status offers Unlocked, Locked and Hidden; Hidden adds the hidden rows to whatever else is ticked, and on its own shows only the hidden achievements.
 - Customization narrows to the rows you have edited, or to the rows you have not.
 
