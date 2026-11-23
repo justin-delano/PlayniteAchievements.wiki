@@ -148,6 +148,8 @@ Every edit on this tab saves immediately and survives Clear Platform Data and Cl
 
 The Achievement Editor window is this editor over the achievements of every game the plugin holds achievements for.
 Open it from **Achievement Editor** in the main menu or with Ctrl+Alt+E (see [Menus and hotkeys](https://github.com/justin-delano/PlayniteAchievements/wiki/Menus-And-Hotkeys)); opening it while it is open brings it to the front.
+With several games selected in Playnite, **Achievement Editor** in the game menu opens it limited to those games: the Game filter lists only them, and with nothing ticked the list holds only their achievements.
+Using it again while the window is open limits the open window to the new selection; closing the window lifts the limit.
 It adds a Game filter before the other dropdowns and a Game column that shows each row's game icon, with the game's name in its tooltip.
 
 With one game ticked in the Game filter, the window is that game's editor, as on the tab.
