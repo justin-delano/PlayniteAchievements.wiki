@@ -16,7 +16,7 @@ Each clear asks for confirmation first; what each removes is described on the Ma
 The exclusion items are toggles whose labels follow the game's state, so an excluded game shows **Include in Summaries**, **Include in Refreshes** or **Include in Metadata** instead.
 The summary and refresh exclusions are also set from the Game Exclusion dropdown on the Overview tab, and the metadata exclusion from its **Use metadata for this game** box.
 
-With several games selected the section holds **Refresh Selected Games** and the same **Maintenance** submenu acting on all of them; an exclusion item reads Include only when every selected game is excluded, and picking it sets all of them the same way.
+With several games selected the section holds **Refresh Selected Games**, **Achievement Editor**, which opens the [Achievement Editor window](https://github.com/justin-delano/PlayniteAchievements/wiki/Editor#achievement-editor-window) limited to those games, and the same **Maintenance** submenu acting on all of them; an exclusion item reads Include only when every selected game is excluded, and picking it sets all of them the same way.
 The right-click menu of a game row in the plugin's own windows carries the same Maintenance submenu.
 
 While a refresh is running, both versions of the menu instead begin with **[Refresh in Progress]**, a **View** item that opens the progress window, and a **Cancel** item.
