@@ -41,6 +41,7 @@ The sortable and filterable lists, their keys, option collections, and commands 
 | `HasLatestAchievementData` | `bool` | `true` when `LatestAchievementData` is set. |
 | `Common`, `Uncommon`, `Rare`, `UltraRare` | `AchievementRarityStats` | Per-tier stats for the selected game. |
 | `RareAndUltraRare` | `AchievementRarityStats` | Combined rare and ultra-rare stats. |
+| `TagStats` | `List<AchievementTagStats>` | One entry per tag carried by the selected game's achievements, in tag list order; hidden tags and tags without achievements are left out. |
 | `ModernTheme.SelectedGameId` | `Guid?` | Selected game id, or `null` with no selection. |
 | `ModernTheme.HasCustomAchievementOrder` | `bool` | `true` when the selected game has a custom achievement order. |
 | `ModernTheme.AllAchievementDisplayItems` | `List<AchievementDisplayItem>` | Display-ready rows used by the shared modern controls. |
@@ -83,6 +84,7 @@ Each achievement list holds `AchievementDetail` items.
 | `TotalCommon`, `TotalUncommon`, `TotalRare`, `TotalUltraRare` | `AchievementRarityStats` | Library-wide per-tier stats. |
 | `TotalRareAndUltraRare` | `AchievementRarityStats` | Library-wide combined rare and ultra-rare stats. |
 | `TotalOverall` | `AchievementRarityStats` | Library-wide aggregate across all rarity-classified achievements. |
+| `TotalTagStats` | `List<AchievementTagStats>` | Library-wide counts for the global tags; hidden tags and tags without achievements are left out. |
 | `CollectorScore` | `int` | Library-wide Collection Score. |
 | `CollectorLevel` | `int` | Collection level. |
 | `CollectorLevelProgress` | `double` | Progress through the current Collection level, 0 to 100. |
@@ -228,6 +230,23 @@ Legacy aliases on this type are listed on [Legacy Bindings](https://github.com/j
 | `UnLocked` | `int` | Alias for `Unlocked`. |
 | `Locked` | `int` | Locked achievements in the tier. |
 | `Stats` | `string` | Formatted `Unlocked / Total`. |
+
+## `AchievementTagStats`
+
+| Path | Type | Meaning |
+| --- | --- | --- |
+| `Key` | `string` | The tag key. |
+| `Name` | `string` | The tag's display name. |
+| `Color` | `string` | The tag's color as `#RRGGBB`, or `null` for a tag without one. |
+| `HasColor` | `bool` | `true` when `Color` is set. |
+| `Icon` | `string` | The tag's icon as a glyph of the `PlayAch.FontFamily.Icon` font, or `null` for a tag without one. |
+| `HasIcon` | `bool` | `true` when `Icon` is set. |
+| `Total` | `int` | Achievements carrying the tag. |
+| `Unlocked` | `int` | Unlocked achievements carrying the tag. |
+| `Locked` | `int` | Locked achievements carrying the tag. |
+| `Stats` | `string` | Formatted `Unlocked / Total`. |
+
+An achievement with several tags counts toward each of them.
 
 ## Friend item types
 
