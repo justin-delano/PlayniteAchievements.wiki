@@ -39,7 +39,7 @@ Both names of a pair read the same setting.
 | `AchievementBarChart` | `PluginChart` | Bar Chart | The selected game's unlock bar chart. |
 | `AchievementChart` | `PluginChart` | Bar Chart | Alias of `AchievementBarChart`. |
 | `AchievementPieChart` | - | Pie Chart | The selected game's pie chart. |
-| `AchievementStats` | `PluginUserStats` | Stats | Summary statistics for the selected game. |
+| `AchievementStats` | `PluginUserStats` | Stats | Rarity tier counts for the selected game; `AchievementStats` also lists a count per tag. |
 | `AchievementDataGrid` | `PluginList` | Achievement Grid | The selected game's full achievement grid with a game summary header row. |
 | `AchievementViewItem` | `PluginViewItem` | View Item | A compact progress item for list views. |
 | `AchievementFriendSummariesGrid` | - | none | The friends grid. |
